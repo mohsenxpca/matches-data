@@ -376,32 +376,37 @@ def build_reel_mp4(title, url, image_url, content, out_mp4_path):
             im_s.save(sp, format="JPEG", quality=93)
             slide_paths.append(sp)
 
-        # Synthesize 100% copyright-free stereo music (17.2s)
+    # Synthesize 100% copyright-free stereo music (17.2s)
         wav_path = os.path.join(tmp, "music.wav")
         synthesize_copyright_free_music(wav_path, duration_sec=17.2, seed_str=clean_title)
 
-        # Build MP4 with smooth crossfades (each slide 4.6s, 0.5s xfade -> 4*4.6 - 3*0.5 = 16.9s)
+        # Dynamic animated 9:16 MP4:
+        # - Smooth Ken Burns zoom-in / pan / zoom-out motion on every clip (30fps, 138 frames = 4.6s per clip)
+        # - Dynamic transitions (circleopen, smoothup, wipeleft)
+        # - Live animated glowing progress bar moving smoothly across the top of the Reel
+        accent_hex = f"0x{accent_rgb[0]:02x}{accent_rgb[1]:02x}{accent_rgb[2]:02x}@0.95"
         cmd = [
             ffmpeg, "-y",
-            "-loop", "1", "-t", "4.6", "-i", slide_paths[0],
-            "-loop", "1", "-t", "4.6", "-i", slide_paths[1],
-            "-loop", "1", "-t", "4.6", "-i", slide_paths[2],
-            "-loop", "1", "-t", "4.6", "-i", slide_paths[3],
+            "-i", slide_paths[0],
+            "-i", slide_paths[1],
+            "-i", slide_paths[2],
+            "-i", slide_paths[3],
             "-i", wav_path,
             "-filter_complex",
-            "[0:v]scale=1080:1920,setsar=1,fps=30[v0];"
-            "[1:v]scale=1080:1920,setsar=1,fps=30[v1];"
-            "[2:v]scale=1080:1920,setsar=1,fps=30[v2];"
-            "[3:v]scale=1080:1920,setsar=1,fps=30[v3];"
-            "[v0][v1]xfade=transition=slideleft:duration=0.5:offset=4.1[vx1];"
-            "[vx1][v2]xfade=transition=fade:duration=0.5:offset=8.2[vx2];"
-            "[vx2][v3]xfade=transition=slideleft:duration=0.5:offset=12.3,format=yuv420p[vout]",
+            "[0:v]scale=1296:2304,zoompan=z='min(zoom+0.0009,1.12)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=138:s=1080x1920:fps=30,setsar=1[v0];"
+            "[1:v]scale=1296:2304,zoompan=z='if(eq(on,1),1.10,max(zoom-0.0007,1.0))':x='iw/2-(iw/zoom/2)+on*0.4':y='ih/2-(ih/zoom/2)':d=138:s=1080x1920:fps=30,setsar=1[v1];"
+            "[2:v]scale=1296:2304,zoompan=z='min(zoom+0.0009,1.12)':x='iw/2-(iw/zoom/2)-on*0.35':y='ih/2-(ih/zoom/2)-on*0.25':d=138:s=1080x1920:fps=30,setsar=1[v2];"
+            "[3:v]scale=1296:2304,zoompan=z='if(eq(on,1),1.09,max(zoom-0.0006,1.0))':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=138:s=1080x1920:fps=30,setsar=1[v3];"
+            "[v0][v1]xfade=transition=circleopen:duration=0.55:offset=4.05[vx1];"
+            "[vx1][v2]xfade=transition=smoothup:duration=0.55:offset=8.10[vx2];"
+            "[vx2][v3]xfade=transition=wipeleft:duration=0.55:offset=12.15,"
+            f"drawbox=x=0:y=0:w='iw*min(1,t/16.75)':h=14:color={accent_hex}:t=fill,format=yuv420p[vout]",
             "-map", "[vout]", "-map", "4:a",
             "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-pix_fmt", "yuv420p",
             "-c:a", "aac", "-b:a", "128k", "-shortest", "-movflags", "+faststart",
             out_mp4_path
         ]
-        res = subprocess.run(cmd, capture_output=True, text=True, timeout=120)
+        res = subprocess.run(cmd, capture_output=True, text=True, timeout=180)
         if res.returncode != 0 or not os.path.exists(out_mp4_path) or os.path.getsize(out_mp4_path) < 50000:
             print("❌ ffmpeg Reel build failed:", res.stderr[-400:])
             return False
@@ -517,7 +522,7 @@ def run_daily_reels(dry=False, force=False, lookback_hours=120, out_mp4=""):
                 if not u or u in done_reel_urls:
                     continue
                 if fbp.is_phone_post(p, blog_id=blog_id):
-                    candidates.append((1 if fbp.is_samsung_post(p) else 0, p.get("published", ""), p))
+                    candidates.append((fbp.post_priority_score(p), p.get("published", ""), p))
         except Exception as ex:
             print(f"Facebook Reels scan warning ({site_name}): {ex}")
 
@@ -526,11 +531,11 @@ def run_daily_reels(dry=False, force=False, lookback_hours=120, out_mp4=""):
         return False
 
     candidates.sort(key=lambda x: (x[0], x[1]), reverse=True)
-    is_sam, _, p = candidates[0]
+    prio, _, p = candidates[0]
     clean_title = html.unescape(p["title"]).strip()
     clean_url = p["url"].replace("http://", "https://")
     img = fbp.first_image(p.get("content"), post=p)
-    print(f"Facebook Reel selected (Samsung={bool(is_sam)}): {clean_title}")
+    print(f"Facebook Reel selected (priority={prio}): {clean_title}")
 
     # Viral no-link caption for the Reel
     caption = fbp.build_native_nolink_caption(clean_title, p.get("content"))

@@ -42,7 +42,7 @@ MAX_GAP_MINUTES = 130
 DAILY_CAP = 10
 DAILY_LINK_CAP = 1
 DAILY_STORIES_CAP = 4
-STORY_MIN_GAP_MINUTES = 210  # 3.5 hours between Stories -> 3-4 Stories/day naturally
+STORY_MIN_GAP_MINUTES = 180  # 3 hours between Stories -> reliably 4 unique Stories/day
 
 PHONE_LABELS = {
     "هواتف", "أخبار هواتف", "اخبار هواتف", "موبايلات", "اسعار الموبايلات", "أسعار الموبايلات",
@@ -69,11 +69,12 @@ REAL_PHONE_BRAND_RX = re.compile(
 )
 
 ENGAGEMENT_QUESTIONS = [
-    "بصراحة بقى ومن غير تحيز.. تدفع فلوسك في الموبايل ده ولا شايف إن فيه بديل أحسن منه؟ 👇",
-    "قولي رأيك بصراحة في الكومنتات: دي نقلة حقيقية فعلاً ولا مجرد كلام تسويق عشان يرفعوا السعر؟ 🤔",
-    "سؤال للي جربوا الشركة دي: لسه واثق فيها ولا المنافسين سبقوها بكتير؟ شاركنا تجربتك 👇",
-    "لو معاك تمن الموبايل ده دلوقتي.. تشتريه ولا تروح لماركة تانية؟ اكتب اختيارك 👇",
-    "إنت شايف الشركة دي بتسمع للناس فعلاً ولا بتعمل اللي في دماغها وخلاص؟ مستني رأيك في التعليقات 👇"
+    "إيه رأيك في المواصفات دي؟ وهل شايف الموبايل ده مناسب لفئته السعرية؟ 👇",
+    "لو معاك موبايل من الشركة دي، التحديث وصلك ولا لسه؟ شاركنا في التعليقات 👇",
+    "إيه أكتر ميزة عجبتك في الخبر ده؟ مستني رأيكم في الكومنتات 👇",
+    "تفتكر الخطوة دي هتفرق فعلاً في الاستخدام اليومي ولا عادية؟ 👇",
+    "بصراحة بقى ومن غير تحيز.. تدفع فلوسك في الموبايل ده ولا شايف فيه بديل أحسن؟ 👇",
+    "لو بتفكر تجدد موبايلك قريب، تحط الموديل ده في حساباتك؟ 👇"
 ]
 
 PROMO_SKIP_RX = re.compile(
@@ -86,10 +87,12 @@ PROMO_SKIP_RX = re.compile(
 )
 
 FB_VIRAL_STYLES = [
-    ("hot_take", "أسلوب الرأي الجريء المستفز للنقاش: ابدأ بجملة بشرية صادمة أو مستفزة بذكاء زي (بصراحة بقى ومن غير زعل..) أو (أنا مش فاهم إيه اللي الشركة دي بتعمله..)، احكي الخبر كأنك بتدردش مع صاحبك، واختم بسؤال يخلي الناس تدخل تعترض أو توافقك في الكومنتات."),
-    ("versus_clash", "أسلوب إشعال المنافسة بين الماركات: ابدأ بمقارنة ساخنة تثير عشاق سامسونج والمنافسين، اذكر أهم 2-3 أرقام حقيقية في الخبر بأسلوب عفوي، واختم بسؤال يخلّي كل فريق يدافع عن ماركته في التعليقات."),
-    ("truth_bomb", "أسلوب كشف الحقيقة بدون تجميل: ابدأ بسؤال مستفز عن ميزة أو عيب أو سعر في الخبر (هل فعلاً يستاهل ولا ضحك على الدقون؟)، اشرح التفاصيل ببساطة وبأسلوب بشري تلقائي، واختم بسؤال مباشر للمتابعين."),
-    ("wallet_check", "أسلوب اختبار المشتري: ابدأ بجملة (تخيل تدفع المبلغ ده وفي الآخر..) أو (لو ناوي تغير موبايلك استنى لحظة..)، لخص الحقيقة بأسلوب مصري خفيف ومباشر، واختم بسؤال: تشتريه ولا تطنشه؟")
+    ("news_flash", "أسلوب الخبر المباشر الخفيف (هادي وبشري بدون أي استفزاز): احكي الخبر ببساطة وسلاسة كأنك بتقول معلومة مفيدة لمتابعينك، اذكر أهم 2-3 تفاصيل حقيقية، واختم بسؤال لطيف وبسيط."),
+    ("update_alert", "أسلوب تنبيه التحديثات والسوفتوير (عملي ومفيد): نبّه ملاك الهاتف (خاصة سامسونج) للتحديث أو الميزة الجديدة بلغة ودودة وعملية، واذكر أهم اللي هيتغير في موبايلهم، واختم بسؤال: وصلك التحديث ولا لسه؟"),
+    ("friendly_advice", "أسلوب النصيحة الأخوية الهادئة: اتكلم كأنك بتنصح صاحبك بصدق وأمانة (لو بتفكر تشتري أو تحدث..)، وضح المميزات والعيوب بهدوء وموضوعية، واختم بسؤال طبيعي عن رأي الناس."),
+    ("curious_chat", "أسلوب الدردشة الهادئة والفضول الإيجابي: ابدأ بملاحظة ذكية ومثيرة للاهتمام (بدون استفزاز أو هجوم)، شارك أهم الحقائق بأسلوب إنساني مريح، واختم بسؤال ممتع للنقاش."),
+    ("quick_specs", "أسلوب ملخص المواصفات الواضح: قدّم الموبايل أو التحديث في سطور منظمة ومريحة للعين بأهم الأرقام الحقيقية (شاشة/بطارية/معالج/سعر أو إصدار السوفتوير)، واختم بسؤال خفيف."),
+    ("bold_take", "أسلوب الرأي الجريء (للنقاش الساخن فقط): ابدأ برأي بشري جريء ومثير للنقاش بذكاء (بصراحة ومن غير تحيز..)، ادعم كلامك بالأرقام الحقيقية، واختم بسؤال يحمّس التعليقات.")
 ]
 
 
@@ -131,6 +134,45 @@ SAMSUNG_RX = re.compile(
     r"samsung\s*(?:notes|wallet|health|gallery|internet|pay|pass|members|camera|dex|flow|cloud))",
     re.I
 )
+
+SOFTWARE_UPDATE_RX = re.compile(
+    r"(تحديث|تحديثات|سوفتوير|واجهة|تصحيح\s*أمان|أمان\s*شهر|نظام\s*التشغيل|"
+    r"\bone\s*ui(?:\s*\d+(?:\.\d+)?)?|\bgood\s*lock\b|\bgalaxy\s*ai\b|"
+    r"\bandroid\s*\d+|أندرويد\s*\d+|\bhyperos(?:\s*\d+)?|\bcoloros(?:\s*\d+)?|"
+    r"\boxygenos(?:\s*\d+)?|\bmagicos(?:\s*\d+)?|\bios\s*\d+|\bharmonyos\b)",
+    re.I
+)
+
+OS_VERSION_RX = re.compile(
+    r"(One\s*UI\s*\d+(?:\.\d+)?|Android\s*\d+|HyperOS\s*\d*(?:\.\d+)?|ColorOS\s*\d+|OxygenOS\s*\d+|MagicOS\s*\d+|iOS\s*\d+(?:\.\d+)?|Good\s*Lock|Galaxy\s*AI)",
+    re.I
+)
+
+
+def is_software_update_post(post_or_title):
+    if isinstance(post_or_title, dict):
+        text = html.unescape(post_or_title.get("title", ""))
+    else:
+        text = html.unescape(str(post_or_title or ""))
+    return bool(SOFTWARE_UPDATE_RX.search(text))
+
+
+def post_priority_score(post):
+    """Priority order requested by Mohsen (2026-11-29):
+       3 = Samsung Software Updates (One UI, security patches, Good Lock, Galaxy AI)
+       2 = Samsung Phones & Samsung Apps
+       1 = Other Phone Software Updates (HyperOS, ColorOS, OxygenOS, MagicOS, Android, iOS)
+       0 = Other Smartphones
+    """
+    is_sam = is_samsung_post(post)
+    is_sw = is_software_update_post(post)
+    if is_sam and is_sw:
+        return 3
+    if is_sam:
+        return 2
+    if is_sw:
+        return 1
+    return 0
 
 NON_PHONE_DEVICE_RX = re.compile(
     r"(لابتوب|لابتوبات|حاسوب|حواسيب|\blaptop\b|\bmacbook\b|\bgooglebook\b|\bchromebook\b|"
@@ -566,14 +608,224 @@ def apply_mobile_belaraby_watermark(im):
     return canvas.convert("RGB")
 
 
+def _draw_branded_logo(canvas, x, y, target_h, fg_color, sh_color=(8, 12, 22), sh_scale=0.82):
+    """Draws the transparent «موبايل بالعربى» calligraphy logo at (x, y) with adaptive color + soft shadow."""
+    if not os.path.exists(WM_MASK_PATH):
+        return 0, 0
+    wm_orig = Image.open(WM_MASK_PATH).convert("RGBA")
+    target_w = int(wm_orig.width * (target_h / wm_orig.height))
+    wm_mask = wm_orig.resize((target_w, target_h), Image.Resampling.LANCZOS)
+    alpha = np.array(wm_mask)[:, :, 3].astype(np.float32) * 0.96
+
+    sh_arr = np.zeros((target_h, target_w, 4), dtype=np.uint8)
+    sh_arr[:, :, 0], sh_arr[:, :, 1], sh_arr[:, :, 2] = sh_color
+    sh_arr[:, :, 3] = np.clip(alpha * sh_scale, 0, 255).astype(np.uint8)
+    sh_im = Image.fromarray(sh_arr).filter(ImageFilter.GaussianBlur(4))
+
+    fg_arr = np.zeros((target_h, target_w, 4), dtype=np.uint8)
+    fg_arr[:, :, 0], fg_arr[:, :, 1], fg_arr[:, :, 2] = fg_color
+    fg_arr[:, :, 3] = np.clip(alpha, 0, 255).astype(np.uint8)
+    fg_im = Image.fromarray(fg_arr)
+
+    canvas.alpha_composite(sh_im, (int(x) + 2, int(y) + 2))
+    canvas.alpha_composite(fg_im, (int(x), int(y)))
+    return target_w, target_h
+
+
+def design_custom_phone_poster(base_im, title="", content=""):
+    """Designs a 100% unique, custom 1080x1350 (4:5 portrait) Facebook graphic poster for each phone post:
+       - Replaces/redesigns the background with 5 rotating modern studio themes (including Software Update Special Edition).
+       - Frames the clean phone visual with 3D depth shadow & glowing accent rim.
+       - Adds bold Arabic headline + version/category badge + adaptive transparent «موبايل بالعربى» logo.
+    """
+    W, H = 1080, 1350
+    clean_title = html.unescape(title or "").strip()
+    is_sw = is_software_update_post(clean_title)
+    is_sam = bool(SAMSUNG_RX.search(clean_title))
+    m_ver = OS_VERSION_RX.search(clean_title)
+    ver_label = m_ver.group(1).strip() if m_ver else ("One UI" if (is_sam and is_sw) else "")
+
+    dom_h = _get_dominant_hue(base_im)
+    if dom_h is None:
+        dom_h = 0.60 if is_sam else 0.56
+
+    seed = int(hashlib.md5(clean_title.encode("utf-8")).hexdigest()[:8], 16)
+    # Software updates automatically get the sleek Software Update Special Edition (theme 3), else rotate 0,1,2,4
+    theme = 3 if is_sw else [0, 1, 2, 4][seed % 4]
+
+    ar, ag, ab = colorsys.hsv_to_rgb(dom_h, 0.62, 0.96)
+    accent_rgb = (int(ar * 255), int(ag * 255), int(ab * 255))
+    dr, dg, db = colorsys.hsv_to_rgb(dom_h, 0.72, 0.16)
+    dark_bg_rgb = (int(dr * 255), int(dg * 255), int(db * 255))
+    lr, lg, lb = colorsys.hsv_to_rgb(dom_h, 0.22, 1.0)
+    light_logo_rgb = (int(lr * 255), int(lg * 255), int(lb * 255))
+    ir, ig, ib = colorsys.hsv_to_rgb(dom_h, 0.85, 0.30)
+    dark_logo_rgb = (int(ir * 255), int(ig * 255), int(ib * 255))
+
+    is_light_theme = (theme == 1)
+
+    # 1. Build Unique Redesigned Studio Background
+    if theme == 1:
+        # Sleek Light Metallic Editorial Studio
+        arr = np.zeros((H, W, 4), dtype=np.uint8)
+        for yy in range(H):
+            t = yy / float(H)
+            arr[yy, :, 0] = int(246 - t * 22)
+            arr[yy, :, 1] = int(248 - t * 20)
+            arr[yy, :, 2] = int(252 - t * 14)
+            arr[yy, :, 3] = 255
+        canvas = Image.fromarray(arr)
+        d = ImageDraw.Draw(canvas)
+        # Soft diagonal studio accent band
+        d.polygon([(0, 0), (W, 0), (W, 380), (0, 560)], fill=(*accent_rgb, 34))
+        d.ellipse((-180, H - 420, 460, H + 180), fill=(*accent_rgb, 28))
+    elif theme == 2:
+        # Deep Glassmorphism Color-Wave (derived from phone photo)
+        bg = ImageOps.fit(base_im.convert("RGB"), (W, H), method=Image.Resampling.LANCZOS)
+        bg = bg.filter(ImageFilter.GaussianBlur(56))
+        bg = ImageEnhance.Brightness(bg).enhance(0.32)
+        bg = ImageEnhance.Color(bg).enhance(1.35)
+        canvas = bg.convert("RGBA")
+        d = ImageDraw.Draw(canvas)
+        d.ellipse((W - 420, -140, W + 220, 500), fill=(*accent_rgb, 62))
+        d.ellipse((-220, H - 520, 420, H + 120), fill=(*accent_rgb, 48))
+        canvas = canvas.filter(ImageFilter.GaussianBlur(18))
+    elif theme == 3:
+        # Software Update Special Edition (Sleek OS Update Studio + Concentric Update Rings)
+        arr = np.zeros((H, W, 4), dtype=np.uint8)
+        for yy in range(H):
+            t = yy / float(H)
+            arr[yy, :, 0] = int(10 + t * (dark_bg_rgb[0] * 0.8))
+            arr[yy, :, 1] = int(16 + t * (dark_bg_rgb[1] * 0.9))
+            arr[yy, :, 2] = int(32 + t * (dark_bg_rgb[2] * 1.1))
+            arr[yy, :, 3] = 255
+        canvas = Image.fromarray(arr)
+        glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        gd = ImageDraw.Draw(glow)
+        gd.ellipse((140, 140, W - 140, 860), fill=(*accent_rgb, 68))
+        glow = glow.filter(ImageFilter.GaussianBlur(95))
+        canvas = Image.alpha_composite(canvas, glow)
+        d = ImageDraw.Draw(canvas)
+        for r_rad in (280, 390, 500):
+            d.ellipse((W // 2 - r_rad, 490 - r_rad, W // 2 + r_rad, 490 + r_rad), outline=(*accent_rgb, 38), width=2)
+    else:
+        # Theme 0 (Dark Studio Neon Glow) & Theme 4 (Bold Tech Magazine Grid)
+        arr = np.zeros((H, W, 4), dtype=np.uint8)
+        for yy in range(H):
+            t = yy / float(H)
+            arr[yy, :, 0] = int(12 + (1 - t) * dark_bg_rgb[0] * 0.7)
+            arr[yy, :, 1] = int(15 + (1 - t) * dark_bg_rgb[1] * 0.7)
+            arr[yy, :, 2] = int(26 + (1 - t) * dark_bg_rgb[2] * 0.9)
+            arr[yy, :, 3] = 255
+        canvas = Image.fromarray(arr)
+        glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        gd = ImageDraw.Draw(glow)
+        gd.ellipse((-120, 80, 560, 760), fill=(*accent_rgb, 58))
+        gd.ellipse((W - 480, 560, W + 160, 1200), fill=(*accent_rgb, 46))
+        glow = glow.filter(ImageFilter.GaussianBlur(90))
+        canvas = Image.alpha_composite(canvas, glow)
+        if theme == 4:
+            d = ImageDraw.Draw(canvas)
+            for gx in range(0, W, 90):
+                d.line([(gx, 0), (gx, H)], fill=(255, 255, 255, 10), width=1)
+            for gy in range(0, H, 90):
+                d.line([(0, gy), (W, gy)], fill=(255, 255, 255, 10), width=1)
+
+    d = ImageDraw.Draw(canvas)
+
+    # 2. Top Header Bar: Logo on left, Category / OS Update Badge on right
+    logo_fg = dark_logo_rgb if is_light_theme else light_logo_rgb
+    logo_sh = (255, 255, 255) if is_light_theme else (6, 10, 18)
+    _draw_branded_logo(canvas, 48, 36, 128, logo_fg, sh_color=logo_sh, sh_scale=0.82)
+
+    if is_sw and is_sam:
+        badge_txt = f"تحديث سامسونج • {ver_label}" if ver_label else "تحديث سوفتوير سامسونج"
+    elif is_sw:
+        badge_txt = f"تحديث سوفتوير • {ver_label}" if ver_label else "تحديث سوفتوير جديد"
+    elif is_sam:
+        badge_txt = "أخبار سامسونج وجالاكسي"
+    else:
+        badge_txt = "أخبار الهواتف"
+
+    f_badge = _load_ar_font(28, bold=True)
+    bw = _ar_textlength(d, badge_txt, f_badge)
+    pill_w = min(580, int(bw) + 56)
+    acc_lum = 0.299 * accent_rgb[0] + 0.587 * accent_rgb[1] + 0.114 * accent_rgb[2]
+    badge_ink = (10, 16, 28, 255) if acc_lum > 145 else (255, 255, 255, 255)
+    d.rounded_rectangle((W - 48 - pill_w, 68, W - 48, 124), radius=28, fill=(*accent_rgb, 240))
+    _draw_ar_text(d, (W - 48 - pill_w + (pill_w - bw) / 2, 79), badge_txt, f_badge, badge_ink)
+
+    # 3. Clean Phone Hero Card (960x580) with 3D Drop Shadow & Glowing Rim
+    card_w, card_h = 960, 580
+    hero = ImageOps.fit(base_im.convert("RGB"), (card_w, card_h), method=Image.Resampling.LANCZOS).convert("RGBA")
+    mask = Image.new("L", (card_w, card_h), 0)
+    ImageDraw.Draw(mask).rounded_rectangle((0, 0, card_w, card_h), radius=38, fill=255)
+    hero.putalpha(mask)
+
+    hx, hy = (W - card_w) // 2, 200
+    sh_card = Image.new("RGBA", (card_w + 80, card_h + 80), (0, 0, 0, 0))
+    ImageDraw.Draw(sh_card).rounded_rectangle((40, 40, card_w + 40, card_h + 40), radius=38,
+                                              fill=(15, 23, 42, 95 if is_light_theme else 175))
+    sh_card = sh_card.filter(ImageFilter.GaussianBlur(24))
+    canvas.alpha_composite(sh_card, (hx - 40, hy - 22))
+    canvas.alpha_composite(hero, (hx, hy))
+    d = ImageDraw.Draw(canvas)
+    d.rounded_rectangle((hx, hy, hx + card_w, hy + card_h), radius=38, outline=(*accent_rgb, 145), width=3)
+
+    # Optional OS Version Floating Chip on the phone card for Software Updates
+    if is_sw and ver_label:
+        f_chip = _load_ar_font(26, bold=True)
+        chip_txt = f"OS Update • {ver_label}"
+        cw = _ar_textlength(d, chip_txt, f_chip)
+        cpw = min(440, int(cw) + 46)
+        d.rounded_rectangle((hx + 24, hy + card_h - 68, hx + 24 + cpw, hy + card_h - 20), radius=24,
+                            fill=(10, 16, 28, 215), outline=(*accent_rgb, 220), width=2)
+        _draw_ar_text(d, (hx + 24 + (cpw - cw) / 2, hy + card_h - 59), chip_txt, f_chip, (255, 255, 255, 255))
+
+    # 4. Lower Typography Card (Headline + Highlight)
+    bx1, by1, bx2, by2 = 54, 835, W - 54, H - 56
+    card_fill = (255, 255, 255, 225) if is_light_theme else (10, 16, 28, 205)
+    title_ink = (15, 23, 42, 255) if is_light_theme else (255, 255, 255, 255)
+    sub_ink = (51, 65, 85, 240) if is_light_theme else (226, 232, 240, 235)
+    d.rounded_rectangle((bx1, by1, bx2, by2), radius=38, fill=card_fill, outline=(*accent_rgb, 110), width=2)
+
+    # Accent bar top-right inside card
+    d.rounded_rectangle((bx2 - 140, by1 + 36, bx2 - 44, by1 + 46), radius=5, fill=(*accent_rgb, 245))
+
+    f_title = _load_ar_font(46, bold=True)
+    t_lines = _wrap_ar_lines(d, clean_title, f_title, max_w=(bx2 - bx1 - 92), max_lines=3)
+    ty = by1 + 72
+    for ln in t_lines:
+        tw = _ar_textlength(d, ln, f_title)
+        _draw_ar_text(d, (bx2 - 46 - tw, ty), ln, f_title, title_ink)
+        ty += 70
+
+    # Key highlight line from article below headline
+    bullets, paras, specs = _extract_clean_article_facts(clean_title, content)
+    sub_text = bullets[0] if bullets else (specs[0] if specs else (paras[0][:105] + "…" if paras else ""))
+    if sub_text and ty < by2 - 105:
+        ty += 12
+        d.line([(bx1 + 46, ty), (bx2 - 46, ty)], fill=(*accent_rgb, 75), width=2)
+        ty += 24
+        f_sub = _load_ar_font(31, bold=False)
+        s_lines = _wrap_ar_lines(d, sub_text[:110], f_sub, max_w=(bx2 - bx1 - 92), max_lines=2)
+        for sl in s_lines:
+            tw = _ar_textlength(d, sl, f_sub)
+            _draw_ar_text(d, (bx2 - 46 - tw, ty), sl, f_sub, sub_ink)
+            ty += 48
+
+    print(f"  🎨 Designed custom unique 4:5 poster (theme={theme}, sw_update={is_sw}, accent={accent_rgb})")
+    return canvas.convert("RGB")
+
+
 def prepare_fb_branded_jpeg(post_url, img_url, content="", title="", save_preview_path=None):
-    """End-to-end: resolves a clean watermark-free phone photo, applies the adaptive «موبايل بالعربى»
-       calligraphy watermark, and returns JPEG bytes ready for Facebook upload.
+    """End-to-end: resolves a clean watermark-free phone photo, designs a unique custom 4:5 studio poster
+       with redesigned background and adaptive «موبايل بالعربى» logo, and returns JPEG bytes for Facebook upload.
     """
     base_im = resolve_clean_base_image(post_url, img_url, content=content, title=title)
     if base_im is None:
         return None
-    branded = apply_mobile_belaraby_watermark(base_im)
+    branded = design_custom_phone_poster(base_im, title=title, content=content)
     if save_preview_path:
         try:
             branded.save(save_preview_path, format="JPEG", quality=93, optimize=True)
@@ -720,19 +972,26 @@ def _gemini_fb_copy(title, bullets, paras, specs, mode="native"):
         facts_parts.append("تفاصيل إضافية:\n" + "\n".join(paras[:3]))
     facts_text = "\n\n".join(facts_parts)[:2400]
 
-    style_idx = int(hashlib.md5(title.encode("utf-8")).hexdigest(), 16) % len(FB_VIRAL_STYLES)
-    style_name, style_desc = FB_VIRAL_STYLES[style_idx]
+    # Force update_alert style for software update articles so tone fits the content naturally;
+    # otherwise rotate evenly across all 6 diverse styles so consecutive posts never sound alike!
+    if is_software_update_post(title):
+        style_name, style_desc = FB_VIRAL_STYLES[1]
+    else:
+        style_idx = int(hashlib.md5(title.encode("utf-8")).hexdigest(), 16) % len(FB_VIRAL_STYLES)
+        style_name, style_desc = FB_VIRAL_STYLES[style_idx]
 
     if mode == "link":
         prompt = f"""أنت شاب مصري فاهم موبايلات كويس جداً وبتدير صفحة فيسبوك شهيرة اسمها «موبايل بالعربى».
-اكتب **بوست فيسبوك قصير وبشري ومستفز للنقاش بذكاء** (مش أسلوب روبوت ولا أسلوب مواقع!) بالعامية المصرية الطبيعية التلقائية.
+اكتب **بوست فيسبوك قصير وبشري** بالعامية المصرية الطبيعية المريحة.
+الأسلوب المطلوب للبوست ده: {style_desc}
 
 القواعد الصارمة:
-- السطر الأول: جملة بشرية جريئة ومستفزة للفضول توقف السكرول فوراً (زي: «بصراحة بقى ومن غير زعل..» أو «حد يفهمني إيه اللي بيحصل ده؟!»).
-- السطر التاني: معلومة أو رقم حقيقي صادم من الحقائق فقط (لا تخترع أرقاماً).
-- السطر التالت: دعوة طبيعية: «لو عايز تشوف التفاصيل والمواصفات كاملة سبتهالك في أول تعليق 👇» (بدون وضع أي رابط).
+- نوّع أسلوبك ولا تكرر نفس الافتتاحية أبداً (مش كل بوست يبقى مستفز — التزم بالأسلوب المطلوب فوق بالظبط).
+- السطر الأول: جملة طبيعية جذابة تناسب الأسلوب المطلوب.
+- السطر التاني: معلومة أو رقم حقيقي مهم من الحقائق فقط (لا تخترع أرقاماً).
+- السطر التالت: دعوة طبيعية: «لو حابب تشوف التفاصيل والمواصفات كاملة سبتهالك في أول تعليق 👇» (بدون وضع أي رابط).
 - ممنوع تماماً لغة الذكاء الاصطناعي والنشرات الصحفية (ممنوع: في خطوة تعكس، أعلنت شركة، مما يجعله خياراً، موضوع يهمك، في هذا المقال).
-- ممنوع تماماً إدخال حروف إنجليزية داخل كلمة عربية (مثل عandك) — اكتب بعربية سليمة تماماً.
+- ممنوع تماماً إدخال حروف إنجليزية داخل كلمة عربية — اكتب بعربية سليمة تماماً.
 - الطول الإجمالي: 30 إلى 55 كلمة فقط.
 
 رجّع JSON بالشكل ده فقط:
@@ -743,16 +1002,17 @@ def _gemini_fb_copy(title, bullets, paras, specs, mode="native"):
 """
     else:
         prompt = f"""أنت شاب مصري خبير موبايلات وبتدير صفحة فيسبوك شهيرة اسمها «موبايل بالعربى».
-اكتب **بوست فيسبوك كامل بدون أي روابط** يبان 100% إنه مكتوب بإيد إنسان حقيقي بيدردش مع متابعينه، بأسلوب جريء ومستفز للنقاش بذكاء عشان يولّع التعليقات والمشاركات.
+اكتب **بوست فيسبوك كامل بدون أي روابط** يبان 100% إنه مكتوب بإيد إنسان حقيقي بيدردش مع متابعينه، ملتزماً بالتنوع عشان مفيش بوستين يبقوا شبه بعض.
 
-الأسلوب المطلوب للبوست ده: {style_desc}
+الأسلوب المطلوب للبوست ده تحديداً: {style_desc}
 
 القواعد الصارمة:
-- اتكلم بالعامية المصرية العفوية الطبيعية (كأنك بتحكي لصاحبك على القهوة بس بأسلوب محترم ومفهوم لكل العرب).
+- التزم بنبرة الأسلوب المطلوب فوق بالظبط (لو الأسلوب هادي أو نصيحة أو تنبيه تحديثات، متستخدمش أي نبرة مستفزة أو هجومية).
+- اتكلم بالعامية المصرية العفوية الطبيعية المفهومة لكل العرب.
 - ممنوع تماماً أسلوب الذكاء الاصطناعي والصحافة الرسمية! (ممنوع جمل زي: في خطوة تعكس، أعلنت الشركة العملاقة، مما يعزز مكانة، يمثل هذا الإعلان، في الختام، موضوع يهمك، اقرأ أيضاً).
-- بلاش تخلي كل البوست قايمة مملة من علامات ✅ و ⚙️ — اكتب سطور بشرية قصيرة مريحة للعين على الموبايل، وممكن 2-3 نقاط سريعة بالأرقام الحقيقية من الحقائق فقط (ممنوع اختراع أي رقم أو سعر).
-- قلل الإيموجي (2 أو 3 إيموجي طبيعيين بس في البوست كله عشان ميبانش سبام).
-- اختم بسؤال مستفز بذكاء يخلي الناس تنقسم في الرأي وترد في الكومنتات (مثلاً: تدفع فيه المبلغ ده ولا شايفه ضحك على الدقون؟ سامسونج ولا غيرها؟).
+- اكتب سطور بشرية قصيرة مريحة للعين على الموبايل، مع 2-3 تفاصيل أو أرقام حقيقية من الحقائق فقط (ممنوع اختراع أي رقم أو سعر).
+- قلل الإيموجي (2 أو 3 إيموجي طبيعيين بس في البوست كله).
+- اختم بسؤال طبيعي يناسب أسلوب البوست يشجع المتابعين يشاركوا رأيهم في التعليقات.
 - ضيف في آخر سطر 3 هاشتاجات مناسبة منها #موبايل_بالعربي.
 - ممنوع تماماً وضع أي روابط أو أسماء مواقع، وممنوع حروف إنجليزية جوه كلمات عربية.
 - الطول: 75 إلى 130 كلمة فقط.
@@ -1417,7 +1677,7 @@ def run_daily_story(dry=False, force=False, lookback_hours=120, preview_path=Non
                 if not u or u in done_story_urls:
                     continue
                 if is_phone_post(p, blog_id=blog_id):
-                    candidates.append((1 if is_samsung_post(p) else 0, p.get("published", ""), p))
+                    candidates.append((post_priority_score(p), p.get("published", ""), p))
         except Exception as ex:
             print(f"Facebook Story scan warning ({site_name}): {ex}")
 
@@ -1425,10 +1685,10 @@ def run_daily_story(dry=False, force=False, lookback_hours=120, preview_path=Non
         print("Facebook Daily Story: no recent phone article candidates found.")
         return False
 
-    # Samsung phone/app/update articles first, then newest
+    # Priority: Samsung SW updates (3) -> Samsung phones (2) -> Other OS updates (1) -> Other phones (0)
     candidates.sort(key=lambda x: (x[0], x[1]), reverse=True)
-    is_sam, _, p = candidates[0]
-    print(f"Facebook Daily Story selected (Samsung={bool(is_sam)}): {p['title']}")
+    prio, _, p = candidates[0]
+    print(f"Facebook Daily Story selected (priority={prio}): {p['title']}")
     u = p["url"].replace("http://", "https://")
     img = first_image(p.get("content"), post=p)
     return post_daily_story(p["title"], u, image_url=img, content=p.get("content"), dry=dry, force=force, preview_path=preview_path)
@@ -1486,17 +1746,18 @@ def run_auto(dry=False, force=False, mode="auto", lookback_hours=120, max_per_ru
                 is_dup, dup_reason = is_duplicate_on_fb(p.get("title", ""), u, state, live_posts)
                 if is_dup:
                     continue
-                candidates.append((1 if is_samsung_post(p) else 0, p.get("published", ""), site_name, p))
+                candidates.append((post_priority_score(p), p.get("published", ""), site_name, p))
         except Exception as ex:
             print(f"Facebook scan warning ({site_name}): {ex}")
 
-    # Samsung phone articles ALWAYS get top priority, then newest
+    # Priority: Samsung SW updates (3) -> Samsung phones (2) -> Other OS updates (1) -> Other phones (0)
     candidates.sort(key=lambda x: (x[0], x[1]), reverse=True)
-    sam_count = sum(1 for c in candidates if c[0] == 1)
-    print(f"Facebook Phone Auto-Poster: {len(candidates)} unposted phone post(s) available ({sam_count} Samsung).")
+    sam_count = sum(1 for c in candidates if c[0] >= 2)
+    sw_count = sum(1 for c in candidates if c[0] in (1, 3))
+    print(f"Facebook Phone Auto-Poster: {len(candidates)} unposted phone post(s) ({sam_count} Samsung, {sw_count} SW updates).")
 
     posted_count = 0
-    for is_sam, _, site_name, p in candidates[:max_per_run]:
+    for prio, _, site_name, p in candidates[:max_per_run]:
         u = p["url"].replace("http://", "https://")
         img = first_image(p.get("content"), post=p)
         actual_mode = choose_next_mode(state, mode)
