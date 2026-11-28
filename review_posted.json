@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "4 Affordable Android Phones That Offer Better Value Than The iPhone 18 Pro - SlashGear",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNd2VvcXJqblZieGtScnNoZjlMTWxpcVEzRXQ5SENYZ0M4NXZtZV9DM2tlWHhpUnVXTFFSZ0ZrR2hIcGM1bGpYaTY1UmJhVWg1Y0pta3FITUROUFJLaEtEckJxRHRnd3F6ZF9EX3VHN0J3OGtVeG9GWEZEd1E4Nnlpb1ZyUUY5OWhRTUN2T1dBX0U?oc=5",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": "Phone 'iphone 18 pro' already covered in: مراجعة iPhone 18 Pro 2026: الحجم المدمج ومعالج A20 Pro والسعر"
-  },
-  {
    "title": "The Xiaomi 18 Pro back display is a masterpiece - and Google needs to add it to android - Android Central",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPandXLWZ6azFGMlh2RTBsSnZlR2syQzZuV0JsUG1Za1VkVEhPS0tRSUxQMnY3QjRhZGswcXFMNnB3LWNKbVZSWUYtWUFIa0cxbWxNTlVGQU9KbE4wbVpwM2RmWkxheE1JZEVXRlBwYzNwbHFhRDBud2VpUURYMTBkSFBxa1cxU3NHNmdvandFbXBNMkdmdHBlaXFWYnVNSXJLX3Q2b1ZFY04zdmVKX0k1ck9BbG83aS0tTE5mUEJNdVgzb01UVHhmSHh3?oc=5",
    "at": "2026-11-23",
@@ -3170,6 +3163,17 @@
    "raw_photo": "https://www.engadget.com/img/gallery/using-your-phone-to-scan-a-barcode-and-identify-products-is-surprisingly-easy/l-intro-1795031599.jpg",
    "post_url": "https://www.review-mobile.com/2026/11/how-to-use-phone-barcode-scanner.html",
    "at": "2026-11-29T01:21:06+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "اخرى"
+  },
+  {
+   "title": "خدعة أندرويد: لماذا يستهلك هاتفك البطارية رغم إغلاق الواي فاي؟",
+   "cand_title": "Your Android phone is lowkey scanning for Wi-Fi and Bluetooth even when they’re off, because of one default setting - MakeUseOf",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUkQwd3RrXy1IUUwtT29DRTl0eHVjWHluZkkwNnZGOU9CS1lnM3pTcEpkYklINFZyam53R2lGaFUyeHVRZmtrZGdkaktabWN2MWNyNEx6ZDBDYVJGc3JpU2NDS0pveXVYQTNSaE13RUdpckVXOGVOM2dCWUE1b3poS2N1bjY?oc=5",
+   "raw_photo": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/quick-settings-panel-on-samsung-phone.jpg?w=1600&h=900&fit=crop",
+   "post_url": "https://www.review-mobile.com/2026/11/android-wifi-bluetooth-scanning-battery.html",
+   "at": "2026-11-29T01:47:04+02:00",
    "ok": true,
    "kind": "news",
    "brand": "اخرى"
