@@ -907,7 +907,9 @@ def _extract_clean_article_facts(title, content):
         for tr in table.find_all("tr"):
             cells = [re.sub(r"\s+", " ", c.get_text(" ", strip=True)).strip() for c in tr.find_all(["th", "td"])]
             if len(cells) >= 2 and cells[0] and cells[1]:
-                if any(k in cells[0] for k in ("المواصفة", "البند", "العنصر")):
+                if any(k in cells[0] for k in ("المواصفة", "البند", "العنصر", "المواصفات الفنية")):
+                    continue
+                if any(k in cells[1] for k in ("غير مذكور", "غير محدد", "غير متوفر", "التفاصيل المتوقعة")):
                     continue
                 if len(cells[0]) <= 30 and len(cells[1]) <= 110 and not PROMO_SKIP_RX.search(cells[1]):
                     specs.append(f"{cells[0]}: {cells[1]}")
