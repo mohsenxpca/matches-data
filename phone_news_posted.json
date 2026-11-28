@@ -1494,6 +1494,34 @@
       "has_real_img": true,
       "at": "2026-11-28T00:41:06.963753+02:00",
       "ok": true
+    },
+    {
+      "title": "Galaxy S27 Ultra tipped to improve night photography and video",
+      "orig_link": "https://www.gsmarena.com/galaxy_s27_ultra_tipped_to_improve_night_photography_and_video-news-75678.php",
+      "at": "2026-11-29T00:11:10.791346+02:00",
+      "ok": false,
+      "err": [
+        "طول الخبر قصير (407 كلمة، والمطلوب 420+ كلمة)"
+      ]
+    },
+    {
+      "title": "Galaxy Tab A11+ One UI 9.0 update starts reaching more countries",
+      "orig_link": "https://www.sammobile.com/news/galaxy-tab-a11-one-ui-9-0-update-starts-reaching-more-countries/",
+      "at": "2026-11-29T00:11:10.791346+02:00",
+      "ok": false,
+      "err": [
+        "طول الخبر قصير (425 كلمة، والمطلوب 450+ كلمة)",
+        "العنوان مكرر أو قريب جداً من خبر منشور: رسمياً: سامسونج تطلق تحديث One UI 9.0 المستقر لهاتف Galaxy A25"
+      ]
+    },
+    {
+      "title": "سامسونج تطور ميزات كاميرا ذكية لهاتف جالكسي إس 27",
+      "orig_link": "https://www.gsmarena.com/samsung_is_working_on_vision_mode_and_auto_portrait_for_its_camera_app-news-75679.php",
+      "post_url": "https://www.egyptaway.com/2026/11/samsung-vision-mode-auto-portrait.html",
+      "brand": "Samsung",
+      "has_real_img": true,
+      "at": "2026-11-29T00:11:10.791346+02:00",
+      "ok": true
     }
   ]
 }
