@@ -1,25 +1,6 @@
 {
  "done": [
   {
-   "u": "https://www.youm7.com/story/2026/11/7/تطبيق-Apple-Music-Classical-يحصل-على-أيقونة-جديدة-باللونين-الأبيض/7609413",
-   "t": "تطبيق Apple Music Classical يحصل على أيقونة جديدة باللونين الأبيض والأسود",
-   "at": "2026-11-07",
-   "ok": false,
-   "reason": [
-    "الـ body 309 كلمة بس، لازم 530 على الأقل"
-   ]
-  },
-  {
-   "u": "https://www.masrawy.com/sports/sports_news/details/2026/11/7/3075265/%D8%A3%D8%B2%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AD%D9%82%D8%A7%D8%AA-%D8%AA%D9%87%D8%AF%D8%AF-%D8%B9%D9%88%D8%AF%D8%A9-%D8%B4%D9%8A%D9%83%D9%88-%D8%A8%D8%A7%D9%86%D8%B2%D8%A7-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9",
-   "t": "أزمة المستحقات تهدد عودة شيكو بانزا إلى الزمالك.. تفاصيل جديدة",
-   "title": "أزمة المستحقات تهدد عودة شيكو بانزا إلى الزمالك وتفاصيل جديدة",
-   "url": "https://www.egyptaway.com/2026/11/shico-panza-zamalek-crisis.html",
-   "photo": "https://wsrv.nl/?url=https%3A//media.gemini.media/img/large/2026/11/7/2026_11_7_23_22_2_348.webp&w=1200&output=webp&q=80",
-   "at": "2026-11-07T23:56:29.742998+02:00",
-   "ok": true,
-   "type": "publisher_rss"
-  },
-  {
    "u": "https://www.youm7.com/story/2026/11/8/كل-ما-تريد-معرفته-عن-الملصق-الإلكتروني-لمراقبة-توزيع-الوقود/7605979",
    "t": "كل ما تريد معرفته عن الملصق الإلكتروني لمراقبة توزيع الوقود × 6 معلومات",
    "at": "2026-11-08",
@@ -3402,6 +3383,26 @@
    "at": "2026-11-29T00:17:29.093099+02:00",
    "ok": true,
    "type": "trends"
+  },
+  {
+   "u": "https://news.google.com/rss/articles/CBMi7ANBVV95cUxPOGJLcmFQc0JFRERaY0VLQVFfb2FqMDE2bExkLUJjUVlkTFh4MHluOVNOQmM4bkNOdlhTMC1TZTk2S3E2eTdOQlFzeGVkRWFHTVRmZXhzRVQ4MjZBeEVMOTF6dTBpVDhySnRIcS1VU2djTjYzOE9Vam5DRkNsb3RCaHhZMkVzbmozWHlnb1AyUEIyVTZ3NEJXVVFSRjc3TGg4bmYzSF9mT2pScUo4bXdLUXpyRkFHQlZBejV5U2Exb2U2NDE2MjNSNDhPQ1hiUlZWOUZpUi11M2VLam85VzdjUThjVlBEcm93S3pkLW5MUU5jUTNaYlFrbUswYkszY2M4X1lKczZPVkZZYTZuaWFxLWdibGFWblNkUkdfTS10ZzR1clhRMm9TTjRWaEc1Sm5QNnhSVW01OHI1QWNxQUZpbm1YamtmTzdMdXJDb2dTZUdkVERZWHNQRzFEODBUcWxjTVVhdDRYNFVSMEJpR2JJb0VGdVJUWjlGeDdwaW94VjdJUmVTc25xV0FDdTQzaUlFdFd1U2RwUlFCQTMxcno5ZVVXT1AxTkdBQlg0YlZLRS1XdWhKLUU5ZHVPemhsdHA5VU51WWg2UXpoZTczbW43cVJKNUdLUmR0LW80OGZQNS1rbl9zb0x2Z1RDU0Q?oc=5",
+   "t": "مع اقتراب فصل الصيف.. متى يبدء التوقيت الشتوي 2026 بمصر - صوت الأمة - اخبارك نت",
+   "at": "2026-11-29",
+   "ok": false,
+   "reason": [
+    "الأرقام دي مش موجودة في المصدر، احذفها: 11، 12",
+    "الـ body 450 كلمة بس، لازم 530 على الأقل"
+   ]
+  },
+  {
+   "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1GV2xoRm8xdm56bWE5a2swT0xsYTRrTWU0RWU2VXpVek9tRmVwNldXSDNEb0FNZTExeEhZY3dQRVlBS0lDenlaUjAxNldqNEM0ZkhFSlA1WXhlR3NOWUpV?oc=5",
+   "t": "الأرصاد: منخفض جوي يضرب البلاد الإثنين وانخفاض ملحوظ في درجات الحرارة - المصري اليوم",
+   "title": "استقرار مؤقت وتحذير من أمطار رعدية وانخفاض حاد للحرارة",
+   "url": "https://www.egyptaway.com/2026/11/egypt-weather-forecast-rain-temperatures.html",
+   "photo": "https://images.pexels.com/photos/1118873/pexels-photo-1118873.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
+   "at": "2026-11-29T00:36:43.002506+02:00",
+   "ok": true,
+   "type": "public_query"
   }
  ]
 }
