@@ -1,25 +1,6 @@
 {
  "done": [
   {
-   "u": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxNVEFtZXBybUVyeHo0ZXpKMENpT2dhV1Mxc19uazhmVS0yTVVib3dOTXZVcG95SklOQzEyc0pFYnRkT0NWdUd6bjlOWEJtOHRCcE0zOHpxSDFIa3hZazJMWkJVZ0xSSGZEcEM4NzJ1UTQ3Rkp1RHU5eENMMnQ1YWkwaXlPc2psal9ZdWxCN0xNUmxidlg0TDFWNFFSVjhwSHJEWnVVaHpuUEt1MU5uZG5ScHFUZ1BZU1B4dmh4OWpZMGhVbGVROHN5OFFYQlh4SEx1YVN0Sk41QkN4SUZDUEpRZWV3eXlHQU1BakUwNTM4RzZZYnlXeE5nRm03RzMwbUpGVGN6SzRqQ2I4V2U5NUdqOUd3QTJ6SWtyYzhXRGk2MGFYQmNjMlhMOTMtR1Bvc2Q5Rjk5bTJiYzJwMVpHdEU0OEgweXdSZE1TVzVERVJpTXBPZzR4MUhXX21VczRxMy0ybzhCQXZxdkdzbGZsdXNYZGRoZmtmTGx4VzJudkQ5aWVYTHBqbHdpSE9BY0FrQmtuVDBxcl9TV3VsMS1JdUtORnB0UDk2QXMzRDREZW9QUEtiRXgxQzhtbVViM2pNSkREOTdaVUxmdXc0eG55X2NpZ0h4UGg2Rmp6Ql9OaDFCMWV4QVNrTXVj0gHiA0FVX3lxTE5Xb29GVEF6bEVXREZQbmlKYlVpWE54b1hidmdDdWlzYTlZX3kxRGYwVTBnQS02M0MtLXlLRkNyeS16cUxmeExUS1ZBQjdyUV9CM1NpcWRQZkNoMW9sNXlZeW1QRXZRX3EwMExNSmdOTmZDZFR1eFpOaEl1eV8tQ3lSRkprc3RaRk1pNE1pSUt4TzFNZUEweU1BMUlTb2pGeGs2MkJ5am5iV3pfYVY2VjA4SThHbHhQUDc0ZmdfQ2E4WTFUbFduMGt1SGZ3Qm8xcWRBb1FMNlBjLUpWQlA5Tkh6U3l2ZFZhWnRzWHh5d3RTOW5MOEVSaDVZR1RPSktkS3RXaFNTZVBoR0lmRjRjYm5DUGdYc3NkaWNGOTBIZG1IVU1Md2Q4ckpoa05TeFd1UnZleXNHRm0tVlFsOUpfODA1LWF0VzRWU2NDZzhFa3ZHU0w3TkU3c2o4SzVpN3NyQ1pLNHFubVJVRUNGUU5pNG1jQ0ZXY1FOTFc1U1QwZEt0SEpaNVBhOGpGdkRoeWNjZUFVWGZLQ19sZTRBeVJqcFJSRThDdmpLLUtBUnJfQ1M5UEVYNW5ZajkyRG05ZFJqa2RZak5aaHBSb0VnU3dNOTZPdlJYOTVEUEF4RjhSa0lZR2VB?oc=5",
-   "t": "التعليم توجه المدارس باتخاذ إجراءات إنهاء طلبة 3 إعدادى من تسجيل استمارة الامتحان - اليوم السابع",
-   "at": "2026-11-07",
-   "ok": false,
-   "reason": [
-    "كلمة رسميًا مش موجودة في المصدر، احذفها",
-    "الـ body 432 كلمة بس، لازم 530 على الأقل"
-   ]
-  },
-  {
-   "u": "https://www.youm7.com/story/2026/11/7/الأسواق-تترقب-إشارة-جديدة-من-أمريكا-الذهب-يستقر-في-مصر/7609488",
-   "t": "الأسواق تترقب إشارة جديدة من أمريكا.. الذهب يستقر في مصر",
-   "at": "2026-11-07",
-   "ok": false,
-   "reason": [
-    "الـ body 456 كلمة بس، لازم 530 على الأقل"
-   ]
-  },
-  {
    "u": "https://www.youm7.com/story/2026/11/7/تطبيق-Apple-Music-Classical-يحصل-على-أيقونة-جديدة-باللونين-الأبيض/7609413",
    "t": "تطبيق Apple Music Classical يحصل على أيقونة جديدة باللونين الأبيض والأسود",
    "at": "2026-11-07",
@@ -3402,6 +3383,25 @@
    "at": "2026-11-28T05:09:44.055304+02:00",
    "ok": true,
    "type": "publisher_rss"
+  },
+  {
+   "u": "https://www.youm7.com/story/2026/11/28/تصميم-خيالى-لإصدار-الذكرى-العشرين-تسريبات-تكشف-ملامح-«آيفون-20/7635587",
+   "t": "تصميم خيالى لإصدار الذكرى العشرين.. تسريبات تكشف ملامح «آيفون 20 برو» القادم",
+   "at": "2026-11-29",
+   "ok": false,
+   "reason": [
+    "الأرقام دي مش موجودة في المصدر، احذفها: 3"
+   ]
+  },
+  {
+   "u": "https://arabic.cnn.com/sport/article/2026/11/28/saud-abdulhamid-lens-angers-match",
+   "t": "ماذا قدم سعود عبد الحميد في مباراة لانس وأنجيه بالدوري الفرنسي؟",
+   "title": "سعود عبد الحميد يسطع ويصنع هدفاً بفوز لانس على أنجيه بالدوري",
+   "url": "https://www.egyptaway.com/2026/11/saud-abdulhamid-lens-angers-ligue-1.html",
+   "photo": "https://images.pexels.com/photos/209977/pexels-photo-209977.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
+   "at": "2026-11-29T00:17:29.093099+02:00",
+   "ok": true,
+   "type": "trends"
   }
  ]
 }
