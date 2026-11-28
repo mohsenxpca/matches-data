@@ -159,6 +159,9 @@ def build(art, c, cover_url):
 
 
 def main():
+    if os.environ.get("ALLOW_TECH") != "1":
+        print("⏸️ [tech.py] Disabled on Egyptaway to stop foreign tech/GTA clutter. Exiting cleanly.")
+        return
     try:
         state = json.load(open(STATE, encoding="utf-8"))
     except Exception:

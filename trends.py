@@ -169,6 +169,9 @@ def fetch_trend_source(url):
 
 
 def main():
+    if os.environ.get("ALLOW_TRENDS") != "1":
+        print("Disabled on Egyptaway to stop over-publishing and topic dilution. Exiting cleanly.")
+        return
     try:
         state = json.load(open("trends_posted.json", encoding="utf-8"))
     except Exception:

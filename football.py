@@ -120,7 +120,93 @@ def token():
 _FRESH = {}  # access tokens last ~1 hour; long runs (slow Gemini) get a new one transparently
 
 
+_IN_GATEKEEPER = False
+GLOBAL_EA_DAY_CAP = int(os.environ.get("EA_GLOBAL_DAY_CAP", "5"))
+GLOBAL_EA_MIN_GAP_MIN = int(os.environ.get("EA_GLOBAL_MIN_GAP_MIN", "180"))  # 3 hours minimum between ANY 2 Egyptaway posts
+
+
+def _egyptaway_gatekeeper(tok, body):
+    """Global site-wide gatekeeper protecting Egyptaway (blog 8325646053257070334) from:
+    1. Over-publishing (>5 posts/day across ALL automated scripts combined).
+    2. Burst publishing (<3 hours between any two posts, even if Cloudflare triggers multiple workflows at midnight).
+    3. Topic cannibalization (semantic duplicates against the last 300 live posts + broken '2025' titles/slugs).
+    Exits cleanly with code 0 when blocked so GitHub Actions does not spam failure emails.
+    """
+    global _IN_GATEKEEPER
+    if _IN_GATEKEEPER or os.environ.get("EA_BYPASS_GATEKEEPER") == "1":
+        return
+    _IN_GATEKEEPER = True
+    try:
+        now = datetime.datetime.now(CAIRO)
+        today = now.date().isoformat()
+        r = requests.get(
+            f"https://www.googleapis.com/blogger/v3/blogs/{BLOG}/posts",
+            params={"status": ["live", "scheduled"], "maxResults": 250, "fetchBodies": "false"},
+            headers={"Authorization": "Bearer " + _FRESH.get(tok, tok)},
+            timeout=30,
+        )
+        if r.status_code == 200:
+            items = r.json().get("items", [])
+            today_posts = []
+            latest_dt = None
+            for it in items:
+                pub = it.get("published")
+                if not pub:
+                    continue
+                try:
+                    dt_pub = datetime.datetime.fromisoformat(pub.replace("Z", "+00:00")).astimezone(CAIRO)
+                except Exception:
+                    continue
+                if dt_pub.date().isoformat() == today:
+                    today_posts.append(it)
+                if latest_dt is None or dt_pub > latest_dt:
+                    latest_dt = dt_pub
+            if len(today_posts) >= GLOBAL_EA_DAY_CAP:
+                print(f"🛑 [Global Gatekeeper] Egyptaway reached global daily cap ({len(today_posts)}/{GLOBAL_EA_DAY_CAP} posts today). Exiting cleanly.")
+                sys.exit(0)
+            if latest_dt is not None:
+                gap_min = abs((now - latest_dt).total_seconds()) / 60.0
+                if gap_min < GLOBAL_EA_MIN_GAP_MIN:
+                    print(f"🛑 [Global Gatekeeper] Minimum {GLOBAL_EA_MIN_GAP_MIN}m spacing active (last post {gap_min:.0f}m ago at {latest_dt:%H:%M}). Exiting cleanly.")
+                    sys.exit(0)
+
+            # Extract candidate title & slug for duplicate/quality check
+            raw_title = (body.get("title") or "").strip()
+            raw_html = body.get("content") or ""
+            # Reject broken numeric-only slug (e.g. '2025' or '2026')
+            if re.fullmatch(r"\d{4}", raw_title):
+                print(f"🛑 [Global Gatekeeper] Blocked numeric-only broken slug/title '{raw_title}'. Exiting cleanly.")
+                sys.exit(0)
+            check_title = raw_title
+            if not re.search(r"[\u0600-\u06FF]", check_title):
+                m_alt = re.search(r'<img[^>]+alt=["\']([^"\']*[\u0600-\u06FF][^"\']*)["\']', raw_html)
+                m_h2 = re.search(r"<h2[^>]*>(.*?)</h2>", raw_html, re.S)
+                if m_alt:
+                    check_title = m_alt.group(1).strip()
+                elif m_h2:
+                    check_title = re.sub(r"<[^>]+>", "", m_h2.group(1)).strip()
+            if "2025" in check_title and "2026" not in check_title:
+                print(f"🛑 [Global Gatekeeper] Blocked stale 2025 title: '{check_title}'. Exiting cleanly.")
+                sys.exit(0)
+
+            # Check semantic duplicate against recent 300 live posts
+            existing_titles = [it.get("title", "") for it in items if it.get("title")]
+            if check_title and existing_titles:
+                is_dup, reason = is_semantic_duplicate(check_title, existing_titles)
+                if is_dup:
+                    print(f"🛑 [Global Gatekeeper] Duplicate topic blocked: '{check_title[:60]}' ({reason}). Exiting cleanly.")
+                    sys.exit(0)
+    except SystemExit:
+        raise
+    except Exception as e:
+        print(f"[Global Gatekeeper warning - continuing safely]: {e}")
+    finally:
+        _IN_GATEKEEPER = False
+
+
 def api(method, path, tok, params=None, body=None):
+    if method == "POST" and path.rstrip("/") == f"/blogs/{BLOG}/posts" and isinstance(body, dict) and body.get("content"):
+        _egyptaway_gatekeeper(tok, body)
     if method == "POST" and path.rstrip("/").endswith("/posts") and isinstance(body, dict) and body.get("content"):
         try:
             import interlink_engine

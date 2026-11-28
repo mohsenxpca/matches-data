@@ -184,6 +184,9 @@ def inject_jump_ids(body_html):
     return new_body
 
 def main():
+    if os.environ.get("ALLOW_PHONE_NEWS") != "1":
+        print("Disabled on Egyptaway (phone news belongs on Review Mobile). Exiting cleanly.")
+        return
     parser = argparse.ArgumentParser(description="Egyptaway Automated Phone News Engine")
     parser.add_argument("--count", type=int, default=int(os.environ.get("COUNT", "2")), help="Number of phone news to publish")
     parser.add_argument("--brand", type=str, default=os.environ.get("BRAND", ""), help="Filter by specific brand (e.g. سامسونج)")

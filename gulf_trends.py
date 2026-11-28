@@ -236,6 +236,9 @@ def detect_gulf_labels(text, country_short):
 
 
 def main():
+    if os.environ.get("ALLOW_GULF_TRENDS") != "1":
+        print("Disabled on Egyptaway to protect Egyptian topical authority. Exiting cleanly.")
+        return
     dry = os.environ.get("DRY_RUN") == "1"
     now = datetime.datetime.now(CAIRO)
 
