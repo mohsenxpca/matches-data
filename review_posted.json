@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "Samsung’s cheap wearable: Leak reveals details about the Galaxy Fit4 - Notebookcheck",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbHZERk9UX3B6TEFZeUlNWGtMbGI2d25adlhsZzFJYlJHZjctUWlEak9xVDNLcm5QSE5rd0FCbURRWVVWTUZrdmVUNjBBUmZQNmhpY0JKcjllNHVMVElwLUdoc3NKV3RPbDh3OUhDV1VSMzZhNENFbHp3M2lpXzNESk40dGR6bTdCSlgtb0hJSldVR3JqdFM3anFCVnBaeHN4NXNiSVF2dHRMNUhQMjY0eFNB?oc=5",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (640 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
    "title": "تفاصيل تحديث ColorOS 17 وأبرز مزايا الكاميرا والصور الجديدة",
    "cand_title": "Oppo rolls out ColorOS 17 November update in India, Flexible Image Export and OSee added",
    "url": "https://www.gizmochina.com/2026/11/23/oppo-rolls-out-coloros-17-november-update-in-india-flexible-image-export-and-osee-added/",
@@ -3176,6 +3167,13 @@
    "at": "2026-11-29",
    "ok": false,
    "reason": "Recent story overlap on key terms ['deal', 'black', 'discounts', 'galaxy']"
+  },
+  {
+   "title": "Durov and CZ Urge iPhone Users to Update iOS - Cointribune",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUHgwRmF2N3NoSnpFRmg1Z1hOOVNXdGRkME1JbnhwR1ZDbWhZVUFFbVh5Q1RwaTZiczlobXJ4eGxydXNIRFZsSHNFOXhoSWt3T1NwRjNvblgyUVd3UGVfNUZSWUJRN3NpQjJUMC00RWNGVkJfSDJTS0x3QUFORlhXcldn?oc=5",
+   "at": "2026-11-29",
+   "ok": false,
+   "reason": "out_of_phone_scope"
   }
  ]
 }
