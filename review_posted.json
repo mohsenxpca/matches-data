@@ -1,17 +1,6 @@
 {
  "done": [
   {
-   "title": "مزايا هواتف الزمن الجميل التي نفتقدها بشدة اليوم",
-   "cand_title": "5 vintage smartphone features I didn’t realize I missed - Pocket-lint",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB1ejZtQlpDM2h6YUVVb0ZxWDkzSHVYWWI4RDZfbEo3Uk9nOU9YaGt3bVgwekxJRTJ4LVY1VF9PMS1NQ2FiZVZkY092V3VpbU1CaUwtRFh2R3NSYnF1dnIxdUk1VVpOUU9KdFJMQXF5S1Y2cHZlLWJLbTlIci1iQQ?oc=5",
-   "raw_photo": "https://static0.pocketlintimages.com/wordpress/wp-content/uploads/wm/2024/05/repurpose-old-android-phone-4.jpg?w=1600&h=900&fit=crop",
-   "post_url": "https://www.review-mobile.com/2026/11/vintage-smartphone-features-we-miss.html",
-   "at": "2026-11-23T12:51:34+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "اخرى"
-  },
-  {
    "title": "Second November 2026 patch reaches Galaxy Z Fold 8 and Flip 8 in Europe",
    "url": "https://www.sammobile.com/news/second-november-2026-patch-galaxy-z-fold-flip-8-europe/",
    "at": "2026-11-23",
@@ -3180,6 +3169,13 @@
    "at": "2026-11-29",
    "ok": false,
    "reason": "Recent story overlap on key terms ['users', 'telegram', 'iphone', 'warning']"
+  },
+  {
+   "title": "Weekly poll results: Xiaomi 18 Pro support surges, Xiaomi 18 Pro Max loses ground",
+   "url": "https://www.gsmarena.com/weekly_poll_results_xiaomi_18_pro_support_surges_xiaomi_18_pro_max_loses_ground-news-75658.php",
+   "at": "2026-11-29",
+   "ok": false,
+   "reason": "Phone 'xiaomi 18 pro' already covered in: مراجعة Xiaomi 18 Pro 2026: المواصفات والسعر"
   }
  ]
 }
