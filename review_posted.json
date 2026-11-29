@@ -1,29 +1,6 @@
 {
  "done": [
   {
-   "title": "Xiaomi 18 Pro series goes global, anniversary iPhone details surface, Week 47 in review - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbTFwTU43XzVWSVJqdW5LcjRyeHFvcU43UVNSVGRrYUhtOXFUU0R3cVhvNU1ZZmthbzVBVTFUaXZ4R0FKd1dWNHpaeXBzblhNRzhIamY2UGs1aW5NRk5kdVFyWGtocS02T20xMEQwLThvT216bVdhMkhobXBRTzZzREs0aVhvVEtxY2pJYjU2QXdIUldfWWZBRmpqT1F1WDBORjBfR1JaclhwQ0Zjcm1DMS1CTWNFaHlPVXRCTGdmc1A0cTjSAb8BQVVfeXFMT1NGR3lyM1hhcG93Q0xUZ2pqQl84QVBub2c4VTcyU0p5VDJqU2FvTUJkbGRoS0FyT0hfaW1tVnUxUE5nQ1g3cDh4WE1JNUUxMURuOUhWM3hIT1pnakt0X1ZkSmhyQnhfaFkyY080SzdpV3JIY3lsMWFBNmp4LUctWEJkMVNmWTRZSm1qR2VVZlNDX3Q0WUVSQmk1MGpHeGhmYW01bVhqVU9VSzFVenU3c1lDbXZIaUxTVV81eXMySlk?oc=5",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": "Model code [18] with variants {'pro'} found in review: مراجعة iPhone 18 Pro 2026: الحجم المدمج ومعالج A20 Pro والسعر"
-  },
-  {
-   "title": "Weekly poll: the Xiaomi 18 Pro and 18 Pro Max are global now, have you changed your mind about them? - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNWpkeE5lcDNTZmlXeE5XWWdydFVvazZhenFBaTNUNGZDYUl3ODQ1VUVuWlJVRWlKUUp6THE4NUp6R3JrMGNraG1KVGNUaWtoWTVPMTY1YjktaFR3SUM2NjNWMHdybWw4Z3JYa0dkel9TdjJTdkwwT0d0N0dva2ZPZDByZGIwM0NNcG1nTVdnT2xzZWstemQyNFVPeHZWSUtXcVFmT1pJbGV2VGViSG9XbFl6OTV3cWVCb0hyUUxoSXRhb2VDSmY2WjFuM01HZk1taUJn?oc=5",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['them', 'poll', 'changed', 'weekly']"
-  },
-  {
-   "title": "New wide-screen Android phone revealed with 6,500mAh battery - Notebookcheck",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNN2ZteTdVNUQ0VW9QX3RZcVU4aE1xT2JyRWpveTlOU1g5M0dQbXc2MFFYMF9QU1F0cEQzUUtZdU5DYUc0N09iaElyQ0NvY2pLcHlPbU03ODNDblhzN0xxVHlOQm9UTTltcDNMdm9pckZSNEp3XzVNN2NuUVhONzlidGowUXphNXVYa0tBSVkwREczUDEyd2ZyQnlKZVpKeExOS01PdlppVHE?oc=5",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (651 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
    "title": "Oppo Find X9 Pro",
    "url": "https://www.gsmarena.com/oppo_find_x9_pro-14094.php",
    "at": "2026-11-23",
@@ -3177,6 +3154,29 @@
    "at": "2026-11-29",
    "ok": false,
    "reason": "Phone 'air 2' already covered in: موعد إطلاق iPhone 18 و iPhone Air 2: تسريبات تكشف خطة أبل الجديدة"
+  },
+  {
+   "title": "Samsung Galaxy Z Flip 9 release date expectations, price estimates, and upgrades - PhoneArena",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZkNlLTFCRDZHTGNtLUpIZ3ZRMUFPY0F4aFdaSkYyOFFsS1NYV3dHN01uTHlnYXc2YkVNWmZ4UkZ5Q2l4ZFFtdC0zanYwZVVrR1JmcVpTX05uTjA4NDJLLXlQcldjY0hIeV90Zk1WZENmLVdIMnl3MHE2NU00T05UTg?oc=5",
+   "at": "2026-11-29",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['date', 'expectations', 'phonearena', 'estimates']"
+  },
+  {
+   "title": "These 3 third-party Android launchers actually support my foldable phone - How-To Geek",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQWs4Q3NCOVgtVWotRkNlNW5taERNaFBGaUo1Z2pNaUVDZDRyaElKWEE0eG80bUhadGRtazB6a256bV9YOE02RzJXR0E0bzh5SFhtWXREVnlrNlpxbWh0VTZvVGFTeHp0TF9EQ3dnSjExYzJlSEp2V21fOHVEYllNck00VThhUTd5WGlmZ3B1WUMxeDFmeEl0ZnBLZEItZmxt?oc=5",
+   "at": "2026-11-29",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (380 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "Telegram warns iPhone users on older iOS versions to update, saying just opening a website can get you hacked - TweakTown",
+   "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQZFcwTTA2eDJnQmdJSU41WmlZMF9rTTZPX29icG9mX3h2dnpSS291YWdXYlpKdlhWMkhZeE1OaTlkYTVTQUkyRldndlFrT3k5VElOVGFsbzJ3STN4R25nN09aNTRvdWE5SGJQeEp6a0JKdFZCMEhBMTM4Q08xMC1hdGNGck9jVlBuNkJUd3ljNHpHSzV5WVRRMVBzWmZfb0xXeTlEWW10Z3lBZjZqTm1YaGgzTjFhLUdxUTdtelZieFltVGo3Y3k1eWsyT3NpV05ndW5iVWFsRzdlemtfbm0xLUdCRFlCUy1Ob0xpZTh5Zy1aY0lkVEJleVJxc3dLSHhWNHg5NTVCT1dYVFlMblNPSkF3Yldtd2Zxbjh2VWUtX3NuYVlPMVFyMWdmVGM2Zk9Pal9F?oc=5",
+   "at": "2026-11-29",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['older', 'telegram', 'iphone']"
   }
  ]
 }
