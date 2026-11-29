@@ -1,31 +1,6 @@
 {
  "done": [
   {
-   "title": "تفاصيل تحديث ColorOS 17 وأبرز مزايا الكاميرا والصور الجديدة",
-   "cand_title": "Oppo rolls out ColorOS 17 November update in India, Flexible Image Export and OSee added",
-   "url": "https://www.gizmochina.com/2026/11/23/oppo-rolls-out-coloros-17-november-update-in-india-flexible-image-export-and-osee-added/",
-   "raw_photo": "https://www.gizmochina.com/wp-content/uploads/2026/11/featured-1200x675-13.jpg",
-   "post_url": "https://www.review-mobile.com/2026/11/oppo-coloros-17-november-update.html",
-   "at": "2026-11-23T14:21:27+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "اوبو"
-  },
-  {
-   "title": "There and back again: Galaxy Z Fold 8 battery life is fit for The Lord of the Rings movie marathons",
-   "url": "https://www.sammobile.com/news/galaxy-z-fold-8-battery-life-lord-of-the-rings-movie-marathons/",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": "Phone 'fold 8' already covered in: سامسونج Galaxy Z Fold 8 بإصدار GTA VI: فخامة استثنائية بسعر فلكي"
-  },
-  {
-   "title": "Samsung Galaxy Fit 4 leak suggests a price increase and three colors",
-   "url": "https://www.androidauthority.com/samsung-galaxy-fit-4-eu-prices-colors-leak-3738249/",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": "Phone 'fit 4' already covered in: مراجعة Galaxy Fit 4: تسريبات التطبيق تكشف المواصفات الكاملة والسعر والمتوقع"
-  },
-  {
    "title": "Leak points to €79.90 price for Samsung Galaxy Fit4 - Mezha.net",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1uWTRieDlrYm8xeTl1MWh5Zno0cWxjNFFnZzVPR2FOOGtWVXFrR2VqSzUyS1dQc0IzLWxPelA4ZXhJUDlxQ3ZvS2hNLTVZeGlXdFEtZkJteGVnU3Z0VFBsXy15RGd3cmNGeTNrTEFOYTYyQjdCUEIzeW1JQTZTQQ?oc=5",
    "at": "2026-11-23",
@@ -3171,6 +3146,27 @@
   {
    "title": "Durov and CZ Urge iPhone Users to Update iOS - Cointribune",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUHgwRmF2N3NoSnpFRmg1Z1hOOVNXdGRkME1JbnhwR1ZDbWhZVUFFbVh5Q1RwaTZiczlobXJ4eGxydXNIRFZsSHNFOXhoSWt3T1NwRjNvblgyUVd3UGVfNUZSWUJRN3NpQjJUMC00RWNGVkJfSDJTS0x3QUFORlhXcldn?oc=5",
+   "at": "2026-11-29",
+   "ok": false,
+   "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "Driving in Singapore? Simply holding your phone while driving will be illegal from Dec 1 - Yahoo",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNc2V1MkpjUXJodWZOSVQzUkx4LXBRYi1neVRFS05SRm9kN1piczNJbzZYT0h4b3BBMzU5QjFVbXdlNkpCblUtV1o1dHQyY25iVmNtYjdZTXNGYUxmMmFVdEVLeUNRTmtvRU96MFY1cWlwMDFzSy1pbWtMSzJOZldzMm9CWmtla0QwSFhmT2Zn?oc=5",
+   "at": "2026-11-29",
+   "ok": false,
+   "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "Deal: Galaxy S26+ receives a big price cut on Amazon UK for Black Friday - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQVRJdlVKNm1NMVMxOXRpRzdJUXNoUy1qVlBlNDVXUUVWYTVhZ1ZaSE1DY0lLRHJLUUdTczVoZkJVZXZxLXZvZDNLMkV4YmhkSDN0QzFHNXFxVVozYmdfUU5hQkprUFctTWpNQkhLSVFKZW1NM3ZlMnlxUHNlXzJJQkhqWkxlVUt3bU1Db2FDU3lRNXlvakc5anh5NmdOeENmS0txVGdKVGlQQTNPR0c40gGrAUFVX3lxTE9rb0tBSUVmUWwtdXFFYXlydWl2cmcyZld6cTJia2xoNjlUZzRpZ3FfYUZXNGdzUUpNN2lLR2NqMnBCZHU0RVh3eExFT2p3Ulg0SlZZaVlxaXBTMDFHY0R4N2ZDTmozMUVxQ01LWnhRV1QwbjB4ckp0a3dYUElfTTZkN3FTeHJ4Y1pWSjRleFVla0lKdjNOS1VSMjN4T0s0Q05VRUxkNGRMZnlmRQ?oc=5",
+   "at": "2026-11-29",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['friday', 'amazon', 'black', 'galaxy']"
+  },
+  {
+   "title": "Research suggests cell phone bans mitigate learning loss as Massachusetts considers policy - Boston Herald",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONXI2VnBaNG85eWllQVI0UXVlMUMtZkdMckJKNzN0dzh3T24xQzRCbUJCbTIxOHA5NzlrRE4tUS1ZeVJPWGc4cjlLREFSZnd0UUVYZU8zbmJDUDFqcGt2ZXFvbXBfVG5YVXBqajJRNUtyOXdRYV9wSUNabXQzaWFseHgyYWcyRVNMU2dReTNzT0l3VzhxSjZsQzYyZU41amNUQUxFbll6WlRfSU03a09tWEFlVFRfWlhrV21lLXI2MWwtYmxZRXV3bzB0MA?oc=5",
    "at": "2026-11-29",
    "ok": false,
    "reason": "out_of_phone_scope"
