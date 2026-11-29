@@ -1,17 +1,6 @@
 {
  "done": [
   {
-   "title": "هاتف OpenAI القادم يهز عرش سامسونج وجالاكسي",
-   "cand_title": "OpenAI’s smartphone could challenge Samsung Galaxy phones",
-   "url": "https://www.sammobile.com/news/openai-smartphone-challenge-samsung-galaxy-phones/",
-   "raw_photo": "https://www.sammobile.com/wp-content/uploads/2026/02/Galaxy-S26-Ultra-colors-2.jpg",
-   "post_url": "https://www.review-mobile.com/2026/11/openais-smartphone-could-challenge.html",
-   "at": "2026-11-23T10:51:24+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "سامسونج"
-  },
-  {
    "title": "Xiaomi 18 Pro series goes global, anniversary iPhone details surface, Week 47 in review - GSMArena.com",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbTFwTU43XzVWSVJqdW5LcjRyeHFvcU43UVNSVGRrYUhtOXFUU0R3cVhvNU1ZZmthbzVBVTFUaXZ4R0FKd1dWNHpaeXBzblhNRzhIamY2UGs1aW5NRk5kdVFyWGtocS02T20xMEQwLThvT216bVdhMkhobXBRTzZzREs0aVhvVEtxY2pJYjU2QXdIUldfWWZBRmpqT1F1WDBORjBfR1JaclhwQ0Zjcm1DMS1CTWNFaHlPVXRCTGdmc1A0cTg?oc=5",
    "at": "2026-11-23",
@@ -3186,6 +3175,13 @@
    "ok": true,
    "kind": "news",
    "brand": "موتورولا"
+  },
+  {
+   "title": "Honor Choice T20 - Full phone specifications - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1odlhkWU1LTU1NTXAxYzlBM2tXVEdvcVU4N211MXllREtmM0dWODlET0JnRGQwMmg1WEVMcnhZXzJ3UWJPSUhvWlQ2c0hwcjgzUWsyUkh6dFpSYnROMVlGdQ?oc=5",
+   "at": "2026-11-29",
+   "ok": false,
+   "reason": "Phone 't20' already covered in: هونر تشويس T20: بطارية عملاقة 7000 مللي أمبير وأندرويد جو"
   }
  ]
 }
