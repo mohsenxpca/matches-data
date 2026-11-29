@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Xiaomi 18 Pro series goes global, anniversary iPhone details surface, Week 47 in review - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbTFwTU43XzVWSVJqdW5LcjRyeHFvcU43UVNSVGRrYUhtOXFUU0R3cVhvNU1ZZmthbzVBVTFUaXZ4R0FKd1dWNHpaeXBzblhNRzhIamY2UGs1aW5NRk5kdVFyWGtocS02T20xMEQwLThvT216bVdhMkhobXBRTzZzREs0aVhvVEtxY2pJYjU2QXdIUldfWWZBRmpqT1F1WDBORjBfR1JaclhwQ0Zjcm1DMS1CTWNFaHlPVXRCTGdmc1A0cTg?oc=5",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": "Model code [18] with variants {'pro'} found in review: مراجعة iPhone 18 Pro 2026: الحجم المدمج ومعالج A20 Pro والسعر"
-  },
-  {
    "title": "Phone & WhatsApp numbers, QR code: BJP seeks suggestions for 2027 poll manifesto - The Indian Express",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNXdwYUlIdkhpNlpreURxNHRpeEhETHhPcUtSYlp4Z1JHVTVtbFd2OVNBTjlYUVNCYzZTQUM2ejMta2xLV2RZZE1JU2FxY2Q5UFpNM2RJYzI0eElZWlR3VUJsbmFEbnlfQ1hFU2lNSFBtckZ6RGpsb202QU96T1FXRlluQ0hVMXg3eUtTMTR4bGVXNzNfOVRwT09UVlNwSXJlSURkOUd3X1JlbHJ1bHloYlJJX1RXcHZYMHlZaUstWm9wY3ZjQy15RHJKUTZ4c245aEIybzdRQkvSAd8BQVVfeXFMTXRIUlNON2VOZWRfWWZHNUt6NmdMa1drbDRhQ1YySS1wWXVUVlZ6LXJZbjZkUlY4SW5seDhYd3FTUGhVSG5EemV3THhBNWt3R2daZFZ5eVNkQlpEYVYxRTQ2WUI0ejdTckM4NEdPMHkxSGg3S09CLTNzcTBZWlJ4U1dEcjZmWDRQRFJqTGh3ZmRQX3pHaGN3SDdIQW1LdlMtSDJxZlRXdzR5WVhmUUY2UkEyelgzMEIxZmdKQ1R6aDNuMjFxelpQMU1ERGhQUUpJazhlNW9QcUFHaGxudzBnaw?oc=5",
    "at": "2026-11-23",
@@ -3182,6 +3175,13 @@
    "at": "2026-11-29",
    "ok": false,
    "reason": "Phone 't20' already covered in: هونر تشويس T20: بطارية عملاقة 7000 مللي أمبير وأندرويد جو"
+  },
+  {
+   "title": "OnePlus officially launches 7,000mAh smartphone with 144Hz display - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZVF2MTdmZ0s1SF9pOXZLb0UxaWpKM2NfbnAwSDk5eEVJUnNfczF5ZE5zMy1PaU1CVTZlZ1hJN2JRWUJHZjJ6dVE5Rkh2alp1aDRUMlM4T1d4bWhOaldFdEh2YkdHLWRmNDIyNmNZOXBNMUp4SG1RSmxVUHlVUnJ2YzNlS0phTUNORkx4REZzSEFqRTNQbjNTSS1nMWN5N2VBMFNpMEtNZUEteE1LTnhHOA?oc=5",
+   "at": "2026-11-29",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['000mah', 'notebookcheck', 'launches']"
   }
  ]
 }
