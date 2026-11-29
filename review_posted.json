@@ -1,20 +1,6 @@
 {
  "done": [
   {
-   "title": "Apple iPhone 17 Pro Max",
-   "url": "https://www.gsmarena.com/apple_iphone_17_pro_max-13964.php",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": "Model code [17] with variants {'max', 'pro'} found in review: مراجعة Redmi Note 17 Pro Max 2026: بطارية 10000 وشحن 100 واط والسعر"
-  },
-  {
-   "title": "Xiaomi Poco F7",
-   "url": "https://www.gsmarena.com/xiaomi_poco_f7-13951.php",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": "Model code [f7] with variants set() found in review: مراجعة Xiaomi Poco F7 الشاملة: مواصفات عملاق الأداء والسعر في السوق"
-  },
-  {
    "title": "Motorola Razr Flex 2027 Leak: 165Hz, Book-Style Fold - shattered.io",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNM1o5MG5ZZUdjVnpQZndjN0ZveU85VHJNd3ZhbnNPcjI5YWUxMWktaGJCbWU5R0ZiMEJFLXVCT1hMNXdLSzZtNkhGTzNKYXFqV3dOWWZmZmVwSUFlYXNLWUlydHM4Y0VlZkdUVTRUbDRDd1M3UTRLTEM3cXlIYWlWcktwR1ZJYU44ZnJzcTE0V0lTdTQ?oc=5",
    "at": "2026-11-23",
@@ -3181,6 +3167,23 @@
    "ok": true,
    "kind": "review",
    "brand": "تيكنو"
+  },
+  {
+   "title": "HMD launches affordable Android smartphone with 5,000mAh battery for ~$108 - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa1lzYjhLVUNXQnpVelQ3X0d2dnJXb05XSGd5Rzg2SFREU0p5bHNMblRhQjUtRTAzRDhCVldqYmxpM1p1MVoyYmxyek9IZGEzWTVHMHIxVF9sdkhIUnFEN2E2LTVYcElMa2pmYU9WSEkxQ19ZbTY3ZWpTbE1UalZEdS1JRXppOHpSQkFRM2dUWTM5ZElSOTl2M1pST3RhYVlmWWtwVXY1dVpaLVVVS216MXpkMnp1Ry1M?oc=5",
+   "at": "2026-11-29",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (593 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)",
+    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
+   ]
+  },
+  {
+   "title": "Oppo Find X9 Pro",
+   "url": "https://www.gsmarena.com/oppo_find_x9_pro-14094.php",
+   "at": "2026-11-29",
+   "ok": false,
+   "reason": "Model code [x9] with variants {'pro'} found in review: مراجعة Oppo Find X9 Pro: شاشة LTPO AMOLED 120Hz والسعر والمواصفات"
   }
  ]
 }
