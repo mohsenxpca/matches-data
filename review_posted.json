@@ -1,16 +1,6 @@
 {
  "done": [
   {
-   "title": "Samsung Galaxy A38",
-   "url": "https://www.gsmarena.com/samsung_galaxy_a38_5g-15095.php",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (0 كلمة، والمطلوب 850+ كلمة للتوافق مع معايير أدسنس)",
-    "المقال يجب أن يحتوي على عناوين فرعية <h2>"
-   ]
-  },
-  {
    "title": "iQOO 16 Amazon and iQOO 16R Geekbench listings spotted, launch fast approaching",
    "url": "https://www.gizmochina.com/2026/11/23/iqoo-16-amazon-and-iqoo-16r-geekbench-listings-spotted-launch-fast-approaching/",
    "at": "2026-11-23",
@@ -3171,6 +3161,17 @@
    "at": "2026-11-29T14:36:26+02:00",
    "ok": true,
    "kind": "news",
+   "brand": "اخرى"
+  },
+  {
+   "title": "مراجعة TCL P80 Ultra: هاتف متوسط الخصائص بابتكار ثوري للشاشة وسعر",
+   "cand_title": "Review: TCL P80 Ultra — a mid-range flagship smartphone that brings innovation and value for money - EFTM",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaUNKTUNHVngwTU9BaUxpU0w0Mk5DVTRfUEEwbHppWmwxWi0yN0JtOFVVMVNabzlBM19ZV0xBdVhMZHdSMFJYM3pNelZpUDNXU193MWVUXzBSWWx2Q3h3N0d0dWQ0VEJ1UW5tNzBvN3FTeVVXWWo3R2tlY1cxdzYtQmF4REZzTl9NRzd2WlJVWmFVeE9iUjFpYVYzdGFqWk5WajFEYWV1cW8ySFdfbWp6SGlwTURjclZnQVE0X9IBvAFBVV95cUxOaUNKTUNHVngwTU9BaUxpU0w0Mk5DVTRfUEEwbHppWmwxWi0yN0JtOFVVMVNabzlBM19ZV0xBdVhMZHdSMFJYM3pNelZpUDNXU193MWVUXzBSWWx2Q3h3N0d0dWQ0VEJ1UW5tNzBvN3FTeVVXWWo3R2tlY1cxdzYtQmF4REZzTl9NRzd2WlJVWmFVeE9iUjFpYVYzdGFqWk5WajFEYWV1cW8ySFdfbWp6SGlwTURjclZnQVE0Xw?oc=5",
+   "raw_photo": "https://eftm.com/wp-content/uploads/2026/11/IMG20261125194833-EDITf.jpg",
+   "post_url": "https://www.review-mobile.com/2026/11/tcl-p80-ultra-review_0363280191.html",
+   "at": "2026-11-29T15:06:36+02:00",
+   "ok": true,
+   "kind": "review",
    "brand": "اخرى"
   }
  ]
