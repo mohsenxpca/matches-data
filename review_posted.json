@@ -1,20 +1,6 @@
 {
  "done": [
   {
-   "title": "Honor 700S",
-   "url": "https://www.gsmarena.com/honor_700s_5g-15085.php",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": "Model code [700s] with variants set() found in review: مراجعة Honor 700S: وحش الفئة المتوسطة بمواصفات الفلاجشيب"
-  },
-  {
-   "title": "Oppo Find X9 Ultra",
-   "url": "https://www.gsmarena.com/oppo_find_x9_ultra-14548.php",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": "Model code [x9] with variants {'ultra'} found in review: مراجعة Oppo Find X9 Ultra: العملاق الجديد يغزو الأسواق العالمية"
-  },
-  {
    "title": "Honor 700S vs itel City 300",
    "url": "https://www.gsmarena.com/honor_700s_5g-15085.php||https://www.gsmarena.com/itel_city_300_5g-15092.php",
    "at": "2026-11-23",
@@ -3182,6 +3168,20 @@
    "reason": [
     "طول المقال قصير (626 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
    ]
+  },
+  {
+   "title": "Galaxy S25 Ultra could disappear from US shelves after Samsung loses patent battle - Android Central",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOFN2bUJMbjhaT0dva1ZnWjRyQ3g4M0w3Z0N6VFZNQmEzbUo5cTNWeW9xaVNNTzFUaDN4NzlLTUN3TWZMaXVhYjUxd0UxS3FJOTN2WXFEWkFULXFHUU9NUUZSOTR0U1hQcGZLTzh2VmNQZTVSeGpab0RSajZXTGFMYzNjRUpMTkRlc0NoQjFuVlJPLWkyOGlodHc4Zm13SlBWR05oNVJlSEtaajc0N3RHM1ZUeVdnMnFIcTlBRkZWTmhsZ21UWEdlWkFVcXVYY2VE?oc=5",
+   "at": "2026-11-29",
+   "ok": false,
+   "reason": "Phone 's25 ultra' already covered in: مقارنة بين Samsung Galaxy S25 Ultra وSamsung Galaxy S23 Ultra"
+  },
+  {
+   "title": "Xiaomi 17",
+   "url": "https://www.gsmarena.com/xiaomi_17-14134.php",
+   "at": "2026-11-29",
+   "ok": false,
+   "reason": "Model code [17] with variants set() found in review: مراجعة شاملة لهاتف Xiaomi 17 Ultra: وحش التصوير بمعالج خارق"
   }
  ]
 }
