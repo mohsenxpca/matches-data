@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Galaxy A38 leak points to a smaller main camera than Galaxy A37",
-   "url": "https://www.androidauthority.com/samsung-galaxy-a38-main-camera-downgrade-3738145/",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": "Phone 'a38' already covered in: سامسونج تضع اللمسات الأخيرة على Galaxy A38: البطارية العملاقة قادمة"
-  },
-  {
    "title": "Samsung’s cheap wearable: Leak reveals details about the Galaxy Fit4 - Notebookcheck",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbHZERk9UX3B6TEFZeUlNWGtMbGI2d25adlhsZzFJYlJHZjctUWlEak9xVDNLcm5QSE5rd0FCbURRWVVWTUZrdmVUNjBBUmZQNmhpY0JKcjllNHVMVElwLUdoc3NKV3RPbDh3OUhDV1VSMzZhNENFbHp3M2lpXzNESk40dGR6bTdCSlgtb0hJSldVR3JqdFM3anFCVnBaeHN4NXNiSVF2dHRMNUhQMjY0eFNB?oc=5",
    "at": "2026-11-23",
@@ -3176,6 +3169,13 @@
    "at": "2026-11-29",
    "ok": false,
    "reason": "Phone 'iphone 18' already covered in: موعد إطلاق iPhone 18 و iPhone Air 2: تسريبات تكشف خطة أبل الجديدة"
+  },
+  {
+   "title": "Deal: Black Friday brings even bigger discounts for the Galaxy Z Fold8 and Galaxy Z Fold8 Ultra - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZGl6aldRb3ZyZzVXS3JJY0p4M0lRV3hiWVpnSnRjVlJuMUhNZVVYMjFab3RKcXR3bnNCNjNEaG1fb3JDXzRuc1B5el9tMGJzTW51aGFxdEI1SEphWXFUdnNGUnRjNXI0VnZBUFZsQzR2RHBNcHl1dl9pRDlaekZtNUtCUkZuekt1cnh3Y0pEQkJFdXlUWHlMNlczNGx5blF4Uk9UcmFBdGl2d196LWIyTTdMNnJyaFRJXzA5MUdNdTdPQWE3VVhKazdkc3ZHUFHSAcsBQVVfeXFMTUtuVnB3c1FxZ3Fic1FYYkZuSXp4UVFXbFpDOWk5WkxDcGFsc2JrMG5rdWxiSC01bHY0Mzk0cUlWVk1oaGVhVVc0S0dVN2lNTmRIbmlVY1VjeHNySFRwaEtxdHdoWTlpMGxEQUg5NExRamdhelBKdEVjZ1p2cm9mQ2JUczU2eHZGWl9kUHFqNHVMLWNaOVllZXgwNGFqdjRZVVJPRzkza1FqZ3pVbHEzeVVwYVdtdzUzUkdsTFZ3NUhEWG1HYWMzWkFKQ0k?oc=5",
+   "at": "2026-11-29",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['deal', 'black', 'discounts', 'galaxy']"
   }
  ]
 }
