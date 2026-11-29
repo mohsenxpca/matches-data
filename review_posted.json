@@ -1,27 +1,6 @@
 {
  "done": [
   {
-   "title": "Xiaomi 17",
-   "url": "https://www.gsmarena.com/xiaomi_17-14134.php",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": "Model code [17] with variants set() found in review: مراجعة شاملة لهاتف Xiaomi 17 Ultra: وحش التصوير بمعالج خارق"
-  },
-  {
-   "title": "Honor 700S vs Huawei Osta O1 Pro",
-   "url": "https://www.gsmarena.com/honor_700s_5g-15085.php||https://www.gsmarena.com/huawei_osta_o1_pro-15088.php",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": "Phone 'o1 pro' already covered in: هواوي تفاجئ السوق بهاتف OSTA O1 Pro ونظام HarmonyOS 7"
-  },
-  {
-   "title": "itel City 300 vs Xiaomi 18 Pro Max",
-   "url": "https://www.gsmarena.com/itel_city_300_5g-15092.php||https://www.gsmarena.com/xiaomi_18_pro_max_5g-14958.php",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": "Phone 'city 300' already covered in: مراجعة itel City 300 الشاملة: مواصفات حقيقية، أداء المعالج، السعر،"
-  },
-  {
    "title": "Honor 700S",
    "url": "https://www.gsmarena.com/honor_700s_5g-15085.php",
    "at": "2026-11-23",
@@ -3178,6 +3157,31 @@
    "at": "2026-11-29",
    "ok": false,
    "reason": "Model code [f7] with variants set() found in review: مراجعة Xiaomi Poco F7 الشاملة: مواصفات عملاق الأداء والسعر في السوق"
+  },
+  {
+   "title": "Realme 17 Ultra's specs and image surface",
+   "url": "https://www.gsmarena.com/realme_17_ultra_specs_design-news-75684.php",
+   "at": "2026-11-29",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (664 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "Xiaomi 18 Leak: 7,200mAh, 200MP, 0 Specs Confirmed - shattered.io",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPalljc3FIUkxXcENZTjZpMFhpS29aVEtlS2Z2eVhWZ3JPbDFnR0NUd1o2RXNCWTd4Q3Vwa3pSX1E0Y3BJWGM1VTZ3THlkd25MT25SMHhUb3JhRkxrUVN1eW1uSHJqbGpIUF9EZGQ4Mmp4WmFXU3NuZXgzU2VYVGtiX2ktbXZPWWVNcXI4OW9sNHYtdll2dGFZ?oc=5",
+   "at": "2026-11-29",
+   "ok": false,
+   "reason": "Phone 'xiaomi 18' already covered in: حجز مسبق لـ Xiaomi 18 بالصين: المواصفات الكاملة والموعد"
+  },
+  {
+   "title": "Apple ranked No. 1 in the smartphone market during China’s Double 11 period - MacTech.com",
+   "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQNnE2amxfZ3NKTHBsSGxLWjItV3d5MGljd2E4SGczdlgzU3lkdVh5OHdlU2VhWWhtTk5VVVpXa0dDSHBKZnFzQWRlRTdtV2tNaGlldkF5XzZrSlQ4NzlmYktpbVdrcEFyTTByQks5T01ZSjVvMkk2WWh2UWlWb1NXQ0lmMnZPM2xiZEhhWlJzZ1FjRmp5UGx6WTdQbGYzeWpzcGVWRW1IWWowbndiTFlRNHJCd0kwS2R0elRBY28wcW92YkRxdjBGT0VnYzZOQXIyY1hsaURBMGh2VHI3WkNEZWlYbFN3M1NNM1B6WlhWWWlJSWYtblV3QWdzMGotVFFlWDBqYk0ySW5OMjhQa2FFUlpkX0xPYWU2NUxaX1dTWU5nZ05qa29qUmFuTlNiNjhnYU1oT2Z4d1JRZ0lFVk9OS19OMUVGNmdFU2c?oc=5",
+   "at": "2026-11-29",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (626 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
   }
  ]
 }
