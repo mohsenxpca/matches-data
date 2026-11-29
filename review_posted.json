@@ -1,22 +1,6 @@
 {
  "done": [
   {
-   "title": "HONOR Magic9 Lite+ Leak: 108MP, Two Battery Claims - shattered.io",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNFBtZDV4bkl3QWRvMzVPb1d2UnFHeEdqNWNlSlp1cDdBeFB3VFF4VWhmRUNEdG5vNGZPNGc4Q2EwdjByRGhPcmNJSlE5RF9zcHdUSlM5clJybW1LWVIwVHF2YXVuT1k1QU92RVRJaG1KV1VCeTRBODV4TmJaa2xqcFBaUGNTZGxZSTFyLW1R?oc=5",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (581 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "National MySiren phone alerts will not affect personal data, says Fahmi - Free Malaysia Today",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYlVLVzEyUm96TWRyLS1jYVQ4RHZzMnJsMU9zRk9EMXdHSlNQMDVnTXdtTm5EZTBGZERXWkJoTFdXTUlmR1hVV0J5ajJwQ1BNekpIczJwX2VFdGdlSjNxUnNNbHRscG9LTzN5UmZRV1hSRGI4MjBQRUU0cU9pTHFGekxMVGFQcmhCbWpBUGlSUG1aUDhCbkw5RWVGM0JWQmt3N1p1QlUtSnM2VFROUFZRMlowRFJkSGhnaWRVcGN0MThsdmUycmo4WW1wUQ?oc=5",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
    "title": "مزايا هواتف الزمن الجميل التي نفتقدها بشدة اليوم",
    "cand_title": "5 vintage smartphone features I didn’t realize I missed - Pocket-lint",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB1ejZtQlpDM2h6YUVVb0ZxWDkzSHVYWWI4RDZfbEo3Uk9nOU9YaGt3bVgwekxJRTJ4LVY1VF9PMS1NQ2FiZVZkY092V3VpbU1CaUwtRFh2R3NSYnF1dnIxdUk1VVpOUU9KdFJMQXF5S1Y2cHZlLWJLbTlIci1iQQ?oc=5",
@@ -3182,6 +3166,20 @@
    "at": "2026-11-29",
    "ok": false,
    "reason": "Recent story overlap on key terms ['deal', 'amazon', 'galaxy']"
+  },
+  {
+   "title": "Report: Apple to offer the iPhone 20 Pro in a special ceramic version - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQblVKODdfbHhTTGUwYkFqVURLU1dNU3phY3g4dFREbTFBaXFUYVBvX251MGhCTmUxZ1A5SEhJZW1TbDNxRkNzLXBxMVRNbzFKZExOOS1iTTFINFJrYzlNcFNsaU5hVmR1YjNFTTVzY3J5bzh4QjRpTzFYcjFyZmJobW9EaEhJXzk5TTdCRDRqNmVONE5yOU5xT1BaUGJ4Z3l2UHA0aU1TZGQ5elo20gGoAUFVX3lxTE04VHlyalJLVWhNS3lMdGRrZ2FkUUFmS3NhSGU3U2xHNnRMMzhXZ0x6aElydmtTTjg1d25Fd3RzRlFOdkZUWmVDRzVDZlhQa1praXRTcFRibXlkWUxXcXIzT0o0amN0YUxTR3NwaEUzaDJOOTNDZm1FSV93bF9ZYmJqZl9WSW9qeW9KSWVBREZQRUpvNnVYOVJlZDdpcU04UDhrSFUwQjhlaw?oc=5",
+   "at": "2026-11-29",
+   "ok": false,
+   "reason": "Phone 'iphone 20 pro' already covered in: تسريب iPhone 20 Pro: هل نودع الحواف التقليدية في ذكرى أبل العشرين؟"
+  },
+  {
+   "title": "Telegram Urges iPhone Users to Update iOS Amid Web Hack Warning - The Mac Observer",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMjlxTlI4TERRY08xUHIwNE1QUWo3cnEyZzdPZ2xEWEJOOXViUFQxdlk3NkJrYW5IeThhZHRCOHdSbVdnc3V4amVlZTZpSzR3bTZYWjNKcDl5ZWpKU0s1b2tLdUNSMlRPOE92VVloa053Q1NfVEhHQVJCS0VwUFpCSnJybnV2UHRMalVIMmJtVUxzVmZPNHNGOGwxREYwZw?oc=5",
+   "at": "2026-11-29",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['users', 'telegram', 'iphone', 'warning']"
   }
  ]
 }
