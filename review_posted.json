@@ -1,20 +1,6 @@
 {
  "done": [
   {
-   "title": "Samsung Galaxy A38 vs Xiaomi 18 Pro Max",
-   "url": "https://www.gsmarena.com/samsung_galaxy_a38_5g-15095.php||https://www.gsmarena.com/xiaomi_18_pro_max_5g-14958.php",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": "Phone 'a38' already covered in: سامسونج تضع اللمسات الأخيرة على Galaxy A38: البطارية العملاقة قادمة"
-  },
-  {
-   "title": "Galaxy A38 could feature a two-generation-old camera sensor",
-   "url": "https://www.sammobile.com/news/galaxy-a38-could-feature-two-generation-old-camera-sensor/",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": "Phone 'a38' already covered in: سامسونج تضع اللمسات الأخيرة على Galaxy A38: البطارية العملاقة قادمة"
-  },
-  {
    "title": "Samsung Galaxy A38",
    "url": "https://www.gsmarena.com/samsung_galaxy_a38_5g-15095.php",
    "at": "2026-11-23",
@@ -3168,6 +3154,24 @@
    "at": "2026-11-29",
    "ok": false,
    "reason": "Phone 'iphone 18' already covered in: موعد إطلاق iPhone 18 و iPhone Air 2: تسريبات تكشف خطة أبل الجديدة"
+  },
+  {
+   "title": "Samsung Galaxy A58's chipset leaks",
+   "url": "https://www.gsmarena.com/samsung_galaxy_a58s_chipset_leaks-news-75680.php",
+   "at": "2026-11-29",
+   "ok": false,
+   "reason": "Phone 'a58' already covered in: تسريب يكشف قدرات الشحن في هاتف Samsung Galaxy A58 القادم"
+  },
+  {
+   "title": "فخ عروض استبدال الهواتف: كيف تحمي جهازك وتضمن خصم الـ 1000 دولار؟",
+   "cand_title": "Carrier phone deals sound like charity until your trade-in shows up locked; here's how I prep mine - Android Police",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oMkF4VV8tQ1Q5T0JWQXNpUkhjVW9qeHE4OGdjcW1PRjRpeUV5QVBLWGtrU2R2RENrZnNBTlJfaElwcm5sNmg4UHJWR3RXdTFkNlJob3JiTTRVR0NRc1Y1ZzZaRUZ6emlD?oc=5",
+   "raw_photo": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2026/03/two-hands-holding-google-pixel-phones-with-floating-dollar-bills-and-gold-coins-on-a-patterned-green-background.png?w=1600&h=900&fit=crop",
+   "post_url": "https://www.review-mobile.com/2026/11/how-to-prep-phone-for-trade.html",
+   "at": "2026-11-29T14:36:26+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "اخرى"
   }
  ]
 }
