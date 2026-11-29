@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Honor 700S vs itel City 300",
-   "url": "https://www.gsmarena.com/honor_700s_5g-15085.php||https://www.gsmarena.com/itel_city_300_5g-15092.php",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": "Phone 'city 300' already covered in: مراجعة itel City 300 الشاملة: مواصفات حقيقية، أداء المعالج، السعر،"
-  },
-  {
    "title": "Samsung mentions Galaxy Fit 4 publicaly for the first time",
    "url": "https://www.sammobile.com/news/samsung-officially-mentions-galaxy-fit-4-first-time/",
    "at": "2026-11-23",
@@ -3182,6 +3175,13 @@
    "at": "2026-11-29",
    "ok": false,
    "reason": "Model code [17] with variants set() found in review: مراجعة شاملة لهاتف Xiaomi 17 Ultra: وحش التصوير بمعالج خارق"
+  },
+  {
+   "title": "Oppo Find X9 Ultra",
+   "url": "https://www.gsmarena.com/oppo_find_x9_ultra-14548.php",
+   "at": "2026-11-29",
+   "ok": false,
+   "reason": "Model code [x9] with variants {'ultra'} found in review: مراجعة Oppo Find X9 Ultra: العملاق الجديد يغزو الأسواق العالمية"
   }
  ]
 }
