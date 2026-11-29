@@ -1,75 +1,6 @@
 {
  "done": [
   {
-   "title": "iQOO 16 Amazon and iQOO 16R Geekbench listings spotted, launch fast approaching",
-   "url": "https://www.gizmochina.com/2026/11/23/iqoo-16-amazon-and-iqoo-16r-geekbench-listings-spotted-launch-fast-approaching/",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": "Phone 'iqoo 16' already covered in: مراجعة iQOO 16 2026: المواصفات والسعر وهل يستحق الانتظار"
-  },
-  {
-   "title": "Poco C85 5G vs Realme C100i: The ₹2,000 Upset in 2026 - Memeburn",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBhRlo3VDdReWZVVldaMDJxZ1VCZ1k5N2V2UjJPXzdCeGI3QTBRMEdsSHZRTXZYa1llSzZETFBvTnBlbEx4S2ZDYWlJNDNVcEFKU1dxQ1NQUk5tbGs1Znc?oc=5",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": "Phone 'c85' already covered in: مراجعة realme C85 5G: بطارية 7000 مللي أمبير وحماية IP69 وشاشة 144 هرتز"
-  },
-  {
-   "title": "Honor 700S vs vivo Y21s",
-   "url": "https://www.gsmarena.com/honor_700s_5g-15085.php||https://www.gsmarena.com/vivo_y21s_5g-15096.php",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": "Phone '700s' already covered in: مراجعة Honor 700S: وحش الفئة المتوسطة بمواصفات الفلاجشيب"
-  },
-  {
-   "title": "Samsung Galaxy A38 vs Huawei Osta O1 Pro",
-   "url": "https://www.gsmarena.com/samsung_galaxy_a38_5g-15095.php||https://www.gsmarena.com/huawei_osta_o1_pro-15088.php",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": "Phone 'o1 pro' already covered in: هواوي تفاجئ السوق بهاتف OSTA O1 Pro ونظام HarmonyOS 7"
-  },
-  {
-   "title": "Upcoming Oppo, Samsung and Xiaomi flagships tipped to pack curved displays following iPhone 20 Pro",
-   "url": "https://www.gizmochina.com/2026/11/23/upcoming-oppo-samsung-and-xiaomi-flagships-tipped-to-pack-curved-displays-following-iphone-20-pro/",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": "Phone 'iphone 20 pro' already covered in: تسريب iPhone 20 Pro: هل نودع الحواف التقليدية في ذكرى أبل العشرين؟"
-  },
-  {
-   "title": "Xiaomi 19 series rumored to get a much wider ultrawide camera",
-   "url": "https://www.gsmarena.com/xiaomi_19_series_rumored_to_get_a_much_wider_ultrawide_camera-news-75593.php",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (0 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)",
-    "المقال يجب أن يحتوي على عناوين فرعية <h2>"
-   ]
-  },
-  {
-   "title": "Samsung Galaxy A38 vs vivo Y11s",
-   "url": "https://www.gsmarena.com/samsung_galaxy_a38_5g-15095.php||https://www.gsmarena.com/vivo_y11s_5g-15097.php",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": "Phone 'a38' already covered in: سامسونج تضع اللمسات الأخيرة على Galaxy A38: البطارية العملاقة قادمة"
-  },
-  {
-   "title": "vivo Y21s vs vivo Y11s",
-   "url": "https://www.gsmarena.com/vivo_y21s_5g-15096.php||https://www.gsmarena.com/vivo_y11s_5g-15097.php",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (0 كلمة، والمطلوب 850+ كلمة للتوافق مع معايير أدسنس)",
-    "المقال يجب أن يحتوي على عناوين فرعية <h2>"
-   ]
-  },
-  {
-   "title": "vivo Y05s vs Huawei Osta O1 Pro",
-   "url": "https://www.gsmarena.com/vivo_y05s-15098.php||https://www.gsmarena.com/huawei_osta_o1_pro-15088.php",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": "Phone 'o1 pro' already covered in: هواوي تفاجئ السوق بهاتف OSTA O1 Pro ونظام HarmonyOS 7"
-  },
-  {
    "title": "Xiaomi 19 series tipped with wider 50MP ultrawide camera with 114-degree field of view",
    "url": "https://www.gizmochina.com/2026/11/23/xiaomi-19-series-tipped-with-wider-50mp-ultrawide-camera-with-114-degree-field-of-view/",
    "at": "2026-11-23",
@@ -3173,6 +3104,78 @@
    "ok": true,
    "kind": "review",
    "brand": "اخرى"
+  },
+  {
+   "title": "Telegram warns iPhone users of widespread hacking risk, urges them to update iOS immediately",
+   "url": "https://www.gizmochina.com/2026/11/29/telegram-warns-iphone-users-of-widespread-hacking-risk-urges-them-to-update-ios-immediately/",
+   "at": "2026-11-30",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['iphone', 'telegram', 'users', 'warns']"
+  },
+  {
+   "title": "What was the best phone of 2026? Vote for your favorites",
+   "url": "https://www.gsmarena.com/what_was_the_best_phone_of_2026_vote_for_your_favorites-news-75635.php",
+   "at": "2026-11-30",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (652 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)",
+    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
+   ]
+  },
+  {
+   "title": "Deal: Save big on the Google Pixel 11 Pro Fold during Black Friday at Amazon UK",
+   "url": "https://www.gsmarena.com/deal_save_big_on_the_google_pixel_11_pro_fold_during_black_friday_at_amazon_uk-news-75683.php",
+   "at": "2026-11-30",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['amazon', 'friday', 'deal', 'black']"
+  },
+  {
+   "title": "Samsung Galaxy A58's chipset leaks - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ieThLZ0VxQ3lhVDJPUE9oTEhSbTcwM2VMXzcxSHBJNmUyVHc3bEN5MmhVU3dPNm1yMEZKZ25UTUNaWlRqWHV6cWk3eUlaQ0tLYk40SUJuWVFNUldyX2pPSzhodDcyVGtfRXl5R1RNUV9oYnpfNnU2YkUzVkRTQdIBekFVX3lxTFBmenZvZjVXNUMteU5oNDRJVlYxblNLM09jOGlZZk4xTUZJbWM0S0s4amxESHFoVEQ4VS1MQ0VMTFVWSWMzOVNDcGt3VXJMQzNsUkRmNlNnZzFVVlRIczBuTkVKUDh1VmVJQVNvd2JiLVlnNGNCbWdDTXFn?oc=5",
+   "at": "2026-11-30",
+   "ok": false,
+   "reason": "Phone 'a58' already covered in: تسريب يكشف قدرات الشحن في هاتف Samsung Galaxy A58 القادم"
+  },
+  {
+   "title": "Realme 17 Ultra's specs and image surface - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE54NTQ1RmpTME15VU96V21YNll3ejM4RWtzdFFwbjE3Mnc4eG5DQUNobXlFaUFrLVY5MXc3cmRQWTl0eXRQQ0ZjaU9LLVZBX2FHVUhXOGFIUVkydVhwYkhXRkhvTms1dFQ5OEx5LUlOeUxzdDc0ZWZr0gFzQVVfeXFMUDFkZHRfRTYzZGl3S05vTzVsalpvdkxIbU5OOWw0UG1vLXhZeWdxbFJXcjNNMnBCYVJsU3FZbmRQMXcyRFFzeWdKczdDbl9SQzE0Wmw2ZU5fOTFVXzF0Q2JONXk0R3kxYml1cUF0c1kya2pNSQ?oc=5",
+   "at": "2026-11-30",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['image', 'surface', 'ultra']"
+  },
+  {
+   "title": "Weekly poll results: Xiaomi 18 Pro support surges, Xiaomi 18 Pro Max loses ground - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdWwxMzRVY1dUMGlLY2pEc2ZPb1phUVhIdUdxYzNvYVdMOWh1ZHE1cG85elFIbE0xV0pCWlk2NUhUbHhVM2ZKVWtOT1N4T1hnblFXS3k1UVM0ekhBYmFQRjN5ZTVsZDA2b3kyTDlMVGFrN1VPTV9ZbVBNdHhudXJpQlhIdTY1LThiSUJvOTNIR19HcVdTal9nR29mRzRHM1o5dmVDTHhQSzhfV2F2MWFSRHVKMVVYRWlhNGVR0gG3AUFVX3lxTE5IdnVkSXkxeHJHd1dRbVRjbXFuZEdIYjQ5cE94Z3V5QUtCR3B0T2ZpcTFqSHdfV3RobHdSVEZqZ1ktMmVEMVhIR0xNaDB0d2VrYnNYVkFGQmVETzhhUUVSTFZrcmplRnY0SUhZSDJYZ0R3QjZUZ25lWUd3R0s2ZGFjcEFEMEZ6cXNpQVNZejl6ZjFHaGhxdnFOVEtLRi1xN2FIY0dGZFZPNDk5WWlwWkxOd0FKQUlEZw?oc=5",
+   "at": "2026-11-30",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['weekly', 'results', 'surges', 'loses']"
+  },
+  {
+   "title": "Apple announces first-ever foldable iPhone, starting at $1,999 - ABC News - Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUndmcnBXT0RUR3lObFJ6clFkYUxfNVNJOU5FdWR2ZWo3UHBzOWhhaFJMbTZ5Nm5ZOVMtNGN1NVFzZzhxMm80QWZibTRyVlhtNFRIM3BGOEtfQmRWbkE2T1NocXI0NXphaUhNM1U3eU5UZXFMUU1IQl93QjRjb1hHM2RJLXFRUdIBiwFBVV95cUxOZkFrUHVlN1M5ZmNtTVpfZnkwZHNESmVkUUkxODFQWkk2X0VjM0llVGZuUnV4TnQxbFdJaF8xZ191YWotSm5kNjd4ZXJDSEVJVXVOYk5GRWk0U3AtZjVUSGxGSzd1YWc5bDlVQXBTM2pfeEdYNEJhb1NTNnR6QkRBMkRjLVZGdHM1bVFz?oc=5",
+   "at": "2026-11-30",
+   "ok": false,
+   "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "HMD Rise launched in India: 5,000 mAh battery, Android 16 Go Edition, priced at approximately 2.77 million VND. - Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcy04OE1jQkdUUDNSSllzSjAzbGlVSm15bE50TTF0WUZRQ3BMc01qay1nUHh0NkpRektEZWUtbWlUNFBtZTR0ZkpLUTk1eldXZmZDVW4xM2hjbmREclV5LV8yOVIyUE1EYW16ZGFCMGJhWEFSd1ZHYy1ONUZjM3ZTWWJ3czloSlF1ZU01emM2S1JhVnc5bzVUOEhUNHlqb2t1SkJQTGtKdjl3c3lwS242TXBfZVk?oc=5",
+   "at": "2026-11-30",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (655 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "OnePlus 13s: هل يستحق الشراء بهذا السعر والمواصفات؟",
+   "cand_title": "OnePlus 13s: ₹54,999 Launch Price, 5,850mAh Battery - shattered.io",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE12aEEtOG1HWGtCVU9SSHBzRXl6MW92NzZmREtrMXNNMG9YT0JYTC1VN0N1ek1vQklRYVYyeDZWWE11dTIyX1lTY0NMNFFJaUdUdHVsaVVHeExfR2swMHNTV1pnWExKYnNTX0pKdF8zNXdkQnVyRXRsOEpmZXU2Zw?oc=5",
+   "raw_photo": "https://shattered.io/wp-content/uploads/2026/11/oneplus-13s-india-price-54999-launch-5850mah-nov-29-img13.webp",
+   "post_url": "https://www.review-mobile.com/2026/11/oneplus-13s-price-and-specs-review.html",
+   "at": "2026-11-30T00:21:59+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "وان بلس"
   }
  ]
 }
