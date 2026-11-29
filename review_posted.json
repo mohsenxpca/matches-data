@@ -1,16 +1,6 @@
 {
  "done": [
   {
-   "title": "RedMagic is the official gaming phone sponsor of the 2026 PUBG Mobile Global Championship",
-   "url": "https://www.gsmarena.com/redmagic_is_the_official_gaming_phone_sponsor_of_the_2026_pubg_mobile_global_championship-news-75597.php",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (0 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)",
-    "المقال يجب أن يحتوي على عناوين فرعية <h2>"
-   ]
-  },
-  {
    "title": "Huawei Mate 90 Air vs Motorola Edge 70 Neo",
    "url": "https://www.gsmarena.com/huawei_mate_90_air_5g-15099.php||https://www.gsmarena.com/motorola_edge_70_neo_5g-15040.php",
    "at": "2026-11-23",
@@ -3171,6 +3161,13 @@
    "ok": true,
    "kind": "review",
    "brand": "سامسونج"
+  },
+  {
+   "title": "What You Should Check If Gmail Isn't Working On Your Android Phone - Engadget",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE12SHdkUHkxYzFNX1pBd3ZYVVI1U1JmeVBOU3N1ZldSd0IyX0wzdE5MYkxBejhaWUljbm5DVjVJQzZ0SzdzdC1aNUJhYWM0RkVadWxqa05mcExCemE1VnVkcF85dzJZYXZSQmZMMkFkTUpUUEhqUkhCdUNrM28ydw?oc=5",
+   "at": "2026-11-30",
+   "ok": false,
+   "reason": "out_of_phone_scope"
   }
  ]
 }
