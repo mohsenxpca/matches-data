@@ -1,20 +1,6 @@
 {
  "done": [
   {
-   "title": "Second November 2026 patch reaches Galaxy Z Fold 8 and Flip 8 in Europe",
-   "url": "https://www.sammobile.com/news/second-november-2026-patch-galaxy-z-fold-flip-8-europe/",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": "Phone 'fold 8' already covered in: سامسونج Galaxy Z Fold 8 بإصدار GTA VI: فخامة استثنائية بسعر فلكي"
-  },
-  {
-   "title": "Motorola Razr Plus 2025 is half price in a Black Friday deal",
-   "url": "https://www.androidauthority.com/motorola-razr-plus-2025-deal-amazon-3737919/",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['black', 'friday', 'deal']"
-  },
-  {
    "title": "Galaxy A38 leak points to a smaller main camera than Galaxy A37",
    "url": "https://www.androidauthority.com/samsung-galaxy-a38-main-camera-downgrade-3738145/",
    "at": "2026-11-23",
@@ -3176,6 +3162,20 @@
    "at": "2026-11-29",
    "ok": false,
    "reason": "Phone 'xiaomi 18 pro' already covered in: مراجعة Xiaomi 18 Pro 2026: المواصفات والسعر"
+  },
+  {
+   "title": "Motorola Edge 70 Neo - Full phone specifications - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9aNjU5dEptalhmZEl3UnBiaFBDODFrWEtHTzhrSmFoTmRjeGNuMTY5azk3UUNFZDJqNEc3NzFjNkZrMmlIdXpLT0ctUnYzZkQ5UHVTZllha0d4WVZWcGxxeWxDbXNVeTB4S1E?oc=5",
+   "at": "2026-11-29",
+   "ok": false,
+   "reason": "Phone 'edge 70 neo' already covered in: سعر ومواصفات Motorola Edge 70 Neo رسميًا.. كشف التفاصيل الكاملة"
+  },
+  {
+   "title": "iPhone 18 and iPhone 18e production reportedly delayed again - Reader comments - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDc2xBcFFUSkpJVUJDYnZwSThtUThzejZxd0FoZXE2ZlRua2w1M2Z4WUZ3QURGUjY3RFlHU2lIcmx5N1ZhT2Vra2FDRFFldy1QVHpGSWpB?oc=5",
+   "at": "2026-11-29",
+   "ok": false,
+   "reason": "Phone 'iphone 18' already covered in: موعد إطلاق iPhone 18 و iPhone Air 2: تسريبات تكشف خطة أبل الجديدة"
   }
  ]
 }
