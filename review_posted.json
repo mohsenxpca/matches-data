@@ -1,27 +1,6 @@
 {
  "done": [
   {
-   "title": "Why spend $1,400 on the Galaxy S26 Ultra? This Samsung flagship is down to just $684 - Android Central",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcDU2ZE55Wmhnc3NwWHVleHhXUjh0dUdpX1czbWV1cU13ME5jUnZZTUFjRmx0VlJmNjJ3M0FkRmU1YWk1ZnVEeDYzRVJPNE42RmtyT3VGSFlkSzdKQ0VUVTN6MzV3Yl9YOTh6ZWNXYm11OHJTYVdtOTZWcERCcXFkRkJsT1R0cWFNN1c4aHZNU240SURLaExyZGNSWkxiZEZucUxqVk1jazAzYTNpZmZxemw4QWJueEFEZDlGeEtBVkEweklkTXNmQWJqS0xpcVJFTTVERFlB?oc=5",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": "Phone 's26 ultra' already covered in: خصم هائل على Samsung Galaxy S26 Ultra قبل الجمعة البيضاء"
-  },
-  {
-   "title": "Samsung’s Galaxy Z Flip 9, Fold 9 may bring disappointing camera upgrades - Android Police",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTEtkXzZ6WDBKT2wydFRhemdfZ21Vd2ZQVUlRVDQtaTRGbngxRFAyN3BMa1E3MEZYcmpoSUlrWWJsMXhMUHB3aGdGbHZoUTF0ZnZaYTl0RThPam5KS2pxQ25BSGpsSTN4WmwtbVA5Y0twVEJkVlJXZTlMZGZHSlR2NUFmTXRnZ0FsNld6NWN3M0NZMF9MaURFV08zY3F2ejRDQU4tbnA1OS05Wm85?oc=5",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": "Phone 'fold 9' already covered in: سامسونج تضع اللمسات الأولى لـ Galaxy Z Fold 9: تفاصيل تقنية وموعد"
-  },
-  {
-   "title": "Samsung November Updates: Galaxy S25, S24 and Fold 6 Get Freshies - Droid Life",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTXRGXzhieFB4MWRHb2plQlpFdlhPQURNb05kOFhZdW04RTRYaFVucnpFZnZ4Umw2R3duT2dTckVuQ2FfWm54WU1fcTBXYnpXV0syWnhYTk9Hak5nb0QyQVI1SklTbGFpbDItQkphRW1IUS1TaDM2RWhQc0Z4QmUyVGdFM0syczc1dTJCeFZpRU16V21nRmZtV0VmeFlfVTY2SkJTMw?oc=5",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['galaxy', 'droid', 'life']"
-  },
-  {
    "title": "Honor's first wide foldable set to arrive in March 2027 with zero-crease display",
    "url": "https://www.gsmarena.com/honors_first_wide_foldable_set_to_arrive_in_march_2027_with_zerocrease_display-news-75603.php",
    "at": "2026-11-24",
@@ -3189,6 +3168,34 @@
    "ok": true,
    "kind": "news",
    "brand": "سامسونج"
+  },
+  {
+   "title": "Qualcomm to reportedly drop LPDDR6 support in next Snapdragon flagship - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ2dCWXdFcDlaR0ZpWTczY0pRY3VJdlB1ZnJjcUxEc2FHdzE1TWhzbXNVaVR3VTI5VEpmbExKVVhkMmEzbWF3bmp5Ym1pV1FLdHVIQmEtWTRKRk1lSk9XNGwtVXI2WDZQaHJzdEp2YnlSZTNVRVZ1QXA4YU40cl93dE8wX3EzQUxaVS1ZX1pNN2lGUHhfbnhQdkd2QWgtblA0R2JVZW5vRFVwb2J0WWpN?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['support', 'drop', 'lpddr6', 'snapdragon']"
+  },
+  {
+   "title": "Honor X90 Pro Max specifications and launch timeline leak - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbFFkUV81X19TTVo2SzltYmt2OE52X3ZSREt0N0U3V2treEQ0RGRmZUFfQWJTdHpEX3hobGdDdlJsb25SRndsUlEwOG5OM21IMnNLZXd4VlNzZEVCOHoxR001bTdSdFhYM0Nsb1U0dnZSVTgtMnpSbXB5eVVRYnBqU2hYNTUxVVlwZ2xVck9oTlRlR0Y3aVNxR0VkYTBuQQ?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (381 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)",
+    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
+   ]
+  },
+  {
+   "title": "مواصفات Apple iPhone Air الكاملة وأبرز مزاياه التقنية",
+   "cand_title": "Apple iPhone Air - Full phone specifications - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XRTZhbzlTQ05vYkVxQ2tmWDkxX0xueVUwRzBsWFNZNTVfYW5lbWZCUktlbEt0QkthN1o2NFRKcFVrb0htdlA5Q2hxcVl2VDNNVUdKY21uVnlURDN1dlBSdjFkQWE?oc=5",
+   "raw_photo": "https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-air-1.jpg",
+   "post_url": "https://www.review-mobile.com/2026/12/apple-iphone-air-full-specifications.html",
+   "at": "2026-12-01T00:36:45+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "أبل"
   }
  ]
 }
