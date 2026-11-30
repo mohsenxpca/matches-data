@@ -1,20 +1,6 @@
 {
  "done": [
   {
-   "title": "GTA 6 Update Fixes Phone Call Bugs That Blocked Story Progress - VICE",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9TZm1YMkJpN0pDSGhzYkNMMWRUOWpyZ3VNdGdrTGJGS1BOX1RyNzg5Z3Bma2MxQUxuWFlFdVZmeGp5Mi1qWkEtMUFxS1FfYl9QZUdwdUUzRzFWZi01dFo1V1RmWkYtcWdFNkM0THBodHYtOFpFc2tLM3NyMzQ?oc=5",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
-   "title": "Kodak SlideTag is a $35 Android & iPhone tracker with an E-Ink display to show your photos and more [Gallery] - 9to5Google",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMzhwQmd6VVNMNlg5by1ncGNDZUh1YklDVnJTSlVPWC0xUjd0X2l2NDVKRXJneEdhdXFqNWR2dkRfX19nSGpXZlJEM2h0UzVoMnlRWEFUbV8wbElyNUtXM0xzT3ZUTzVZOFQxM1ZscFFDdlVTVGEyaHJqLTA0eGhPWlNOLUU?oc=5",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
    "title": "Motorola Edge 70 Neo vs Samsung Galaxy A38",
    "url": "https://www.gsmarena.com/motorola_edge_70_neo_5g-15040.php||https://www.gsmarena.com/samsung_galaxy_a38_5g-15095.php",
    "at": "2026-11-23",
@@ -3178,6 +3164,20 @@
    "ok": true,
    "kind": "news",
    "brand": "أبل"
+  },
+  {
+   "title": "Samsung Galaxy S25 series faces a sales ban in the US - Reader comments - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9obFkxWGpJWXdMLVE2eFlhc3NQTWdncVNtMWRIWnBGQV83d0g0bF90LW0ydUFjbkwzWEJfRlJ0cjdsczhwMVdfNWxhUTQtLUJFRWdGMUdR?oc=5",
+   "at": "2026-11-30",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['galaxy', 'faces', 'sales']"
+  },
+  {
+   "title": "Snapdragon 8 Elite Extreme Gen 6 vs Dimensity 9600 Pro: Specs and Benchmarks - Gizmo Times",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOFNiaTl3X3FDS19IMDJxaEdhNUUxMXBuQ2hob2p0ODcwRlR0TXNWanVDX0lzRTREV0xkRExjSm9JeWt5SmF5VFR4V0M0cUVaeEo1WU1Ydmd1NVlHX3M3YjFBaUg4bFpmV1FKZlV6Tm9BOFZyVGpUYS1uUEFjN0NwaHhCb3d3N3ZtRWxoTE1BLXJVaGVfWVppTEt3WENkZ1E?oc=5",
+   "at": "2026-11-30",
+   "ok": false,
+   "reason": "Phone 'snapdragon 8' already covered in: موتورولا تحيي سلسلة Moto One بهاتف خارق بمعالج Snapdragon 8 Gen 5"
   }
  ]
 }
