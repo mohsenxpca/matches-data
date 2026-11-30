@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "We’re giving away four Galaxy Z Fold 8 phones: Here’s how to enter!",
-   "url": "https://www.sammobile.com/news/giveaway-four-galaxy-z-fold-8-phones-how-to-enter/",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": "Phone 'fold 8' already covered in: سامسونج Galaxy Z Fold 8 بإصدار GTA VI: فخامة استثنائية بسعر فلكي"
-  },
-  {
    "title": "Galaxy Z Flip 9, Fold 9, Fold 9 Ultra camera details leak",
    "url": "https://www.sammobile.com/news/galaxy-z-flip-9-fold-9-fold-9-ultra-camera-details-leak/",
    "at": "2026-11-23",
@@ -3172,6 +3165,15 @@
    "at": "2026-11-30",
    "ok": false,
    "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "I've tested every foldable phone you can buy in the US, and I ranked them all - MakeUseOf",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE04bnNUNHY4dlZLTmhGLTF6TEhMbklvNWtYdTI3VlNMV2xDa2pXSThuVmVRcUdCbHZEZ0o3Y2RTQ1NBX0xHY1YwLTJkNXduWGdYRHlrWGZSSXhETGIySC1nTXhURDc?oc=5",
+   "at": "2026-11-30",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (489 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
   }
  ]
 }
