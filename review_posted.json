@@ -1,27 +1,6 @@
 {
  "done": [
   {
-   "title": "Job Panel launches as phone-based app for small lawn care companies - Lawn & Landscape",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTzRTdk44QkYyMXFJdkk2bkFNYUZIQVNTbUFjSS15MVlLU3pIR1drLTk3WXV0NGxlb25BRTFmQTRYLW5WeG81SWFGT1ZUSjd4MEhETUpDSkNaVW96V0lNYzdDWU9nNGxWZGNoQzFBMi1fQ0hhZGh4alVISjU0VlpWd2JLMHdLY2hUTmFNdkNvOWlJU01ibHpKX3ZUSnBEU0VyNXVVTF84MHNlUQ?oc=5",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
-   "title": "Xiaomi 17T Pro vs Pixel 11: 7 Rounds Comparison - Memeburn",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54Rl94dks1TWc5NUloRFYyT3dyY3g3NTNLU2xVc1JJLTZ3LXdXbko5djd4LUJQZU5UVW9JQV9POEN0Mk01T2JIYnVJVG1DMU5PbE9zckZfYUh3Y0Nf?oc=5",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": "Phone 'pixel 11' already covered in: مراجعة Pixel 11 2026: مواصفات وسعر بيكسل 11"
-  },
-  {
-   "title": "OpenAI’s reported phone could free ChatGPT from Apple and Google’s rules - Techish Kenya",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KZmVqTXRnRGxqQkt6YXB4ajVXdm1zcl9Ib3k4Q2g1QWdVb0h3Y0dqazZYVllwZzdxY3NPOEdnU1dHbl9rXzhGZllJczhzTXVzSFB4U2ZzSE9rSVk4M2FnWmdkbkF1YWFtN1pxVUozRmJ5MktIb3c?oc=5",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
    "title": "78% of Android users want to switch to iPhone - mobidevices.com",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9QRlVSaEFHbjFGZHhuMzhsWEoza1JBWmdHYm9YLV9mUnhBN2FOQ3YtaG1Va0xLbzBWTDhZbEIxOUVPeTVCZHhBR0ZiWllIVnRucjJNVnM1RDc4SlI4eldtdDh3UG9FNUlP?oc=5",
    "at": "2026-11-23",
@@ -3183,6 +3162,30 @@
    "ok": true,
    "kind": "news",
    "brand": "وان بلس"
+  },
+  {
+   "title": "Samsung may not rename One UI to Galaxy OS anytime soon",
+   "url": "https://www.sammobile.com/news/samsung-not-rename-one-ui-10-galaxy-os/",
+   "at": "2026-11-30",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (646 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)",
+    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
+   ]
+  },
+  {
+   "title": "Google Pixel 11 vs. Pixel 10 - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOT3R5b2FFSEJqVmtCSVdnNk52ZGwtUVhOck0yZXZOSHFQZlpRZFpVSE9jb19HQXlNdG83TzBjaE9ISDVfb04tNzBGX2NIZUVINHFCNlowOE9ldHBqNFNSelAzTTRxcTFKTUxvdFhJdGo0MjJZT2xjV0lVTXF6ODNDemdaUnRaLXpkRDE2bDQ5clU2dzhl?oc=5",
+   "at": "2026-11-30",
+   "ok": false,
+   "reason": "Phone 'pixel 11' already covered in: مراجعة Pixel 11 2026: مواصفات وسعر بيكسل 11"
+  },
+  {
+   "title": "Deal: Save big on the Google Pixel 11 Pro Fold during Black Friday at Amazon UK - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRzZsZFY2LVc4cHFfZ0pLVWlOWmtFS3NiWFB5RmpaUmR1djRwS3llbHQ2Ym11UDhXTUFraHpPQ1dQSkt0RDE2Z3ktQ0kwNXloNERsbkkteFFvNnVZUG10Rm1LZDdRdGhWS1JlWUlSN1B3Y19hSkk2aUlweDM0bUstNTNIeXlUbV94WXpRXzZNQ3QzVFBCdEM3aTV3UGJQM1ZTS1VSeWpVUWtUWEZVSWpDQU5Gd3l1a0EtRHfSAbYBQVVfeXFMUFJaeEZoeE5kVk10U2lRU1ZtbjBLYmgwNVBMMFU5cUhMYnhSWkE3d3dDdUkzeUV3dHlwQjlvaFJRQ3RncTYzR0NFYkpiYXZDVmtKN3UtcGttd0h2UkVLUDN3MzMzZnFESlBfbmcyQ0gwbVI5ZjR0RzFTbTFXZmpDMlp2TzMwQmRlWF9Gai1HYmQ4LS15cmRWdFJfY1EzSW1fYWFJRGliWENsUWpHbGthTG5DVVV3V0E?oc=5",
+   "at": "2026-11-30",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['pixel', 'fold', 'amazon', 'friday']"
   }
  ]
 }
