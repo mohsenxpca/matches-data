@@ -1,20 +1,6 @@
 {
  "done": [
   {
-   "title": "Samsung details the tech behind the Galaxy SmartTag3's longer finding range",
-   "url": "https://www.gsmarena.com/samsung_details_the_tech_behind_the_galaxy_smarttag3s_longer_finding_range-news-75596.php",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": "Phone 'smarttag3' already covered in: Galaxy SmartTag3 رسميًا.. تصميم أصغر، دعم iOS لأول مرة، وبطارية تدوم حتى 790 يومًا"
-  },
-  {
-   "title": "Here's when the vivo S70 series will become official - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZ1FQYmtZUnNqakNKbVJZWVZqZ3NqV0k3QXlZTlk1X09uRzJLRHFTWTBlNF9fbjNqdDNwdGZ3WDhlUVFSaXhaR2tGaVRYQnhIdW05VXFtRFEtbzdQaDdfLUc0WThOVGRNZm9wQklULWVINlB5cXhiMzFEWFVWTkFNQ3NhSEdKUFY4VEhlUlJ2X202Z1lkQWfSAZIBQVVfeXFMTzNGd3JUd1NYbzUzaGZLeWI1MVhmQ25UWUlhTXJ2c1lSSjV0YlRlaDM5ZlZmVW5RQXJLWVVGQ0djTnhvSEJYWGhlQjZ4bGd6VjVNaVpFTU5Gc3BzbnQxZ21YUDVhNjFTVExsLXhXMU1jcUNWWkdtNnhaMzN4WTlwYUtQY0ZxZnhRZkF1ckxOdGxqTmc?oc=5",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": "Phone 's70' already covered in: مراجعة هاتف vivo S70: المواصفات الكاملة والتحليل الشامل للكاميرات"
-  },
-  {
    "title": "GrapheneOS Accuses Google of Pressuring Android Phone Makers Over GMS Licensing - Technology Org",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV0VCV2RnY1l0eEs3eW5WSWRJSE1DOFYzOGJiUDFIRlRFcGdnemMtdFd2WDNOZjlYZkt3TXRtVS0zX3JSZkJxRm0wNGRoajBZVVpvYjN0Z1R0Y3BmNExUTVlSdmR4UlB0b25YZTVINVNHODdsRkRCVGM5WUZhOGZnVXBXbUNIeF9yelJKSEJPZTRtRy1GdkxHLUhIUG1oenpxeFVEUQ?oc=5",
    "at": "2026-11-24",
@@ -3188,6 +3174,24 @@
     "طول المقال قصير (576 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)",
     "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
    ]
+  },
+  {
+   "title": "The next Snapdragon flagship chip may take a weird step backward on memory speeds",
+   "url": "https://www.androidauthority.com/qualcomm-drop-lpddr6-support-next-snapdragon-chip-3741227/",
+   "at": "2026-11-30",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['snapdragon', 'next', 'flagship']"
+  },
+  {
+   "title": "تخفيضات صدمة لـ سامسونج وجوجل: كيف تقتني أقوى هواتف بأقل سعر؟",
+   "cand_title": "Cyber Monday phone deals offer all-time lows on Samsung and Google devices, plus up to 50% off cell plans - Business Insider",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVHhiYTdBUXJ1NTBJSEFyYzhZaFZxSDNnNjdwX25GSFBvV2xCYnlyZkJVTXNLajR4NHRjTUo1dTRlT2ZjUGk0XzZIUWNrTHhEMWVuOG1JUnJTNEdQTFRQOW4xNThNdUtMSWhNNDRSRGhYblRkT0NGdjFhbV9YWU5IdjdiT1dDbHVuV0lsd0xB?oc=5",
+   "raw_photo": "https://i.insider.com/6b0c53640b69407d788a7828?width=1200&format=jpeg",
+   "post_url": "https://www.review-mobile.com/2026/11/cyber-monday-samsung-google-deals.html",
+   "at": "2026-11-30T13:31:41+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "سامسونج"
   }
  ]
 }
