@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Motorola Edge 70 Neo vs vivo Y21s",
-   "url": "https://www.gsmarena.com/motorola_edge_70_neo_5g-15040.php||https://www.gsmarena.com/vivo_y21s_5g-15096.php",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": "Phone 'edge 70 neo' already covered in: مراجعة Motorola Edge 70 Neo: المواصفات الكاملة، السعر، والمميزات"
-  },
-  {
    "title": "We’re giving away four Galaxy Z Fold 8 phones: Here’s how to enter!",
    "url": "https://www.sammobile.com/news/giveaway-four-galaxy-z-fold-8-phones-how-to-enter/",
    "at": "2026-11-23",
@@ -3172,6 +3165,13 @@
    "ok": true,
    "kind": "news",
    "brand": "اوبو"
+  },
+  {
+   "title": "Samsung Galaxy S25 series faces a sales ban in the US",
+   "url": "https://www.gsmarena.com/samsung_galaxy_s25_series_faces_a_sales_ban_in_the_us-news-75689.php",
+   "at": "2026-11-30",
+   "ok": false,
+   "reason": "out_of_phone_scope"
   }
  ]
 }
