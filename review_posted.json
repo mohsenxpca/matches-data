@@ -1,120 +1,6 @@
 {
  "done": [
   {
-   "title": "GrapheneOS Accuses Google of Pressuring Android Phone Makers Over GMS Licensing - Technology Org",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV0VCV2RnY1l0eEs3eW5WSWRJSE1DOFYzOGJiUDFIRlRFcGdnemMtdFd2WDNOZjlYZkt3TXRtVS0zX3JSZkJxRm0wNGRoajBZVVpvYjN0Z1R0Y3BmNExUTVlSdmR4UlB0b25YZTVINVNHODdsRkRCVGM5WUZhOGZnVXBXbUNIeF9yelJKSEJPZTRtRy1GdkxHLUhIUG1oenpxeFVEUQ?oc=5",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['pressuring', 'makers', 'grapheneos']"
-  },
-  {
-   "title": "Snag this 25% off Nothing Phone 3 Black Friday deal before it's gone - Android Central",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOX2x4ZnIyakRfRUxGX0RjaFBScDA3VDlrMHZLYkRicjVaSGxGd1NlWjFjbVJVXzJ1dUprYzdCYktEc3ZMaUltNlQ5THdjV1BZeU50LWtWNEJhWmlJZDUtc3VFSUlDNkh3MWZFdHlGT1RIVHJxWHZrRUpHUGExREh1Y2pITTI1cU4wZEVtbEFmRjRVUWJibWVQLVJnQmJzaVQxc2E2Yzdpdk54ZTl6OTVIZVRGbFRVdURtdUtOTDZPalJnUFYyanptMQ?oc=5",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['black', 'friday', 'central']"
-  },
-  {
-   "title": "مراجعة Huawei Mate 90 Air: هل يقدم ثورة تقنية في عالم الهواتف",
-   "cand_title": "Huawei Mate 90 Air",
-   "url": "https://www.gsmarena.com/huawei_mate_90_air_5g-15099.php",
-   "raw_photo": "https://fdn2.gsmarena.com/vv/pics/huawei/huawei-mate-90-air-0.jpg",
-   "post_url": "https://www.review-mobile.com/2026/11/huawei-mate-90-air-review-specs.html",
-   "at": "2026-11-24T01:19:02+02:00",
-   "ok": true,
-   "kind": "review",
-   "brand": "هواوي"
-  },
-  {
-   "title": "Mobile phone ban in Danish schools! They will not be allowed in primary and lower secondary schools starting from 2027-2028. - Haberler.com",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcHFmaWZqWUl6NTFyNWlWbDV5c01SNHNJVTMzc1VCdUZqeXBORWI5RXVNNHZ5RGh4ekQyV3laUVZHNkFYbFJDMTBHZzJGRi16VFppclVvUU5XQ0dfV3I5NW1yRlB5TzVCUDU3R01seV95TG9XeHZvREc3OHZuS2Zaem5INThnZVE?oc=5",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['2028', 'they', 'danish', 'primary']"
-  },
-  {
-   "title": "مراجعة vivo Y21s: هل لا يزال خياراً اقتصادياً ذكياً في 2026؟",
-   "cand_title": "vivo Y21s",
-   "url": "https://www.gsmarena.com/vivo_y21s_5g-15096.php",
-   "raw_photo": "https://fdn2.gsmarena.com/vv/pics/vivo/vivo-y21s-5g-11.jpg",
-   "post_url": "https://www.review-mobile.com/2026/11/vivo-y21s-review-specs-price.html",
-   "at": "2026-11-24T01:48:10+02:00",
-   "ok": true,
-   "kind": "review",
-   "brand": "فيفو"
-  },
-  {
-   "title": "مراجعة شاملة لهاتف vivo Y11s: المواصفات، السعر، المميزات والعيوب",
-   "cand_title": "vivo Y11s",
-   "url": "https://www.gsmarena.com/vivo_y11s_5g-15097.php",
-   "raw_photo": "https://fdn2.gsmarena.com/vv/pics/vivo/vivo-y11s-5g-11.jpg",
-   "post_url": "https://www.review-mobile.com/2026/11/vivo-y11s-comprehensive-review-specs.html",
-   "at": "2026-11-24T02:17:56+02:00",
-   "ok": true,
-   "kind": "review",
-   "brand": "فيفو"
-  },
-  {
-   "title": "iPhone Air 2 camera leak: two dummy layouts compared - NeoTeo",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObXdSZEJ0aXBlczZ2b1pCMVlfUHdycnNlUENhaEROa2RPbV9IUUlTUzhLcHZBYTdIRXlyLTZHTTRUZnAzajF3YnEtS3FrT2JKTExvMEhURHpqQllkdDhqZnRGM0FVSTVFN1lpR01oUGVmNnJkVWt1TEJqUExnNU04QnFpWQ?oc=5",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": "Phone 'air 2' already covered in: موعد إطلاق iPhone 18 و iPhone Air 2: تسريبات تكشف خطة أبل الجديدة"
-  },
-  {
-   "title": "مراجعة vivo Y05s: هل يقدم قيمة حقيقية في الفئة الاقتصادية؟ تحليل",
-   "cand_title": "vivo Y05s",
-   "url": "https://www.gsmarena.com/vivo_y05s-15098.php",
-   "raw_photo": "https://fdn2.gsmarena.com/vv/pics/vivo/vivo-y05-1.jpg",
-   "post_url": "https://www.review-mobile.com/2026/11/vivo-y05s-review-specs-price.html",
-   "at": "2026-11-24T02:47:53+02:00",
-   "ok": true,
-   "kind": "review",
-   "brand": "فيفو"
-  },
-  {
-   "title": "Huawei Mate 90 Air specs leak, and they sound awfully familiar",
-   "url": "https://www.gsmarena.com/huawei_mate_90_air_specs_leak_and_they_sound_awfully_familiar-news-75600.php",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": "Phone 'mate 90 air' already covered in: مراجعة Huawei Mate 90 Air: هل يقدم ثورة تقنية في عالم الهواتف"
-  },
-  {
-   "title": "Honor Magic8 Pro",
-   "url": "https://www.gsmarena.com/honor_magic8_pro-14231.php",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": "Model code [magic8] with variants {'pro'} found in review: مراجعة HONOR Magic8 Pro: تليفوتو 200 ميجابكسل وبطارية 7100 مللي أمبير وSnapdragon 8 Elite Gen 5"
-  },
-  {
-   "title": "Motorola Edge 70 Neo is here with a 7,000 mAh battery and 144Hz screen - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTWNCc09VdjVQQXRhUFkzLTFlNldwclJCaXpjY21yQ3QxcWFMdlJObjM1TzA2Nzd2MDJHTjNQZ3NHRXFyNGJtbmc4S2ZxbHdzdHJHRFI1NGRoZVZtU3NVU3I5M0twSFJPRk84QXhUTFpYM2NKbFEtbXVIWmNSMVJSYzd2S2lBaGlHbld2aE00NzR3LWpReDBxQjdFeEx3VkhPNHJjZG90c1RadDJ5UkHSAaoBQVVfeXFMTW43cjZMVmY4YlZKNzN6MUFwVF9RWngxWjBYUFNHQlIxMzM1aVR2aGJOOVlVZHVlWWRIdE84dHFjZnFQcWZSblhFUnVjLS15cXIzRXF2LWxIT1NqZ1lUbVNlU0o4RFBxOXpCU19FQnJXUEo2S3IyRWdEdFVSMTBBRzM4NjRONVRzYUhXZl9qdDJFdWhBT3hPYUxhYnJJTWoxRHdKcWlMdWVLRlE?oc=5",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['motorola', 'edge', '144hz']"
-  },
-  {
-   "title": "Denmark Plans Nationwide School Phone Ban for 2027 - Medya Press",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WYzBoeVMxUEhiX1RlTXJtT04wZ3VrMVlZR0F1Z3V3Y0NTLTBEbi0tZmhjVXBhTXNKMUZtXzhQZm42ekY5Zk02Z0ZzUFRpTEVfMkY1WGpmMGloYTBVb2RybkUwbWh3ZlZ6QUNyZ09qTW1yemh1SDJndURBcTVfckU?oc=5",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
-   "title": "Samsung details the tech behind the Galaxy SmartTag3's longer finding range - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRWdrcWlnVC15QldLYUJhbzRDMnNGY1F5VDExbnhsWC16OU9Bd2NVcTJteW1ZRGN6dDlTMlRhVEw4bTl1bVVPclJuMDJ3R2g3enNqamV3Mnk0RUQzeW4ybUV1a3FZb0tud05JVjBEcWxJRkt6N1gxYUxPN2pzQ3YyRzhCaTBCVzVsTnlNUHJsT3c1aXNrdWx1NlZCWjNHZm1IZFpCbmVjdmhkb2JRZDd5U1FSWjLSAbABQVVfeXFMT0Q5U19NNjFlS09lWGVtYzY3ZjNiVUhPQjlPWkNIdEZ5V1BHSFNWcDVFY1dnckRiempvNmwzTTc1SUFNYURna0ZmVGlHa2lvdlNfZmRtMk5hSXR1Y3RVZlk3bGVGSE5jR2pOcWp0aFI2UzhpWElsWDB6RVdzOC1QRXNjdUpqbFRVU1Y3VkFQdVpqaHFXeGNPSUVVWGJPdmtxZXFLWFZPVXh2QjdKcXM3OTU?oc=5",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['range', 'behind', 'longer', 'finding']"
-  },
-  {
-   "title": "Huawei Mate 90 Air Specs Leak: 6,500mAh Battery, 7-Inch 120Hz Display and 50MP Camera - My Mobile India",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSTQzR09EUEw4ZnhBT3pwQmltZlpyaXJnQXJveHZzUENoeEVtOVlraXRROUFpSWhJMk5EZzlGNjZYRzdsWWdFWGhMa3hGN0J1UjQ2ekluN0NlUGVMalBZYkhrQ3NpUU55VEtaU0pNWWJ4ZXhNNm5ZSGowY1NqQTk3ejVkcnByU0R0MUliTGszc29qSndFd3hOTXNCZE94MUV4T0V5MVpYUmlKUGZFdWQ1ajVZUQ?oc=5",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": "Phone 'mate 90 air' already covered in: مراجعة Huawei Mate 90 Air: هل يقدم ثورة تقنية في عالم الهواتف"
-  },
-  {
    "title": "Why spend $1,400 on the Galaxy S26 Ultra? This Samsung flagship is down to just $684 - Android Central",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcDU2ZE55Wmhnc3NwWHVleHhXUjh0dUdpX1czbWV1cU13ME5jUnZZTUFjRmx0VlJmNjJ3M0FkRmU1YWk1ZnVEeDYzRVJPNE42RmtyT3VGSFlkSzdKQ0VUVTN6MzV3Yl9YOTh6ZWNXYm11OHJTYVdtOTZWcERCcXFkRkJsT1R0cWFNN1c4aHZNU240SURLaExyZGNSWkxiZEZucUxqVk1jazAzYTNpZmZxemw4QWJueEFEZDlGeEtBVkEweklkTXNmQWJqS0xpcVJFTTVERFlB?oc=5",
    "at": "2026-11-24",
@@ -3189,6 +3075,117 @@
    "raw_photo": "https://i.insider.com/6b0c53640b69407d788a7828?width=1200&format=jpeg",
    "post_url": "https://www.review-mobile.com/2026/11/cyber-monday-samsung-google-deals.html",
    "at": "2026-11-30T13:31:41+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "سامسونج"
+  },
+  {
+   "title": "Xiaomi Redmi K100 Ultra vs Honor Choice T20",
+   "url": "https://www.gsmarena.com/xiaomi_redmi_k100_ultra_5g-15106.php||https://www.gsmarena.com/honor_choice_t20-15105.php",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['k100', 'ultra', 'redmi']"
+  },
+  {
+   "title": "Best Motorola phones for every budget: Our picks from $300 to $1,600",
+   "url": "https://www.gizmochina.com/2026/11/30/best-motorola-phones-budget/",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (335 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)",
+    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
+   ]
+  },
+  {
+   "title": "Huawei Mate X8 vs Samsung Galaxy Z Fold8: Is Samsung’s Premium Worth the Extra Money?",
+   "url": "https://www.gizmochina.com/2026/11/30/huawei-mate-x8-vs-samsung-galaxy-z-fold8/",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Phone 'x8' already covered in: مراجعة POCO X8 2026: بطارية حتى 9000 ومقاومة IP69K وشاشة AMOLED والسعر"
+  },
+  {
+   "title": "Galaxy Z Fold 8 gets a $400 Amazon discount, dropping to its lowest price yet",
+   "url": "https://www.gizmochina.com/2026/11/30/galaxy-z-fold-8-gets-a-400-amazon-discount-dropping-to-its-lowest-price-yet/",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (622 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "Samsung ends free foldable screen protector replacements starting December 1, also raises the cost",
+   "url": "https://www.gizmochina.com/2026/11/30/samsung-ends-free-foldable-screen-protector-replacements-starting-december-1-also-raises-the-cost/",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['protector', 'ends', 'free', 'replacements']"
+  },
+  {
+   "title": "Deals: here are the top smartphone offers from Amazon's Cyber Monday",
+   "url": "https://www.gsmarena.com/deals_here_are_the_top_smartphone_offers_from_amazons_cyber_monday-news-75700.php",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['monday', 'deals', 'cyber']"
+  },
+  {
+   "title": "Deals: Amazon's Black Friday deals are ending, but you still have time to pick up a new phone",
+   "url": "https://www.gsmarena.com/deals_amazons_black_friday_deals_are_ending_but_you_still_have_time_to_pick_up_a_new_phone-news-75699.php",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['friday', 'black', 'amazon']"
+  },
+  {
+   "title": "Deals: Black Friday Week is ending, here's your last shot at Amazon's best smartphone deals",
+   "url": "https://www.gsmarena.com/deals_black_friday_week_is_ending_heres_your_last_shot_at_amazons_best_smartphone_deals-news-75697.php",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['friday', 'black', 'amazon']"
+  },
+  {
+   "title": "Samsung drops free Galaxy Z screen protector replacements in US",
+   "url": "https://www.gsmarena.com/samsung_drops_free_galaxy_z_screen_protector_replacements_in_us-news-75693.php",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['protector', 'replacements', 'free', 'galaxy']"
+  },
+  {
+   "title": "Honor X90 Pro Max specifications and launch timeline leak",
+   "url": "https://www.gsmarena.com/honor_x90_pro_max_specifications_and_launch_timeline_leak-news-75692.php",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (653 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "New Galaxy A35 update brings November 2026 security patch",
+   "url": "https://www.sammobile.com/news/new-galaxy-a35-update-brings-november-2026-security-patch/",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "Samsung launches a more affordable Galaxy Book 6 variant",
+   "url": "https://www.sammobile.com/news/samsung-launches-more-affordable-galaxy-book-6-variant/",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "Motorola’s Razr Ultra 2025 is half price at a record-low $649.99",
+   "url": "https://www.androidauthority.com/motorola-razr-ultra-2025-deal-cyber-monday-3741428/",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (505 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "ميزة خطيرة بهواتف سامسونج تحذرك للنسخ الاحتياطي عند البلل",
+   "cand_title": "Samsung Galaxy phones could start warning you to back up data when they get wet",
+   "url": "https://www.androidauthority.com/samsung-water-backups-3741370/",
+   "raw_photo": "https://www.androidauthority.com/wp-content/uploads/2026/04/Galaxy-S26-Ultra-rock-background-scaled.jpeg",
+   "post_url": "https://www.review-mobile.com/2026/12/samsung-galaxy-wet-backup-warning.html",
+   "at": "2026-12-01T00:07:47+02:00",
    "ok": true,
    "kind": "news",
    "brand": "سامسونج"
