@@ -1,60 +1,6 @@
 {
  "done": [
   {
-   "title": "New Galaxy A37 update brings November 2026 security patch",
-   "url": "https://www.sammobile.com/news/new-galaxy-a37-update-brings-november-2026-security-patch/",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (534 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)",
-    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
-   ]
-  },
-  {
-   "title": "MOVA Black Friday deal: The MOVA V50 Ultra gives you flagship robot cleaning for under $600",
-   "url": "https://www.androidauthority.com/mova-v50-ultra-black-friday-3736761/",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['black', 'deal', 'friday']"
-  },
-  {
-   "title": "Huawei Mate 90 Air Specs Leak a Day Before Launch, and the Battery May Not Grow - Memeburn",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMFBKQnVTZmJNTUpTNVhzWDZFaWp0S2FkdjI3UnYtSTl5R2syWHNIeDludzllZUhMX3FsdEpFVjFFY3NKYWRMdXVDcXlqRlVOVkt2dWY1YUh0WHUxUEdFS0dmQzloVHpqcTUtR2kwZWVOYnNhcUVvN2lxUkRmZE9xdEVB?oc=5",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": "Phone 'mate 90 air' already covered in: مراجعة Huawei Mate 90 Air: هل يقدم ثورة تقنية في عالم الهواتف"
-  },
-  {
-   "title": "Motorola Edge 70 Neo launches officially: Price, Specs, and Sale Date - Nokiamob",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUWw5Wk9UYkJmZi1FOVZsY2EzSzFESW52YnplQjdfWVJNYmo3UzdrbG91SUpyckQ3aEFvU2V5WWJJcldrZl9aVm80WGhPRm1VdENlc0tUUG5jN21kNXQ2eE9NMWU2RmY1cWlTUHM5WDMzZEN3a1lzUS01NkZQR0dQTGFQUEF3RUl1ckw2MF9PX1JMVXhzZnBBVHVWQUN3LWd0NlcySTNaN2NpcVRrN1dPbm5Ndw?oc=5",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['edge', 'launches', 'motorola']"
-  },
-  {
-   "title": "Motorola Edge 70 Neo gets ₹6,000 launch offers in India: Check price, specifications and sale date - Livemint",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQUzdHTTFtanBmTnRpb2d4WGEwMHc4alNxQThaQUV5YTZwOER3SlJWcHN2TjJwYVFFLTRGNzl6OHJsZUpmVVAwYXl2SW1ZTUNWM2pFMm1SN2NtZi03V0lHQ2x6YzlicXhGeE42ajRfVzBnVVNkUVM2MjV2Yl9lVGNPZmFSSkozNmZvcDEwNnZfbHljLXlZaENoVXQxNW9ZMzFXVnZHUTZ5Q2lsdFlNTmMtcXYxYjE4THNOWUtpWktxZHd0TDZRc2ZBZ0FnTW9SRndvY3VNT3d3N2V6dWcwb2t1dGpqZ1RDYTFhUnM4N0RVNmFKYVRM?oc=5",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['sale', 'edge', 'date', 'motorola']"
-  },
-  {
-   "title": "Motorola Edge 70 Neo Launched In India With Snapdragon 7s Gen SoC, 144Hz AMOLED Display, and 7,000mAh Battery - ETV Bharat",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQalVQN0hqSGpydVZSX21KalhqZDRCZ0FwSWxZSG5Kc01sSjV4V001RVZ2a1lBcHhxUGJCb0VxM3Y2S3V1RzF0TDkwQ050MnFjVlNrSjMzNWw3NkgyZEM3c0l4ZHJ5RTNxMEdwa1lJcE9KVEpPS1diblc0YnVCSGRRSkhJODZIRnFCc2wzQnJ6Qnh2NG16TDVoVDFGLVpiRXI2aTRneXFxMmtQc0NEYmMweEQ3ZWhHRkxTb05BUDhQLW9oOVlqa1IxeHZVSnlqQ1NmM2pwTU5VVnFPQlBmemZlUno4T0pmOWxNbXFhYdIB8gFBVV95cUxPcnBBMTl1eGNrQWFVNkRSVDltbjRlTDlXVE4xbzRqWkxQYVh0RnE5NWFqc2JpaEhWd21tTWhzcDVnTFR3TDlsa1hIZjBoM3p0LWx6YTIxLWpOV3RJcEpqZzhPMXZwajhfOGZnUW16MzRBWEhRX2NUbU9CT3ZOUG9uREJZbjd3TVVkdVlqNHRxOTIycHlCc29rVmdMVFJOc3RheFRGQlBidW8zV3Z0cWVlbXd4S2ZoZkNwcTdVQ1JEOGc4c2lCcjB1RC16eHJURElfcWdPOWNZV1lrM3lFeXVjd3gxZXRKdEhfUkVTQ1dRdC01QQ?oc=5",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['edge', '144hz', 'motorola']"
-  },
-  {
-   "title": "Honor Magic9 Pro Max review",
-   "url": "https://www.gsmarena.com/honor_magic9_pro_max-review-3014.php",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": [
-    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
-   ]
-  },
-  {
    "title": "Honor Magic9 Pro Max begins its global rollout with Malaysia",
    "url": "https://www.gsmarena.com/honor_magic9_pro_max_begins_its_global_rollout_with_malaysia-news-75594.php",
    "at": "2026-11-24",
@@ -3194,6 +3140,62 @@
    "at": "2026-12-01",
    "ok": false,
    "reason": "Model code [magic8] with variants {'pro'} found in review: مراجعة HONOR Magic8 Pro: تليفوتو 200 ميجابكسل وبطارية 7100 مللي أمبير وSnapdragon 8 Elite Gen 5"
+  },
+  {
+   "title": "Phone scammers pose as police to rob elderly - eKathimerini.com",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZlFEV3BONXFqWnRzTjF0a1ZRYm91YndTckhEZnlFczBXTEs2d0NTLW5VMHgyRGo1dUpBYVRaSjk5aER1SU1Zd1lXX1d0Y2JlQXJuaHp4Z29LT0M2dHQtTnU3YkV6dTFHVGF5X05xZnVyQmtmX1RVZ05KRnhBcm9FbklOUml6cTd0bHFuSFVsSTQ?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "Honor X90 Pro Max tipped for December launch in China with 13,500mAh battery - news.lavx.hu",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTnhHWFhXSDlsY0loeU82enhjNXJXSzhqekFFellRTWNVN2xaNW1WWTM3N0U5S0JOUEp4M29XVml4bXM0MWF3cUk3MGJXUzZkY1Fja1dRdGdVX3RQYzRpWjlIbzhLRElOWDV3TnBBSEpVMGdIdmZkVk1DZnktVHhwQzhyQlJuY2F2c29DcEdBMWozNU1Pdkc1ZDZvb2dLWFZIQ0ZVR3kyaTY?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (588 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)",
+    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
+   ]
+  },
+  {
+   "title": "Havelock extends utility payment deadline amid phone outage - WCTI",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdXdDTGtidzFYMnRidk5IVGRMZ0pqMlVZRUxrNS0zTWtlYlVyalNyR2NvVzNRNDU1NUxjTGhwOGNZbUg0UDFkd19UVFdPRDU5QmFtZC1zU0VIcXY1SzMxRTlGRmxDMUV5VGZycGNFVUZucm0yRFdCVTZUTFh6TDc5LWFXdl9qT2hZYkdRZVRYMjJGWjQ?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "Best smartphones for video in 2026: five flagships raise the bar - Red Shark News",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XOEp0NGJzRklUamtnWVVYbXhTNGx0WlpnQ0syMFpZNktzYnZQZ2lVbnpDYU1jZ2dEdGtoQTlHNzJNV3VIblBaUV9jQXdULUxHWFk1aVR0bnNWMkxRaVVxRlhQQk1rSTDSAXdBVV95cUxNSnd1UVZyUVl3dTU1X3dJdWJzcWZOUUdJM1A1NGJHYWZsZ3BwakdyRUFhTXZ3ZDJiSlJkZnNGSDhBVWRPcURpVS1JVzFjSlRfdkxxRnFTWHZ5RkktdUF6WDVLYmxYSWN1cmhPVHh4NWt2NUU5NU90Yw?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (579 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "Apple Takes 57% of US Smartphone Shipments in Q3 2026 - Channel Insider",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSmpXZU40b1QxSFBybmlTd1Z5Z1pvQ1NmcGdxa0o3RHBvN21KNmEzTnZERFdoRDNwbXAtRWlKT2lUNWcxaDhSc0prZE5YOU5zd0Zzd2VPVnpZRThiemw3T3ZTQ1JIRmNkWF82dWxIdmxoLWNiOGhDWkJZU0xxci1uRmctY05HT1N3WWJnb0VKTVRKUkZPLUc2YWR2UlN6SG5tOEFNSU96OA?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (537 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "Why Qualcomm's Next Snapdragon Flagship Might Ditch LPDDR6 Memory - HotHardware",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS1Btcm5GT0pvSGtIY1JXZXB6VDJ1WnVxSHdfaGRQellMRzYteVRFRWd3VTJSUzlqZWpjZFVqSndTQzNJN0Z5SUIwN3JrZlE0STBGS1pXVHY0UVlsRENkejU0d0N5REFqSlR0amZ3U3JCUDRpejVpNVZrb3NYRWxUM3FEWHVNbWZZd1p6LV9raUNzZjJCMWFlXw?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['flagship', 'qualcomm', 'snapdragon', 'lpddr6']"
+  },
+  {
+   "title": "AT&T Is Practically Giving Away The iPhone 18 Pro For Cyber Monday - BGR",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpOEVMeThMWnFsX3FoeVZwYjBOVTJSaWdLUTNUQTdtVTdYTVd2M01PSHZEcTlrUjE4ek1IVlgxUEtfOHNSeWx4a0FxNnhkTHF3a3MyaENhX3RxbGJaNjV5WFlFV0s0amUwOFNUb3o5aGIwTmhyaGNGcQ?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Phone 'iphone 18 pro' already covered in: مراجعة iPhone 18 Pro 2026: الحجم المدمج ومعالج A20 Pro والسعر"
   }
  ]
 }
