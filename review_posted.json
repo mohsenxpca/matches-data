@@ -1,24 +1,6 @@
 {
  "done": [
   {
-   "title": "Samsung Galaxy Fit 4 leak suggests a price increase and three colors - Android Authority",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ2NTZFp0S2Qwc3Q0cDZ0dURobVRwdjA1YXhScG1RWDl0ZGxfZS12bmJvbF9xa2dBN0swZmN0MW1GR3N4SFZWRVpxMnJQY3JzcDF5ckpNaURTZjU2ZENyMFFGQVR6Yi1jeEZidzJEYUNhcllzZ09rMklTcFRfb2dQSENFV0xCM2VXeXlKYQ?oc=5",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": "Phone 'fit 4' already covered in: مراجعة Galaxy Fit 4: تسريبات التطبيق تكشف المواصفات الكاملة والسعر والمتوقع"
-  },
-  {
-   "title": "5 نصائح ذهبية لشراء هاتف أندرويد في الجمعة السوداء",
-   "cand_title": "Buying an Android phone this Black Friday? Here are five expert tips to help you get the very best value for your money - Android Central",
-   "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNbEh6cmlRTVlHSmsyalpocEdTYmhESW40RDZYcmp2YXpwZldGUkRObHQyVnBkMjI1OHlaYUJaV0VfcUtMa3oyWWVpZHV3TnZfZzVtR25iaU56Z3pLSHE4bFp4SldxV2FKemVTTHZ5YlY3UHFDR3kwbVRfaHQ1MDB3NHk3VVB4SDZ1OWgtSlZDUV9mR2JheUxLVndEWklGMy0xTGttQjZKeG80UEhRQ1pzTHN3cXZvSmQ2SEVRS05TZnJTdFEzUnpxekYzWE50YTZqV3U1ZWVOcjNqNEFqMFh1VF9iTUZoNklUQk1FRXgwZXZ2VWhDYVZweDZPWVNOakYwT0hBbDZaMVdDMnpNSlk0Y3BoWUdXUVVKUmFudWRaSVdrT1FUbGtVWE5nQTdiTk1SZW5F?oc=5",
-   "raw_photo": "https://cdn.mos.cms.futurecdn.net/aoRhEkSRequMSH65KkSrBe-2560-80.jpg",
-   "post_url": "https://www.review-mobile.com/2026/11/black-friday-android-buying-guide.html",
-   "at": "2026-11-23T21:57:54+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "اخرى"
-  },
-  {
    "title": "The Samsung Galaxy A38 tipped to have a downgraded camera, the A58 stays the same",
    "url": "https://www.gsmarena.com/the_samsung_galaxy_a38_tipped_to_have_a_downgraded_camera_the_a58_stays_the_same-news-75598.php",
    "at": "2026-11-23",
@@ -3192,6 +3174,20 @@
    "reason": [
     "طول المقال قصير (682 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
    ]
+  },
+  {
+   "title": "Motorola Edge 70 Neo vs Xiaomi Redmi K100 Ultra",
+   "url": "https://www.gsmarena.com/motorola_edge_70_neo_5g-15040.php||https://www.gsmarena.com/xiaomi_redmi_k100_ultra_5g-15106.php",
+   "at": "2026-11-30",
+   "ok": false,
+   "reason": "Phone 'k100 ultra' already covered in: مراجعة Xiaomi Redmi K100 Ultra: مواصفات عملاق شاومي الجديد وسعره"
+  },
+  {
+   "title": "Huawei Mate 90 Air vs Xiaomi Redmi K100 Ultra",
+   "url": "https://www.gsmarena.com/huawei_mate_90_air_5g-15099.php||https://www.gsmarena.com/xiaomi_redmi_k100_ultra_5g-15106.php",
+   "at": "2026-11-30",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['ultra', 'k100', 'redmi']"
   }
  ]
 }
