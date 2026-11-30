@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Xiaomi 19 series rumored to get a much wider ultrawide camera - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZF96TUtQbE9OdEJIVHhsQmlQMFRJVTFSaFUyYTJFMWxWT28xbURGYTlVYzctdklzQmxEOWd6STZLRTRjdE0xZ0ZKOW1UTm1hSVNNYl9oWE1uTXQ1ZXVScVlleHUxQ253NEc3c3pJNEJjd3JlcVViYlJZS1JBcUVqNGlWMVExTVo4dkI0MmxPVjItejU4U25nMVJGSWx5Rk1wR0hJ0gGfAUFVX3lxTE1UQnAzVXY0bUIzd2l5d3BLU2FXZm51b0xKSEZNUHEwRXREM0VXQ0tmM0o2QWNvTEVkVXpwdkc0eDh3S3JaUTgtY1VIMVl6V0x5SGQtT1B2U1hmcUFpc0QwNHQyR2VqVGYtODd6YXpZTzJ2TmxKamlGMDVYY2l2RC1Gbi1md3RHZ0tlbkYwUTJ0UkJEOTZ6R25Lb3JtT0haVQ?oc=5",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['wider', 'much', 'ultrawide']"
-  },
-  {
    "title": "GTA 6 Update Fixes Phone Call Bugs That Blocked Story Progress - VICE",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9TZm1YMkJpN0pDSGhzYkNMMWRUOWpyZ3VNdGdrTGJGS1BOX1RyNzg5Z3Bma2MxQUxuWFlFdVZmeGp5Mi1qWkEtMUFxS1FfYl9QZUdwdUUzRzFWZi01dFo1V1RmWkYtcWdFNkM0THBodHYtOFpFc2tLM3NyMzQ?oc=5",
    "at": "2026-11-23",
@@ -3174,6 +3167,17 @@
    "at": "2026-11-30",
    "ok": false,
    "reason": "Recent story overlap on key terms ['iphone', 'users', 'urges', 'telegram']"
+  },
+  {
+   "title": "ثورة الشحن اللاسلكي.. أفضل بنوك طاقة Qi2.2 لهواتف أبل وأندرويد",
+   "cand_title": "Best magnetic power banks for iPhone and Android: The latest Qi2.2 models",
+   "url": "https://www.gizmochina.com/2026/11/30/best-magnetic-power-banks-for-iphone-and-android-the-latest-qi2-2-models/",
+   "raw_photo": "https://www.gizmochina.com/wp-content/uploads/2026/11/cuktech-launches-a-7-7-mm-magnetic-power-bank-with-19-6-wh-battery.jpg",
+   "post_url": "https://www.review-mobile.com/2026/11/best-magnetic-power-banks-qi22.html",
+   "at": "2026-11-30T05:22:18+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "أبل"
   }
  ]
 }
