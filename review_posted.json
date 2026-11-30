@@ -1,20 +1,6 @@
 {
  "done": [
   {
-   "title": "Mobile phone ban in Danish schools! They will not be allowed in primary and lower secondary schools starting from 2027-2028. - Haberler.com",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUm4zSXRET2FrcjVFdmtzNGJ5MmVsOU5tcE9WcEppMDRmNnBzMk0ybVVmWkIwYUxrQWVHR0dLbDRhN3R1N2JiVVJBWllBeUIzdTVrb3pjOV9rdzhuU2VuTnlqVjZna3c4LVRaNWNuWlFERlVMZ19xd0NiQ0hwa19DQzNQWElBMXUw?oc=5",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
-   "title": "GrapheneOS Says Google Is Pressuring Phone Makers to Drop Its Privacy-Focused Android Fork - BigGo Finance",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UbGhpZWE2NlZBMGtITEU2dkRYX3VmeGR1SVd1UEZuZUNfWHl3WG9KSnhUQUcyNkdvUnFoODJfTXRyNjAzOTRnU0dDcGVLZEdtdEJiV0c4V0hfNlhLbFlxaGU4Z1padW13MnI5VVpBcVhlQWhJaFE?oc=5",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
    "title": "14 of the Best Android Accessories to Upgrade Your Phone - Gadget Review",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeVpXS001c0UwNmdDUWx2M081c2tncE5RVmNDOEJQOU9MN1dsenJYNkI3dnY5NmxyU0daYkpBYWQ5Z2dUX01TZldtQkcxbC14dGNHbUJKcWJFcGJJSWtMSHhLSVZYOFFUSDVnSGo3RHZQOEhzRFFyOWduVXYtQXBwSw?oc=5",
    "at": "2026-11-23",
@@ -3188,6 +3174,22 @@
    "reason": [
     "طول المقال قصير (678 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
    ]
+  },
+  {
+   "title": "Samsung’s first humanoid robot could get a (literal) hand from its Galaxy foldable engineering",
+   "url": "https://www.androidauthority.com/samsung-humanoid-robot-ces-2027-3736373/",
+   "at": "2026-11-30",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (657 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "Samsung's Galaxy S25 series could face a US sales ban over a camera patent - Android Authority",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBlTC1nS3hvRHFZMjlwenJqU2JQWlRPU0FhX3Nncl9icUsxTXJkN0x4UDMxc2tWSDNQN2hrXzZXUUREOFFUbTh2NUlSTVJwRjg4QXREVWZreW5ydXNQTzVuVTQ0TFZWNkR4dW5pZ2JWUVNORGxGazNiejk2UWlwUQ?oc=5",
+   "at": "2026-11-30",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['sales', 'patent', 'face', 'could']"
   }
  ]
 }
