@@ -1,34 +1,6 @@
 {
  "done": [
   {
-   "title": "The Samsung Galaxy A38 tipped to have a downgraded camera, the A58 stays the same - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMElSSTJvTW00MWduYjlNVzktZnNZaFBZUFF2dzY1RW03ZmtISTFwaDhHallQNnVDa2otMl9zN2EyYnFENE5rZjJyb0t4anZBSGNtLURETjdzc3hhXzlzMmtfZGo4b3BVZlBGb0JSbXlnc2Fxc2otaHZnQ21iOTFvRjhZTndoeDEtQkJpZ3pSUEs5VVdrcUhucjRiZW5vRHV1Sm5lbk5pTHpSVTBLSVRIbThzWEhvRF9hT1BJadIBuAFBVV95cUxPOEg5dFpQNzF4bzhzeFd1TnppMHVnaVFXZjNHc0daNkVWWnhfS2xmUnJUMWtkU05VQy1xR1ZJZDJDR0hwTUlmcHNPVGRMTHdud0NwVzJNOFZlSTV1Rm1NRlpnWkYzUEJHY3MyUXV0NGlvQ3duSzF4ajNhUFhZZklteEdMaE1jTFphYjdJdk8wRjRoa3hXZl9yU2tiUVJEMmFrSUVndjRSb2R2d0tpd25LTmdRUEN0SDAw?oc=5",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['have', 'downgraded', 'same', 'stays']"
-  },
-  {
-   "title": "Your Android phone has a 'Bedtime Mode,' and it's better than you think - How-To Geek",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeDZnMk84TE92WTJlb0o1a050TkZnOGp5cmhYREY0Nzl3WF9LSVpQRmthczNiVG16ckFKZEZqZHdpVWdHWVh4RzV2c2pUTFZnYXR1RlZhZ1FsSWJiMWFmbFVmQktIZEtsQ1FONTlpelRKNUNCdWd0QXZLLUhnem9uZ1JZQ3dXQQ?oc=5",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (0 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)",
-    "المقال يجب أن يحتوي على عناوين فرعية <h2>"
-   ]
-  },
-  {
-   "title": "سامسونج تقتبس Dynamic Island: هكذا ستتغير واجهة هواتف Galaxy قريباً",
-   "cand_title": "Samsung's next One UI update could make Galaxy phones look a little more like iPhones - Android Police",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONFM1bEVHT05iampHdlRXZDk3NDNmQWl5bXVSRHJ4WWZLUkNQbmVYS0hnZHRRQ1lMWVNQTzJaVHBnaHBvaWg5V3JlZE5SUmxUZ01wcDlFa1VKaFBLZGJiQ0xrUU8tQnpGQmY0RDctcVhhUVBNT2wzVjN3Y21uLXFzdE1zc2wxY2ll?oc=5",
-   "raw_photo": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/11/live-activities-iphone-1.jpg?w=1600&h=900&fit=crop",
-   "post_url": "https://www.review-mobile.com/2026/11/samsung-one-ui-redesign-dynamic-island.html",
-   "at": "2026-11-24T00:48:19+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "سامسونج"
-  },
-  {
    "title": "Samsung details the tech behind the Galaxy SmartTag3's longer finding range",
    "url": "https://www.gsmarena.com/samsung_details_the_tech_behind_the_galaxy_smarttag3s_longer_finding_range-news-75596.php",
    "at": "2026-11-24",
@@ -3190,6 +3162,32 @@
    "ok": true,
    "kind": "news",
    "brand": "اخرى"
+  },
+  {
+   "title": "Tensor G6 vs. Tensor G5: Benchmarks, specs, and real-world gains",
+   "url": "https://www.gizmochina.com/2026/11/30/tensor-g6-vs-tensor-g5-benchmarks-specs-and-real-world-gains/",
+   "at": "2026-11-30",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (667 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "Qualcomm to reportedly drop LPDDR6 support in next Snapdragon flagship",
+   "url": "https://www.gsmarena.com/qualcomm_to_reportedly_drop_lpddr6_support_in_next_snapdragon_flagship-news-75691.php",
+   "at": "2026-11-30",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['snapdragon', 'drop', 'support', 'lpddr6']"
+  },
+  {
+   "title": "Samsung ends free screen protector replacements for Galaxy Z foldables in the US",
+   "url": "https://www.sammobile.com/news/samsung-ends-free-screen-protector-replacements-for-galaxy-z-foldables-in-the-us/",
+   "at": "2026-11-30",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (576 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)",
+    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
+   ]
   }
  ]
 }
