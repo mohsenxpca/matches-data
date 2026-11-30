@@ -1,31 +1,6 @@
 {
  "done": [
   {
-   "title": "The Samsung Galaxy A38 tipped to have a downgraded camera, the A58 stays the same",
-   "url": "https://www.gsmarena.com/the_samsung_galaxy_a38_tipped_to_have_a_downgraded_camera_the_a58_stays_the_same-news-75598.php",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": "Phone 'a38' already covered in: سامسونج تضع اللمسات الأخيرة على Galaxy A38: البطارية العملاقة قادمة"
-  },
-  {
-   "title": "Is the Samsung Galaxy S26 Ultra Worth Buying in 2026? - Droid Life",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOR2JwSWtaLUZYTVBqdVJ2d2x1VFdiY1ZMcXRRSVR3cUxUZ3JyeGlSZG1MaUlScW9nOUVfdGl1eWpWckxDNi05NHFyUnpKYzREdnVIQ1VxVFdHdlBteWVGVFZZNXlDbFhjbGtUdjctRGdwMnBTU29fejBVbk94TGNDakpzSk1uQ1lkM2hLM3JhcUVxZUFTU1E?oc=5",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": "Phone 's26 ultra' already covered in: خصم هائل على Samsung Galaxy S26 Ultra قبل الجمعة البيضاء"
-  },
-  {
-   "title": "دليلك الشامل لتفعيل الـ eSIM أثناء السفر: خطوات تضمن بقاءك متصلاً",
-   "cand_title": "The Complete Guide to Setting Up a Travel eSIM on iPhone and Android - Newsweek",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdVd5aWVkeElNTG1VWmVUOHBRUThPVEU4ZnNkRE1mX0JKMkdpU0U2dlVQTWJJUXIzcG1US0NtcTFBcmw0MW9TcEJTMDVHNk9mTFZ4TC1sT0RMemV6N0ZweW9TeXZ5dVJZVEdaUHZWQktwSHFDOVFvM0wzWTRwY0JXNGhic1JqbzhXNkVQbWx3ZnBWUFlRa1NaSjctNDJzNDg?oc=5",
-   "raw_photo": "https://assets.newsweek.com/wp-content/uploads/2026/11/GettyImages-2245401267.jpg?w=1200&crop=1",
-   "post_url": "https://www.review-mobile.com/2026/11/complete-guide-travel-esim-setup.html",
-   "at": "2026-11-23T22:18:49+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "أبل"
-  },
-  {
    "title": "Motorola Edge 70 Neo is here with a 7,000 mAh battery and 144Hz screen",
    "url": "https://www.gsmarena.com/motorola_edge_70_neo_is_here_with_a_7000_mah_battery_and_144hz_screen-news-75602.php",
    "at": "2026-11-24",
@@ -3188,6 +3163,29 @@
    "at": "2026-11-30",
    "ok": false,
    "reason": "Recent story overlap on key terms ['ultra', 'k100', 'redmi']"
+  },
+  {
+   "title": "Motorola Edge 70 Neo vs Samsung Galaxy A38",
+   "url": "https://www.gsmarena.com/motorola_edge_70_neo_5g-15040.php||https://www.gsmarena.com/samsung_galaxy_a38_5g-15095.php",
+   "at": "2026-11-30",
+   "ok": false,
+   "reason": "Phone 'a38' already covered in: مراجعة Samsung Galaxy A38: المواصفات الكاملة والسعر والعيوب"
+  },
+  {
+   "title": "Xiaomi Redmi K100 Ultra vs ZTE Blade A35e",
+   "url": "https://www.gsmarena.com/xiaomi_redmi_k100_ultra_5g-15106.php||https://www.gsmarena.com/zte_blade_a35e-15111.php",
+   "at": "2026-11-30",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['ultra', 'k100', 'redmi']"
+  },
+  {
+   "title": "I turned my One UI home screen into a Samsung Notes command center; it's awesome - Android Police",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVnpHM0VFUHY1R0htWWhXZ2l0V3RUaVZXdTRhdEkzR3VSYlhiT2N3VTBuaUJlRDNVTzhvTU9MZTJYbVQwOTBfTkZUYVc0MER1X0t0VU1feFd5NEU3YkZjSnNRM2ZocFhLYmxUZ2V2ZGdVd214cTJReFZNZ3VmSVp2ZmFYMHpEUU9PN0FNWkg4RGJibFZDOUxyOGhMRkpYbzd5SDg5RzJjNmE?oc=5",
+   "at": "2026-11-30",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (673 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
   }
  ]
 }
