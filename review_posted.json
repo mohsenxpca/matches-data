@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Xiaomi’s temperature and humidity sensor with CO₂ sensor launches globally",
-   "url": "https://www.gizmochina.com/2026/11/23/xiaomis-temperature-and-humidity-sensor-with-co%e2%82%82-sensor-launches-globally/",
-   "at": "2026-11-23",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
    "title": "Job Panel launches as phone-based app for small lawn care companies - Lawn & Landscape",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTzRTdk44QkYyMXFJdkk2bkFNYUZIQVNTbUFjSS15MVlLU3pIR1drLTk3WXV0NGxlb25BRTFmQTRYLW5WeG81SWFGT1ZUSjd4MEhETUpDSkNaVW96V0lNYzdDWU9nNGxWZGNoQzFBMi1fQ0hhZGh4alVISjU0VlpWd2JLMHdLY2hUTmFNdkNvOWlJU01ibHpKX3ZUSnBEU0VyNXVVTF84MHNlUQ?oc=5",
    "at": "2026-11-23",
@@ -3179,6 +3172,17 @@
    "at": "2026-11-30",
    "ok": false,
    "reason": "Phone 'a57' already covered in: مراجعة ZTE nubia A57 2026: موبايل اقتصادي بشاشة 120 هرتز والسعر"
+  },
+  {
+   "title": "OnePlus Turbo 6Xs: بطارية عملاقة وشاشة 144 هرتز بسعر مفاجئ",
+   "cand_title": "OnePlus Turbo 6Xs Launched with a 7,000mAh Battery, 144 Hz Display and Dimensity 7360 Super - Beebom Gadgets",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOG03MnpTWFFZY3VaQXRxaDl3amdTZFZXcXhHQnZsVGtEczQwNmpHZnRYMGFidWtfanRtc0xkTkcxVTR2R1pBMm1BSFJnbm1QVUlLbDNiZ1hGc1hCZUxmazNBSHdOTzZQZGlra3J6T1g3anRKUXVLazV1VXlNZkY0TTBfZlRvTGdwTklKRHpjM2VqQ0F2bFlF?oc=5",
+   "raw_photo": "https://cdn.beebom.com/content/2026/11/oneplus-turbo-6xs-colourways.jpg",
+   "post_url": "https://www.review-mobile.com/2026/11/oneplus-turbo-6xs-launch-analysis.html",
+   "at": "2026-11-30T09:03:00+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "وان بلس"
   }
  ]
 }
