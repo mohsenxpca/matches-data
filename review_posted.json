@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Visa is bringing tap-to-pay smartphone payments to more Android users in Egypt - Fast Company Middle East",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeW5Fb0lBMWNXMWFWV1VEQ09jV3E5Y1lzV0llMHpZR05rNW1YWDdGcGNycUpBdmgxY0l0QVpEam1xci1fa1g4TGFOV3RCdHBLeGM0UkxIci1HZE1hdXN3dW1femE5ZFRvSjVLMHY0WFhoZk90NXItdU1QQmw2ODgySzJ3SFk5Ym5sSGF5QXdaN1NFY3o0elJzMVJiQy1DaktJOWNoSDdxdVZfb1VvdnU0?oc=5",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
    "title": "The iPhone 18 Pro tempted me for weeks, but the Galaxy S26 Ultra wins where it counts",
    "url": "https://www.androidauthority.com/samsung-galaxy-s26-ultra-vs-apple-iphone-18-pro-3735257/",
    "at": "2026-11-24",
@@ -3199,6 +3192,17 @@
    "at": "2026-12-01",
    "ok": false,
    "reason": "Recent story overlap on key terms ['share', 'expected', 'build', 'their']"
+  },
+  {
+   "title": "هاتف TCL الجديد لـ 5G: المتانة الخارقة وأبرز المواصفات",
+   "cand_title": "هاتف جديد من TCL لشبكات الجيل الخامس.. ما مواصفاته ومميزاته؟",
+   "url": "https://www.masrawy.com/news/tech-reports/details/2026/12/1/3087192/%D9%87%D8%A7%D8%AA%D9%81-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%85%D9%86-tcl-%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%8A%D9%84-%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3-%D9%85%D8%A7-%D9%85%D9%88%D8%A7%D8%B5%D9%81%D8%A7%D8%AA%D9%87-%D9%88%D9%85%D9%85%D9%8A%D8%B2%D8%A7%D8%AA%D9%87-",
+   "raw_photo": "https://media.gemini.media/img/large/2026/12/1/2026_12_1_3_25_30_204.webp",
+   "post_url": "https://www.review-mobile.com/2026/12/tcl-new-5g-phone-specs-features.html",
+   "at": "2026-12-01T03:36:29+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "اخرى"
   }
  ]
 }
