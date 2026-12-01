@@ -1,24 +1,6 @@
 {
  "done": [
   {
-   "title": "Oppo Find X10 Pro Max gets optimized Blackmagic Camera support - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLWNETzY4WGFXMzNwSlVydEs3UVdEVEhaTmVDcDZoTUlpbjZ0bnJfbmo1cEhfblg5RjlzYzZjR0d0UzhDbnR0eS1zWXlaVHdVdExvVktmVk1jb255Mk80N1hvMkJrNlpRUnFVU05jeDlsd3V3QlNSVnNOTzhlZU1raDBrdC0yUFpPdWFUVjVkOWxwSjZuX21UQnlMVFk3amhmWXJUc9IBoAFBVV95cUxPZ2pCTldCTmVCeW1PcC1PLTFBMl9ROVd2RUU3ZWZXN1FZaGxxUmJVZFJRQkt0VDItMTBaQnN3bUtkTVl0RU9LYUNzWU9rejFleDVSVmdydFpjeFF2V3o5WGx5ZngwbDRzOVpfQXFfWXFsRjlCYTU3QjRPQlZHVml4bm9NTW5BUzR4eFRmVE80SU1mXy0tUGkycGFnblhmZ1NK?oc=5",
-   "at": "2026-11-25",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['find', 'optimized', 'blackmagic', 'support']"
-  },
-  {
-   "title": "موتورولا رازر 2027 تهدد عرش جالاكسي زد فليب 8 بمواصفات جبارة",
-   "cand_title": "Motorola’s Razr 2027 leak shows it could put Samsung’s Galaxy Z Flip 8 to shame - Android Police",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQN3ZVeTdSTG53bjloZ2k0RWtVQ3ZaLW5aVmNJUG1VVk1lQ2pFMzJHMVZtQy1GQkVOV2N6OEhqbnVXYkY0M0RWeFotcW0yS2N5a3VhQzJBLVVFMktobXk5YWhqWlJRekFCRWxrN2JOeExteW9feUloRE92cXBYOS1FR2FWTXRLU0ZrbkQtcTVBbnlsZTk3Q0JWM3J1MlN0aGxqTVBoZXNWV0lzZw?oc=5",
-   "raw_photo": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/05/motorola-razr-2026-70-back-in-hand.JPG?w=1600&h=900&fit=crop",
-   "post_url": "https://www.review-mobile.com/2026/11/motorola-razr-2027-leaks-specs.html",
-   "at": "2026-11-25T06:21:51+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "سامسونج"
-  },
-  {
    "title": "T-Mobile announces Black Friday 2026 deals: Free Pixel 11 Pro, Galaxy S26 Plus, and more",
    "url": "https://www.androidauthority.com/t-mobile-black-friday-2026-deals-3739162/",
    "at": "2026-11-25",
@@ -3187,6 +3169,26 @@
    "ok": true,
    "kind": "news",
    "brand": "تيكنو"
+  },
+  {
+   "title": "iQOO 16s' key specs and price segment revealed, will launch in India alongside the iQOO 16",
+   "url": "https://www.gsmarena.com/iqoo_16s_key_specs_price_segment-news-75717.php",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": [
+    "العنوان مكرر أو قريب جداً من مقال منشور: مراجعة هاتف vivo S70: المواصفات الكاملة والتحليل الشامل للكاميرات"
+   ]
+  },
+  {
+   "title": "كيف تعثر على هاتفك الأندرويد المفقود عبر Google Find Hub؟",
+   "cand_title": "How to find your Android phone with Google Find Hub - NeoTeo",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWjlGRXhxaEFaSk4zQU85bUtPTVhhbHBhbFlVVURhdmhCZ2Jqa1JORUo5MlR0aXM3bjRuZTduUnVVSjVqMWFMYVp3ekx1aFh3enlWcEhBcktOUTdLeWRuWW12LTdseTZWWmtLZXFfaUdfSk5rYXFISFN1YlUyRWgwQTVqTQ?oc=5",
+   "raw_photo": "https://www.nitroindex.com/opengraph/www.neoteo.com/og.png?url=https%3A%2F%2Fwww.neoteo.com%2Fen%2Fhow-to-find-your-android-phone-with-google-find-hub",
+   "post_url": "https://www.review-mobile.com/2026/12/how-to-find-android-phone-google.html",
+   "at": "2026-12-01T16:57:46+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "اخرى"
   }
  ]
 }
