@@ -1,24 +1,6 @@
 {
  "done": [
   {
-   "title": "كيف تجعل خلفية هاتفك متحركة في سامسونج؟ 3 طرق سهلة",
-   "cand_title": "3 ways to make your wallpaper move on a Samsung Galaxy phone",
-   "url": "https://www.sammobile.com/news/3-ways-make-wallpaper-move-samsung-galaxy-phone/",
-   "raw_photo": "https:///wp-content/uploads/2026/11/One-UI-9.5-lock-screen-live-effect-wallpaper.jpg",
-   "post_url": "https://www.review-mobile.com/2026/11/3-ways-make-wallpaper-move-samsung.html",
-   "at": "2026-11-25T00:28:07+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "سامسونج"
-  },
-  {
-   "title": "Samsung Galaxy A38 vs Honor 700S",
-   "url": "https://www.gsmarena.com/samsung_galaxy_a38_5g-15095.php||https://www.gsmarena.com/honor_700s_5g-15085.php",
-   "at": "2026-11-25",
-   "ok": false,
-   "reason": "Phone 'a38' already covered in: سامسونج تضع اللمسات الأخيرة على Galaxy A38: البطارية العملاقة قادمة"
-  },
-  {
    "title": "2 Good Lock multi-window tricks to try on your Galaxy Z Fold 8",
    "url": "https://www.sammobile.com/news/two-good-lock-multi-window-tricks-try-on-galaxy-z-fold-8/",
    "at": "2026-11-25",
@@ -3199,6 +3181,22 @@
   {
    "title": "ItemStage Restoration Software Puts Contents Pack-Out Chain of Custody in a Native iPhone and Android App - Local 3 News",
    "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOWnZkZ0tOdW12aGN5SWFNRmxMMTJTVW9YOUtBRVNKaXdTWkRQUllCNHktcnNZTVhFd1p2WW9PQ3F6ZHA1UUtrelBkZ0RRNzFxNElNZTJ0amV0aFNfdUllNnJMcFl6dUpna0ExWEZXU2wyUl9NNXFaTTZ6aC1SQ1VoNjd0UGx0dFFuaXNxaEh4RG5jOTJoZjg4R1I5S2ZaNUFBc2FlN3JTVGtBa09WOFg2QXo4TmpndmI4dXRHRWdUWndwVzN0QUNiSEQxVEgwbG5GWlJuTzRVWjRhZ3pNSWM1a2gtUFNIVHVLOHhkRG1FU2JVbXQxbVVkN3ZJRFVhS0tpYTY2WmpTMVlGdXduM1JEN0ZRSU5qWUQwTklGYkNiZl9BVlpLUXNSWA?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "Huawei Mate 100 and Kirin 9060 Pro: H2 2027, Unconfirmed - shattered.io",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZW5UM0d4eWJpS3NmX3RNWk9fV3ZLVnlxWTNhR3Nhb3JRdUdGVGFaZ1g0LUJiekFwbUpCbzhPYzkzRG5TaGtocFV4QmxCWjVUdUVmX1lvSWttLVZaQXdOb2dzbXBYZ3YxNDN4TUw4NDRPcGRYZ0lUdDZZY1NuUEZUUGhWbkNuVGFkczRTcXRB?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (670 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "Pulsz App: How to Download on iPhone & Android (2026) - Washington City Paper",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLQjhTSURWNWdfNE0wWFFSTGI1aXJWM2RocjZGZ1JlS0NXTEZmdFd6VFZMTkhPUjdDUGFFSEhtRmJNZFFFTTVGODJDemxGMWd2ZnI4VFNER2VRNVcxaVF2M3hGSGVVWURM?oc=5",
    "at": "2026-12-01",
    "ok": false,
    "reason": "out_of_phone_scope"
