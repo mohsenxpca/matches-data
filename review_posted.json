@@ -1,41 +1,6 @@
 {
  "done": [
   {
-   "title": "Huawei Mate 90 Air arrives with familiar specs - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc0dRLXdaWFdlcnJ0OWlMRENvWS1FOVM1Tkh2M0J0NzlUYlNPVTZEVFZPTXM5NTBhcVJhMElVNkxJWGtZRlZ4YTdTM3VBU0ljQW9uTzdsYzZnRmJLUFhraHEwb1hkSFgxeWY0alViVVdUcUhTdFViSkk0SkRPRTJ2TW9DWkhFWTEzVGZJVXVJOW_SAYwBQVVfeXFMT0ZPaVZwb0d0UUhFOVY1QTl3bjBvdzNESG1xZkRfay1aN0Zqb3FtbHROVGRJM1BWUGVrWEdUdENvN1B3czFHTXVyY3JhVldIQTM0dk4xNUFMRkhoeGhoRXVYdjdZbE1qOTVIWXJnZjVXaWMxNlZDMUR5TktsRzJzWXVKNVRrUFJ6azNGMkM?oc=5",
-   "at": "2026-11-25",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['arrives', 'mate', 'familiar']"
-  },
-  {
-   "title": "Motorola Edge 70 Neo's price and sale date announced - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUHdOOC1tTnBORlNNbldNc2tnWDh4X0RQa1ZDTUkzWW9xZ0VMMGFyTkJESDk3T0llcE1LU2s3TVYzckhZTUtyazNPWnc3YV9nSEVEN1NNUlFtc25lU2wtbFpFRDdTRW15SC0wbVBXMEsyOG84YTUzamx1aFlETURELTJR0gF-QVVfeXFMT0F3MHhSNDFzSGowOHRVY1FScGtJSGk5cl85c0dHbFJpNzJ0dkM3YTZPR3V0dUNIZk5yY1B2OTZUSzFmUjBvVlU5TmczalFPZzNMcDVIRzQ0Y3BzLTZTNVdTMDVIeVNOY2Y5OFpIb25HVWFkNlhBSTRFM0RrLU93?oc=5",
-   "at": "2026-11-25",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['motorola', 'edge', 'date', 'sale']"
-  },
-  {
-   "title": "فرصة ذهبية: خصم 200 جنيه إسترليني على Oppo Find X10 بمناسبة الجمعة",
-   "cand_title": "Deal: the Oppo Find X10 is £200 off - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5TckpyX0VBZEpjQmE4OWxQTDIwYzlaeTROTHdGZW1uQUtZZXoyN2dHU1BrZUlUa3JzV2tTX1hINm1KWTVLMTZzUXB2UU43elBZbndlTklJRnNFbGVQOFRpUnFVbVp1LWlSM3hna3hDYkxMMHlndVhJbzNGRDI1Z9IBekFVX3lxTE9UVFJLVnJWZTEzcXZybkN2U05oaFRTQzVJN0tnX1NGYms2cU5mZU5FWUw5U3RGVHRkX0g2TjlwclByMVJ1QURHZk0tM3RkUDB4NFF6emJCdmpyY2J6OEJtWERaZy1QLWpJSmVBWlNPdHJPdm4tNU9SMkR3?oc=5",
-   "raw_photo": "https://fdn.gsmarena.com/imgroot/news/26/11/deals-uk-oppo-find-x10/-952x498w6/gsmarena_001.jpg",
-   "post_url": "https://www.review-mobile.com/2026/11/oppo-find-x10-black-friday-deal.html",
-   "at": "2026-11-25T01:27:57+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "اوبو"
-  },
-  {
-   "title": "The 12-year-old OnePlus One is now running Android 16 thanks to LineageOS",
-   "url": "https://www.androidauthority.com/oneplus-one-android-16-update-3738957/",
-   "at": "2026-11-25",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (615 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)",
-    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
-   ]
-  },
-  {
    "title": "Best Black Friday phone deals on Samsung, Google, Nothing, and more",
    "url": "https://www.androidauthority.com/best-black-friday-phone-deals-3738947/",
    "at": "2026-11-25",
@@ -3199,6 +3164,36 @@
    "at": "2026-12-01",
    "ok": false,
    "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "Xiaomi 18 Pro is coming to India, but not this year",
+   "url": "https://www.gsmarena.com/xiaomi_18_pro_india_launch_2027-news-75713.php",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Phone 'xiaomi 18 pro' already covered in: مراجعة Xiaomi 18 Pro 2026: المواصفات والسعر"
+  },
+  {
+   "title": "Samsung releases new update for Galaxy S22",
+   "url": "https://www.sammobile.com/news/samsung-releases-new-update-galaxy-s22/",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (482 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "Huawei schedules a global launch event for the Pura X Max - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVWE2Mkh1dTdtc19MQmJHYUFLRXk0QWFpazJQcEE4bDlvX3lrNk9wTGNKNmJZWlg0d2FNWlg0R084ZldRUUtMaDFNOHo5R3ROaFR4aEdVdEpvR0hUNWIycXVlckVjbHB0R2U3VzdIeTJqWWFMN196MDN6OEhreldBZFV1VUNhN2c5YTR5LUZaa3NZZHJaR3V2UHR1WUNzQdIBmgFBVV95cUxPa2xkdEdsLUFLcTdTd3dHSklHVnowRG1FVmpoSFJJNjVab1BBNmFqYXpDV0FuN3FfNko2WWlvUjJkSTV6NThFcDgzb0R6NmdPYjNZYWJqNi1vV2kwblRCczlVVzVKN2lwYjZiaDYxR3dXaE4wLWY0VFdwNjNQNjFjTDNTR2JER3ktNmhzQmx1ZjYtMS1kbWtibGlB?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['schedules', 'event', 'pura']"
+  },
+  {
+   "title": "iPhone 18e dummy unit reveals surprising display upgrade and a farewell to a classic Apple design - PhoneArena",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOV0pFMHpSeHU5TmhuUGJlM3l5dGxsTnRpczFONjFQOUVPUTJvMXJkR3VFYkppQmQxaGFCNnB0NVo1OFMxNlh1SDlTVEFlcGxNMnJNM3lkQzhpUWFoVENJdEhSTjl1bm9FekRmVGgwa2xmdDNpZDV0cm1feW1rRTZXcTdOeFNZM2pZaG1vcmNqeFBJRWUyRXIwZ25ReGJtM0piaEx3YTdfWmpoYkVrX1pTeUtHQ2xMNVlVWnFKTFVEc3JZZ1lHS29qandNZDNNQmVfR2c?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Phone '18e' already covered in: تسريبات iPhone 18e: المواصفات والأسعار وموعد الإطلاق"
   }
  ]
 }
