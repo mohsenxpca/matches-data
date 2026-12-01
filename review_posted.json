@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "Realme 17 Pro design fully revealed in leaked images",
-   "url": "https://www.gsmarena.com/realme_17_pro_design_fully_revealed_in_leaked_images-news-75636.php",
-   "at": "2026-11-26",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (647 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
    "title": "هونر تشويس T20: بطارية عملاقة 7000 مللي أمبير وأندرويد جو",
    "cand_title": "Honor Choice T20 launches with bigger 7,000mAh battery, still runs Android Go edition",
    "url": "https://www.gsmarena.com/honor_choice_t20_launches_with_bigger_7000mah_battery_still_runs_android_go_edition-news-75633.php",
@@ -3192,6 +3183,13 @@
    "reason": [
     "طول المقال قصير (523 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
    ]
+  },
+  {
+   "title": "New Android Malware Can Livestream the Screen From a Victim's Phone - PCMag",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObVFlV1Q1VWFYM0R5ZnctSkZUUHdpcXNnMnpZNjZOM19lR0dPcUxlMENrb3lScXVxY0tKTFd2VFJRQ0J4Y0NWTUpuOHRDTEdMaEo0cnhyTHFCNU5FbVJwS0hKZkRQMklublp4R3RBRFJfVzRXaHNhLVVRUUlaOFV3TWtFQ21YTWxPTzcweTNhVGYxSWkwNU45QQ?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['victim', 'malware', 'livestream', 'pcmag']"
   }
  ]
 }
