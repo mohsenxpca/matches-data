@@ -1,20 +1,6 @@
 {
  "done": [
   {
-   "title": "HUAWEI Mate X8 launched with foldable hardware that embarrasses Samsung, Google",
-   "url": "https://www.androidauthority.com/huawei-mate-x8-foldable-launched-3738728/",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": "Model code [x8] with variants set() found in review: مراجعة POCO X8 Pro Max 2026: بطارية 8500 وشاشة 6.83 بوصة"
-  },
-  {
-   "title": "Motorola Edge 70 Neo With Snapdragon 7s Gen 3 SoC, MIL-STD-810H durability Launched In India - News18",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcVRTNUd3Z3MtbHFyZG5BaVhUbDNrQlRBWlBRRkZvMkI3blFaaHZpNEl1UUFFUm9xYjVNeEIwb1JHX083aDN1WGFDMU5NRklva3lKMEtINGoybHdEX2d4a2VFdU90NjZYcVRWTGhWc0xQbUEtSUtGVzhXV01XRzE2V3RCNGI4MlVPaDFaZEtyamVqaldNcGNxWkhhSmRKVmdpWGcyejhFU08tNGJyZXJtUnhFcDNVdXVZTDZLYmdka2dURTViWEp0dnpCTUp1ZHprUjBRejA1d9IB3AFBVV95cUxNZmdHdmpXZUt4b2hXM2VFVnpHbXdIal9EbjB3ZHdpalpjVENHV3NvT2w1Y2t1S1JPTU9QQkI3Wjc5MWNmS1BIWVFRZkNsOWR4cDR3Zk1ENk92UUdzWXJERTkwMlQxbW9LUDdZM1QwQi1KLXc2QmRDTGMxZGhUZDI3NktyZG9VWnEyQWt3N2lYdk1fcW03YjFjU09BZ2JuSTZCVzBxblgzeVFjNzZFT3JEQkFYSlVURXgwTGVqcnBsUUduRUhHdVRORnAyb0F0VWpMNmNrTUhCNWs4RnF2?oc=5",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['motorola', 'edge', 'snapdragon']"
-  },
-  {
    "title": "Motorola Edge 70 Neo Launches In India Today: Check Full Specs - Gizbot",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZXRPMVJzV0FJSFRfU2NXQURwQUFnU3hfNDFCMFhsS3ZhTENvdVhsTU52ZmVQQkRiUHhldUtOUm1PeE9LbHM5Mm00VlpCeHFQUndfMjBQZ1Q4YmROQUJxWXJyOGE0VTZ0Qkp4MVo1VURZeF8zMnhYQ3BXb2dndmxpZFRIMU1ja1ZGcFJ2WHpQX1BrU1ZqUXBiaXBFdzk0Nkpqa1ZuLThpOXYyVlln?oc=5",
    "at": "2026-11-24",
@@ -3199,6 +3185,20 @@
    "at": "2026-12-01",
    "ok": false,
    "reason": "Recent story overlap on key terms ['reveals', 'fit4', 'capacity', 'galaxy']"
+  },
+  {
+   "title": "Honor is bringing back the variable aperture with Magic V7 before the Magic10",
+   "url": "https://www.gsmarena.com/honor_is_bringing_back_the_variable_aperture_to_upcoming_magic_v7_before_the_magic10_series-news-75694.php",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Phone 'v7' already covered in: هاتف Honor Magic V7 القادم: تغيير جذري في فلسفة الهواتف القابلة للطي"
+  },
+  {
+   "title": "Huawei Mate X8",
+   "url": "https://www.gsmarena.com/huawei_mate_x8_5g-15022.php",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Model code [x8] with variants set() found in review: مراجعة POCO X8 Pro Max 2026: بطارية 8500 وشاشة 6.83 بوصة"
   }
  ]
 }
