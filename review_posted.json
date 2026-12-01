@@ -1,29 +1,6 @@
 {
  "done": [
   {
-   "title": "Huawei Mate X8 vs Honor Choice T20",
-   "url": "https://www.gsmarena.com/huawei_mate_x8_5g-15022.php||https://www.gsmarena.com/honor_choice_t20-15105.php",
-   "at": "2026-11-26",
-   "ok": false,
-   "reason": "Phone 'x8' already covered in: مراجعة POCO X8 2026: بطارية حتى 9000 ومقاومة IP69K وشاشة AMOLED والسعر"
-  },
-  {
-   "title": "Honor Choice T20 vs Motorola Edge 70 Neo",
-   "url": "https://www.gsmarena.com/honor_choice_t20-15105.php||https://www.gsmarena.com/motorola_edge_70_neo_5g-15040.php",
-   "at": "2026-11-26",
-   "ok": false,
-   "reason": "Phone 'edge 70 neo' already covered in: مراجعة Motorola Edge 70 Neo: المواصفات الكاملة، السعر، والمميزات"
-  },
-  {
-   "title": "New iPhone accessory adds up to 15x optical zoom with a detachable teleconverter",
-   "url": "https://www.gizmochina.com/2026/11/25/new-iphone-accessory-adds-up-to-15x-optical-zoom-with-a-detachable-teleconverter/",
-   "at": "2026-11-26",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (633 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
    "title": "Redmi K100 flagship may arrive next year with Snapdragon 8 Elite Gen 6 and triple 50MP cameras",
    "url": "https://www.gizmochina.com/2026/11/25/redmi-k100-flagship-may-arrive-next-year-with-snapdragon-8-elite-gen-6-and-triple-50mp-cameras/",
    "at": "2026-11-26",
@@ -3190,6 +3167,27 @@
    "ok": true,
    "kind": "compare",
    "brand": "هواوي"
+  },
+  {
+   "title": "Caviar launches a 3D configurator for custom iPhone 18 Pro models starting at $5,410",
+   "url": "https://www.gizmochina.com/2026/12/01/caviar-3d-configurator-for-custom-iphone-18-pro-launched/",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Phone 'iphone 18 pro' already covered in: مراجعة iPhone 18 Pro 2026: الحجم المدمج ومعالج A20 Pro والسعر"
+  },
+  {
+   "title": "A new Redmi Note 17 may be on the way",
+   "url": "https://www.gsmarena.com/a_new_redmi_note_17_may_be_on_the_way-news-75720.php",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Phone 'note 17' already covered in: Redmi Note 17 5G: شاشة ضخمة وبطارية تكفي يومين"
+  },
+  {
+   "title": "Huawei Global Innovative Product Launch Set for December 10, Featuring Eight New Products Across All Scenarios - PR Newswire",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQWHMzRUFhalpCVDc2S0hmY0dpYjM3NVVWc0RaOS0yRko1OHpsVGwtdGlUUkt2QnVrbDkwMzNsYWdKcDU5TVJzWWg0bWF5V3JGNzVwd1k0TVpGREFhVzNEVmtBc3UzQ3VBNlhxM3BCZ2VTc0UweTVRZ0FlZFZORDNlTUFPekVaUkQ5VnBQalRYb3JpeHlXT0ZHaVMzVHpmbHQwbE0zTkFVWHZ0NEZCZWo5RnZ3S1B1QnhQZW0tNUZLRXRYcEVYVUV4Undob3ZMUWMyNzZwbWFpbnY3TWRyV2JyWm5mQW40Vm10NWQwZENWaGdkblMwZ01DWQ?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['product', 'december', 'products', 'featuring']"
   }
  ]
 }
