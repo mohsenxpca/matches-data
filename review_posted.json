@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Umidigi A75 Pro vs Ulefone Armor 35 Pro",
-   "url": "https://www.gsmarena.com/umidigi_a75_pro-15104.php||https://www.gsmarena.com/ulefone_armor_35_pro-15101.php",
-   "at": "2026-11-26",
-   "ok": false,
-   "reason": "Phone 'armor 35 pro' already covered in: مراجعة Ulefone Armor 35 Pro: هاتف متين بإضاءة كشاف قوية وكاميرا"
-  },
-  {
    "title": "Realme 17 Pro design fully revealed in leaked images",
    "url": "https://www.gsmarena.com/realme_17_pro_design_fully_revealed_in_leaked_images-news-75636.php",
    "at": "2026-11-26",
@@ -3189,6 +3182,15 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (560 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "PXPlay is my favorite Remote Play alternative to play GTA 6 on my Android phone - Android Police",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RMURJYUNub3hEV2VzOGF4TU1yV1VtRjd3aDJzWTJkN1lESXlVcXp5X1FlX25YYUpxcTJmWk1ERlRaRTBncEx3TFp2dkdDbFdDYktEbGNRdGZHQUpPOTl5QnBmcXd0WXhMVzdB?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (523 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
    ]
   }
  ]
