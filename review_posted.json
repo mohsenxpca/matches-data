@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "The iPhone 18 Pro tempted me for weeks, but the Galaxy S26 Ultra wins where it counts",
-   "url": "https://www.androidauthority.com/samsung-galaxy-s26-ultra-vs-apple-iphone-18-pro-3735257/",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": "Phone 's26 ultra' already covered in: خصم هائل على Samsung Galaxy S26 Ultra قبل الجمعة البيضاء"
-  },
-  {
    "title": "Motorola Edge 70 Neo vs Vivo S2 vs Nothing Phone 4a: Price in India, processor, battery, camera and more specs compared - Digit",
    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxORHlCV0ZQa2tjanZBNlFOa2VyVnVaWFhMM3g0MzRzMmRNckQ3LTF0S3Y1RWlHeVRQdTM4eUlpSzl4WW43aFRBdUpHeEdrOGFYUWhXaEo4RDROeUh4OFVESHpERExzYnBXa2Z3UzFWZl9sc1BvbEViRE9ITjJGemJfT1loYjVRV0pxS0pVV3hkTGhOQ0RBbEV1bFh5NmFBTjdYeE00bUVabEp1SE1FSlQ2d1Z2ZlFqMEZFNW5FVEE3ZG9icTFBRk9ZMU1oZ0NoT2hFX3VnUjM1WDlkN1NyaFdFczBqTl80ODhUUkF6bXNqVEFyd9IB-AFBVV95cUxNRWlFLS12MEZzMWdEbWYwVVlNZTJXRTQ4aENnZEt3dkRGWkd5WmhTSzVLV1A2NDU0ODlDcjVpQ3o4aktGY2xvRnRQNER0NnBfNFJKVmFoZkVnRnRrVkdzLWhHdzhxbm5Fb1VLcEFIaUxOTnJzaG91WTd4U3FwcGo1ZEMtWkczNWZwZDFxRjNaZzFvTzlVVTc2RGlTVlZEZTd0U1B1RGltNmR4YnRsSEZBempWMmthbEhnRkdkcVlfZ0RsMTVZMUhfVWZ0eXUwOEt2bUppd0NCeVV0RmRoYmRfT2N4OHd2WGo4MFR0UlpKeVByVHAzX0ZINQ?oc=5",
    "at": "2026-11-24",
@@ -3203,6 +3196,13 @@
    "ok": true,
    "kind": "news",
    "brand": "اخرى"
+  },
+  {
+   "title": "Lenovo Yoga Slim 7x with Snapdragon X2 Plus and OLED display drops to $696",
+   "url": "https://www.gizmochina.com/2026/12/01/lenovo-yoga-slim-7x-with-snapdragon-x2-plus-and-oled-display-drops-to-696/",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "out_of_phone_scope"
   }
  ]
 }
