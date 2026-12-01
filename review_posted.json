@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "The tiny $449 enough phone just got a huge battery, storage, and RAM upgrade",
-   "url": "https://www.androidauthority.com/enough-phone-upgrades-3739459/",
-   "at": "2026-11-26",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (521 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
    "title": "Honor Magic9 Lite+ breaks cover with 9,530mAh battery, new chipset - GSMArena.com news - GSMArena.com",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ3NwX0xhVk9FUXloTFZEY2ZadTY2S2t1VGhDT3lZTW4xX0tobEwzbFppbWRaM3dkM3RMTEdlNWxVNWhrLWhjQjUxcm9aTFRPNUYwLUZzXzVrLXY1ZU9pMDRQa2d2TGVGRTNUZE9feFNtRUV1TTA2SGVqRko1UVZzMHB0bHNWRWg3bVUySjNrb0xMcEdyVkQtVnVreFowT08xWmZ2TlRR0gGiAUFVX3lxTE1sMlZkWi1vZjhibE9JYW5UMmdnU3ZEdmE0Z1JMeHc3TUlZTURHRFJfNVYxejR5bGptM3RPT0dmWW5udEFNVWFjRk1iVjVUUWVSQk13ajh3aUxncHMzaVJYd1BqWHpSc3NWQnpqV3FmQldpODM4VHV3R2NHTUZlWmxKSHdNa0ZVVXIxLXI0T2d6T3lFTkZIR0NMNklVM0czUkxUZw?oc=5",
    "at": "2026-11-26",
@@ -3175,6 +3166,13 @@
    "at": "2026-12-02",
    "ok": false,
    "reason": "Model code [s26] with variants set() found in review: مراجعة Samsung Galaxy S26 FE: بديل أرخص لـ S26 2026"
+  },
+  {
+   "title": "iPhone 18 and iPhone 18e RAM details surface in new leak",
+   "url": "https://www.gsmarena.com/iphone_18_and_iphone_18e_ram_details_surface_in_new_leak-news-75722.php",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": "Phone 'iphone 18' already covered in: موعد إطلاق iPhone 18 و iPhone Air 2: تسريبات تكشف خطة أبل الجديدة"
   }
  ]
 }
