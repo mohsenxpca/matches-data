@@ -1,52 +1,6 @@
 {
  "done": [
   {
-   "title": "كيف تحول هاتفك الأندرويد القديم إلى قارئ إلكتروني ذكي؟",
-   "cand_title": "I stopped buying Kindles once I turned my old Android phone into the perfect ereader - MakeUseOf",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdlJ4SUNoN0lOYkxhcWhURTd5Nl83T0IyOVZmWXFrZTdWSnliZ2xBMVhWVVdOR0ZVLUJ2a0xoTXRRcUs3V0pBSG5fSjJGNHlNUTNISmppTlJDa3VfVE03QzE0Ym94cHIwcHJqMHZISjVIRHEzbzBUTTh4NjBLT2ppMW1CZW5peXljNURzN242SlhXNllESFNTekpJM3I1UWtDSU5qdUFjRWNoT29xaTlkUw?oc=5",
-   "raw_photo": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/my-books-on-old-pixel.jpg?w=1600&h=900&fit=crop",
-   "post_url": "https://www.review-mobile.com/2026/11/turn-old-android-phone-into-ereader.html",
-   "at": "2026-11-25T02:48:31+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "اخرى"
-  },
-  {
-   "title": "iPhone 18e is reportedly getting a redesigned camera island - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOY0FWQktvcmRUNGs2Zk5aS2kxR0x6QWdzbXBxNG91YVJPVkppbkVaTHdQVlhMaHBXZVNoS2FPeGQxdnpRdDRSaG0tVER1cVRKRXluNFVzVUxvbkRmWVRqRy1BSkczZlA3XzNZeE9vQjV5bGFJRC13V25HdmJjUjdWZENkRVczWFpFb1N5T0pzajlXM1Y5eDBQdlNYOVN4SmFS0gGcAUFVX3lxTE1uSXBhUGFWaGVuUXNxdEEtN0EycFBFWkdjSGx6c0pWazZnb1FXbGRNUVVHMU01MFEwaGZxeHAtWE1pRlh2U0Q0bUdmZnJyVVpZWW1lS3RPR29ERkdlMk9hSWVMS1pmRklyWFd1RlY2LV9sRFZZN3JySFFXbS01X21fM19ZdWtHSExFRjNSTHhONTlyek0tVVI0RWhaeQ?oc=5",
-   "at": "2026-11-25",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['getting', 'iphone', 'island', 'redesigned']"
-  },
-  {
-   "title": "Xiaomi 18 Pro Max",
-   "url": "https://www.gsmarena.com/xiaomi_18_pro_max_5g-14958.php",
-   "at": "2026-11-25",
-   "ok": false,
-   "reason": "Model code [18] with variants {'pro', 'max'} found in review: مراجعة iPhone 18 Pro Max 2026: أداء أقوى وتصميم مألوف"
-  },
-  {
-   "title": "Xiaomi 18 Pro",
-   "url": "https://www.gsmarena.com/xiaomi_18_pro_5g-14959.php",
-   "at": "2026-11-25",
-   "ok": false,
-   "reason": "Model code [18] with variants {'pro'} found in review: مراجعة iPhone 18 Pro 2026: الحجم المدمج ومعالج A20 Pro والسعر"
-  },
-  {
-   "title": "Xiaomi Poco X8s",
-   "url": "https://www.gsmarena.com/xiaomi_poco_x8s_5g-15038.php",
-   "at": "2026-11-25",
-   "ok": false,
-   "reason": "Model code [x8s] with variants set() found in review: مراجعة Xiaomi Poco X8s: هل يغير قواعد الفئة المتوسطة في 2026؟"
-  },
-  {
-   "title": "Xiaomi 18 Pro",
-   "url": "https://www.gsmarena.com/xiaomi_18_pro-14959.php",
-   "at": "2026-11-25",
-   "ok": false,
-   "reason": "Model code [18] with variants {'pro'} found in review: مراجعة iPhone 18 Pro 2026: الحجم المدمج ومعالج A20 Pro والسعر"
-  },
-  {
    "title": "Xiaomi Redmi Note 17",
    "url": "https://www.gsmarena.com/xiaomi_redmi_note_17-14846.php",
    "at": "2026-11-25",
@@ -3190,6 +3144,52 @@
    "reason": [
     "طول المقال قصير (633 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
    ]
+  },
+  {
+   "title": "We’re giving away four Galaxy Z Fold 8 phones: Here’s how to enter! [Winners are known!]",
+   "url": "https://www.sammobile.com/news/giveaway-four-galaxy-z-fold-8-phones-how-to-enter/",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Phone 'fold 8' already covered in: سامسونج Galaxy Z Fold 8 بإصدار GTA VI: فخامة استثنائية بسعر فلكي"
+  },
+  {
+   "title": "The big ARMSX3 interview: From non-Snapdragon support to ARMSX4 and beyond",
+   "url": "https://www.androidauthority.com/armsx3-interview-ps3-emulator-android-3727315/",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (592 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "PSA: Google Authenticator update is crashing, locking iPhone users out of their accounts",
+   "url": "https://www.androidauthority.com/google-authenticator-app-crashing-3741541/",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['authenticator', 'users', 'iphone']"
+  },
+  {
+   "title": "Huawei Global Innovative Product Launch Set for December 10, Featuring Eight New Products Across All Scenarios - PR Newswire",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZ0drUUx6RVQ0SmNfQWNuRmdtVThEc1VrcjFuaUw5bmNwSVlpVERwaUVtNmxqTkpfbGxfWkt3T25UX0ZpWi1zX18wejRvWXlaNjR6X1FDUHdwSWdsV0p1M1pVdmtTMTl5bERKNHlIbFZKeWo4VS1MV3hEX19lY1M1dWp6bXhrT09OSWExdXJKTGhzdC1pckU2ZkI3ejd5cU94aE5xQ1RZMXZSQll5T1A2T19NZFBjaXpsNFFkcktyeWVZQ0FfMUFtSmlnaUY4SjdWVXNMN0wtNUY1NVA2eXVOMG1vMWktbDIzNV93Y2VhX0tPcks4TTFzdg?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (625 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "Google Authenticator Crashing on iPhone? Update to 5.2.3 Now - Gadget Hacks",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMlU0bFpUVkIyVXJDeTF4akV4VGtZY2t2cFNiZlAxb3B0ZS1sSWpGalI2YTZCTi1MN3hVeHdIcWRnaTJNYm5OdG9STDlNbUtPdTlab1FjUDB2WlRvbC1pdGZIRGxCbFpOcGV6NHBXdi1QOVBHVWRWS3h0YU1SZFkwNHYwNi1Od1lzSGJIb0hNbjl4cllXSnExSQ?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['crashing', 'iphone', 'authenticator']"
+  },
+  {
+   "title": "PSA: Google Authenticator update is crashing, locking iPhone users out of their accounts - Android Authority",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOGViOWdzdEpBSjdJbk9vOThRNV94SXdhR2ZFRENCQS1LMk5FVmdITUVtT05BWEQ3Y3NYYTM5T2J2c3dIdFkyTzJQSGFEZkVLNHFRc09GNktmMTlEU2ZXSVhOS0k0Tm9NLVYxT3RjUk1KNHRMOEVzN2lmSUNWa3hsSQ?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['authenticator', 'users', 'iphone']"
   }
  ]
 }
