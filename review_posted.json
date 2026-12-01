@@ -1,27 +1,6 @@
 {
  "done": [
   {
-   "title": "Motorola Edge 70 Neo Launches In India Today: Check Full Specs - Gizbot",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZXRPMVJzV0FJSFRfU2NXQURwQUFnU3hfNDFCMFhsS3ZhTENvdVhsTU52ZmVQQkRiUHhldUtOUm1PeE9LbHM5Mm00VlpCeHFQUndfMjBQZ1Q4YmROQUJxWXJyOGE0VTZ0Qkp4MVo1VURZeF8zMnhYQ3BXb2dndmxpZFRIMU1ja1ZGcFJ2WHpQX1BrU1ZqUXBiaXBFdzk0Nkpqa1ZuLThpOXYyVlln?oc=5",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['motorola', 'launches', 'edge']"
-  },
-  {
-   "title": "The iPhone 18 Pro tempted me for weeks, but the Galaxy S26 Ultra wins where it counts - Android Authority",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWF92S1k0WkRwaTRPMTBrc2FXa2sxa1NPaVFfZGZrWldMcnFjd1Myb201TzBLdmszRWx5YVpHRE5QbXJxaC1WLW9Tc1R5VUdVTGxHZ3JoeFJ5NnBLOXZJdjFSa0RLUm5RWThyZDNJc0g0MXZBaWpnQjhoaWxKSDZ0RGpZeUUwMXFjSGZPRG8zb1dmaWM?oc=5",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['counts', 'weeks', 'galaxy', 'ultra']"
-  },
-  {
-   "title": "iPhone Air 2 leak hints iPhone 18 Pro feature won’t make it to the sequel - Trusted Reviews",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcVVEX2RCY0MxQmR6cFRVS2ItUWRVbUNsaVFuSmNjWU1jZmR0eko2Tm5GTmp4ckw0aC0xLVliVXNDVUJYN1ZOakxFZ0xKcFI3Ulc1N2RJWTlqQ010UGtQeTY5T1FQOGRKLXd3ZEM5VGJtU2RUaDlid0ZHNzZjempPTTR0UTFFVmtWWUVEYVVMbWZhOUNwancwT3hrUnUwZFVqN0RZRUtwNU16bC04?oc=5",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": "Phone 'air 2' already covered in: موعد إطلاق iPhone 18 و iPhone Air 2: تسريبات تكشف خطة أبل الجديدة"
-  },
-  {
    "title": "Huawei Mate 90 Air",
    "url": "https://www.gsmarena.com/huawei_mate_90_air-15099.php",
    "at": "2026-11-24",
@@ -3199,6 +3178,31 @@
    "at": "2026-12-01",
    "ok": false,
    "reason": "Model code [x8] with variants set() found in review: مراجعة POCO X8 Pro Max 2026: بطارية 8500 وشاشة 6.83 بوصة"
+  },
+  {
+   "title": "Vivo X500s’ 50MP+50MP+64MP camera details and teleconverter support tipped",
+   "url": "https://www.gizmochina.com/2026/12/01/vivo-x500s-camera-setup-leak/",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Phone 'x500s' already covered in: تفاصيل vivo X500s المسربة: هل يغير قواعد أداء الهواتف الرائدة؟"
+  },
+  {
+   "title": "Samsung drops free Galaxy Z screen protector replacements in US - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWnN6NUJCbUg3cE55aEZqdWcwbUd1ZGkzVDVuUWEyeWJINUIwRnNwMk5JalJYQWs1UEdiVXdUMkdWU2JMeGVNcG5VUEpFTGJPbGNjdzJuaHhONUkyYy1SdmNaMDlLTV9Ud0gwNzRQdzRJTDBtbHRqQnZsd0xlT21GS2RjbDFWd2x3Q0VZTnEzS2g2akxqb2xVQ1RHdDdyRTZVVUlZTzN3?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (647 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "Google Pixel 11 Deal: $699 for 256GB, $200 Off - shattered.io",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPc1p5TWtneFN6eHJobGNxTFVicWtHWlBVdFJFVzhySDgzeUV6RmVVRkVNNDhCSmhveEZOMEVKSGlNdWk4VV9wWWtMYWJSTVBiV21OVGdHNExRMnkza2NMQko3aWI2QmFreHFLY2dlT2JDd0tsRm1kU1R5NUEwZmRoZzhhYnhIay1sazVoSVF3?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (531 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
   }
  ]
 }
