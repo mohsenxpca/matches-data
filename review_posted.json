@@ -1,20 +1,6 @@
 {
  "done": [
   {
-   "title": "HONOR Magic 9 Pro Max is a video beast, and it’s just launched outside China",
-   "url": "https://www.androidauthority.com/honor-magic-9-pro-max-first-global-release-3738621/",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": "Phone 'magic 9 pro max' already covered in: مراجعة Honor Magic 9 Pro Max 2026: المواصفات والسعر"
-  },
-  {
-   "title": "HONOR Magic 9 Pro Max is a video beast, and it's just launched outside China - Android Authority",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYk95cTZPNi0tMzdyWmJhZjh3bmk4UGswcnNJb3JIM0Y1OXYyVnVPOVJDNnhLM2kyVDNMUHpaYm9qVWo0ZWVhNmFRYm1BZXVLZHU4S1pGcmxzbHVnZDFjamxzU2c4eW0xak9xTlBqRTdIeW54bEcyR3lJNUFHdHV3YUtBUE5vYVF5djVGeA?oc=5",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['outside', 'just', 'beast', 'magic']"
-  },
-  {
    "title": "Visa is bringing tap-to-pay smartphone payments to more Android users in Egypt - Fast Company Middle East",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeW5Fb0lBMWNXMWFWV1VEQ09jV3E5Y1lzV0llMHpZR05rNW1YWDdGcGNycUpBdmgxY0l0QVpEam1xci1fa1g4TGFOV3RCdHBLeGM0UkxIci1HZE1hdXN3dW1femE5ZFRvSjVLMHY0WFhoZk90NXItdU1QQmw2ODgySzJ3SFk5Ym5sSGF5QXdaN1NFY3o0elJzMVJiQy1DaktJOWNoSDdxdVZfb1VvdnU0?oc=5",
    "at": "2026-11-24",
@@ -3197,6 +3183,22 @@
    "reason": [
     "طول المقال قصير (551 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
    ]
+  },
+  {
+   "title": "iPhone Air 2 may fix two major flaws, but its biggest audio problem could remain",
+   "url": "https://www.gizmochina.com/2026/12/01/iphone-air-2-may-fix-two-major-flaws-but-its-biggest-audio-problem-could-remain/",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (608 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "iPhone 18 and iPhone 18e may share more of their build than expected - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM3ltZXJCd1JvbGdDMnJZZGNIWmxkREdXVlgzSTdFcHVWUTd3bkxxTTVkZm9KdFdUMWFGZk9OSjlGRjQteEZ3R3R5TElSNW96WVIzUlRpZTJraVZJTDN6RHVMcEJpMGR5aGhLZmJNM3pyTjFtdUFHVTN3dG00dGtITDdNZVFEc3BhcUJ3N1BIdXRiUmVHdWs5eFU2NEdWRVVzUUpZM1p5c2tweC1q0gGoAUFVX3lxTFB1WGxablRKUTlPUVFsby1ESzFMSEQ5STZLY1BfWGRRQUdFYVJSR3paRldLYlgxTzg0cnhGNkdLQ1AwQm9aRExOWEtyMUotVnB0ZndQSlpnNzBmbEhzMFBROWc0cExIaTlVeEZiUlZwTDFNTmZMQlpPdXVfcmoxYVE2VThFUVFBVTZ4ZFl5SmF6UmJkd0kteFZKV2lYY0RVVWJOWFpmMnNmZQ?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['share', 'expected', 'build', 'their']"
   }
  ]
 }
