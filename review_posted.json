@@ -1,20 +1,6 @@
 {
  "done": [
   {
-   "title": "Huawei Mate X8",
-   "url": "https://www.gsmarena.com/huawei_mate_x8_5g-15022.php",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": "Model code [x8] with variants set() found in review: مراجعة POCO X8 Pro Max 2026: بطارية 8500 وشاشة 6.83 بوصة"
-  },
-  {
-   "title": "Motorola Edge 70 Neo's price and sale date announced",
-   "url": "https://www.gsmarena.com/motorola_edge_70_neo_price_sale_date-news-75606.php",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['motorola', 'sale', 'edge', 'date']"
-  },
-  {
    "title": "HUAWEI Mate X8 launched with foldable hardware that embarrasses Samsung, Google",
    "url": "https://www.androidauthority.com/huawei-mate-x8-foldable-launched-3738728/",
    "at": "2026-11-24",
@@ -3199,6 +3185,20 @@
    "reason": [
     "طول المقال قصير (561 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
    ]
+  },
+  {
+   "title": "New leak reveals Galaxy A18 5G’s charging speed",
+   "url": "https://www.sammobile.com/news/galaxy-a18-5g-battery-charging-speed-certification/",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['charging', 'reveals', 'speed', 'galaxy']"
+  },
+  {
+   "title": "Samsung Galaxy Fit4 certification reveals its battery capacity - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcW9SUFJtVlh5MVZGaWo2bEkxSFRMdzB5QVhtWmJHN1RZdzNWcVIwc0o5cnlVN2Rpc2JwR0M4a3E2ZWxWZ3VGakE0b1UwdVItY3FheVlBTjktOWIyeEN5dnhmMHM4NVU5WDB3SHBFeHQwaVZuZDZuRGZteDMzbkQ4Y0VjWDRWZUlNOWhjbXV6bklCSGp5M3lCYzNTWjVqQS1yVVZpNtIBoAFBVV95cUxPa2xoRlhGUXR2aDRzMG50OEFTeTN3Rk5FbEI3LVU1Yjh5ZHYwMHFaNHNvVzQxM0tXNy02VnhoM3ZHLVJZRzNVNDI2SVlZRlRNbk1BTnRtOGY5Ukpod3BBTEk5TzBYZXVwVk85aWpfTHFnak9hQmFJZHNSeFMwSElIWDNxdW9OMVF2TGtUSWlBdUxfQk9jUExySm5NVmRwSy1p?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['reveals', 'fit4', 'capacity', 'galaxy']"
   }
  ]
 }
