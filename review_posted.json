@@ -1,17 +1,6 @@
 {
  "done": [
   {
-   "title": "تفاصيل تصميم وألوان iQOO 16s.. هاتف ذكي بمواصفات ثورية",
-   "cand_title": "iQOO 16s' design and colors revealed",
-   "url": "https://www.gsmarena.com/iqoo_16s_design_colors-news-75626.php",
-   "raw_photo": "https://fdn.gsmarena.com/imgroot/news/26/11/iqoo-16s-design-colors/-952x498w6/gsmarena_001.jpg",
-   "post_url": "https://www.review-mobile.com/2026/11/iqoo-16s-design-colors-revealed.html",
-   "at": "2026-11-26T01:46:55+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "فيفو"
-  },
-  {
    "title": "Xiaomi's Q3 revenue stays above CNY 100 billion as phone prices climb",
    "url": "https://www.gsmarena.com/xiaomis_q3_revenue_stays_above_cny_100_billion_as_phone_prices_climb-news-75622.php",
    "at": "2026-11-26",
@@ -3186,6 +3175,17 @@
    "reason": [
     "طول المقال قصير (674 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
    ]
+  },
+  {
+   "title": "سامسونج تدرس هاتفاً قابلاً للطي بشاشة قابلة للتمدد",
+   "cand_title": "Samsung weighs rollable phone as durability and cost challenges persist - Chosunbiz",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE56MDFwVkRycjlobDk5Slp2UE5FVFBfMkFJTm9ncDM4MWE3TjlDY1BxZXY4eVpRcmZXakpKaG9wdm55T2EyeHoxMXo2aWJMTXd0SXNzc0JMTHlWZ1pTQWpEN1kxZVRiWDdHSmowaUU4X1NyS190Mm9WcTl30gGOAUFVX3lxTE94VFlDZWtCZVJDZGtoZnBsT25NSnZhVlRZVUdkQTc3SFloVDFnVlcyZmVfREJ4Yk0zOWNzakUtTGNQVEc0SlRhcUpGbENjX1hjUFB2dlYwbkktWWxfZEJHbzU0cDc5UjlZOHFaSkxtQkZOcGItdXJvUFNWTjJQRGFsYTFmeE9RaTJwU0ZQaGc?oc=5",
+   "raw_photo": "https://biz.chosun.com/resizer/v2/DS3ACK6B7JGHDF7IJ6RIFIQ6KE.png?auth=769ea55889312bc2189354d2d328e8abdcb715d347ba8c90e33ee144a42f8094&width=1200&height=630&smart=true",
+   "post_url": "https://www.review-mobile.com/2026/12/samsung-weighs-rollable-phone.html",
+   "at": "2026-12-01T23:26:32+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "سامسونج"
   }
  ]
 }
