@@ -1,49 +1,6 @@
 {
  "done": [
   {
-   "title": "HUAWEI Mate X8 launched with foldable hardware that embarrasses Samsung, Google - Android Authority",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KTF9lVU96bk9VcU9ianA3UGlNZGZJTWYtemhRanV2V2VEeXZBb1F2RzV6M0NoR3NPSFhwZ0hWR21vT05QRmd3TFZHeDlVaGFINTFOSTVFU01kZW9FWEJ5X1c3SlRYT3JUOG9IMWRpdjJyNFNyeGlhUUVYNFBJMmM?oc=5",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": "Model code [x8] with variants set() found in review: مراجعة POCO X8 Pro Max 2026: بطارية 8500 وشاشة 6.83 بوصة"
-  },
-  {
-   "title": "Xiaomi 18 Pro Series: Specs & Where to Buy - Singtel",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeWtsc01XZ3hKYjBrVWtZRjFqNkVCYnR0dDFRb0xzZlV6dmJrMEVLWUtackR4SkU0WGJWQ3AyUm9PbjFpS002aXk0dnl1ZXAyaWhoaHFiTXY4M3h5Y0FJNm5aLU9pWGxmdHUxMGQzN1dZcXlEcGxaMVdQVV93cjVMaC1UaW9vM2FUbjJaSjRsQzZaUGdvU1hkeXAwZlpodUd5OUF5TmliQ0lhZw?oc=5",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": "Phone 'xiaomi 18 pro' already covered in: مراجعة Xiaomi 18 Pro 2026: المواصفات والسعر"
-  },
-  {
-   "title": "كيف تحمي نومك بهاتفك؟ ميزة سحرية في أندرويد لا تعرفها",
-   "cand_title": "Your Android phone has a 'Bedtime Mode,' and it's better than you think - Yahoo Tech",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLVJ2TDRxbzJ5emJ1b2JVWFliWkZ6UUZzZEd5bzVHYmN2X0RVZEE1aDd2XzhEektBaFBfN1FNc3BEUlJZRVpER09zdTU1RURCY0JuSjZrWWRsTDd2QzZiTHVLSUlxMFUxWV9IVzZkUDhjMEtuQ1NyMmlZYnJGZDY2a0hoc3Y2UlVqM21jQnY0YTk?oc=5",
-   "raw_photo": "https://s.yimg.com/lo/mysterio/api/b7ec47aa2c5ef4e134103a5501f84fe15fd6d5acf4f891e83171c0c04680bf38/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhow_to_geek_999%2F05b823c525abc5526c99cd0642c96159.jpg",
-   "post_url": "https://www.review-mobile.com/2026/11/android-bedtime-mode-review.html",
-   "at": "2026-11-24T13:56:52+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "اخرى"
-  },
-  {
-   "title": "هاتف هونر القابل للطي: موعد الإطلاق والسر الخفي للشاشة",
-   "cand_title": "HONOR Wide Foldable: March 2027 Launch, 0 Specs Confirmed - shattered.io",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWlE1OEVOdktDeVZfSUFGTjZ0b2ZpUGplTHJvTVNMazBzczRiQmVqaWJiM2dSUjFDQ3Y0Rm5LYzVaUDFvZzFlMlFpM0NvMHRxeFhVVzM4WlZUZm1qNVlmTGlEcnd3ZkhQbGJFeGoyU3I0UGNQUk5obGF0LVJWT2hlUDdqaXlTQUVFdFhuUw?oc=5",
-   "raw_photo": "https://shattered.io/wp-content/uploads/2026/11/honor-first-wide-foldable-march-2027-zero-creases-claim-nov-24-img13.webp",
-   "post_url": "https://www.review-mobile.com/2026/11/honor-wide-foldable-march-2027-launch.html",
-   "at": "2026-11-24T14:29:02+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "هونر"
-  },
-  {
-   "title": "Motorola Edge 70 Neo vs Ulefone Armor 35 Pro",
-   "url": "https://www.gsmarena.com/motorola_edge_70_neo_5g-15040.php||https://www.gsmarena.com/ulefone_armor_35_pro-15101.php",
-   "at": "2026-11-25",
-   "ok": false,
-   "reason": "Phone 'edge 70 neo' already covered in: مراجعة Motorola Edge 70 Neo: المواصفات الكاملة، السعر، والمميزات"
-  },
-  {
    "title": "Huawei Mate 90 Air vs Ulefone Armor 35 Pro",
    "url": "https://www.gsmarena.com/huawei_mate_90_air_5g-15099.php||https://www.gsmarena.com/ulefone_armor_35_pro-15101.php",
    "at": "2026-11-25",
@@ -3209,6 +3166,43 @@
    "ok": true,
    "kind": "news",
    "brand": "موتورولا"
+  },
+  {
+   "title": "Motorola Edge 70 Neo vs Huawei Pura X Max",
+   "url": "https://www.gsmarena.com/motorola_edge_70_neo_5g-15040.php||https://www.gsmarena.com/huawei_pura_x_max_5g-14607.php",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Phone 'edge 70 neo' already covered in: سعر ومواصفات Motorola Edge 70 Neo رسميًا.. كشف التفاصيل الكاملة"
+  },
+  {
+   "title": "Motorola Edge 70 Neo vs Huawei Mate X8",
+   "url": "https://www.gsmarena.com/motorola_edge_70_neo_5g-15040.php||https://www.gsmarena.com/huawei_mate_x8_5g-15022.php",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['motorola', 'edge', 'mate']"
+  },
+  {
+   "title": "Motorola Razr Flex vs Samsung Galaxy Z Fold8: Is Motorola Worth Waiting For?",
+   "url": "https://www.gizmochina.com/2026/12/01/motorola-razr-flex-vs-samsung-galaxy-z-fold8/",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['razr', 'motorola', 'flex']"
+  },
+  {
+   "title": "Huawei schedules a global launch event for the Pura X Max",
+   "url": "https://www.gsmarena.com/huawei_schedules_a_global_launch_event_for_the_pura_x_max-news-75709.php",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (544 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "Huawei Pura X Max",
+   "url": "https://www.gsmarena.com/huawei_pura_x_max_5g-14607.php",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Non-digit model ['huawei', 'pura'] found in review: مراجعة Huawei Pura X View 2026: شاشة عريضة وكاميرا 200 ميجا والسعر"
   }
  ]
 }
