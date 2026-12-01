@@ -1,20 +1,6 @@
 {
  "done": [
   {
-   "title": "T-Mobile announces Black Friday 2026 deals: Free Pixel 11 Pro, Galaxy S26 Plus, and more",
-   "url": "https://www.androidauthority.com/t-mobile-black-friday-2026-deals-3739162/",
-   "at": "2026-11-25",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['deals', 'black', 'friday']"
-  },
-  {
-   "title": "iQOO 16 and iQOO 16s launch in Malaysia on December 8, RM1 pre-book now open",
-   "url": "https://www.gizmochina.com/2026/11/25/iqoo-16-16s-malaysia-launch-december-8/",
-   "at": "2026-11-25",
-   "ok": false,
-   "reason": "Phone 'iqoo 16' already covered in: مراجعة iQOO 16 2026: المواصفات والسعر وهل يستحق الانتظار"
-  },
-  {
    "title": "Oppo Find X10 Pro Max Titanium Grey hands-on",
    "url": "https://www.gsmarena.com/oppo_find_x10_pro_max_titanium_grey_hands_on-news-75615.php",
    "at": "2026-11-25",
@@ -3189,6 +3175,20 @@
    "ok": true,
    "kind": "news",
    "brand": "اخرى"
+  },
+  {
+   "title": "Motorola’s Edge 70 Neo puts a 7,000mAh battery behind a 144Hz curved AMOLED - The Gadgeteer",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVnBCVnRsTDNiSF9vTHZTVkprZ0Z6a3pJV09kZjBPdE0wd2Ixb0N5T3pSZTNBU19RT1hpN19IdFZxeXFYbG9nWEZ4bTZBaUJCT1h4dldFanlGdTBQdjN1WXJUV3FKOHA5WmN3WDZTbWNzcWo4U1hINXlqTlpuNy04c3BwTXR1RFAzWEVGb2hQYnhQUk13NFhqQ1JqcFdJTjhoR0VfUWRRdE9pNnN1c0hsQw?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Phone 'edge 70 neo' already covered in: سعر ومواصفات Motorola Edge 70 Neo رسميًا.. كشف التفاصيل الكاملة"
+  },
+  {
+   "title": "iPhone 18e Could Finally Feature Dynamic Island, New Leak Suggests - The Mac Observer",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWGlUSzJyRnQ0S0trSDZzN0p5X0pjeFFtSkJneWI5QUlaRnJ3eGdhWFRtRXg0S3hhNGZtSWxIV2p0a3VHV2FxVlpzdEY0SDlyaVI3Smw4czhpVF9aZTFLbzVCcklsbFFubzJFMGROZGlxdmI5UWNVc2lLcWdOcndyTHRZQWt4QnJtallUMUdBd1M2d1B5SENiaG8yVFJaZ0pY?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Phone '18e' already covered in: تسريبات iPhone 18e: المواصفات والأسعار وموعد الإطلاق"
   }
  ]
 }
