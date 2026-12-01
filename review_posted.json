@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Honor Magic9 Pro Max begins its global rollout with Malaysia",
-   "url": "https://www.gsmarena.com/honor_magic9_pro_max_begins_its_global_rollout_with_malaysia-news-75594.php",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": "Phone 'magic9 pro max' already covered in: هاتف Honor Magic9 Pro Max يقتبس كاميرات هوليوود"
-  },
-  {
    "title": "App lock is finally here for Galaxy devices, but it’s missing a crucial setting",
    "url": "https://www.sammobile.com/news/samsungs-app-lock-feature-missing-crucial-setting/",
    "at": "2026-11-24",
@@ -3196,6 +3189,15 @@
    "at": "2026-12-01",
    "ok": false,
    "reason": "Phone 'iphone 18 pro' already covered in: مراجعة iPhone 18 Pro 2026: الحجم المدمج ومعالج A20 Pro والسعر"
+  },
+  {
+   "title": "FCNT unveils compact washable 5G smartphone with 5.4-inch OLED and satellite connectivity - news.lavx.hu",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVVh0ZDBlMGVDS2ktZHF6VDlteTdDdnJLc3VjZmxHMW9GVzFwVERCcGdSYjduOS1DdmszMThSV05BZ0stWHBrTG9PdDNVZS1FeFRfMTRCS3AtS1p4dGIzLUthUWYwMk1mVWRSbHljckgtd0hITi00NTZnMFMzMFoyMFdQVVA5T1kzYm80RUhkbFVia2tDSkpnTEVZUlpEQzN0anJmSXlUNWJ3SG5QT1FEcjdSUDZNSmxWaFE?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (560 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
   }
  ]
 }
