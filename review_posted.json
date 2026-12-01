@@ -1,24 +1,6 @@
 {
  "done": [
   {
-   "title": "2 Good Lock multi-window tricks to try on your Galaxy Z Fold 8",
-   "url": "https://www.sammobile.com/news/two-good-lock-multi-window-tricks-try-on-galaxy-z-fold-8/",
-   "at": "2026-11-25",
-   "ok": false,
-   "reason": "Phone 'fold 8' already covered in: سامسونج Galaxy Z Fold 8 بإصدار GTA VI: فخامة استثنائية بسعر فلكي"
-  },
-  {
-   "title": "لماذا هاتفك القديم أثمن الآن؟ مفاجأة في سوق الاستبدال",
-   "cand_title": "Your old smartphone is likely worth more now as a trade-in than it was last year",
-   "url": "https://www.androidauthority.com/us-trade-in-values-increasing-3738967/",
-   "raw_photo": "https://www.androidauthority.com/wp-content/uploads/2025/08/Android-camera-phones-H2-2025.jpg",
-   "post_url": "https://www.review-mobile.com/2026/11/old-smartphone-trade-in-values-surging.html",
-   "at": "2026-11-25T00:56:39+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "اخرى"
-  },
-  {
    "title": "iPhone 18e is reportedly getting a redesigned camera island",
    "url": "https://www.gsmarena.com/iphone_18e_is_reportedly_getting_a_redesigned_camera_island-news-75613.php",
    "at": "2026-11-25",
@@ -3200,6 +3182,23 @@
    "at": "2026-12-01",
    "ok": false,
    "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "Motorola Razr Flex: what the first photos reveal now - KarloBag.eu",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN3FCSlhNdk93dEI1QnZ1ZXNuRkVCV1dUUHlJbjlnT1ROTER1bVdmY0wwdkNJQ21TbU5uZUxEZDc2NHAzRC1oSldnSzFoVlNpcHNNSDc3SHJhcTdTY1lYX3Q1RzU4N1NIZnZTR2YtZTRtTUxjWmJfZ3ZQUmM4aHNnR0dWUGdtLS1wUVZSWkhlLVB0NnpBb29IdFJBREFPYzNDY3ZDYU16anQ0Z3lHUktOMlVKSTlkbHhVakF2VkxR?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['flex', 'motorola', 'razr']"
+  },
+  {
+   "title": "Kunal Shah warns iPhone users of major security risk, urges them to update iOS immediately - IndulgExpress",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRnp5OUljc0trb2EtN2J1SDIxVy1GUnNkbUpkbEc4ekRYZU5RWWxHcEFOdDNzbDZ1Z3FFTDBBNUtTaV9wbHJlenpwcHJHUnJPS0pCRDNZRkZvY3Q5Y1MybHZmbmJjb3VuSUd1N09qVlJfcmlKT2JEQS1qcW1WbUozQUVHTERfZDJ6NDAzUlVVbUxFdXc5dG5qa0hrQ0Y5TThfckcteGcwWUlsOU8xdkQ5TkFNR1RYaU5vcVI4QmxsbWd3NHVpQzM5Mkw5MzlQaFlsUUx6bjFPQdIB5AFBVV95cUxQc0RNQUVPUUVaTWN3SW04NUM2N1BsSGFub3dkcWE1c0JtUnlkc2pvb1ZfSmNnT0dYT0RCT1pES056Q3BUeVd0WWVYbTMyM0ZJX0pvRGZfQWFoamZIQVV6Wi1DS25UNjE2Q2NBY2FEYmdhUEw3N1VDX1c1aG94ckZJaUxIUmJvckYyVHVQWDRMYkpoMUdQODhGbk9qc01aanNFMUhYY256RDdSMDFkZERDQ2Z2LTBObDR6Wlc3ci1ITWJ0bjhrdHcyVHM4OUFzckRfbUJGR0N0d2ZJOElVUWstcnpab2s?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (431 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)",
+    "العنوان مكرر أو قريب جداً من مقال منشور: تحذير عاجل لمستخدمي آيفون: ثغرات أمنية خطيرة تهدد رسائلك"
+   ]
   }
  ]
 }
