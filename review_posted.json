@@ -1,20 +1,6 @@
 {
  "done": [
   {
-   "title": "iPhone 18e is reportedly getting a redesigned camera island",
-   "url": "https://www.gsmarena.com/iphone_18e_is_reportedly_getting_a_redesigned_camera_island-news-75613.php",
-   "at": "2026-11-25",
-   "ok": false,
-   "reason": "Phone '18e' already covered in: تسريبات iPhone 18e: المواصفات والأسعار وموعد الإطلاق"
-  },
-  {
-   "title": "Huawei Mate X8 launches with a magnetic controlled flattening hinge system - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYkpkamptZXV0YWZKRHA2aDFQUW8wZ1pzQTRxSm9NZ0o4OHpyNjY4ekxrNnNvTHliOEt0Zy1CSkZISWFhX3BBM1dvUVlvNExWcXpwTlRaUk5NaFdjX1ljOHNXOFladzdCMWJMRjRrYk11V3ZDX3NsMDhIVVd1cWJENE9wcXRFMFhKdERrMDBmVHVkWW51cURVRk5DM1lHMDBpcDNZT3BIMVg3d2N5R3JpYVpER3ZyZ9IBsgFBVV95cUxNVHJSTGp1WFIyb1NUd2FuU1dBWXlSWmJMUUFlWDlPYm4yVjFRNmVHOHEwZ0xldVM3dFg2VDFJdmZTRWhwa05xa2lFUUNrV004U0MxOUN3Tmd5Ym9GYWNNbW1HUWxrQjNqRHR6SENZR0hmQlV2YVBnSW9HNkkyaE9QZ3ptdWRVd1pFZHFnbURYdDhBUndMQ1QyNVo3UFFNMUNDX2ZPWXVpaG1iTUZsV0tROGln?oc=5",
-   "at": "2026-11-25",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['controlled', 'flattening', 'mate', 'system']"
-  },
-  {
    "title": "Huawei Mate 90 Air arrives with familiar specs - GSMArena.com news - GSMArena.com",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc0dRLXdaWFdlcnJ0OWlMRENvWS1FOVM1Tkh2M0J0NzlUYlNPVTZEVFZPTXM5NTBhcVJhMElVNkxJWGtZRlZ4YTdTM3VBU0ljQW9uTzdsYzZnRmJLUFhraHEwb1hkSFgxeWY0alViVVdUcUhTdFViSkk0SkRPRTJ2TW9DWkhFWTEzVGZJVXVJOW_SAYwBQVVfeXFMT0ZPaVZwb0d0UUhFOVY1QTl3bjBvdzNESG1xZkRfay1aN0Zqb3FtbHROVGRJM1BWUGVrWEdUdENvN1B3czFHTXVyY3JhVldIQTM0dk4xNUFMRkhoeGhoRXVYdjdZbE1qOTVIWXJnZjVXaWMxNlZDMUR5TktsRzJzWXVKNVRrUFJ6azNGMkM?oc=5",
    "at": "2026-11-25",
@@ -3199,6 +3185,20 @@
     "طول المقال قصير (431 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)",
     "العنوان مكرر أو قريب جداً من مقال منشور: تحذير عاجل لمستخدمي آيفون: ثغرات أمنية خطيرة تهدد رسائلك"
    ]
+  },
+  {
+   "title": "Honor is bringing back the variable aperture with Magic V7 before the Magic10 - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeHZXSHV3VFJYYkN6YzJrZmt2b3d5LTNEMUMyTGMwYXBsM1pXY01CUXYzOWxCYkNtLXRGWE5QTXNmZjU1bVZHclRCRS1FUXhWakhvcmlwMzAyME9wbmJXLXYwNVVsbjlzTGZwRUtFWlR1d3ptTW5OcklwYkRSRVRLNlc5ZnZZTE9fQnJaOXRFOWg2RGFEX25aOXZfOFI1b2FBNWdhTW5vVDcwT2p1NFA2d0FWckMybThsZmRDUWtmWWswcDM0b1NoeDBJRQ?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['aperture', 'magic', 'bringing', 'before']"
+  },
+  {
+   "title": "Do you recognise them? Police CCTV appeal following phone theft in Norton - The Scarborough News",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOakVFbXY4SlhaUTd5aFVqMlMtY2RIRG01UHVTR2JlOWNYYTNTZjhsM2g3QVFQS0JPV2xoak02VTVOOGdnUXBtdnByRXVULXNfR293bWVMS2pOT3FiM3Nab1FVcDFGRjE0clVZYU81eThFbGRtVDBqUWxPMWJxNzNhcnl6LXBpYnRQbThQdFR6VW9mVWp5NUpNSg?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "out_of_phone_scope"
   }
  ]
 }
