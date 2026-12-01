@@ -1,47 +1,6 @@
 {
  "done": [
   {
-   "title": "Xiaomi 18 Pro Max Global Version Now Available at Giztop for $1,599",
-   "url": "https://www.gizmochina.com/2026/11/25/xiaomi-18-pro-max-global-version-price-availability/",
-   "at": "2026-11-25",
-   "ok": false,
-   "reason": "Phone 'xiaomi 18 pro max' already covered in: Xiaomi 18 Pro Max مراجعة سعر ومواصفات أحدث هواتف شاومي الرائدة"
-  },
-  {
-   "title": "Here's our first look at OnePlus' next Nord",
-   "url": "https://www.gsmarena.com/heres_our_first_look_at_oneplus_next_nord-news-75625.php",
-   "at": "2026-11-25",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (614 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "Here's how much the Samsung Galaxy Fit4 will cost - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZmgwa1VleWxHajl1NEprMzA2cUdXRk9Hc1ZVNk1IUG1DRGtwWUl2bS1EcUxwWmttSUVVYzNRUXpnaE00eGVncUpMZDFMLWhsTXhEVzJmZUJJVWhONjJzTkZSdFNPMkltNkphcHg5eXJOVlE5TGNKOUFZOG52OWlzVDUzSmhsU0lIMHVlcjQwTXBTZ9IBjgFBVV95cUxNYTdscWpkd0pTYm5CRWd3YnUyWFVVbFFIREVidWVvaFBJRHQ2SW5DclRSdmlJc0tybDdra0R4YUxYckQ0aXFjMmZ6SjdRNUZuNGQ5U0lSZmp0RDhYS1A3NDdoRzVrbTBpRXpPdlh1MmZxRUsyV3ZWNUUtbXloR01ocjQtR21wbkF0WllfNnRn?oc=5",
-   "at": "2026-11-25",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['galaxy', 'cost', 'fit4', 'much']"
-  },
-  {
-   "title": "Three AI Agents, One Android Phone, and a Clock - HackerNoon",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wLWNTN2pVdWZRYm9HOVlXRS1BUlVOamNDWEs5V1VBY045N0NBdDl4aHhZM2plVVdwN3QtN1pqdDA5VHNFTTdaUDg3YXNrTFVQbDJxSkpsQTdtSVpQUkJkZlQxVVUtVDFrdDdzRlpNVmZDUWlfQ3dj?oc=5",
-   "at": "2026-11-25",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
-   "title": "أزمة الهواتف الذكية 2027: لماذا ستنخفض المبيعات وترتفع الأسعار؟",
-   "cand_title": "Most smartphone brands, including Samsung, expect sales to fall in 2027",
-   "url": "https://www.sammobile.com/news/most-smartphone-brands-including-samsung-expect-sales-to-fall-in-2027/",
-   "raw_photo": "https://www.sammobile.com/wp-content/uploads/2026/05/Galaxy-S26-Ultra-design-violet-400x225.jpg",
-   "post_url": "https://www.review-mobile.com/2026/11/smartphone-market-decline-forecast-2027.html",
-   "at": "2026-11-25T09:22:11+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "سامسونج"
-  },
-  {
    "title": "Huawei Mate X8 vs Honor Choice T20",
    "url": "https://www.gsmarena.com/huawei_mate_x8_5g-15022.php||https://www.gsmarena.com/honor_choice_t20-15105.php",
    "at": "2026-11-26",
@@ -3189,6 +3148,48 @@
    "at": "2026-12-01",
    "ok": false,
    "reason": "Phone '5' already covered in: 5 نصائح ذهبية لشراء هاتف أندرويد في الجمعة السوداء"
+  },
+  {
+   "title": "Goodbye, Notch! iPhone 18e Leak Reveals Dynamic Island - Ubergizmo",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BdFh6dmYtQnkyVlRNVVROTkpoOUFLN3VWakJXRTNMVEdGR0lmaW9yQ3BkWU1PT2I3QmdvUWk0Nk1xVlpDMEJWSkx1VzZXVDZuaDFSRE1teHdKOHVPTDlF?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['dynamic', 'iphone', 'island']"
+  },
+  {
+   "title": "HMD Rise",
+   "url": "https://www.gsmarena.com/hmd_rise-15113.php",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (605 كلمة، والمطلوب 850+ كلمة للتوافق مع معايير أدسنس)",
+    "العنوان مكرر أو قريب جداً من مقال منشور: مراجعة هاتف vivo S70: المواصفات الكاملة والتحليل الشامل للكاميرات"
+   ]
+  },
+  {
+   "title": "HMD Rise vs Motorola Edge 70 Neo",
+   "url": "https://www.gsmarena.com/hmd_rise-15113.php||https://www.gsmarena.com/motorola_edge_70_neo_5g-15040.php",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Phone 'edge 70 neo' already covered in: سعر ومواصفات Motorola Edge 70 Neo رسميًا.. كشف التفاصيل الكاملة"
+  },
+  {
+   "title": "Huawei Pura X Max vs Huawei Mate X8",
+   "url": "https://www.gsmarena.com/huawei_pura_x_max_5g-14607.php||https://www.gsmarena.com/huawei_mate_x8_5g-15022.php",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Phone 'x8' already covered in: مراجعة POCO X8 2026: بطارية حتى 9000 ومقاومة IP69K وشاشة AMOLED والسعر"
+  },
+  {
+   "title": "مقارنة HMD Rise ضد Huawei Pura X Max 2026: تحليل شامل وحاسم",
+   "cand_title": "HMD Rise vs Huawei Pura X Max",
+   "url": "https://www.gsmarena.com/hmd_rise-15113.php||https://www.gsmarena.com/huawei_pura_x_max_5g-14607.php",
+   "raw_photo": "https://fdn2.gsmarena.com/vv/pics/hmd/hmd-rise-4g-1.jpg",
+   "post_url": "https://www.review-mobile.com/2026/12/compare-hmd-rise-vs-huawei-pura.html",
+   "at": "2026-12-01T18:26:56+02:00",
+   "ok": true,
+   "kind": "compare",
+   "brand": "هواوي"
   }
  ]
 }
