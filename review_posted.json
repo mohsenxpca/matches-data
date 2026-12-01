@@ -1,25 +1,6 @@
 {
  "done": [
   {
-   "title": "Samsung will use Galaxy AI to enhance the quality of your zoom photos",
-   "url": "https://www.sammobile.com/news/enhance-zoom-photos-quality-galaxy-ai-one-ui-9-5/",
-   "at": "2026-11-26",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (583 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)",
-    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
-   ]
-  },
-  {
-   "title": "Galaxy Z TriFold 2 could be a limited release, codename revealed",
-   "url": "https://www.sammobile.com/news/galaxy-z-trifold-2-codename-limited-release/",
-   "at": "2026-11-26",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (643 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
    "title": "The tiny $449 enough phone just got a huge battery, storage, and RAM upgrade",
    "url": "https://www.androidauthority.com/enough-phone-upgrades-3739459/",
    "at": "2026-11-26",
@@ -3178,6 +3159,22 @@
    "at": "2026-12-02",
    "ok": false,
    "reason": "Recent story overlap on key terms ['upcoming', 'upgrade', 'getting', 'galaxy']"
+  },
+  {
+   "title": "Android's December Drop rolls out—this is everything for your phone - Yahoo Tech",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTUlRd3RXMWI1NTNDWHBnaFdxaFNJNVAwZHRwUk93M05tMGh3NVdHOUlhd2cySHlCSjRtLXlXOXB0cXVrYXlqNGVZYTBYdFhyNUQyM2lMUlh5YWRDc0Q0cUoxS05feExQSVdZYnVudVlqbElfTXplTlVBcGI4cEMxeVBQbkpLWGk4SU1RVEVLbmh6Q3NZdlQ2Vg?oc=5",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (516 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "Samsung Galaxy S26",
+   "url": "https://www.gsmarena.com/samsung_galaxy_s26-14456.php",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": "Model code [s26] with variants set() found in review: مراجعة Samsung Galaxy S26 FE: بديل أرخص لـ S26 2026"
   }
  ]
 }
