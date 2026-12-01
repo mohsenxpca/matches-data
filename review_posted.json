@@ -1,31 +1,6 @@
 {
  "done": [
   {
-   "title": "Galaxy SmartTag3 vs AirTag 2 vs Pixel Tag: Which tracker is best for you?",
-   "url": "https://www.gizmochina.com/2026/11/25/galaxy-smarttag3-vs-airtag-2-vs-pixel-tag-which-tracker-is-best-for-your-phone/",
-   "at": "2026-11-26",
-   "ok": false,
-   "reason": "Phone 'smarttag3' already covered in: Galaxy SmartTag3 رسميًا.. تصميم أصغر، دعم iOS لأول مرة، وبطارية تدوم حتى 790 يومًا"
-  },
-  {
-   "title": "Oppo Find N7: Everything We Know About Oppo’s Wide Foldable",
-   "url": "https://www.gizmochina.com/2026/11/25/oppo-find-n7-everything-we-know-about-oppos-wide-foldable/",
-   "at": "2026-11-26",
-   "ok": false,
-   "reason": "Phone 'n7' already covered in: رسمياً: هاتف Oppo Find N7 القابل للطي في طريقه للأسواق الأوروبية"
-  },
-  {
-   "title": "هاتف هونر القادم ببطارية 9530 مللي أمبير.. هل يعيد كتابة قواعد",
-   "cand_title": "Honor Magic 9 Lite+ 5G European renders leak with 9,530mAh battery",
-   "url": "https://www.gizmochina.com/2026/11/25/honor-magic-9-lite-5g-european-renders-leak-with-9530mah-battery/",
-   "raw_photo": "https://www.gizmochina.com/wp-content/uploads/2026/11/Honor-Magic-9-Lite-Plus-Design.jpg",
-   "post_url": "https://www.review-mobile.com/2026/11/honor-magic-9-lite-plus-5g.html",
-   "at": "2026-11-26T00:17:33+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "هونر"
-  },
-  {
    "title": "Umidigi A75 Pro vs Ulefone Armor 35 Pro",
    "url": "https://www.gsmarena.com/umidigi_a75_pro-15104.php||https://www.gsmarena.com/ulefone_armor_35_pro-15101.php",
    "at": "2026-11-26",
@@ -3190,6 +3165,31 @@
    "at": "2026-12-01",
    "ok": false,
    "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "iPhone 18e dummy unit shows updated front design",
+   "url": "https://www.gsmarena.com/iphone_18e_dummy_unit_shows_updated_front_design-news-75714.php",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (630 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "iPhone 18e leak changes everything we know about Apple’s next budget phone - Macworld",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV2NvYWkyYklBYnlXbW9NbnZtNDl1RXpwclgxR1VaYm9NbEhXZloxNTFpMnRuUEptWHVYQWZlSkRob3JiRzZSemtPNlJQNmVkdmthLVlMZGJna210MHZxSTlYeHVrejhKQkxsQjAyNjVFcG9xd3ZmcWhPSVJ5SGtENFZRSWJLWFB1UVJmcVJRNUFET2tGYzloOXNPTFJPM1BFcExFTHlOMlc1TDljYlYwV00tTU9qc1h1OG5n?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Phone '18e' already covered in: تسريبات iPhone 18e: المواصفات والأسعار وموعد الإطلاق"
+  },
+  {
+   "title": "ESET reports Android malware that secretly streams phone screens - Mezha.net",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeGk2S0FPM2NFZ0tYbHlHLUhkNl96Yjl3am8zWHVudW05amhzMUp0b2EybWItRFpzdkh5bzhTd0FiSUlJN1ZHU0dJeW4wOXlOWXg3X3FKVG9fMzdJV3FhNlBiWDdpMlM4eFZ2by1vNjBwc1lmVE83S1dYNlhTMllPbHRZdUd0Zw?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (560 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
   }
  ]
 }
