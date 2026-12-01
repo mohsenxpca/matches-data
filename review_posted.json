@@ -1,31 +1,6 @@
 {
  "done": [
   {
-   "title": "Huawei Mate 90 Air Specs Leak, but the Phone Sounds Familiar - Gizchina.com",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaldMTEdRSU1KRGVZUjgtQzQ3WEgzWnZuc3kzY1E3N0doM0J5X1FweFFiTG1MczloUlJxV0diMHpqMFB6WmRXa1c4am8zckYyVV9aY3RHTXVUUkJvUzJ2VENoTTZVSktVYW9FSmRTbkdiTzV4a1dzNWhxRFBzT05zZ21ETHVfOFZ5dG1INFFTM1ZRVUxlb0lteVVZanQ1UQ?oc=5",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": "Phone 'mate 90 air' already covered in: مراجعة Huawei Mate 90 Air: هل يقدم ثورة تقنية في عالم الهواتف"
-  },
-  {
-   "title": "The Xiaomi 19 series could get a camera update that we rarely see - Trusted Reviews",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZlFYRGh4cnFQVHZtYUI3M1piMF9QZkltUmZYQ1hGZUkycHpEMGwxYzhhejBHVjRRZ0RlLUdfd3N5bEJxZlVFZUlneEFJT1h5N2tnV0NqVWhCU25FY2lnckt4SU8yMTNUYlMzeGU2dUxzM0djQnltYjNLWU5USW0wLW93Q3dSQi1XVTRqYm1ObmJpdGRzUl9zZjZiTTlTVDVudDlZ?oc=5",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (627 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "Samsung's next One UI update could make Galaxy phones look a little more like iPhones - Yahoo Tech",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNT1V0aHZhOVcwNE01Y2w2VWNUYmdUc0lXMVJNRURPeVREMHllX3Fhc0ZxODAzWE9OSUd1STBFYTlsYUhSNlU2MWZtbFZNc0QzeWlFdGZFYUpNemM4M3czX2ZDZ3JWdDRfRVJiM2xfdFFZcnVKTXZjbmFoN2laZnNRb2JrNlJqNzg?oc=5",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (621 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
    "title": "Huawei Mate X8",
    "url": "https://www.gsmarena.com/huawei_mate_x8_5g-15022.php",
    "at": "2026-11-24",
@@ -3201,6 +3176,29 @@
    "at": "2026-12-01",
    "ok": false,
    "reason": "Recent story overlap on key terms ['platforms', 'services', 'comparison', 'emulator']"
+  },
+  {
+   "title": "Huawei Mate 90 Air vs Samsung Galaxy A38",
+   "url": "https://www.gsmarena.com/huawei_mate_90_air_5g-15099.php||https://www.gsmarena.com/samsung_galaxy_a38_5g-15095.php",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Phone 'a38' already covered in: مراجعة Samsung Galaxy A38: المواصفات الكاملة والسعر والعيوب"
+  },
+  {
+   "title": "Galaxy Fit 4 has a bigger battery than the Galaxy Fit 3",
+   "url": "https://www.sammobile.com/news/galaxy-fit-4-bigger-battery-than-galaxy-fit-3/",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Phone 'fit 4' already covered in: مراجعة Galaxy Fit 4: تسريبات التطبيق تكشف المواصفات الكاملة والسعر والمتوقع"
+  },
+  {
+   "title": "Deals: here are the top smartphone offers from Amazon's Cyber Monday - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZUM2dUJERDVuSkZEVmhaOWhRbkFzQ3diRy1MQ3A2RHBrUFJLNTQ3MlRMR19CbTJnckRXQXdmTmh3MnBkSTNYeEhsSWtUREpVZmlxQmh3SGE4VzY4VDBoR2dNRUVrRjg4bERsUFBIR3JkMTkzUE1heWxwZHh1Nlp0dmNGTjhHRGsxUzByOUwwNTFBbVVOV3lpRmV4OVFFUTk5STlsVTFjdmZzUdIBpgFBVV95cUxNbnNuRk1RaE4tZ0R6TzRTS1gwUW1pamJPRzRucGtrdTRSdjIyQkJDdmpwVC1qTmdVRE13VFFzcXAyaHNvaHFvQkNESXJHSEV1SkFwd1dOTWJZQkhpc25XUFo4S013ZzA1M09oOWt2eUZya1JiblNqa25aTzZRcHR5eFZHNEpyc19RU2IyLVRDbl9NZUcwcGVXcjUtazRhTW51bEZ5TnlR?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (561 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
   }
  ]
 }
