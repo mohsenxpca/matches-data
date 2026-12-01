@@ -1,55 +1,6 @@
 {
  "done": [
   {
-   "title": "Xiaomi Redmi Note 17",
-   "url": "https://www.gsmarena.com/xiaomi_redmi_note_17-14846.php",
-   "at": "2026-11-25",
-   "ok": false,
-   "reason": "Model code [17] with variants set() found in review: مراجعة شاملة لهاتف Xiaomi 17 Ultra: وحش التصوير بمعالج خارق"
-  },
-  {
-   "title": "Huawei Mate 90 Air Launched With 7-inch Display, 6,500mAh Battery and Kirin 9020 - NepaliTelecom",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQU1gydmxYcnRYeUI1eU9Pa0w2bW12NnhGXzVsZkVfMk42UGRhSW50R29ydlhpbEtjM2l0c3hQNWZYWlh4bUxkZThFMnY2X3VGekQ0UVZ3bkJ2MVNURElVUTV5VXNaQlhmcDl3ZVVQY0E?oc=5",
-   "at": "2026-11-25",
-   "ok": false,
-   "reason": "Model code [90] with variants {'air'} found in review: مراجعة Huawei Mate 90 Air: هل يقدم ثورة تقنية في عالم الهواتف"
-  },
-  {
-   "title": "Leak suggests the iPhone 18e will have a revamped rear camera design - Mashable SEA",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNzhvMkxBV19NSDBtYkpCRnBRdjdSR3hZMmIyandBUWpoMTk5LTJ4VkMtc3ZUUWpXRWs2YUlLUTRtSDZPTDh5azFsTnBLZ3RSSmhtWE12MHduSnlqdzlBSG5hN2hnS1pQQ0lvX0gxX0tpTkxmak1ZVGl0SVo0M1ItS0RlUkhpS0k0WFY4VXY2WDl2WjlTUmU4S3A5akY1a0ppejlIWWkxOA?oc=5",
-   "at": "2026-11-25",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['design', 'rear', 'suggests', 'have']"
-  },
-  {
-   "title": "iPhone 18e leak points to a redesigned rear camera module - The American Bazaar",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU3E2bURsdXdPNG5laGxIRElaLXBaemxOWkVNekZnYUtqT2V2czBnMDJySDdfdGEyalA3OElLYlFXOE95MEVRMXNDNm5Ba2xReHRQeGdYWFBPbXRYX3RIMXYybXhVYmFQekJsM1d4SzhOVjJ0ekZJbXBwNXVyaW9mXzVJX3VYU2EzRzdFeFIza2twTG9ENmJNdE5rYW9hQnRyaW5KN1JvX0lYWk5MZ2c?oc=5",
-   "at": "2026-11-25",
-   "ok": false,
-   "reason": "Phone '18e' already covered in: تسريبات iPhone 18e: المواصفات والأسعار وموعد الإطلاق"
-  },
-  {
-   "title": "iPhone 18e: New leak points to major change for new budget iPhone - Notebookcheck",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYWFHUGNvSXU4RExzTV85Q3RsWTdmOHN2cThtWktGeDY3UkVCUUh4REtEUkFvejMyOHF4c2JIS0FMenQ0T1B0V1A0N05tT3hQX0Q0RHRWRjlfUGdJQ3JCbmNKT2czNHFKMEhkbjdwdmlSTlEwWHJLMW9XMXgzTzNjUEhEcm5RNHhqQVNhTHlLNGJFcWcxNUlTdWlsV3prU0I3VFlCZl8zMW1rSF8tUUE?oc=5",
-   "at": "2026-11-25",
-   "ok": false,
-   "reason": "Phone '18e' already covered in: تسريبات iPhone 18e: المواصفات والأسعار وموعد الإطلاق"
-  },
-  {
-   "title": "Android Canary 2611 hides an iPhone-style scroll-to-top shortcut, and we got it working - Android Authority",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWHo1WG5WZzBzMm1jOHdfU2tOOVdvVU1PWHY3TDR0NUk5M2hNOWlaYmx1TVNTTmc5SXk1R1dLV2ppbEY2ajlkMGJiX1lHbkRxdDgxSlRONm91RmdicXJYaFhkcGxuZldsYjVlQUlTbWcwa3hiaXI4dFJGTU1pVTE1ZzB3M2xrU1JWZzNJdVdyNDU5WEhGVVRUVHBpTW8?oc=5",
-   "at": "2026-11-25",
-   "ok": false,
-   "reason": "Phone 'canary 2611' already covered in: إطلاق Android Canary 2611: تحديثات جديدة لهواتف Pixel"
-  },
-  {
-   "title": "Oppo Find X10 Pro Max gets optimized Blackmagic Camera support",
-   "url": "https://www.gsmarena.com/oppo_find_x10_pro_max_gets_optimized_blackmagic_camera_support-news-75618.php",
-   "at": "2026-11-25",
-   "ok": false,
-   "reason": "Phone 'x10 pro max' already covered in: مراجعة OPPO Find X10 Pro Max: أفضل هاتف ذكي بتسعير خاطئ"
-  },
-  {
    "title": "مواصفات هاتف vivo V80 الجديد قبل إطلاقه رسميا في مصر",
    "url": "https://www.masrawy.com/news/tech-reports/details/2026/11/2/3072731/%D9%85%D9%88%D8%A7%D8%B5%D9%81%D8%A7%D8%AA-%D9%87%D8%A7%D8%AA%D9%81-vivo-v80-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF-%D9%82%D8%A8%D9%84-%D8%A5%D8%B7%D9%84%D8%A7%D9%82%D9%87-%D8%B1%D8%B3%D9%85%D9%8A%D8%A7-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1",
    "at": "2026-11-25",
@@ -3190,6 +3141,55 @@
    "at": "2026-12-01",
    "ok": false,
    "reason": "Recent story overlap on key terms ['authenticator', 'users', 'iphone']"
+  },
+  {
+   "title": "Motorola Razr Flex 27: Leaked Specs and Buyer Takeaways - TechRepublic",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNS0h1RlFrYkptOTd3WmlFOHBpUlRJVk51aEU3TE9NbDZLallvVmxoRDduTEJKZ0hpZjV1MEhjNmRSU1dRZmVlU2w5YXFDaC1SeEZTc0o4dTE5RjlyOWZ5dktORjZBeUpvY0hvYzJLU3N3dWhOQml3V2xLUGJ4Q3JCNmdxckR0cnM?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['motorola', 'flex', 'razr']"
+  },
+  {
+   "title": "Huawei Global Innovative Product Launch Set for December 10, Featuring Eight New Products Across All Scenarios - The Malaysian Reserve",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTEU2d2c5RUNXQ3ZfUFVlaDAtUWxWNjA2NjV4M3dZN2o0aGhRa2pQQ25jekRUT2UxaWpBem5Rd0h0WktHdXRka2ZiMWprUUN4WWNVckV3dUxvVHVxOVJ1UHBybHRkejFPWVNvdWxodl9JQ2pHdTZJUmxxQ0VlOHFmWkNsaUlBNU4tUFpMZWtBUGlfOVJyS2R5RXlVc3M4aUtTRUxGdnpSWkVJaHRLZ3RaR2R5UHYxdFJRRE04OFc2LU9YZk1CLWVnRjlyRGtHaXY3T0lEcGlFQi1xVm44RFBxQmRyaUZkZWhi?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['across', 'scenarios', 'innovative', 'products']"
+  },
+  {
+   "title": "Galaxy A18 5G: 25W Charging, Expected Specs and Launch Date - Techloy",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9LS0R2RkJmQVRDMXg4Z3RvalFMZnpTUWRFZDl6UVRNdVVzNTVSN0lMVjhWaVNTZGVmenZhQ2JyR2lGOGNQbUU1LVI5YTNsTEdxUDlPVWxnX2RQN25FaXNNWi13WmZLaU5td1NvVW4zbVFSQQ?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Phone 'a18' already covered in: مراجعة Samsung Galaxy A18 4G: معالج Exynos 1610 وشاشة AMOLED و6 تحديثات أندرويد"
+  },
+  {
+   "title": "Xiaomi 18 Pro Max",
+   "url": "https://www.gsmarena.com/xiaomi_18_pro_max_5g-14958.php",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Model code [18] with variants {'pro', 'max'} found in review: مراجعة iPhone 18 Pro Max 2026: أداء أقوى وتصميم مألوف"
+  },
+  {
+   "title": "Xiaomi 18 Pro",
+   "url": "https://www.gsmarena.com/xiaomi_18_pro_5g-14959.php",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Model code [18] with variants {'pro'} found in review: مراجعة iPhone 18 Pro 2026: الحجم المدمج ومعالج A20 Pro والسعر"
+  },
+  {
+   "title": "Xiaomi Poco X8s",
+   "url": "https://www.gsmarena.com/xiaomi_poco_x8s_5g-15038.php",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Model code [x8s] with variants set() found in review: مراجعة Xiaomi Poco X8s: هل يغير قواعد الفئة المتوسطة في 2026؟"
+  },
+  {
+   "title": "Xiaomi 18 Pro",
+   "url": "https://www.gsmarena.com/xiaomi_18_pro-14959.php",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Model code [18] with variants {'pro'} found in review: مراجعة iPhone 18 Pro 2026: الحجم المدمج ومعالج A20 Pro والسعر"
   }
  ]
 }
