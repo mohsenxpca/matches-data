@@ -1,27 +1,6 @@
 {
  "done": [
   {
-   "title": "Motorola Edge 70 Neo Launched At Rs 40,999 In India: Offers, Availability And Full Specs - Times Now",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZ0w0SXBmTzJZRmZXZ3F6blA4SWRIZUpEMm1KWXRrTWM5RkdTVHRERGVMVXB1SGNRVlZtR2VBdVJyRC1sV3lRNFNhQUJWMlpJRkQ4UlpOX1RPckJyZ3hId1Vvc2hLemV5ajNVTTFwNWFtSTR0LS1BS2ZLa0VjUFJIWmNNSXdZa1NCbWk0OE5CVHA1Wk1BNHI2MnZ2dnJ1S2NnTHhqOEpNQkZ3VnplTnZBRmMxbHBXNmpDd0VNdWJlT25iX056VFRJZmVzckU1OFBtZ1F1WlNwRVBJaDZ5V2t5ejNGQ1hmd9IB6wFBVV95cUxOSU1kUGpSNVA2YlRMOUhXR2sxeVZCdjFEYnNRMDFuZEFfNTNKd3pYZDhlMmZ5NEJoTjZ4NlJqUGVyQ0dRTVpmbk9kU196VDZEVF9aQU5zbXJQeENCdmF6WmFtdlk0V01qUFJBdmZfRy1wS0VvMEwtcTZtMjhzMU1PUnlDdGFtcEtSTXZoNm1mYVRMenI0NTM4WWJzMGN4Uk1MMC1kVUFOd0RVUTcxYl9pSUF6a21JNkNZLWJuY2F3emxMcThjSjFCaVpMQ3E5cW9Qdk5Vdng5bFZiMGpoa3h4ZUxTalVlWHRDY3Yw?oc=5",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['offers', 'edge', 'motorola']"
-  },
-  {
-   "title": "Huawei Mate X8 vs Huawei Mate 90 Air",
-   "url": "https://www.gsmarena.com/huawei_mate_x8_5g-15022.php||https://www.gsmarena.com/huawei_mate_90_air_5g-15099.php",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": "Phone 'mate 90 air' already covered in: مراجعة Huawei Mate 90 Air: هل يقدم ثورة تقنية في عالم الهواتف"
-  },
-  {
-   "title": "Huawei Mate X8 vs Motorola Edge 70 Neo",
-   "url": "https://www.gsmarena.com/huawei_mate_x8_5g-15022.php||https://www.gsmarena.com/motorola_edge_70_neo_5g-15040.php",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": "Phone 'edge 70 neo' already covered in: مراجعة Motorola Edge 70 Neo: المواصفات الكاملة، السعر، والمميزات"
-  },
-  {
    "title": "مراجعة Honor Magic9 Pro Max: وحش الكاميرات بشراكة ARRI وبطارية",
    "cand_title": "Honor Magic9 Pro Max review - GSMArena.com",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KeFlHcXotX1lTSWhPSkw1UTBoQVFZVklqcy0yN2lERHRVQU1WOXlRbXFlMVhpeURRRFdLWmpnSTQ0YVFLZXhfTm9teEpJcDhtekdpYmwyeGN3UDJZUWhuUGVjTFJJamhBMkprX3NR?oc=5",
@@ -3203,6 +3182,29 @@
    "at": "2026-12-01",
    "ok": false,
    "reason": "Phone 'pixel 11' already covered in: مراجعة Pixel 11 2026: مواصفات وسعر بيكسل 11"
+  },
+  {
+   "title": "Samsung Galaxy A18 5G certification reveals its charging speed",
+   "url": "https://www.gsmarena.com/samsung_galaxy_a18_5g_certification_reveals_its_charging_speed-news-75704.php",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['reveals', 'certification', 'galaxy']"
+  },
+  {
+   "title": "Apple going all in with the iPhone 20 Pro will be far from enough to beat the competition - PhoneArena",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOemNrS3dEbHZXQ1FLN2VhSWdsSFVHUkVkMHdudThqUDBlSU9jVVhlb1dyX2pVRWhGbnBsT1lzUWVHNTNfdW1SanJZaFV0THcycWUxc193MzA1dmg5NlRiUmlIT2JUcHpQRUZCNTR0Wk41bFEwUk5Hb0xlemkyUHZEWmdPV3VNa0VfdVBnelJhSzJkdjYxOVFxVVJKcXBfVWE0UzA1T2c2MnVBTVJscjVScFU2RlcxQi1PcUZtS19wdTFIN2ZXdllXWmtB?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Phone 'iphone 20 pro' already covered in: تسريب iPhone 20 Pro: هل نودع الحواف التقليدية في ذكرى أبل العشرين؟"
+  },
+  {
+   "title": "Top 5 Best Cloud Phone Services for Gaming: A Comparison of Android Emulator Platforms - EIN Presswire",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeC1WVE9WSWxDSDVlQVc5NGM2REZoOHd3NDFEamZOLTJkdHRWR3Zqa0FvMnJROXRINjBKVGJmNFhsUGNVSEpLdVdZTElmMEEtcndpTGpzSXFuLWdGX3hvVjcwOXBXSVlBTXpTWF9ETmZVdDJnclRvQ2Y0eVlhNENpMWwxZFhDdURLQTU5SGNpc2RqZHJWYTg3N182NjUxc3RWNC12TWxtQkJYa0lDLTQwVWdUZU42c3ItWmx6Vlp2cmxiZnNzNTk5QUZEUU4?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (631 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
   }
  ]
 }
