@@ -1,20 +1,6 @@
 {
  "done": [
   {
-   "title": "Huawei Mate 90 Air",
-   "url": "https://www.gsmarena.com/huawei_mate_90_air-15099.php",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": "Model code [90] with variants {'air'} found in review: مراجعة Huawei Mate 90 Air: هل يقدم ثورة تقنية في عالم الهواتف"
-  },
-  {
-   "title": "Android Canary 2611 hides an iPhone-style scroll-to-top shortcut, and we got it working",
-   "url": "https://www.androidauthority.com/android-scroll-to-top-feature-canary-2611-apk-teardown-3738735/",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": "Phone 'canary 2611' already covered in: إطلاق Android Canary 2611: تحديثات جديدة لهواتف Pixel"
-  },
-  {
    "title": "HUAWEI Mate X8 launched with foldable hardware that embarrasses Samsung, Google - Android Authority",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KTF9lVU96bk9VcU9ianA3UGlNZGZJTWYtemhRanV2V2VEeXZBb1F2RzV6M0NoR3NPSFhwZ0hWR21vT05QRmd3TFZHeDlVaGFINTFOSTVFU01kZW9FWEJ5X1c3SlRYT3JUOG9IMWRpdjJyNFNyeGlhUUVYNFBJMmM?oc=5",
    "at": "2026-11-24",
@@ -3203,6 +3189,26 @@
    "reason": [
     "طول المقال قصير (531 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
    ]
+  },
+  {
+   "title": "Samsung Galaxy Book 6 launches with Intel Core 3, Core 5 chips and 25-hour battery",
+   "url": "https://www.gizmochina.com/2026/12/01/samsung-galaxy-book-6-14-inch-intel-core-series-3-launch/",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (632 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "تسريب صور حية لهاتف موتورولا القابل للطي الجديد",
+   "cand_title": "Real-life images of the Motorola Razr Flex have leaked",
+   "url": "https://www.gsmarena.com/reallife_images_of_the_motorola_razr_flex_have_leaked-news-75711.php",
+   "raw_photo": "https://fdn.gsmarena.com/imgroot/news/26/11/motorola-razr-flex-live-images/-952x498w6/gsmarena_000.jpg",
+   "post_url": "https://www.review-mobile.com/2026/12/motorola-razr-flex-leaked-images.html",
+   "at": "2026-12-01T09:28:00+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "موتورولا"
   }
  ]
 }
