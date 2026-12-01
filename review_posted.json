@@ -1,26 +1,6 @@
 {
  "done": [
   {
-   "title": "Xiaomi's Q3 revenue stays above CNY 100 billion as phone prices climb",
-   "url": "https://www.gsmarena.com/xiaomis_q3_revenue_stays_above_cny_100_billion_as_phone_prices_climb-news-75622.php",
-   "at": "2026-11-26",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (655 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "موتورولا تستعد لقلب الطاولة: تسريبات هاتف Razr الجديد كلياً",
-   "cand_title": "Motorola's next base Razr has its specs and launch window leaked",
-   "url": "https://www.gsmarena.com/motorolas_next_base_razr_has_its_specs_and_launch_window_leaked-news-75624.php",
-   "raw_photo": "https://fdn.gsmarena.com/imgroot/news/26/11/motorola-razr-2027-leak/-952x498w6/gsmarena_000.jpg",
-   "post_url": "https://www.review-mobile.com/2026/11/motorola-razr-2025-specs-leak.html",
-   "at": "2026-11-26T02:17:25+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "موتورولا"
-  },
-  {
    "title": "The best hardware upgrade paths for Galaxy Z Fold 5 users in 2026-2027",
    "url": "https://www.sammobile.com/news/best-hardware-upgrade-paths-galaxy-z-fold-5-users-2026-2027/",
    "at": "2026-11-26",
@@ -3186,6 +3166,20 @@
    "ok": true,
    "kind": "news",
    "brand": "سامسونج"
+  },
+  {
+   "title": "Samsung’s upcoming Galaxy Fit 4 is getting a battery upgrade",
+   "url": "https://www.androidauthority.com/galaxy-fit-4-battery-capacity-3741946/",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": "Phone 'fit 4' already covered in: مراجعة Galaxy Fit 4: تسريبات التطبيق تكشف المواصفات الكاملة والسعر والمتوقع"
+  },
+  {
+   "title": "iPhone 18e dummy unit shows updated front design - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdlpLM0UtQ2ZjWTUwX1VZRkluQS1pRHZCSVpDWXRQbXVwZVhpcXlpLVoyMUZWb1NmMWc0TElsaEZQZnZ6ZUxXbkNkWlF4MG13MDl6RFliOU0yQjZuY2xQTUhVdlhiV3lCeUV0UkRLdmEwUTNadERSUDZvWkJkNGcwOWNMRjJvVVB1a3dNbDZTdWptUdIBjgFBVV95cUxQNzdzS3BTTEhRYzRWMG9ra3l6WnRWMEpHUE5KUE5xMzFhOEZqQmhjcDVLSEo0VGh2T2l2RkU3dHc5OUlWNGJDb1pqNlp2N3huOUVVMDF4YzlPOFdpUURtUHM2QzU4T0dVRjZfLWZZOVBwT1NBYUdTTVllVHhMczZNaHFqZy1KUWdQTWhoOWlB?oc=5",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['updated', 'iphone', 'unit', 'shows']"
   }
  ]
 }
