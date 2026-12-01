@@ -1,31 +1,6 @@
 {
  "done": [
   {
-   "title": "مراجعة Honor Magic9 Pro Max: وحش الكاميرات بشراكة ARRI وبطارية",
-   "cand_title": "Honor Magic9 Pro Max review - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KeFlHcXotX1lTSWhPSkw1UTBoQVFZVklqcy0yN2lERHRVQU1WOXlRbXFlMVhpeURRRFdLWmpnSTQ0YVFLZXhfTm9teEpJcDhtekdpYmwyeGN3UDJZUWhuUGVjTFJJamhBMkprX3NR?oc=5",
-   "raw_photo": "https://fdn.gsmarena.com/imgroot/reviews/26/honor-magic9-pro-max/-728x314/gsmarena_001.jpg",
-   "post_url": "https://www.review-mobile.com/2026/11/honor-magic-9-pro-max-review.html",
-   "at": "2026-11-24T12:26:48+02:00",
-   "ok": true,
-   "kind": "review",
-   "brand": "هونر"
-  },
-  {
-   "title": "Huawei Mate 90 Air vs Samsung Galaxy A38",
-   "url": "https://www.gsmarena.com/huawei_mate_90_air_5g-15099.php||https://www.gsmarena.com/samsung_galaxy_a38_5g-15095.php",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": "Phone 'mate 90 air' already covered in: مراجعة Huawei Mate 90 Air: هل يقدم ثورة تقنية في عالم الهواتف"
-  },
-  {
-   "title": "Huawei Mate 90 Air arrives with familiar specs",
-   "url": "https://www.gsmarena.com/huawei_mate_90_air_arrives_with_familiar_specs_-news-75607.php",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": "Phone 'mate 90 air' already covered in: مراجعة Huawei Mate 90 Air: هل يقدم ثورة تقنية في عالم الهواتف"
-  },
-  {
    "title": "Huawei Mate 90 Air Specs Leak, but the Phone Sounds Familiar - Gizchina.com",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaldMTEdRSU1KRGVZUjgtQzQ3WEgzWnZuc3kzY1E3N0doM0J5X1FweFFiTG1MczloUlJxV0diMHpqMFB6WmRXa1c4am8zckYyVV9aY3RHTXVUUkJvUzJ2VENoTTZVSktVYW9FSmRTbkdiTzV4a1dzNWhxRFBzT05zZ21ETHVfOFZ5dG1INFFTM1ZRVUxlb0lteVVZanQ1UQ?oc=5",
    "at": "2026-11-24",
@@ -3205,6 +3180,27 @@
    "reason": [
     "طول المقال قصير (631 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
    ]
+  },
+  {
+   "title": "Huawei Mate X8 vs Huawei Mate 90 Air",
+   "url": "https://www.gsmarena.com/huawei_mate_x8_5g-15022.php||https://www.gsmarena.com/huawei_mate_90_air_5g-15099.php",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Phone 'mate 90 air' already covered in: مراجعة Huawei Mate 90 Air: هل يقدم ثورة تقنية في عالم الهواتف"
+  },
+  {
+   "title": "Huawei Mate X8 vs Motorola Edge 70 Neo",
+   "url": "https://www.gsmarena.com/huawei_mate_x8_5g-15022.php||https://www.gsmarena.com/motorola_edge_70_neo_5g-15040.php",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Phone 'edge 70 neo' already covered in: سعر ومواصفات Motorola Edge 70 Neo رسميًا.. كشف التفاصيل الكاملة"
+  },
+  {
+   "title": "Top 5 Best Cloud Phone Services for Gaming: A Comparison of Android Emulator Platforms - EIN News",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOM3RhZDNPb09WVnFtR2MtRlAxMmNEeU1sazgyUjJBb0xDRUkzYlNaSjB1UkdxUWpCTTNlSzJEQ0JRTlB4S3ZVUm92eUQ2bkpCNUo2eXhsLWViZng2ZndZNWNId3JjaDA3S0t3VVlJd2hIdWZTb2VRMm42N1ZLc2RVcnI0MWZOZ0pvLUx6UUR6eHdadDdVaXQzQlh4UFJXS1BGaFpjQWhRUlNqMXdLMlJvZUd5RnZqMUxRVXZ0Q1lDdmFMeV8xY1E?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['platforms', 'services', 'comparison', 'emulator']"
   }
  ]
 }
