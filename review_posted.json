@@ -1,16 +1,6 @@
 {
  "done": [
   {
-   "title": "App lock is finally here for Galaxy devices, but it’s missing a crucial setting",
-   "url": "https://www.sammobile.com/news/samsungs-app-lock-feature-missing-crucial-setting/",
-   "at": "2026-11-24",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (649 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)",
-    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
-   ]
-  },
-  {
    "title": "HONOR Magic 9 Pro Max is a video beast, and it’s just launched outside China",
    "url": "https://www.androidauthority.com/honor-magic-9-pro-max-first-global-release-3738621/",
    "at": "2026-11-24",
@@ -3197,6 +3187,15 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (560 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "Samsung Galaxy Fit4 certification reveals its battery capacity",
+   "url": "https://www.gsmarena.com/samsung_galaxy_fit4_certification_reveals_its_battery_capacity-news-75695.php",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (551 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
    ]
   }
  ]
