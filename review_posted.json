@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "The best hardware upgrade paths for Galaxy Z Fold 5 users in 2026-2027",
-   "url": "https://www.sammobile.com/news/best-hardware-upgrade-paths-galaxy-z-fold-5-users-2026-2027/",
-   "at": "2026-11-26",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (516 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
    "title": "Samsung will use Galaxy AI to enhance the quality of your zoom photos",
    "url": "https://www.sammobile.com/news/enhance-zoom-photos-quality-galaxy-ai-one-ui-9-5/",
    "at": "2026-11-26",
@@ -3180,6 +3171,13 @@
    "at": "2026-12-02",
    "ok": false,
    "reason": "Recent story overlap on key terms ['updated', 'iphone', 'unit', 'shows']"
+  },
+  {
+   "title": "Samsung’s upcoming Galaxy Fit 4 is getting a battery upgrade - Android Authority",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE93dHM2UWgyVTNoMDZvaG1QOVdrLWthckI5alBRRWNzNFl0U1NLYUpZeGV1YnZQQS0xMDdxWW5kUnFUczZ2N1RKWEZISUtDelJULVE1enItSWNoN3pIU08tX3FETXRzdHNEbHR5WVQ5c3RSY1RWT0Q4d3MzWQ?oc=5",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['upcoming', 'upgrade', 'getting', 'galaxy']"
   }
  ]
 }
