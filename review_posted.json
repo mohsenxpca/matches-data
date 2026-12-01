@@ -1,37 +1,6 @@
 {
  "done": [
   {
-   "title": "هونر تشويس T20: بطارية عملاقة 7000 مللي أمبير وأندرويد جو",
-   "cand_title": "Honor Choice T20 launches with bigger 7,000mAh battery, still runs Android Go edition",
-   "url": "https://www.gsmarena.com/honor_choice_t20_launches_with_bigger_7000mah_battery_still_runs_android_go_edition-news-75633.php",
-   "raw_photo": "https://fdn.gsmarena.com/imgroot/news/26/11/honor-choice-t20/-952x498w6/gsmarena_000.jpg",
-   "post_url": "https://www.review-mobile.com/2026/11/honor-choice-t20-7000mah-android-go.html",
-   "at": "2026-11-26T00:47:57+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "هونر"
-  },
-  {
-   "title": "تفاصيل هاتف فيفو العريض المرتقب: ثورة في تصميم الهواتف الذكية",
-   "cand_title": "More details about vivo's first wide candybar smartphone appear",
-   "url": "https://www.gsmarena.com/more_details_about_vivos_first_wide_candybar_smartphone_appear-news-75632.php",
-   "raw_photo": "https://fdn.gsmarena.com/imgroot/news/26/11/vivo-wide-phone-more-details/-952x498w6/gsmarena_000.jpg",
-   "post_url": "https://www.review-mobile.com/2026/11/vivo-first-wide-candybar-smartphone.html",
-   "at": "2026-11-26T01:16:51+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "فيفو"
-  },
-  {
-   "title": "Samsung Galaxy Z Trifold2 codename and availability details leak",
-   "url": "https://www.gsmarena.com/samsung_galaxy_z_trifold2_codename_and_availability_details_leak-news-75630.php",
-   "at": "2026-11-26",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (684 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
    "title": "Honor Magic9 Lite+ breaks cover with 9,530mAh battery, new chipset",
    "url": "https://www.gsmarena.com/honor_magic9_lite_breaks_cover_with_9530mah_battery_new_chipset-news-75628.php",
    "at": "2026-11-26",
@@ -3190,6 +3159,33 @@
    "at": "2026-12-01",
    "ok": false,
    "reason": "Recent story overlap on key terms ['victim', 'malware', 'livestream', 'pcmag']"
+  },
+  {
+   "title": "Google expands tap to share with Photos support and new phone compatibility",
+   "url": "https://www.androidauthority.com/tap-to-share-expansion-3741891/",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (463 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "Google expands Gboard’s sign language interpreter to new Pixel, Samsung, and Motorola phones",
+   "url": "https://www.androidauthority.com/gboard-sign-to-text-expand-3741829/",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (533 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "Here’s 7 Fun New Android Features Coming to Your Phone - Droid Life",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU3YzNlJwZnNBSjZmX0Z1UWJiRlplMXo5QVBPcGtQa0JNNXRtZGl3MGdPQzNSbk9RM1hWb1RZb09WYlZrOVBMTHNlSkpUT2xFeVN0THVpUTBTRDJhTmlYbkNRdHVyb3QyQnZpeGc4aHJkNDVfZTJXLWs0SHFjSWY0cjBLdnhTLXdhNVdhRWM0aw?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (555 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
   }
  ]
 }
