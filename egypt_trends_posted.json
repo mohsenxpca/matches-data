@@ -1,45 +1,6 @@
 {
  "done": [
   {
-   "u": "https://www.elbalad.news/7172136",
-   "t": "إعلامي يشيد بتألق عمر الساعي مع الأهلي: 4 أهداف في 4 مباريات متتالية",
-   "title": "عمر الساعي يخطف الأنظار مع الأهلي: 4 أهداف في 4 مباريات",
-   "url": "https://www.egyptaway.com/2026/11/omar-el-saai-ahly-performance.html",
-   "photo": "https://images.pexels.com/photos/274422/pexels-photo-274422.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200&amp;h=675&amp;fit=crop",
-   "at": "2026-11-08T08:59:14.444050+02:00",
-   "ok": true,
-   "type": "publisher_rss"
-  },
-  {
-   "u": "https://www.masrawy.com/news/news_economy/details/2026/11/8/3075360/%D8%B4%D8%B9%D8%A8%D8%A9-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%AA%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D8%B4%D8%B1%D8%A7%D8%A6%D9%87-%D8%B9%D8%A8%D8%B1-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D8%A7%D8%AA-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D8%AF%D9%88%D9%86-%D8%AD%D9%8A%D8%A7%D8%B2%D8%AA%D9%87-%D9%88%D8%AA%D8%AD%D8%AF%D8%AF-%D8%B4%D8%B1%D9%88%D8%B7-%D8%A7%D9%84%D8%B4%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%A2%D9%85%D9%86",
-   "t": "شعبة الذهب تحذر من شرائه عبر تطبيقات إلكترونية دون حيازته وتحدد شروط الشراء الآمن",
-   "title": "تحذير عاجل من شعبة الذهب بشأن الشراء عبر التطبيقات الإلكترونية",
-   "url": "https://www.egyptaway.com/2026/11/shaba-warns-buying-gold-apps.html",
-   "photo": "https://images.pexels.com/photos/259027/pexels-photo-259027.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200&amp;h=675&amp;fit=crop",
-   "at": "2026-11-08T10:36:28.239238+02:00",
-   "ok": true,
-   "type": "publisher_rss"
-  },
-  {
-   "u": "https://www.masrawy.com/news/news_regions/details/2026/11/8/3075377/%D8%A8%D8%A7%D9%84%D8%B5%D9%88%D8%B1-%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D9%86%D9%82%D9%84-%D9%8A%D8%AA%D9%81%D9%82%D8%AF-%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D8%A7%D8%AA-%D9%85%D8%AA%D8%B1%D9%88-%D8%A3%D8%A8%D9%88-%D9%82%D9%8A%D8%B1-%D9%88%D8%AA%D8%B1%D8%A7%D9%85-%D8%A7%D9%84%D8%B1%D9%85%D9%84-%D9%88%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A-%D8%A8%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9-",
-   "t": "بالصور- وزير النقل يتفقد مشروعات مترو أبو قير وترام الرمل والقطار الكهربائي بالإسكندرية",
-   "title": "تفاصيل مشروعات النقل الكبرى وتطوير مترو وترام الإسكندرية",
-   "url": "https://www.egyptaway.com/2026/11/alexandria-metro-tram-development.html",
-   "photo": "https://images.pexels.com/photos/1036867/pexels-photo-1036867.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200&amp;h=675&amp;fit=crop",
-   "at": "2026-11-08T11:16:33.371855+02:00",
-   "ok": true,
-   "type": "trends"
-  },
-  {
-   "u": "https://www.elbalad.news/7172236",
-   "t": "أوبو وريلمي تكشفان قائمة الهواتف المؤهلة لتحديث ColorOS 17.. إليك المواعيد كاملة",
-   "at": "2026-11-08",
-   "ok": false,
-   "reason": [
-    "الأرقام دي مش موجودة في المصدر، احذفها: 100"
-   ]
-  },
-  {
    "u": "https://www.elbalad.news/7172518",
    "t": "أحمد شوبير: بيراميدز قطار لا يتوقف.. وأصبح منافسًا بقوة على الدوري ودوري أبطال أفريقيا",
    "title": "أحمد شوبير: بيراميدز قطار لا يتوقف ومنافس قوي على البطولات",
@@ -3404,6 +3365,44 @@
    "at": "2026-12-01T00:06:36.909956+02:00",
    "ok": true,
    "type": "publisher_rss"
+  },
+  {
+   "u": "https://www.masrawy.com/sports/sports_news/details/2026/12/1/3087691/%D9%85%D9%88%D9%83%D9%88%D9%8A%D9%86%D8%A7-%D9%8A%D9%83%D8%B4%D9%81-%D9%83%D9%88%D8%A7%D9%84%D9%8A%D8%B3-%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%88%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%85%D8%B9%D9%87-%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%A7%D9%84%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D9%86",
+   "t": "موكوينا يكشف كواليس تواصل الأهلي والزمالك معه لتدريب الفريقين",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": [
+    "الـ body 419 كلمة بس، لازم 530 على الأقل"
+   ]
+  },
+  {
+   "u": "https://www.masrawy.com/sports/sports_news/details/2026/12/1/3087688/%D9%85%D9%88%D9%83%D9%88%D9%8A%D9%86%D8%A7-%D8%AA%D8%A7%D8%A8%D8%B9%D8%AA-37-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D9%84%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2-%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%81%D9%82%D8%A9-%D8%B9%D9%84%D9%89-%D8%AA%D9%88%D9%84%D9%8A-%D9%82%D9%8A%D8%A7%D8%AF%D8%AA%D9%87-%D8%A7%D9%84%D9%81%D9%86%D9%8A%D8%A9",
+   "t": "موكوينا: تابعت 37 مباراة لبيراميدز قبل الموافقة على تولي قيادته الفنية",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": [
+    "كلمة رسميًا مش موجودة في المصدر، احذفها",
+    "الـ body 402 كلمة بس، لازم 530 على الأقل"
+   ]
+  },
+  {
+   "u": "https://www.youm7.com/story/2026/12/1/%D8%AA%D8%B9%D8%B7%D9%8A%D9%84-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D8%BA%D8%AF%D8%A7-%D8%A8%D8%A7%D9%84%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D9%88%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%87%D8%AF-%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1%D9%8A%D8%A9-%D8%A8%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D9%85%D8%B7%D8%B1%D9%88%D8%AD-%D8%B9%D8%AF%D8%A7-%D8%B3%D9%8A%D9%88%D8%A9/7639865",
+   "t": "تعطيل الدراسة غدا بالمدارس والمعاهد الأزهرية بمحافظة مطروح عدا سيوة بسبب الأمطار",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": [
+    "الـ body 383 كلمة بس، لازم 530 على الأقل"
+   ]
+  },
+  {
+   "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0tckxUY3ItRERXM2ZhVU5pY1ZLRnFSaFA5MjJQenJaRjVqTVJ4YmpZUlFneGkyb1c3S2dJRzhfYTVmTzFUM0F0bWVHSlNsQVVTTEFR?oc=5",
+   "t": "مصارف الإمارات تحث المتعاملين على ترتيب التحويلات قبل عطلة عيد الاتحاد - https://emirates24.net/",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": [
+    "الأرقام دي مش موجودة في المصدر، احذفها: 2، 3",
+    "الـ body 305 كلمة بس، لازم 530 على الأقل"
+   ]
   }
  ]
 }
