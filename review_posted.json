@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "Here's how much the Samsung Galaxy Fit4 will cost",
-   "url": "https://www.gsmarena.com/heres_how_much_the_samsung_galaxy_fit4_will_cost-news-75612.php",
-   "at": "2026-11-25",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (563 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
    "title": "Oppo Find X10 Pro Max gets optimized Blackmagic Camera support - GSMArena.com news - GSMArena.com",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLWNETzY4WGFXMzNwSlVydEs3UVdEVEhaTmVDcDZoTUlpbjZ0bnJfbmo1cEhfblg5RjlzYzZjR0d0UzhDbnR0eS1zWXlaVHdVdExvVktmVk1jb255Mk80N1hvMkJrNlpRUnFVU05jeDlsd3V3QlNSVnNOTzhlZU1raDBrdC0yUFpPdWFUVjVkOWxwSjZuX21UQnlMVFk3amhmWXJUc9IBoAFBVV95cUxPZ2pCTldCTmVCeW1PcC1PLTFBMl9ROVd2RUU3ZWZXN1FZaGxxUmJVZFJRQkt0VDItMTBaQnN3bUtkTVl0RU9LYUNzWU9rejFleDVSVmdydFpjeFF2V3o5WGx5ZngwbDRzOVpfQXFfWXFsRjlCYTU3QjRPQlZHVml4bm9NTW5BUzR4eFRmVE80SU1mXy0tUGkycGFnblhmZ1NK?oc=5",
    "at": "2026-11-25",
@@ -3185,6 +3176,17 @@
    "at": "2026-12-01",
    "ok": false,
    "reason": "Model code [17] with variants set() found in review: مراجعة شاملة لهاتف Xiaomi 17 Ultra: وحش التصوير بمعالج خارق"
+  },
+  {
+   "title": "هاتف تكنو كامون سليم 4G: السعر والمواصفات الكاملة",
+   "cand_title": "TECNO Camon Slim 4G: Price, release date and full specs - TechCabal",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9rd2Z2ZzNORnV6YjE3eTVtdVROWmprTkE2eU9pMWZLbnRMVkQ2bGkxakVHRy04VEx1ZmQwUUg5Uzd2QkhMZzNONGh6TWh1WUoxU0hvLXFOamZwcjFWcGh0QWtOX1NQTW1XUlRyYVU2d0JFT2ctQ0xqMWFsQnU?oc=5",
+   "raw_photo": "https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/12/TECNO-Camon-Slim-4G.webp",
+   "post_url": "https://www.review-mobile.com/2026/12/tecno-camon-slim-4g-specs-price.html",
+   "at": "2026-12-01T16:26:35+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "تيكنو"
   }
  ]
 }
