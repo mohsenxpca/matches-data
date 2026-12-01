@@ -1,35 +1,6 @@
 {
  "done": [
   {
-   "title": "Leak suggests the iPhone 18e will have a revamped rear camera design - Mashable",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9OajhDSGh4SVI2NjRrMHdtSkJyaktGdmNyNXBQMHBQckpoVE9QeHhYTUNiMloycmM5aDd6S1JKSTdZVUVxYkcwODlLd3ZFMEJfU1FGN1VER044eDk1dDRYaTRrendaY1lIYldzZ3RKdmc3U2pMNHdlSE1yNA?oc=5",
-   "at": "2026-11-25",
-   "ok": false,
-   "reason": "Phone '18e' already covered in: تسريبات iPhone 18e: المواصفات والأسعار وموعد الإطلاق"
-  },
-  {
-   "title": "أزمة خط الشاشة الأخضر في جالاكسي S21 FE وفاتورة باهظة",
-   "cand_title": "Older Galaxy S21 FE Green Line: ₹31,320 Quote After Update - shattered.io",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTS1SeHNPOF9BTHR2QVJvY0hzeHlGUTRmb1JTY0JXUnNYOEh0YXN1Q1NwTHM4bnV2VFZBc2swSzFXTXNEeUlwdVhzRVRDa0lLbWRlZGJjYWtPQ3ZRbE5SSnBPelZLbXlJck1PUnUzYm1QOU5FMHVTLVNLMVdmRXJaT2x2aVpNN0swRkM4YkN5d1gxY1U?oc=5",
-   "raw_photo": "https://shattered.io/wp-content/uploads/2026/11/samsung-galaxy-s21-fe-5g-green-line-update-31320-rupee-quote-nov-24-img13.webp",
-   "post_url": "https://www.review-mobile.com/2026/11/galaxy-s21-fe-green-line-crisis.html",
-   "at": "2026-11-25T01:58:08+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "سامسونج"
-  },
-  {
-   "title": "مراجعة Ulefone Armor 35 Pro: هاتف متين بإضاءة كشاف قوية وكاميرا",
-   "cand_title": "Ulefone Armor 35 Pro",
-   "url": "https://www.gsmarena.com/ulefone_armor_35_pro-15101.php",
-   "raw_photo": "https://fdn2.gsmarena.com/vv/pics/ulefone/ulefone-armor35-pro-1.jpg",
-   "post_url": "https://www.review-mobile.com/2026/11/ulefone-armor-35-pro-review.html",
-   "at": "2026-11-25T02:27:15+02:00",
-   "ok": true,
-   "kind": "review",
-   "brand": "اخرى"
-  },
-  {
    "title": "كيف تحول هاتفك الأندرويد القديم إلى قارئ إلكتروني ذكي؟",
    "cand_title": "I stopped buying Kindles once I turned my old Android phone into the perfect ereader - MakeUseOf",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdlJ4SUNoN0lOYkxhcWhURTd5Nl83T0IyOVZmWXFrZTdWSnliZ2xBMVhWVVdOR0ZVLUJ2a0xoTXRRcUs3V0pBSG5fSjJGNHlNUTNISmppTlJDa3VfVE03QzE0Ym94cHIwcHJqMHZISjVIRHEzbzBUTTh4NjBLT2ppMW1CZW5peXljNURzN242SlhXNllESFNTekpJM3I1UWtDSU5qdUFjRWNoT29xaTlkUw?oc=5",
@@ -3193,6 +3164,31 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (493 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "Leak reveals the camera specs of the vivo X500s",
+   "url": "https://www.gsmarena.com/leak_reveals_the_camera_specs_of_the_vivo_x500s-news-75715.php",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Phone 'x500s' already covered in: تفاصيل vivo X500s المسربة: هل يغير قواعد أداء الهواتف الرائدة؟"
+  },
+  {
+   "title": "Xiaomi's Fourth Price Hike of the Year: 18 Fold Up 1,000 Yuan as Memory Cost Pressure Passes Through to Consumers - BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WQlpxNzdmXzhrYUgtaHRjUEZpSEM1emZPOG91N3VweDFTcUMxVTJtWnJIZFUzMVRiS0tjbVhfamFNV1FxNjRjZmI0all6VHRiZWp3SkYwejgtNWFQNGU1eUp2VFJxdXJUMUpOQWlVTlBNUEJ6NXc?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (687 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "iPhone Users Report Google Authenticator Crashes After Latest 5.2.2 Update - Tech Times",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVTRVdXJ4SG5FVDNBSVhCWTBSbHZqZVZZT004a0Izb3pGXzJ1LVRxWk5HYzJURHp1R2lwdjBQc1pKdVA1T1ltZG5WX0JPVkNTRFhvaFM3UFMtSWd1WGpCbDR0S1lxUU52OEhiMUFQZ0piTlRaRnFvdVFuTjhPYXB5VU5zOXd0d0diMkQxRTc2UTN4RHZITk9uX3loaUREQnhBenVxV3RxcU5Mc0ZZd2lEaDlwNkNselYxYWluU09pYlFrS1NfQXc?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (633 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
    ]
   }
  ]
