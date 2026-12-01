@@ -1,20 +1,6 @@
 {
  "done": [
   {
-   "title": "Redmi K100 flagship may arrive next year with Snapdragon 8 Elite Gen 6 and triple 50MP cameras",
-   "url": "https://www.gizmochina.com/2026/11/25/redmi-k100-flagship-may-arrive-next-year-with-snapdragon-8-elite-gen-6-and-triple-50mp-cameras/",
-   "at": "2026-11-26",
-   "ok": false,
-   "reason": "Phone 'snapdragon 8' already covered in: موتورولا تحيي سلسلة Moto One بهاتف خارق بمعالج Snapdragon 8 Gen 5"
-  },
-  {
-   "title": "Redmi Note 18 secures 45W charging certification",
-   "url": "https://www.gizmochina.com/2026/11/25/redmi-note-18-secures-45w-charging-certification/",
-   "at": "2026-11-26",
-   "ok": false,
-   "reason": "Phone 'note 18' already covered in: هل تستحق سلسلة Redmi Note 18 الانتظار؟ بطارية عملاقة وشحن سريع"
-  },
-  {
    "title": "Galaxy SmartTag3 vs AirTag 2 vs Pixel Tag: Which tracker is best for you?",
    "url": "https://www.gizmochina.com/2026/11/25/galaxy-smarttag3-vs-airtag-2-vs-pixel-tag-which-tracker-is-best-for-your-phone/",
    "at": "2026-11-26",
@@ -3188,6 +3174,22 @@
    "at": "2026-12-01",
    "ok": false,
    "reason": "Recent story overlap on key terms ['product', 'december', 'products', 'featuring']"
+  },
+  {
+   "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread - The Hacker News",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5GbHdwMUctcnFBTlVHbGlKLWZnVmV2dGF1bGM0cHRmcVVDLXZzWW5qUlBpMVNaTVUweTJWZkp2MEFRSDh5eUdZa2t2MGlvb01TZXVjRC1xVW1SZ21OR2dVUnpkaTRZSnBvenhJNzIwTjdIdWNvaXN1WGh5clQ?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (583 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "New Android Malware Can Livestream the Screen From a Victim's Phone - PCMag UK",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZzZvRjVkeFFYbmo3aWZwQlhtSEMtQ21Ec0VaODVndDZ1bnkwcEI3YzVMZ2RpY2NVUDZjRElIN3U3RjhhZTV4Mm8td2xlcnBNbjRTRW52dTZkUGlQdVJfdndmbWlpQTdIRkRkVUQ2ZFRZWEs3akoxbjhUUi1Ma0g1clNOdVJRXzBVOURvMWFvU1BvT0RqZ0hjSzZnLTZSTDVCeUZadFlB?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "out_of_phone_scope"
   }
  ]
 }
