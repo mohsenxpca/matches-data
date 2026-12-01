@@ -1,54 +1,6 @@
 {
  "done": [
   {
-   "title": "Honor Magic 9 Pro Max debuts globally with dual 200MP cameras, SD 8 Elite Extreme Gen 6 & 8000mAh battery",
-   "url": "https://www.gizmochina.com/2026/11/24/honor-magic-9-pro-max-launched-malaysia-specs-price/",
-   "at": "2026-11-25",
-   "ok": false,
-   "reason": "Phone 'sd 8' already covered in: تسريب مواصفات Realme GT 7 Pro: كاميرا تحت الماء ومعالج SD 8 Elite"
-  },
-  {
-   "title": "OnePlus strips US website of products as its exit from the market becomes more final",
-   "url": "https://www.gizmochina.com/2026/11/24/oneplus-strips-us-website-of-products-as-its-exit-from-the-market-becomes-more-final/",
-   "at": "2026-11-25",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (563 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "Deal: the Samsung Galaxy Z Fold8 is $350 off during Amazon's Black Friday sale",
-   "url": "https://www.gsmarena.com/deal_the_samsung_galaxy_z_fold8_is_350_off_during_amazons_black_friday_sale-news-75619.php",
-   "at": "2026-11-25",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (692 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "Huawei Mate X8 launches with a magnetic controlled flattening hinge system",
-   "url": "https://www.gsmarena.com/huawei_mate_x8_launches_with_a_magnetic_controlled_flattening_hinge_system_-news-75620.php",
-   "at": "2026-11-25",
-   "ok": false,
-   "reason": "Phone 'x8' already covered in: مراجعة POCO X8 2026: بطارية حتى 9000 ومقاومة IP69K وشاشة AMOLED والسعر"
-  },
-  {
-   "title": "Deal: the Oppo Find X10 is £200 off",
-   "url": "https://www.gsmarena.com/deal_the_oppo_find_x10_is_200_off-news-75616.php",
-   "at": "2026-11-25",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (562 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "I picked up my Galaxy S25 Edge again: Samsung should bring it back",
-   "url": "https://www.sammobile.com/opinion/i-picked-up-galaxy-s25-edge-again-samsung-should-bring-it-back/",
-   "at": "2026-11-25",
-   "ok": false,
-   "reason": "Phone 's25 edge' already covered in: مراجعة سعر ومواصفات هاتف Samsung Galaxy S25 Edge"
-  },
-  {
    "title": "كيف تجعل خلفية هاتفك متحركة في سامسونج؟ 3 طرق سهلة",
    "cand_title": "3 ways to make your wallpaper move on a Samsung Galaxy phone",
    "url": "https://www.sammobile.com/news/3-ways-make-wallpaper-move-samsung-galaxy-phone/",
@@ -3203,6 +3155,53 @@
    "at": "2026-12-01",
    "ok": false,
    "reason": "Recent story overlap on key terms ['flex', 'motorola', 'razr']"
+  },
+  {
+   "title": "Real-life images of the Motorola Razr Flex have leaked - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcTlMZldvNzNaZ08tQ1NWNmtNZ2s0RFNidHQySmhLTWd5MGs1OUJ0OGNKd1drWnB0S1BDVEx6RUJHdlpSWkF2RnBjRFZ3dmdFbjlSSWpmQVhVM2tVTXQ1dlB1b3cxd0lnNDVjZWRucm9uYTJmQTY5ZXhYMzFPS0Y1dGFVUUpKdFFrZlQ0TjVISHJrOGI4MlgxadIBlAFBVV95cUxOUTQ2Umo1SjZfZkJ4T1NCTWV3Uklpdjh2VEtqZ0RjUnB5amRZSHVHNno5cWVjQ1FPcF9odFFneGhKdnE1VWxoZWI3c1hsVU1lRmMyT2R0VFdhNzRub05QQldDT1BZU0lsMTlNVXhGNWhUZGdTSDIyR2tIN09rUTNiYW83cWZjR25xak5QcVU5RnBwYmFG?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['life', 'flex', 'images', 'motorola']"
+  },
+  {
+   "title": "Samsung Galaxy A18 5G certification reveals its charging speed - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObUszdkNSZC16ZEQxNVJNd2RPZ0VMdlRNbmFHSm5UcVFISWNjVXQxWXU4Yk1iZkdneml4QmtzRl9zeU1vTldrNE55VXZLRFB0d0tSNVZrT3BBbng4TVVqQjAzNnVKeG04UlhVNFNJZHgwTWFCdllVLS1rNkFwbEtuMU1VQlpZTWdIXzBjeE9uT1owcHBvSEdfdU5GRnRZd3VBQmZ3ZNIBoAFBVV95cUxOci1HQXQyamoyME5iMU9fUjhHbktqM2ZjRFN1ZFNiNExuMkFjWU5oOXpQaDhfSXM2amJoV0kzcDI1Q29CZ0lsNldRTk5WRkNWS0IyeDQ4UDZldmQ2MW5uVmtodWdRRG9yVWRoRFNNMUNXUnJEMzJQNlFKb3JwdlpqakxEZGg4WC1rUk5fSGUzZG9lSHZkdEtIQjNMbVp3OHI1?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['galaxy', 'reveals', 'certification']"
+  },
+  {
+   "title": "Kyocera Echo Was the First Dual-Screen Smartphone to Let People Multitask on a Single Phone in 2011 - TechEBlog -",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa2g3OEZYdDlKc3dwZmM0X1lfQ1d2TWZQMEk2WldJYkNOTDNyaHZXU3NaOTBycnJrZnlrejQ4NzloZEZvSjdLbTRkZzh4Y2ZWUGVrNmFxNUx5dWRlcllNTlF2c0hKd04zOHJWaTcwemo1eENPbkEzajZpOXkzTVBick84N0lNMmdzQjRFbzlVUm9BZw?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (602 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "Qualcomm's 2027 flagship chip may drop the faster phone memory this year's chip just added - Techish Kenya",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLWZoM1QydkF6NUJ1U1ZkRkF5eWprTWRXRWpFTG9vSUdKRVdmdFM1YXFLT1ktVnFycW5vdzB6ei1Wcml1cjZDdWtOTF9vR0hMM1dkd2FKaEV3SEU5cWxaaGVNeE5mb2R3c2xmY0luVU9DakVzLTBmdVhCT1RfbkplRlJWMVI?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (613 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)",
+    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
+   ]
+  },
+  {
+   "title": "LG launches app to manage e-paper signage from phone - IT Brief Asia",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQREROU1FOMVZFZTBiOTZ3M0psNGdiYnZBRS04cUFPbDB6eElidjdQcGpNQlY2RWJsc09wcXViMUtHMEdrb0plekRGcFlFT182RU4zLVFjdkZSaEpuX2o3eFJLaVl5X0pPTFBESlYzdWljNkZuNVBUc1A2cUhFb2pQb2tTWkNqdw?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "ItemStage Restoration Software Puts Contents Pack-Out Chain of Custody in a Native iPhone and Android App - Local 3 News",
+   "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOWnZkZ0tOdW12aGN5SWFNRmxMMTJTVW9YOUtBRVNKaXdTWkRQUllCNHktcnNZTVhFd1p2WW9PQ3F6ZHA1UUtrelBkZ0RRNzFxNElNZTJ0amV0aFNfdUllNnJMcFl6dUpna0ExWEZXU2wyUl9NNXFaTTZ6aC1SQ1VoNjd0UGx0dFFuaXNxaEh4RG5jOTJoZjg4R1I5S2ZaNUFBc2FlN3JTVGtBa09WOFg2QXo4TmpndmI4dXRHRWdUWndwVzN0QUNiSEQxVEgwbG5GWlJuTzRVWjRhZ3pNSWM1a2gtUFNIVHVLOHhkRG1FU2JVbXQxbVVkN3ZJRFVhS0tpYTY2WmpTMVlGdXduM1JEN0ZRSU5qWUQwTklGYkNiZl9BVlpLUXNSWA?oc=5",
+   "at": "2026-12-01",
+   "ok": false,
+   "reason": "out_of_phone_scope"
   }
  ]
 }
