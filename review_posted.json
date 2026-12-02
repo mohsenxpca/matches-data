@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Here's our first look at OnePlus' next Nord - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbWo1TDRDXy1mZXM3Vk1xMzQwOGZCSHAxNTQ3M1RoMVZfTnpJU0ZyZndjcDZLSlVhMHBjSndTdnY5SVY1UXUtS1R6azVIWHp0aHA0RmpzX0NXYnc0UjliSU5PbDdDYUtOd2dxRHlBNDN0R2QzY3JjdHBkSnp2U1VUN21UT1ItUTRZ0gGEAUFVX3lxTE91RTVkdTVvWjloQmZER1MzbWRPSE9UVzdQNzJRclpHWXUzLUN6TkVzVTJGX3RGdExsdG5jRkFUSDluNHR1OTBsWDFZUVVaLVdvZkNXZFdIMldfUnBfc3l5ODZtZ2JpblJwcERtVG1PMVVROURKVkJmdlpHNkpiSVhYeUw5aA?oc=5",
-   "at": "2026-11-26",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['look', 'nord', 'oneplus', 'next']"
-  },
-  {
    "title": "Oppo Find X10 Pro Max gets optimized Blackmagic Camera support - GSMArena.com",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLWNETzY4WGFXMzNwSlVydEs3UVdEVEhaTmVDcDZoTUlpbjZ0bnJfbmo1cEhfblg5RjlzYzZjR0d0UzhDbnR0eS1zWXlaVHdVdExvVktmVk1jb255Mk80N1hvMkJrNlpRUnFVU05jeDlsd3V3QlNSVnNOTzhlZU1raDBrdC0yUFpPdWFUVjVkOWxwSjZuX21UQnlMVFk3amhmWXJUcw?oc=5",
    "at": "2026-11-26",
@@ -3181,6 +3174,15 @@
    "at": "2026-12-02",
    "ok": false,
    "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "Honor phone with 13,000mAh battery and 7-inch OLED screen leaks",
+   "url": "https://www.gizmochina.com/2026/12/02/honor-phone-with-13000mah-battery-and-7-inch-oled-screen-leaks/",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (661 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
   }
  ]
 }
