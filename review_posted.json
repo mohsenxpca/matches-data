@@ -1,20 +1,6 @@
 {
  "done": [
   {
-   "title": "Huawei Mate X8 vs Xiaomi Redmi K100 Ultra",
-   "url": "https://www.gsmarena.com/huawei_mate_x8_5g-15022.php||https://www.gsmarena.com/xiaomi_redmi_k100_ultra_5g-15106.php",
-   "at": "2026-11-27",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['redmi', 'k100', 'ultra']"
-  },
-  {
-   "title": "Honor Choice T20 vs Huawei Mate 90 Air",
-   "url": "https://www.gsmarena.com/honor_choice_t20-15105.php||https://www.gsmarena.com/huawei_mate_90_air_5g-15099.php",
-   "at": "2026-11-27",
-   "ok": false,
-   "reason": "Phone 't20' already covered in: هونر تشويس T20: بطارية عملاقة 7000 مللي أمبير وأندرويد جو"
-  },
-  {
    "title": "Galaxy S26 FE drops to a record low with $200 off",
    "url": "https://www.androidauthority.com/galaxy-s26-fe-record-low-deal-3740545/",
    "at": "2026-11-27",
@@ -3181,6 +3167,20 @@
    "at": "2026-12-02",
    "ok": false,
    "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "iQOO 16s' full specs revealed as pre-orders begin - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBwbnBjMF9fSXRYSTBaMXVXM0U1anY1U3E5UzZjWEY5NTRoY1RKMzNjSDJoQ1ZmX3dIZ3NDVmFTOTNwZUUyZFlpRHJYUjZFNHJfSGpGRTVRWi1RSHE2bi05WmVwSnJXNWhpUmlz0gFnQVVfeXFMUHRwWEVRYjU5RmRtU2FKU3JMclVNZDlxemVzajE0ZHhYUEhBbFdfYmU2NF84bWNhU3VRMkEydTFJdmtkdkFMT1JxX3Zoak9OZUpzd3BQdHVHTkNHQk5xdFdMZFpXOFlIMA?oc=5",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['begin', 'revealed', 'iqoo', 'orders']"
+  },
+  {
+   "title": "WhatsApp Warns Some iPhone Users to Update iOS: What to Do if You’re Logged Out - TechRepublic",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWGNrSWpqTmhHbW00a0lIeXNuZXo3T1FubWdCTDcxZldIZ294MzI0N3g5T2ZjdjRIdGlkMnB3S2oxUXhtTnFJM1BuRVRnTkhqSkJqbm10Z0FKRktsMzBkM3J1dFBEZ0JwNzRWeVFlY0JjdkxiYXZjVUszbVV3R2lES2EtS0FwYktEeGlBYnln?oc=5",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['iphone', 'whatsapp', 'users']"
   }
  ]
 }
