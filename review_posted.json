@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "'Enough Phone' is stuffing a bigger battery, more RAM & storage into its small Android phone at no extra cost - 9to5Google",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ1ZOemJiZXI5VjRXdkZ5V2N0OF9MY19wbEl4NlZzVFFjbFpYcVRNVFExb21SNGRMYzhlQVIyaThvUTNfSVM0UDh1Sk1ka19KSzdCM0V2Mzl0QkFCX0dUWGtJTENMZGhkQ1FjUE1kdmwzSWJSb1o2M2lzUDBma21KSllWdVBXdHNqS2w3ZkZpZWlNUnNaaDRlcFNDX3E?oc=5",
-   "at": "2026-11-26",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['storage', 'enough', 'stuffing', 'bigger']"
-  },
-  {
    "title": "Oppo Find X10 Pro Max launched in Bangladesh - The Daily Star",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSTVfdEFkTEV1NXlCcGF1SWlOOENSeUtaN0dicmNWZ2h3Z3RDT0o4aExJUjBSNlA1bnE3aWhGTGs1QUZKRDZwajVVX25KR0ZPSUE3WC1Gb25WSEhhV05IWWJpME1NTU5Pc1NPaXBmeHh0OTROdDJtcmNlc0dlOEEzczVGZjlHemNxY1lUX2MwNkpuOGF2M3BnQjlzRGRfbFBR?oc=5",
    "at": "2026-11-26",
@@ -3187,6 +3180,13 @@
    "ok": true,
    "kind": "news",
    "brand": "سامسونج"
+  },
+  {
+   "title": "Global Oppo Reno 17’s chipset, RAM get revealed via Geekbench listing",
+   "url": "https://www.gizmochina.com/2026/12/02/oppo-reno-17-cph2975-geekbench/",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": "Phone 'reno 17' already covered in: مواصفات Oppo Reno 17: وحش البطارية بكاميرا 200 ميجابكسل"
   }
  ]
 }
