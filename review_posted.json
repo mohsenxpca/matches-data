@@ -1,17 +1,6 @@
 {
  "done": [
   {
-   "title": "هاتف ذكي جديد لكبار السن بكشف الاحتيال وGemini",
-   "cand_title": "Japan's FCNT Unveils Senior-Focused 'Rakuraku Smartphone F-53G' With Scam Detection and Gemini - BigGo Finance",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45ZHhkai1IaGZNWnVpN0VMZ3FJeUl3R29feHdGV1Z0ZEdRT0NianlpamM3X253QlBQWFJ6Q3IweXZBQ0N5bkdyOVZLWHBIM3p1WVVpSlQ5dUNZd2xmSkhiMjJRMTFGLUdMU19CTHNKa0ttVGM5Z1E?oc=5",
-   "raw_photo": "https://img.biggo.com/1JzZbnksJ_mqos1R1Wja3f-B0Kwht7eTFzi1rJZQm-w/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTExL2FiOTRjNDUxLWY2MDQtNGRlYS1iZDdlLTNiMGU5Y2M1ZGI1YV8xNzk1NjY2OTE0X2RlZmF1bHQuanBn.jpg",
-   "post_url": "https://www.review-mobile.com/2026/11/fcnt-rakuraku-smartphone-f-53g.html",
-   "at": "2026-11-27T01:00:55+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "اخرى"
-  },
-  {
    "title": "تفاصيل رلمي 17 برو.. بطارية عملاقة وتصميم جديد كلياً",
    "cand_title": "Realme 17 Pro Specs Surface: 10,000mAh Battery and Redesigned Look - hi-Tech.ua",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVjR3dTE4aEpEQmYtQnZiajNKNDZmeFNWMy1XVnJtVlBJVXgzOXlTNEZnNzk5bVE0UGdsekMtNGswNzVUdjJycTJXVDNOeXZTQUdfSTlpREU1NGhiRW51RnFwRFIxZkJRTGxpcm9SOVNvWTNhNm4wWnA3Y1djdFdzR2tRcFFrMXE5a0FaQmZBTUU?oc=5",
@@ -3183,6 +3172,17 @@
     "طول المقال قصير (467 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)",
     "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
    ]
+  },
+  {
+   "title": "برمجية خبيثة جديدة تهدد أندرويد بالسيطرة على شاشتك",
+   "cand_title": "Creepy new ‘TZRat’ Android malware can secretly stream your phone’s screen to hackers — what you need to know - Tom's Guide",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPU2RkOXRObnhJQk1DaG5mMzZjWmVxX19melAxQkxsR1YtbDhxb3R5c1JBLXR5TDllbXVLZlFPSUdLQ1pzN2ZRd1laNGs2UU9zVms2TGJ5OEZld2FpbTFoRU9RdzZmYUpXdEgtWWtrQWJfSFNwTkE0T2ZSdU5JNGloZk5FZVN5U1FEdVpXbEhDTUtFek10S0I1SEx2M3dtay15RG9TdmhyV1Y1VDN2cjRyOTVOalU4ckNXbDJMVDV6V0xiR1BHZ21LQVZWRXphemxWcFBIM1J6SkJGNDA0dWFzSFBkSQ?oc=5",
+   "raw_photo": "https://cdn.mos.cms.futurecdn.net/Jzwhquu4gv5ZQF336dDbZE-2000-80.jpg",
+   "post_url": "https://www.review-mobile.com/2026/12/tzrat-android-malware-screen-streaming.html",
+   "at": "2026-12-02T22:51:40+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "اخرى"
   }
  ]
 }
