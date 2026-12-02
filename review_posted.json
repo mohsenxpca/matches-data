@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "Umidigi A75 Pro",
-   "url": "https://www.gsmarena.com/umidigi_a75_pro-15104.php",
-   "at": "2026-11-26",
-   "ok": false,
-   "reason": [
-    "العنوان مكرر أو قريب جداً من مقال منشور: مراجعة Oppo A7 Pro: المواصفات الشاملة، السعر، المميزات والعيوب"
-   ]
-  },
-  {
    "title": "5 Google apps I uninstall on every new Android phone - How-To Geek",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbnZJN2pPbjNVU3ZHTTZVYWk5Nk80el95MEJvWWp4Ymx5QW9JSHBxLUM2LWlYcjJFS25NM3kxZUMyeks5S3RydUlKalpKZEVjcERnOThRak1xbkVVQ2hZVUY2TlBhWDhzREs5VWtramlaMDAyd0RsZ2t2Y0NNVll4U2I2WmxaQQ?oc=5",
    "at": "2026-11-26",
@@ -3187,6 +3178,15 @@
    "at": "2026-12-02",
    "ok": false,
    "reason": "Phone 'iphone 18' already covered in: موعد إطلاق iPhone 18 و iPhone Air 2: تسريبات تكشف خطة أبل الجديدة"
+  },
+  {
+   "title": "Samsung Galaxy Fit4 to be lighter than the Fit3, feature a bigger screen",
+   "url": "https://www.gsmarena.com/samsung_galaxy_fit4_screen_size-news-75730.php",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (634 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
   }
  ]
 }
