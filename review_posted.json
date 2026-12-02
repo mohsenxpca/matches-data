@@ -1,24 +1,6 @@
 {
  "done": [
   {
-   "title": "Realme 17 Pro live photo reveals design in matte black",
-   "url": "https://www.gizmochina.com/2026/11/26/realme-17-pro-live-photo-reveals-design-in-matte-black/",
-   "at": "2026-11-26",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (682 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "WhatsApp Finally Launches Scheduled Messages for iPhone and Android - The Mac Observer",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOa3RvU19RMk5DSnhxYmJpYl9QZVFvRnZTUGR6SGVISktRU0s3Wk5VNk1tWWRkU01Hd1M1OVBqY1NaNlJLcm9FLTg2VVROcVVPc1pyMUxMVE5CaHBoc2J4cElJamRIa21zNkREdjBRcDBtRnE4R0FiX2FiWUZ4NmVUa1pvVGRMSXpFYVF2OXJwbW9RczlDS3J3bC1UNk05dWFRUUs0?oc=5",
-   "at": "2026-11-26",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (693 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
    "title": "Huawei Mate X8 officially unveiled: specs, prices, and release date - mobidevices.com",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1EVVBGMTJyM0dYMDBRTl8yb1k4NkF0S1YwR1BHOGMta0l0MEN3N0F0cWl0c0R1RjJyR3U2aF9zZzlhdTA0QjFZTFpLRHdqdmYzeERn?oc=5",
    "at": "2026-11-26",
@@ -3188,6 +3170,22 @@
    "at": "2026-12-02",
    "ok": false,
    "reason": "Phone 'x10' already covered in: فرصة ذهبية: خصم 200 جنيه إسترليني على Oppo Find X10 بمناسبة الجمعة"
+  },
+  {
+   "title": "vivo V80 FE goes official with 50+50MP cameras and 7,000mAh battery",
+   "url": "https://www.gsmarena.com/vivo_v80_fe_goes_official_with_5050mp_cameras_and_7000mah_battery-news-75732.php",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": "Model code [v80] with variants {'fe'} found in review: مراجعة شاملة لهاتف vivo V80 FE: مواصفات عملاق الفئة المتوسطة"
+  },
+  {
+   "title": "I pushed Qualcomm’s new Snapdragon to its limits with PS2 and PS3 emulation",
+   "url": "https://www.androidauthority.com/snapdragon-8-elite-extreme-gen-6-emulator-test-3738262/",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (676 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
   }
  ]
 }
