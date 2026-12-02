@@ -1,52 +1,6 @@
 {
  "done": [
   {
-   "title": "تحذير أمني عاجل لمستخدمي تطبيق Pancake: كيف تحمي بياناتك من",
-   "cand_title": "PancakeSwap warns users of fake Android and iPhone apps - Crypto Briefing",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aQjNGZ1RsalgzQmRzTnNHdUgyZFJORkVWa1B4a2RNTEFXdU9qSzV3S0xyNTVaTTEzREtoSUZNSlBLY1czd24wRk4wdHZUeUxMUUg2UXpGelYtdEctUFhBSmt5WE5RUEZpWmM5Qzl0UQ?oc=5",
-   "raw_photo": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/25083707/library-pancakeswap-warns-users-of-fake-android-and-iphone-apps-800x450.jpg",
-   "post_url": "https://www.review-mobile.com/2026/11/pancakeswap-fake-apps-security-warning.html",
-   "at": "2026-11-26T03:18:39+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "أبل"
-  },
-  {
-   "title": "This brand is bringing the most surprising Android trend of 2026 to a budget smartphone - Yahoo Tech",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNjlLTUxhbEdsdzgyd0I4ckFjNTU0anBsUWdpWE02b1kxY3U1bk82SU1VRlEyYTFTckZNc1NUREJBNVBYY0RYLU43a1RZb1FsU29MUmNENlh0NmQwVUpvZy01MU16ZklyQlliWjBXNmpBSWZNYUNIUzlteEdrZlZvSVBmNVpLanpiSGNLN2lDNWk3NWFJczNn?oc=5",
-   "at": "2026-11-26",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (387 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)",
-    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
-   ]
-  },
-  {
-   "title": "سعر ومواصفات Motorola Edge 70 Neo رسميًا.. كشف التفاصيل الكاملة",
-   "cand_title": "Motorola Edge 70 Neo's price and sale date announced - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJcUh4bDY5dXktUFJfQlZwX3hkUWJyUU5ncllCbU14SjdaOUdMUE5VZGZQejgtdDh0a1BiVHBmMllLaWl5UUZiNnFaQ2tobF9hS3libEVtLWhWVVk1R1plbFdLb2JUQ1hSSWJtbVBpUENGZi1NVTh5RURFaC13ZGPSAX5BVV95cUxPQXcweFI0MXNIajA4dFVjUVJwa0lIaTlyXzlzR0dsUmk3MnR2QzdhNk9HdXR1Q0hmTnJjUHY5NlRLMWZSMG9WVTlOZzNqUU9nM0xwNUhHNDRjcHMtNlM1V1MwNUh5U05jZjk4WkhvbkdVYWQ2WEFJNEUzRGstT3c?oc=5",
-   "raw_photo": "https://fdn.gsmarena.com/imgroot/news/26/11/motorola-edge-70-neo-price-sale-date/-952x498w6/gsmarena_001.jpg",
-   "post_url": "https://www.review-mobile.com/2026/11/motorola-edge-70-neo-price-specs.html",
-   "at": "2026-11-26T03:46:55+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "موتورولا"
-  },
-  {
-   "title": "Redmi Note 18 5G has seemingly been certified, here's its charging speed",
-   "url": "https://www.gsmarena.com/redmi_note_18_5g_has_seemingly_been_certified_heres_its_charging_speed-news-75634.php",
-   "at": "2026-11-26",
-   "ok": false,
-   "reason": "Phone 'note 18' already covered in: هل تستحق سلسلة Redmi Note 18 الانتظار؟ بطارية عملاقة وشحن سريع"
-  },
-  {
-   "title": "نتائج أبل تتجاوز التوقعات بفضل قوة مبيعات آيفون 18",
-   "url": "https://www.masrawy.com/news/tech-reports/details/2026/11/3/3072798/%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D8%A3%D8%A8%D9%84-%D8%AA%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-%D8%A7%D9%84%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%A8%D9%81%D8%B6%D9%84-%D9%82%D9%88%D8%A9-%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA-%D8%A2%D9%8A%D9%81%D9%88%D9%86-18",
-   "at": "2026-11-26",
-   "ok": false,
-   "reason": "Phone 'آيفون 18' already covered in: آبل تستعد لإطلاق آيفون 18 بترقيات ضخمة وزيادة جديدة بالأسعار"
-  },
-  {
    "title": "WhatsApp rolls out stickers with audio on Android and iPhone, How to create your own, add sound, and where to find them - Revista Merca2.0",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYnFBbzlhcVY3c1hTUVVRUWJJb3VxcFNsR1UtbkI1WGZNbzFOVGRGS2NweHcyX1FVei1fMnFMT09tRXo1QzdZUWkyNS1ta1VBSWlxNVJLTmZmMFhMZ3BENnJUUXJfeVVoUldZY050b1V1amlyMG5mTjVmZ290Sm82LWZxWXEwWXRFNFFkdlNLNjRzZnhxRkY2UnlGYjdHczExa1p4UVBHVFBNZ1RIdU1iMGtEVTJxbU9nNzh2RExrbEdTX3AzQXJfNnRlZlZ5emI0WUt4WjkxYlg?oc=5",
    "at": "2026-11-26",
@@ -3193,6 +3147,43 @@
    "ok": true,
    "kind": "news",
    "brand": "موتورولا"
+  },
+  {
+   "title": "vivo V80 FE vs HMD Rise",
+   "url": "https://www.gsmarena.com/vivo_v80_fe_5g-15061.php||https://www.gsmarena.com/hmd_rise-15113.php",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": "Phone 'v80 fe' already covered in: مراجعة شاملة لهاتف vivo V80 FE: مواصفات عملاق الفئة المتوسطة"
+  },
+  {
+   "title": "vivo V80 FE vs Motorola Edge 70 Neo",
+   "url": "https://www.gsmarena.com/vivo_v80_fe_5g-15061.php||https://www.gsmarena.com/motorola_edge_70_neo_5g-15040.php",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": "Phone 'edge 70 neo' already covered in: سعر ومواصفات Motorola Edge 70 Neo رسميًا.. كشف التفاصيل الكاملة"
+  },
+  {
+   "title": "Survey reveals how readers really want to shoot photos on a smartphone",
+   "url": "https://www.androidauthority.com/smartphone-camera-manual-vs-auto-mode-poll-results-3742087/",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (545 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "Honor Power3 will take the battery capacity game to the next level - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX0o5dHhNbndrZXRaWkl4WEtRb0xuNmVsRC1BSWlvalZfMGZmcEJGOFl2c2FFNEtyNmw4V2ZYak96d3JlYW12ZEtUZC11TU85Z2ZRanhKN1pPWjZMZzl1Qi1Db0N3UVdRUkpUclV2ZTM3d1h4ckF3dmdSNy1MaEtrTm9SbWZoZXJOQVMxYTkxWW9TN2FpUlZsSkFxLU9CMmMtUzc1SHpUSTFBQdIBpgFBVV95cUxONVRYZDdwV0RSM0pXdkctVWlKU1k0bUFxOGRINmdvdmJzWS1WZm9NeE52MFdGV2JNU0hGM2N6ajU0cHJWallncVhQTXR1ekFoeWZZQms5MTNHX0tydHlKZ2s4NnBPRWg1Qk5ZbjFTM0p4S0NzWXZxdXFJSjl3WHZWU1QxclZyYnJ4TmoxUHUwMmVBcEdUZWxWR3hLelhjWU5uTU1wdnNR?oc=5",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['capacity', 'take', 'power3', 'next']"
+  },
+  {
+   "title": "vivo V80 FE",
+   "url": "https://www.gsmarena.com/vivo_v80_fe_5g-15061.php",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": "Model code [v80] with variants {'fe'} found in review: مراجعة شاملة لهاتف vivo V80 FE: مواصفات عملاق الفئة المتوسطة"
   }
  ]
 }
