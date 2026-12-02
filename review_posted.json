@@ -1,31 +1,6 @@
 {
  "done": [
   {
-   "title": "Why the Galaxy Z Fold 8 and Fold 8 Ultra are about more than just camera quality",
-   "url": "https://www.sammobile.com/opinion/why-galaxy-z-fold-8-fold-8-ultra-more-than-just-camera-quality/",
-   "at": "2026-11-27",
-   "ok": false,
-   "reason": "Phone 'fold 8' already covered in: سامسونج Galaxy Z Fold 8 بإصدار GTA VI: فخامة استثنائية بسعر فلكي"
-  },
-  {
-   "title": "Galaxy A55 gets November 2026 security update",
-   "url": "https://www.sammobile.com/news/galaxy-a55-gets-november-2026-security-update/",
-   "at": "2026-11-27",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
-   "title": "مستقبل ColorOS 17: مزايا ذكاء اصطناعي مدفوعة وتطبيقات جديدة",
-   "cand_title": "OnePlus reveals ColorOS 17 plans for native apps, paid AI features, and more",
-   "url": "https://www.androidauthority.com/oneplus-coloros-17-ama-native-apps-ai-features-3740647/",
-   "raw_photo": "https://www.androidauthority.com/wp-content/uploads/2026/10/ColorOS-17-on-OnePlus-15-showing-software-screen.jpg",
-   "post_url": "https://www.review-mobile.com/2026/11/oneplus-coloros-17-ai-features-apps.html",
-   "at": "2026-11-27T00:28:01+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "وان بلس"
-  },
-  {
    "title": "Huawei Mate X8 vs Xiaomi Redmi K100 Ultra",
    "url": "https://www.gsmarena.com/huawei_mate_x8_5g-15022.php||https://www.gsmarena.com/xiaomi_redmi_k100_ultra_5g-15106.php",
    "at": "2026-11-27",
@@ -3183,6 +3158,29 @@
     "طول المقال قصير (0 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)",
     "المقال يجب أن يحتوي على عناوين فرعية <h2>"
    ]
+  },
+  {
+   "title": "The iPhone 18: What We Know About Apple’s Spring Lineup - CNET",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOVlVcjZVVU1yVmV0SllZdjZTOGprVnR0dkpIZDNEX3l3RjA1RTB0bFlDNVV3ek1ITlJWZkd6MHVSUXp4LVpXTjAwWGNWVXpzX1R0em5sd3pZNFZYMXFMdTd4N3JoLTdJVjJDdU1nU1IxRTQ3MjdYYVJOQ2pDQnctekhrdVlPTHEyRmFV?oc=5",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": "Phone 'iphone 18' already covered in: موعد إطلاق iPhone 18 و iPhone Air 2: تسريبات تكشف خطة أبل الجديدة"
+  },
+  {
+   "title": "What’s next for Huawei’s HarmonyOS after breaking the 100-million-device mark? - South China Morning Post",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaGtTejdNM2k2dVV2LU1NdFlSRXZsN3JmMWVwN1VwaGRNZ21JX2dlWHRoZ2dndG42SVJvX0doNjYyWUJ2OVlUWGtXOTN6Z0NpOXBwRHNmMDZXVkpMaFJwOXUwRmx6ZzJvTUFWVW9HQTEwckY2UGlhd1Rrb2g3MzU1d2Qxelp6blZQMFNUaTA5RFpTRGp4UU42NmhFdlFidjFtMXZZLURnWTc3UXZ5Z3dKcFFudGx6NDBWcnfSAboBQVVfeXFMTUdUVW9uLWMxWVdGQ0tvR0JoaVBUdDBDZk12aWNFdFZjM2k5aUlILW9ueHR3OEhpRk5uQTRtVm9vdWVxVlY5dy02ZlpvcXJhY2FDZ0FnRDRRT0YwMkdFZ1kybUw1cEI3aFNCYWJHMUtIYV9kMkhGTEZXc3RkdTFzR292WDNHSjdHWGJkbnBjWDNKcXJrRWRkZzBDMlFSaEg5MEt1NDJ1blVMM0F1aUhlYVFiRmJteFE3Uk53?oc=5",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (517 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "WhatsApp starts logging out iPhone users on older iOS versions - Help Net Security",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWUpaR0gxc3lTekhVQkw3TmR3c09MZlJnTDhLM3FqVmtQajBmbERIcWVJcEtqS3JlTWVKYmdWZm1FNW9aSHVHM1lHRXcxZmNMRU8xODczS2M1bWt5WDNxTXJNbGQyb1UtMVY3T21yd1RNUERzQkVCRHNGUnpXM2ZUampJeW8?oc=5",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": "out_of_phone_scope"
   }
  ]
 }
