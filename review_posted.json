@@ -1,31 +1,6 @@
 {
  "done": [
   {
-   "title": "vivo X500s rumored to launch with Dimensity 9600 Pro",
-   "url": "https://www.gsmarena.com/vivo_x500s_rumored_to_launch_with_dimensity_9600_pro-news-75654.php",
-   "at": "2026-11-27",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['dimensity', 'x500s', '9600']"
-  },
-  {
-   "title": "Counterpoint: Smartphone shipments on track for record drop in 2026",
-   "url": "https://www.gsmarena.com/smartphone_shipments_on_track_for_record_drop_in_2026-news-75647.php",
-   "at": "2026-11-27",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (674 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "Here's what the vanilla Huawei Osta O1 is rumored to bring",
-   "url": "https://www.gsmarena.com/heres_what_the_vanilla_huawei_osta_o1_is_rumored_to_bring-news-75642.php",
-   "at": "2026-11-27",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (578 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
    "title": "Redmi K100 Ultra camera details leak, big upgrades incoming",
    "url": "https://www.gsmarena.com/redmi_k100_ultra_camera_details_leak_big_upgrades_incoming-news-75644.php",
    "at": "2026-11-27",
@@ -3182,6 +3157,31 @@
    "at": "2026-12-02",
    "ok": false,
    "reason": "Model code [v80] with variants {'fe'} found in review: مراجعة شاملة لهاتف vivo V80 FE: مواصفات عملاق الفئة المتوسطة"
+  },
+  {
+   "title": "Samsung debunks 5 myths about Galaxy Z foldable phone durability and design",
+   "url": "https://www.sammobile.com/news/samsung-debunks-5-myths-about-galaxy-z-foldable-phone-durability-and-design/",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (646 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "Galaxy Fit 4 design leaks again along with more details",
+   "url": "https://www.sammobile.com/news/galaxy-fit-4-design-leaks-again-along-with-more-details/",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": "Phone 'fit 4' already covered in: مراجعة Galaxy Fit 4: تسريبات التطبيق تكشف المواصفات الكاملة والسعر والمتوقع"
+  },
+  {
+   "title": "Your Galaxy phone’s keyboard has a built-in touchpad that makes fixing typos effortless",
+   "url": "https://www.sammobile.com/news/samsung-keyboard-tip-fix-typos-faster-cursor-control/",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (665 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
   }
  ]
 }
