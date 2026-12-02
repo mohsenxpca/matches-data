@@ -1,24 +1,6 @@
 {
  "done": [
   {
-   "title": "تفاصيل رلمي 17 برو.. بطارية عملاقة وتصميم جديد كلياً",
-   "cand_title": "Realme 17 Pro Specs Surface: 10,000mAh Battery and Redesigned Look - hi-Tech.ua",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVjR3dTE4aEpEQmYtQnZiajNKNDZmeFNWMy1XVnJtVlBJVXgzOXlTNEZnNzk5bVE0UGdsekMtNGswNzVUdjJycTJXVDNOeXZTQUdfSTlpREU1NGhiRW51RnFwRFIxZkJRTGxpcm9SOVNvWTNhNm4wWnA3Y1djdFdzR2tRcFFrMXE5a0FaQmZBTUU?oc=5",
-   "raw_photo": "https://hi-tech.ua/wp-content/uploads/2026/11/4810a435e1d4b9bbec7f4b4c055b8e49.webp",
-   "post_url": "https://www.review-mobile.com/2026/11/realme-17-pro-specs-battery-design.html",
-   "at": "2026-11-27T01:01:18+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "ريلمى"
-  },
-  {
-   "title": "Enough Phone Upgrades Specs Without Raising Price During Kickstarter Campaign - Udaipur Kiran",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZHZnOFNtMEZtQXdXUi1CZmlrX3lhN1ZzdjhZNHJvSkVCRk9YclBCUDN0aVFULTZ4WWVyeHBxbTZyX0k1c0kwRUxOLUctdVJkbW15dEpDRjVNU0hRdzRCaFlQeUpyNlVpQUlrLUxqVnFTa0VKLXMwVi04YThaSU1PN1QzZ3NnQVp0R0EwcXJwdWhiSkR2TWFsenF2SGFGVFVhQkV1RVN3?oc=5",
-   "at": "2026-11-27",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
    "title": "Exciting Huawei Mate 90 Air Specs Leak: A Familiar Upgrade? - PhonesWiki",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMMklqWUpnWDlKcDNzT29Mai1jNE1DVkZsRnM4Uk9mTXFnRXBOWVFrXzZJQ2xrY3JtcF9oeXZGRTRUbFdxOFFCOHd5WVFkc1ZKTy01b09BcE1tLTlGc2FmYUh4UkZRVVZk?oc=5",
    "at": "2026-11-27",
@@ -3183,6 +3165,22 @@
    "ok": true,
    "kind": "news",
    "brand": "اخرى"
+  },
+  {
+   "title": "iQOO 16s specs: a 3x periscope camera and five years of updates on an older Snapdragon chip - Techish Kenya",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSW9rVnJhVGticDBwV2laanRHYVc0ZHRlWU1WLUlWbGw1dlozNVNEX243aC1tdEhhd1ptRUdNRkZpSnJkbGhyUk93RGdnYXpOX3JsMld2LU5qQU5vcHI2bFY2eWc2VjRqcXpJWm5rNzhOR1MwdW4wQk5Kc3dUUHQ2QU1RMFRuR1BTNllZVVJ3eUNBMzc5dWNmSFpsRFVVbmw3UWpOVTlCVi1lSW9QSU9IbG5reElJSFdSS1BwNFMzcFQ?oc=5",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (656 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "WhatsApp iPhone malware: update iOS after logout - NeoTeo",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9BdVpYZ1B2ekliSloxSm15OURHWXZWYlpIMDNWTmExUURWcXotMzdVWFdza0pmTHdwNDNRUUI2eUt4dUk2aUNQaDlpV1hVZ2xPNXVqZElsdEpWTjd3WGpSQWRuVlNDYzV6MTVsRTRranlaRGJudzVVWUZndw?oc=5",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": "out_of_phone_scope"
   }
  ]
 }
