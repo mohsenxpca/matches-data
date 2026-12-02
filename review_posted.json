@@ -1,45 +1,6 @@
 {
  "done": [
   {
-   "title": "Huawei Mate X8 officially unveiled: specs, prices, and release date - mobidevices.com",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1EVVBGMTJyM0dYMDBRTl8yb1k4NkF0S1YwR1BHOGMta0l0MEN3N0F0cWl0c0R1RjJyR3U2aF9zZzlhdTA0QjFZTFpLRHdqdmYzeERn?oc=5",
-   "at": "2026-11-26",
-   "ok": false,
-   "reason": "Phone 'x8' already covered in: مراجعة POCO X8 2026: بطارية حتى 9000 ومقاومة IP69K وشاشة AMOLED والسعر"
-  },
-  {
-   "title": "Apple will likely edge out Samsung for the top spot in the slumping 2026 and 2027 smartphone market - PhoneArena",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSkFzdXNZWWdwRzA2NDR4bFhtb1lMcVlqVDFjME8xX3RyNGJka2xseEpicmxYRFUyTEVvdFJIbGdtT1NiMTJwLVQ1WktBa0VoNlA4STY5S053V0xRR2RSaFY1TFBZdlRfU1NNVFh0M053LXZqOFlaQW56bVVQVXBYOHU2aVRXYnQ0VHR4cHFoYlV0dnl3OFhhUDg1d1RBQVJHM3htcG1WTnNnRUxKclJ4VlZGemV6eUNGWjIwdUhBWUU?oc=5",
-   "at": "2026-11-26",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['2026', 'market', '2027']"
-  },
-  {
-   "title": "مراجعة هاتف HONOR Play 20A: هاتف اقتصادي بشاشة خلفية ذكية ومبتكرة",
-   "cand_title": "HONOR Play 20A review: A budget phone with a clever trick on its back - REVU Philippines",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jUlRnVUNrRXRFRENONWNKR3hKNGQ2MUNsckk4ckVSSnNMQ3Vsc2ZwUS03TFlKdXpfZWdNNzhTXzl5RlBDQzVTT19IaU00N0JrZ1p5eE56cHUza2RvNTNvN1VSaEl4TU41RU9ldkJGZWR4M0p5?oc=5",
-   "raw_photo": "https://www.revu.com.ph/wp-content/uploads/2026/11/HONOR-Play-20A-review-price-specs-REVU-Philippines-b.jpg",
-   "post_url": "https://www.review-mobile.com/2026/11/honor-play-20a-review.html",
-   "at": "2026-11-26T06:41:32+02:00",
-   "ok": true,
-   "kind": "review",
-   "brand": "هونر"
-  },
-  {
-   "title": "iPhone 20 Pro and Pro Max: Everything We Know About the 20th-Anniversary iPhone",
-   "url": "https://www.gizmochina.com/2026/11/26/iphone-20-pro-and-pro-max-everything-we-know-about-the-20th-anniversary-iphone/",
-   "at": "2026-11-27",
-   "ok": false,
-   "reason": "Phone 'iphone 20 pro' already covered in: تسريب iPhone 20 Pro: هل نودع الحواف التقليدية في ذكرى أبل العشرين؟"
-  },
-  {
-   "title": "Vivo X500s could use customized Dimensity 9600 Pro",
-   "url": "https://www.gizmochina.com/2026/11/26/vivo-x500s-could-use-customized-dimensity-9600-pro/",
-   "at": "2026-11-27",
-   "ok": false,
-   "reason": "Phone 'x500s' already covered in: تفاصيل vivo X500s المسربة: هل يغير قواعد أداء الهواتف الرائدة؟"
-  },
-  {
    "title": "Samsung Galaxy Z TriFold 2 leaked with Q9m codename, 2027 Fold 9 launch",
    "url": "https://www.gizmochina.com/2026/11/26/samsung-galaxy-z-trifold-2-q9m-codename-2027-launch/",
    "at": "2026-11-27",
@@ -3186,6 +3147,41 @@
    "reason": [
     "طول المقال قصير (676 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
    ]
+  },
+  {
+   "title": "iQOO 16s' full specs revealed as pre-orders begin",
+   "url": "https://www.gsmarena.com/iqoo_16s_full_specs-news-75734.php",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": "Phone '16s' already covered in: تفاصيل تصميم وألوان iQOO 16s.. هاتف ذكي بمواصفات ثورية"
+  },
+  {
+   "title": "I went beyond Google Play and found these 5 Galaxy Store gems",
+   "url": "https://www.androidauthority.com/best-samsung-galaxy-store-apps-worth-using-3741185/",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['play', 'these', 'store']"
+  },
+  {
+   "title": "Armenia to Revise Mobile Phone IMEI Registration Rules: New Timeline Announced - ARKA-Telecom",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTzNnb05meXNoU0JiYnY3X1hJLVRhMEtBZkZNZTdTV0tVSE9xcGdBaHdsZlZXWTVsbXc3c085NGYyX1NjSjRwb1h3T1JmUGM3c2lIbllGeDV6OXhVVVNrbzIxOUJRNU53emJLVXVGMzkwbEFQUmQxMXVJT292dEVyNjJ0TWdQLWlOVHpReExEM0c2cXBpMGhkOXc1TGM2R0c5dzE5MmVkMzljRkdIekdDdllEMEJZRWk3?oc=5",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "I wish I had installed SimpleLogin on my Android phone before giving my email to every store and app - Android Police",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wUnl1MHFNX2hBVm9jRF9HWUxxQlJsRHdRX29EeWFSNkdtVlVvcWc2ajd0cDloMXBhWGdzRXlhVGp4NXJsQWJlcko1ekV0a2lBWkVLazJibHhldmktdjJKRW1INkVxcHNyY05xTQ?oc=5",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "iPhone 18e design leak: Dummy units hint at a bigger display and Dynamic Island upgrade - Firstpost",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNTJtV2pXYW1DMGlsZ3R3TUVpdDBTUlNLWU5tTnJvbUtwT0tob2FMZDNzRXBZSGgwdFA2dUNjMDhrck9zeUl0eGY1YnRObUlrMUl1VWZUMlZzTXNhVU55d3k3ZDlRYmRJQS1aMTJOcEY1V01LV0dZQTk2UkF4dVJBbFdSNGR4N2dmV2QyMTd3Wk1Td255aGhnWDZ4MVVkaC1xNkNER3IzLTFDUGx0djhENkdqbjh4WHNtODNkVW1GendVR3VpUHo2MlBYZ9IB0AFBVV95cUxQSW9oSU0tZmpZdnhzYWpuY0tEUm9BM01YS19IdnBtN1g5V3p4U2d0cFZkUEVpa3VMR2JoVUQ4VElVM2pQTDdMc00wWE9lZS1yVjJBakl4YkxpbUhrOUd0aWUwVVZ3Vmx1eUQ5SWtBLThaWExPeU80Ui10QVJQRElhTWk5dXBFbTRaSmZoU3ZNT3RVZ3lJWjgydjFkOHRVeXpLemRIVDZ0Z2VpTEg2ckV2Y2tfTVNYQS1sSHRzYU1rWTFnSmY5RzdTZGliSmEwb0l1?oc=5",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": "Phone '18e' already covered in: تسريبات iPhone 18e: المواصفات والأسعار وموعد الإطلاق"
   }
  ]
 }
