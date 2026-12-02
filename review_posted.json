@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Oppo Find X10 Pro Max launched in Bangladesh - The Daily Star",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSTVfdEFkTEV1NXlCcGF1SWlOOENSeUtaN0dicmNWZ2h3Z3RDT0o4aExJUjBSNlA1bnE3aWhGTGs1QUZKRDZwajVVX25KR0ZPSUE3WC1Gb25WSEhhV05IWWJpME1NTU5Pc1NPaXBmeHh0OTROdDJtcmNlc0dlOEEzczVGZjlHemNxY1lUX2MwNkpuOGF2M3BnQjlzRGRfbFBR?oc=5",
-   "at": "2026-11-26",
-   "ok": false,
-   "reason": "Phone 'x10 pro max' already covered in: مراجعة OPPO Find X10 Pro Max: أفضل هاتف ذكي بتسعير خاطئ"
-  },
-  {
    "title": "Honor Choice T20",
    "url": "https://www.gsmarena.com/honor_choice_t20-15105.php",
    "at": "2026-11-26",
@@ -3187,6 +3180,16 @@
    "at": "2026-12-02",
    "ok": false,
    "reason": "Phone 'reno 17' already covered in: مواصفات Oppo Reno 17: وحش البطارية بكاميرا 200 ميجابكسل"
+  },
+  {
+   "title": "HONOR Robot Phone price in UAE: AED 8,199 early listing vs China prices - Tbreak UAE",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yZ3NRS1A2RnZaV2xRSVBXVVVZT3ZlcEVOU2lwaHhTUzh5NGh3MTVlOGlCVmdBMHlYYXYzU1h2MXBpMHZFVHk1WjI4VFZRVEg5STJrSE1pb205dW1Dc1BR?oc=5",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (0 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)",
+    "المقال يجب أن يحتوي على عناوين فرعية <h2>"
+   ]
   }
  ]
 }
