@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Samsung Galaxy A38 Specs Surface: Camera Downgrade and Battery Boost - hi-Tech.ua",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNY1lmWHlERU5Vajg5dXpTLWVaTHc5MjlIQXdRMEhlcVlTUlh6U213NnkwUXFESnpSX0xWSjNWTExUSXM4OHpyb0N2T19WSk1MOTFReWhNazZ5OGc4a011UDRmam1qSWhKdXgyblNkOC1ka0FyUHlqNHlvbFlPNTBEeFMwSkJOTkFhNGlCV0w0X0hVM0pE?oc=5",
-   "at": "2026-11-26",
-   "ok": false,
-   "reason": "Phone 'a38' already covered in: سامسونج تضع اللمسات الأخيرة على Galaxy A38: البطارية العملاقة قادمة"
-  },
-  {
    "title": "The tiny $449 enough phone just got a huge battery, storage, and RAM upgrade - Android Authority",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HRTdLX1JUay1ZanZranFfdVNycDZPN0lRTlV3dkFrSlVvUEtTSVNsVW1MdFlhOE13S1hYRGgyMmVGWHBiQjFZMl94NmFPOXhNV3Axc0JMbHlXZDRTczFSdlhTdnVwV3NBQ3Y5T1RQYWw?oc=5",
    "at": "2026-11-26",
@@ -3185,6 +3178,13 @@
    "at": "2026-12-02",
    "ok": false,
    "reason": "Recent story overlap on key terms ['malware', 'victim', 'pcmag', 'livestream']"
+  },
+  {
+   "title": "New Android Malware Can Livestream the Screen From a Victim's Phone - PCMag Middle East",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYmV5clJKaVR1SXFqa2ZCc21xa1BKWEswSjkwNW1qQTlxZmpNMzNMOVNXYUdiOXhwNV85WW5zUk1TaGNhbm1pVTg3YWlFcDUzQklwa0t0Tnd6aHN3dkxnX190RUtKUGhkWklkMWU4TUdlM0g4ZmlNV1MyR3VqYmVGQVFTZk15Nm5Yd1MyYWZiZnBSOFljVzBpV1pIc0ViX3c1bXJUeEFpaw?oc=5",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['malware', 'victim', 'livestream', 'pcmag']"
   }
  ]
 }
