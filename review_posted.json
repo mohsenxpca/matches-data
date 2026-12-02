@@ -1,22 +1,6 @@
 {
  "done": [
   {
-   "title": "Compact Enough Phone gets three upgrades without a price increase - Notebookcheck",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPS2YzaE14OUhKTWZkamJQWVBTSm5qVHlISy1yUFNvOWZSVnVzd1RLaGNPbmI3TTF6end3U3IzTTBvZm8tclNJdTJyNUtSNmpOX2k2TlBFRXhxZ3J3QUZLckFBaEF6Z3dKOFZUeWV0TXlmakZwbnlXemFVbjBUb19PUjktR3hWUFpOSmN4SGxpSi15c3NqNFZYdmVPd3VhdlZDcV8tdFFZQ2FVaVBBcFNz?oc=5",
-   "at": "2026-11-26",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
-   "title": "'Enough Phone' is stuffing a bigger battery, more RAM & storage into its small Android phone at no extra cost - 9to5Google",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQM000bm1LdE53cTZ6cWFsS0ZmQnZxQkRSWGh3MzZibVEzNFFhLTFHd0IxOXhMQUlMbHRsRHhHbkI3U2lDRWJYdF9acWFnWjI2b3lFc09zMnFncTZGZkE1M1EydlZNeHg3NURrR1JSS2Z3bE9wQlR4VVYxdmNucndSQWFB?oc=5",
-   "at": "2026-11-26",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (623 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
    "title": "Samsung Galaxy A38 Specs Surface: Camera Downgrade and Battery Boost - hi-Tech.ua",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNY1lmWHlERU5Vajg5dXpTLWVaTHc5MjlIQXdRMEhlcVlTUlh6U213NnkwUXFESnpSX0xWSjNWTExUSXM4OHpyb0N2T19WSk1MOTFReWhNazZ5OGc4a011UDRmam1qSWhKdXgyblNkOC1ka0FyUHlqNHlvbFlPNTBEeFMwSkJOTkFhNGlCV0w0X0hVM0pE?oc=5",
    "at": "2026-11-26",
@@ -3185,6 +3169,22 @@
    "reason": [
     "طول المقال قصير (686 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
    ]
+  },
+  {
+   "title": "iQOO 100W Charging Beats Motorola Razr Flex 60W - shattered.io",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVENCRFB4dmlmQUxMdXZhWWs0X1FKZnF3TXJ1YUxCa21rekNhb0o1LUNvbUcwVkwxbUFGdnlfZTItMVdvVXhDSC1jWFpJbUF2YmgzUXRXVk9zVTg4bU0ySlRIQ3RjalpRanQ4RHBoSDBOeTM2TVRzMG5QSTREOTRncU5vU00?oc=5",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (695 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "New Android Malware Can Livestream the Screen From a Victim's Phone - PCMag Middle East",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU3pZbEp4R1FtRTFJcC1vLUhrRFh0VzhiODcxOXpib2ppR2Naa0ZuMF9NYzROdUlQVUoydjBVU1hKS0VqVzlMWWtEeWdEb2RhQ3lfcXJzQmgxYmFGWDRIRXJ4VTJ1YTZpNW9BNndGRmIxZmZrT2gtZXpIUEVsYUw4Y1R6X1hoTFJ3ZGZVay1iTW5BSXhwWXJ0eFRheXRzMVRGb2NadlZn?oc=5",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['malware', 'victim', 'pcmag', 'livestream']"
   }
  ]
 }
