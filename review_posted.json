@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "The phone market struggled in 2026, and 2027 might see fewer phones shipped - Android Central",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYlZQN1BockRWaW5yQkx5T1U0U2hCX0FhajFFT1JERW9WUXhwbm9EU1Ata3A1RG9ZNXBCbFlZbERhYnNndlZyZ3FNdHZ4SG5PNGRWeTZTRVRqTDdONGRqSFlWVFJ4R3ZzNnJMdXRhTVlaTUlOTkpDblgzSnBJN2NRMUN3WjdIcmFCLTI0TWJGRTJ1TFJWZ0p6LWc0Y3piZUVYSjM0amhPdXVsSFFjVmM2S0QxMEVGNVNFNGhpMzNTVV9wV0dv?oc=5",
-   "at": "2026-11-26",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (573 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
    "title": "تحذير أمني عاجل لمستخدمي تطبيق Pancake: كيف تحمي بياناتك من",
    "cand_title": "PancakeSwap warns users of fake Android and iPhone apps - Crypto Briefing",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aQjNGZ1RsalgzQmRzTnNHdUgyZFJORkVWa1B4a2RNTEFXdU9qSzV3S0xyNTVaTTEzREtoSUZNSlBLY1czd24wRk4wdHZUeUxMUUg2UXpGelYtdEctUFhBSmt5WE5RUEZpWmM5Qzl0UQ?oc=5",
@@ -3191,6 +3182,17 @@
    "reason": [
     "طول المقال قصير (538 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
    ]
+  },
+  {
+   "title": "صدمة أسعار هاتف موتورولا الشهير.. تفاصيل الزيادة الكبيرة",
+   "cand_title": "Motorola Signature sees a reported price hike across all variants",
+   "url": "https://www.gizmochina.com/2026/12/02/motorola-signature-reported-price-hike/",
+   "raw_photo": "https://www.gizmochina.com/wp-content/uploads/2026/12/featured-1200x675-12.jpg",
+   "post_url": "https://www.review-mobile.com/2026/12/motorola-signature-price-hike-analysis.html",
+   "at": "2026-12-02T10:51:39+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "موتورولا"
   }
  ]
 }
