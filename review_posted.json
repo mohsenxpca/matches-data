@@ -1,22 +1,6 @@
 {
  "done": [
   {
-   "title": "Motorola Edge 70 Neo vs Cubot KingKong 12",
-   "url": "https://www.gsmarena.com/motorola_edge_70_neo_5g-15040.php||https://www.gsmarena.com/cubot_kingkong_12_5g-15107.php",
-   "at": "2026-11-27",
-   "ok": false,
-   "reason": "Phone 'edge 70 neo' already covered in: سعر ومواصفات Motorola Edge 70 Neo رسميًا.. كشف التفاصيل الكاملة"
-  },
-  {
-   "title": "Xiaomi shipments plunge 29% as Samsung holds lead amid memory crunch - The Korea Herald",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1GTGlWNU44azhfTmZTMEpZTXZsa2ozc1FwZmJlVzZ4MzBEYWcyVzhuOGJXZkhUa0VqREtZNHpJcXBWMUxrRWJmZ3Y1TW1QZW4zSVlhMEtSaw?oc=5",
-   "at": "2026-11-27",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (602 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
    "title": "هاتف ذكي جديد لكبار السن بكشف الاحتيال وGemini",
    "cand_title": "Japan's FCNT Unveils Senior-Focused 'Rakuraku Smartphone F-53G' With Scam Detection and Gemini - BigGo Finance",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45ZHhkai1IaGZNWnVpN0VMZ3FJeUl3R29feHdGV1Z0ZEdRT0NianlpamM3X253QlBQWFJ6Q3IweXZBQ0N5bkdyOVZLWHBIM3p1WVVpSlQ5dUNZd2xmSkhiMjJRMTFGLUdMU19CTHNKa0ttVGM5Z1E?oc=5",
@@ -3181,6 +3165,23 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (627 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "Smartphone AI Targets Missing Photos in UAD 3.6 Appraisals - National Mortgage Professional",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdWI0Y0pYWnFVX3dFdGNndUxZMF9NYUM0LUxBSFRZV0RURzdjanJES0hnUGZNdm9sX1BuNHRqTE56Tjdjd1I1V25BZG5Eei1xZzRRSG5STnJXX2FURncxZHJ5U0xIa2ZvUmdCbV80bWhXc0FGcEZVNV9jUlktQlctNVR4MkNtZFRtbmVRTzBOUGItY1hvQ1dpTGZuUFVUTzllTUE?oc=5",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "2026 December Pixel Update Available for Your Pixel Phone - Droid Life",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcC1XOHJybHl3MlRCRFN1Um1NX0o1WXZxRjFfQndTSnlUaU5rYlV4MGtHdW1rbUJpdkI5ckJXVEdUaHUwVHRCNXEzUlRvXzhCRmRSV1hreHpmanpHRDNGMFhhNFBwQzVDUmI0SmE0dlF0R21WQ0VVeG9xUWh2cWlBT2RZWmswQnExQ1kw?oc=5",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (467 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)",
+    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
    ]
   }
  ]
