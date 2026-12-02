@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "WhatsApp rolls out stickers with audio on Android and iPhone, How to create your own, add sound, and where to find them - Revista Merca2.0",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYnFBbzlhcVY3c1hTUVVRUWJJb3VxcFNsR1UtbkI1WGZNbzFOVGRGS2NweHcyX1FVei1fMnFMT09tRXo1QzdZUWkyNS1ta1VBSWlxNVJLTmZmMFhMZ3BENnJUUXJfeVVoUldZY050b1V1amlyMG5mTjVmZ290Sm82LWZxWXEwWXRFNFFkdlNLNjRzZnhxRkY2UnlGYjdHczExa1p4UVBHVFBNZ1RIdU1iMGtEVTJxbU9nNzh2RExrbEdTX3AzQXJfNnRlZlZ5emI0WUt4WjkxYlg?oc=5",
-   "at": "2026-11-26",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
    "title": "Samsung’s Galaxy Z Fold 9 lineup looks like it’ll include a new TriFold, leak suggests - 9to5Google",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBVTjJqdTlVZUV4S2F4ZlZNeXY2a2Y3VXRFcHotd1RuLWtDWk1jallYU1ZQS2ZiNHdWY3M4eVJjQ3k4Tm1aanMxZDAyUFpJbjg1bDduYUl3ajRiY2xmSHVmel90Vi1hVER3UnN4NEpzM3VnZmF4UEN6NENQbnZRQQ?oc=5",
    "at": "2026-11-26",
@@ -3184,6 +3177,17 @@
    "at": "2026-12-02",
    "ok": false,
    "reason": "Model code [v80] with variants {'fe'} found in review: مراجعة شاملة لهاتف vivo V80 FE: مواصفات عملاق الفئة المتوسطة"
+  },
+  {
+   "title": "تشغيل لعبة No Man's Sky على أندرويد.. التفاصيل الكاملة",
+   "cand_title": "Someone just brought the iPhone version of No Man’s Sky to Android",
+   "url": "https://www.androidauthority.com/no-mans-sky-unofficial-android-port-ios-3742070/",
+   "raw_photo": "https://www.androidauthority.com/wp-content/uploads/2026/12/No-Mans-Sky-unofficial-Android-port-on-handheld-scaled-1-scaled.jpg",
+   "post_url": "https://www.review-mobile.com/2026/12/no-mans-sky-unofficial-android-port.html",
+   "at": "2026-12-02T11:51:35+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "أبل"
   }
  ]
 }
