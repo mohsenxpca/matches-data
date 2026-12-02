@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "Redmi K100 Ultra camera details leak, big upgrades incoming",
-   "url": "https://www.gsmarena.com/redmi_k100_ultra_camera_details_leak_big_upgrades_incoming-news-75644.php",
-   "at": "2026-11-27",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (632 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
    "title": "Why the Galaxy Z Fold 8 and Fold 8 Ultra are about more than just camera quality",
    "url": "https://www.sammobile.com/opinion/why-galaxy-z-fold-8-fold-8-ultra-more-than-just-camera-quality/",
    "at": "2026-11-27",
@@ -3181,6 +3172,16 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (665 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "Probe launched into phone found with Limassol murder plot suspect - Philenews",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOd0s4YVhHS2xuT2VkTHlnZmctcXZYNkxxNmpfYmZRbENma1VmQVhtYlJQSnhhSzc0allEalFxSU1CbWNjWE00b0phM0FSVldYX2hYM0pYQkRFbTItc1R4bEM2MHJzbXFxUFRJb1lmeFZGdk1idTliUzFOcmVJVFhMeHh1UFhlSWt0b3JWVEJ1dW85MW5MaDlMNjIwVWloWDA?oc=5",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (0 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)",
+    "المقال يجب أن يحتوي على عناوين فرعية <h2>"
    ]
   }
  ]
