@@ -1,17 +1,6 @@
 {
  "done": [
   {
-   "title": "هاتف ذكي بحجم صغير.. ترقية مفاجئة للرام والتخزين بلا زيادة بالسعر",
-   "cand_title": "This Compact Phone Project Upped Storage and RAM Without a Price Hike - PCMag UK",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ1lzazBUM0hTZlNGSjd0cHRIdVhSZWVlRHpLS0dsbTdkRF9BNDNKdUNkQTR5V2s3NnNBUm5JaVdBaTZmcmsybS1aWjI5bFJNLUtTMkZyOFpORmU1Znd0T0RMRkpSZ1NLQzhqN2VtNVVNcTV3ZkY5SENaelJwdWk3b2lTZWZGTnNYOVdhT085dF9CN25wc184VmZOaUE2dU9nQV8wOVhaWVg1emtBZXlqMw?oc=5",
-   "raw_photo": "https://sm.pcmag.com/t/pcmag_uk/news/t/this-compa/this-compact-phone-project-upped-storage-and-ram-without-a-p_1eg2.1200.jpg",
-   "post_url": "https://www.review-mobile.com/2026/11/enough-phone-storage-ram-upgrade.html",
-   "at": "2026-11-27T00:57:11+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "اخرى"
-  },
-  {
    "title": "Xiaomi Redmi K100 Ultra vs Huawei Mate 90 Air",
    "url": "https://www.gsmarena.com/xiaomi_redmi_k100_ultra_5g-15106.php||https://www.gsmarena.com/huawei_mate_90_air_5g-15099.php",
    "at": "2026-11-27",
@@ -3184,6 +3173,13 @@
    "ok": true,
    "kind": "review",
    "brand": "فيفو"
+  },
+  {
+   "title": "BIS battery listing hints at upcoming Nothing Phone (5) models - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOU1NYWhhR3kxMk9pLVoyd3BVc0Nid2wtNEk0VHpjc3VhMUZWQzk4Rmp5LU94VG9mS3RTazFvLTRuLTBGTWVOU2ZESVJ6RDlKRnVhUHBPXzFjQUlpek5fSGt3a0hjVkV4aFN0ZU9OdHNvMDZZZC1mMW5xZFBDRmdqc3M1cUs2N3hzeG9HTzB0NncxYVlSVUJMOWZGQjFxS0o4OWfSAZ4BQVVfeXFMT21SZUN4TktkUjIxZDlEZEU4Skx0TTY3enBIbURkOEFXTEpCam50SVVBLVJWUmpDckZYdFhISW5nUjdhaDVPZ1NvNnRjVTU4OVV0V2tTaFNYM2steUluZTV4aGRucEsyTVZOT080ZXJ6bHNkYkNuT1JSQzZZZy1BRjNXNHpQMjVaem92M2podFBLeDI3am5vaWZzTEtvMWc?oc=5",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['upcoming', 'models', 'listing', 'nothing']"
   }
  ]
 }
