@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Huawei Mate X8: Price, Release Dates and Specs - TechRepublic",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVzdHYjB5MWhxdkZHNE5EckFLU1FtRkhRdENzMl9zM21hZDFVNWhtVWpua29FUHJiMk9TQlQwYTd4MGxBd3o0Nm1idEJMYlBJTXdiVWxGSWdGTFJOTWpnS2FzZklyWTRtdHpRQ1AxTm5VTjVRSG1pV19WWnJDdW5HWTBucGZqMk0?oc=5",
-   "at": "2026-11-26",
-   "ok": false,
-   "reason": "Phone 'x8' already covered in: مراجعة POCO X8 2026: بطارية حتى 9000 ومقاومة IP69K وشاشة AMOLED والسعر"
-  },
-  {
    "title": "'Enough Phone' is stuffing a bigger battery, more RAM & storage into its small Android phone at no extra cost - 9to5Google",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ1ZOemJiZXI5VjRXdkZ5V2N0OF9MY19wbEl4NlZzVFFjbFpYcVRNVFExb21SNGRMYzhlQVIyaThvUTNfSVM0UDh1Sk1ka19KSzdCM0V2Mzl0QkFCX0dUWGtJTENMZGhkQ1FjUE1kdmwzSWJSb1o2M2lzUDBma21KSllWdVBXdHNqS2w3ZkZpZWlNUnNaaDRlcFNDX3E?oc=5",
    "at": "2026-11-26",
@@ -3183,6 +3176,17 @@
    "at": "2026-12-02",
    "ok": false,
    "reason": "Phone 'iphone 17 pro' already covered in: مراجعة iPhone 17 Pro: اختبار الأداء والكاميرا 48MP والسعر"
+  },
+  {
+   "title": "ميزة جديدة في هواتف سامسونج قد تنقذ بياناتك من التلف بسبب الماء",
+   "cand_title": "Samsung may soon show a warning you really shouldn't dismiss on your Galaxy phone - Android Police",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbUg2X0d0WFl1dkVYMUtXQzRIMXd1elRDaFlpUnpWRWtna3lCUllHYnFFQTAyeF85WVFNSUFrX3VFdzgtaXdJZWJ4YzYyMVpUOGJJSmx2ZkloMFhwVXYtRDQzdjF4THczUHZ2bVlSYzlSdW9zbE5jVmsxTW9zMFAxVmw5VzNhb2RzVUpYaXMxa1JVaE5qWkRLS1JfWFVCZw?oc=5",
+   "raw_photo": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/08/galaxy-s26-fe-screen.JPG?w=1600&h=900&fit=crop",
+   "post_url": "https://www.review-mobile.com/2026/12/samsung-risk-alert-water-damage-feature.html",
+   "at": "2026-12-02T07:51:53+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "سامسونج"
   }
  ]
 }
