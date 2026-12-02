@@ -1,20 +1,6 @@
 {
  "done": [
   {
-   "title": "Samsung Galaxy Z TriFold 2 leaked with Q9m codename, 2027 Fold 9 launch",
-   "url": "https://www.gizmochina.com/2026/11/26/samsung-galaxy-z-trifold-2-q9m-codename-2027-launch/",
-   "at": "2026-11-27",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['trifold', 'codename', 'galaxy']"
-  },
-  {
-   "title": "Amazon US Black Friday deals: the best smartphone offers",
-   "url": "https://www.gsmarena.com/amazon_us_black_friday_deals_last_call_for_the_best_smartphone_offers-news-75650.php",
-   "at": "2026-11-27",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['friday', 'black', 'amazon']"
-  },
-  {
    "title": "Global Xiaomi 17 Ultra starts receiving HyperOS 4",
    "url": "https://www.gsmarena.com/global_xiaomi_17_ultra_starts_receiving_hyperos_4-news-75656.php",
    "at": "2026-11-27",
@@ -3182,6 +3168,22 @@
    "at": "2026-12-02",
    "ok": false,
    "reason": "Phone '18e' already covered in: تسريبات iPhone 18e: المواصفات والأسعار وموعد الإطلاق"
+  },
+  {
+   "title": "We’ve Tried Every Pixel Phone Ever Made—Here Are the Best to Buy Right Now - WIRED",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50MVM2MDlDR0R1VjlBYWhxQ21iZ09nQjQ5dV9xQXVpU0wtMEh3RElpOGlCNU5IR0ZqY0ZXSzNUR0dXV282bGdvd25FcG9TSHZ6ZFJmX1pfOUJHcUp6QVNqR1RB?oc=5",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (568 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "Home Assistant Announces the End of Android 6.0 Support in Its Companion Mobile App - Hackster.io",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOc09uTHlWaHc4RTR0c1JfSVZHMlE2VTFpdUJQLUo5ZTE5d1gxejFJS2pEQTdkdjl1TVJLS3NBWmZ4OWJnQXNNWm1jaklmQ0Z2ZWRLbFFGU1M0TVFOb2tNd3RPR3MtUFVNSWVIckZfbVBjMmJRU01DaW82aXRsVi1Na2dtODJIY3dUZDZrUjJ3LXB4cVNDV0IyWVV3ZkVMbF9ud3hLdEZmS2FMNDdlZGY2RVY4TkhDbWtvdlZQbU5pdE9EX1k?oc=5",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": "out_of_phone_scope"
   }
  ]
 }
