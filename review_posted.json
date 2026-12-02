@@ -1,37 +1,6 @@
 {
  "done": [
   {
-   "title": "Galaxy S26 FE drops to a record low with $200 off",
-   "url": "https://www.androidauthority.com/galaxy-s26-fe-record-low-deal-3740545/",
-   "at": "2026-11-27",
-   "ok": false,
-   "reason": "Phone 's26 fe' already covered in: مراجعة Samsung Galaxy S26 FE: بديل أرخص لـ S26 2026"
-  },
-  {
-   "title": "Exclusive: Samsung is working on a private cloud for Galaxy AI, and it could look a lot like Apple’s",
-   "url": "https://www.androidauthority.com/samsung-one-ui-9-5-spac-private-cloud-galaxy-ai-apk-teardown-3739743/",
-   "at": "2026-11-27",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (598 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)",
-    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
-   ]
-  },
-  {
-   "title": "Counterpoint: Smartphone shipments on track for record drop in 2026 - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTGNRa29UdkpBOHYxWERHYkhOS0NPenBLWGViZWxfOE5LSjdoQThlS2dkMDdCWVlBMFR3YjhRcFZoN29peDdtTXJZYk1rbzBlaTZrcTY2SEtBbDJUM0pVbGw3b3VNWmVEZVRJZUZRazdWQlVwMS1vSEpvUVN2eXpDMnlsY2ZtcmFNNi13bzUyZmQzeHBNcDZXZNIBlAFBVV95cUxQdXZ2dnl2YjlMU0tCaGo1RmwzODN5VzFhR3p2RzN5ZGgzSndEcllubi1zd3F4d1NvRHhsaFVQVlM1OGtwM29TZFBzcVhtcnlsY0lrdllWQW95N1FoblE3NWxZZ05yc1N0cl94ZDN4QnBpTUYzWUZ0U3JOU1BhWHRkRFpXZUhyMHQyRl92NUhaNEtrRkJa?oc=5",
-   "at": "2026-11-27",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['2026', 'counterpoint', 'shipments', 'record']"
-  },
-  {
-   "title": "Here's what the vanilla Huawei Osta O1 is rumored to bring - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNa0lQakRENmE2NkhNNEZRaUQtZEhLSENpb21aNktxbExTR0tvSVpMbUswZHRNSUJmNlhsTjQ3VlRHVFVfSDhxQjAwVHlPWGVDcnhLUVJCOEFQVVFZWlNETDl1SDB5bUtocFpFTUtSdDIwRi01LWk5RmlBczhOQVdqTVdVdnFzdzJ2MTlDNG13ME5GTzJzX0ZoUnhBNHpFUdIBmgFBVV95cUxQbEFIODRScm1ZN3ByT0ZxQUFsVGl1bXJiTzg4YlFmSjRPUXFCeERhS2p0VTZOU3BtYUNvRGxMdmxkTEVYenc5R0M1Z211bWZveGZGNENURnJVR2g2SndzWklRcFNDc2w4SG9jbXJmaXFicmYxNmltbU9BYmJBUVJ4OE5UWGtkTlFwdDc5dUwxMHRFaHJZeFBfcmR3?oc=5",
-   "at": "2026-11-27",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['vanilla', 'osta', 'bring']"
-  },
-  {
    "title": "هاتف ذكي بحجم صغير.. ترقية مفاجئة للرام والتخزين بلا زيادة بالسعر",
    "cand_title": "This Compact Phone Project Upped Storage and RAM Without a Price Hike - PCMag UK",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ1lzazBUM0hTZlNGSjd0cHRIdVhSZWVlRHpLS0dsbTdkRF9BNDNKdUNkQTR5V2s3NnNBUm5JaVdBaTZmcmsybS1aWjI5bFJNLUtTMkZyOFpORmU1Znd0T0RMRkpSZ1NLQzhqN2VtNVVNcTV3ZkY5SENaelJwdWk3b2lTZWZGTnNYOVdhT085dF9CN25wc184VmZOaUE2dU9nQV8wOVhaWVg1emtBZXlqMw?oc=5",
@@ -3181,6 +3150,40 @@
    "at": "2026-12-02",
    "ok": false,
    "reason": "Recent story overlap on key terms ['iphone', 'whatsapp', 'users']"
+  },
+  {
+   "title": "vivo iQOO 16s vs vivo V80 FE",
+   "url": "https://www.gsmarena.com/vivo_iqoo_16s_5g-15115.php||https://www.gsmarena.com/vivo_v80_fe_5g-15061.php",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": "Phone '16s' already covered in: تفاصيل تصميم وألوان iQOO 16s.. هاتف ذكي بمواصفات ثورية"
+  },
+  {
+   "title": "vivo iQOO 16s vs HMD Rise",
+   "url": "https://www.gsmarena.com/vivo_iqoo_16s_5g-15115.php||https://www.gsmarena.com/hmd_rise-15113.php",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": "Phone '16s' already covered in: تفاصيل تصميم وألوان iQOO 16s.. هاتف ذكي بمواصفات ثورية"
+  },
+  {
+   "title": "BIS battery listing hints at upcoming Nothing Phone (5) models",
+   "url": "https://www.gsmarena.com/bis_battery_listing_hints_at_upcoming_nothing_phone_5_models-news-75737.php",
+   "at": "2026-12-02",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (562 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "مراجعة vivo iQOO 16s: تحليل شامل للمواصفات، السعر، والتقييم النهائي",
+   "cand_title": "vivo iQOO 16s",
+   "url": "https://www.gsmarena.com/vivo_iqoo_16s_5g-15115.php",
+   "raw_photo": "https://fdn2.gsmarena.com/vv/pics/vivo/vivo-iqoo-16s-1.jpg",
+   "post_url": "https://www.review-mobile.com/2026/12/vivo-iqoo-16s-review-specs.html",
+   "at": "2026-12-02T19:51:54+02:00",
+   "ok": true,
+   "kind": "review",
+   "brand": "فيفو"
   }
  ]
 }
