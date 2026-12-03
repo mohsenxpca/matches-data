@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Samsung Galaxy A38 runs Geekbench, confirms its chipset - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMlIwMVVwV0RycEk5N1pPVEZuc2NKTXRWNklMSG9DZ0NSdjJYaHJYR3NzcHRuOWMtMmJvYkJVVVlzdXNNVS0xdHVnOE1ROGM2RFFGZ0FFbVc0YVJWTlVzSEpoOHlKTTFVbXVQMGdOSVAzb1dGWklXWFBBX1RvalNqd0JLbUktWTRQOFBaaEZZck5DaGIwNWxSWEl30gGWAUFVX3lxTE9vVUJuemgyUlJNOXhFdnhjb29keDlpRnVxNE5rdDdqMk5BcjBJcHV1Yllxa0xEMnV2MU5QVElOV0Q1R2VIU1ZSSTdCTkt2MnVqMlUwUjBydk1wbmg5bU43VEVKREY0SnFsdjFFVG9iVWJ1UU1hSnR3MXRsUGNzdUV6OVBwbzhXRXhITjNMUWhHeWRYQjBQZw?oc=5",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['galaxy', 'geekbench', 'runs', 'chipset']"
-  },
-  {
    "title": "OnePlus Nord N7 Pro leaks and it's a confusing one - GSMArena.com news - GSMArena.com",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPamZjSVRkalkwRGliMG9wSHBmWmtTTkhtNXAzSnRhZkI0b2pTTU4zeVM5cFFtY2RsNmpzeFVSOU9aVE9idWYyUnRWV3hJaDBvejhYWW1RTEI4eVlWS29aT0VBSmROcFQwTXREa3ZISnFFTjNta0hIWkZlNVpJOExBS1BmODhvSF9ZcmFwcVVQVXZDX0XSAY8BQVVfeXFMUGN2U3dlOUwtNGxHUkdFeTdfNldOZ0pYY3pJM1VrRVdvbnltdTJSSk4wYmpVU0NQN0VDTW9MOHRkRThoWHhpc1FiQndFWG5oODZPWEZTMWlkQmlrbWY5eGwwczNLclEwcWdUNVlCRV9rVDZxalZvcVB4Sk44QUFxbFAxTVpUYUY0QUg3VWs5cjQ?oc=5",
    "at": "2026-11-28",
@@ -3174,6 +3167,13 @@
    "ok": true,
    "kind": "news",
    "brand": "اخرى"
+  },
+  {
+   "title": "New Android malware TZRat can steal the data off Android phones like the Galaxy S26 Ultra and others - PhoneArena",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdlVXSVFYRy1qTk9RT2RIVFdwYlVYMWkzSERXX1JSSFh4U3lwYmJHZlc1UXA1QURjanZjNWJ0a0NaZFFzaGhYTXBsMmRZcERoSm96N2dzdXZwTHZxVE5tX0VtVjR0TzlzZHhla0RydVA0RWZuUHZNUEhFalhtZDZubGJxZ2paUEdkSHVwODBQMXFKMVdfT3hORnJwdmJfSVFGazlZTi10Nk5Ud3NvODJraHFZVFdHYzd4TjlRM3pDMHNfU0JCU1dlZ2c0em9BREtJRElwM0Jnbmk?oc=5",
+   "at": "2026-12-03",
+   "ok": false,
+   "reason": "Phone 's26 ultra' already covered in: خصم هائل على Samsung Galaxy S26 Ultra قبل الجمعة البيضاء"
   }
  ]
 }
