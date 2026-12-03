@@ -1,29 +1,6 @@
 {
  "done": [
   {
-   "title": "Anbernic teases the RG 47G1 vertical handheld with Snapdragon G1 Gen 2",
-   "url": "https://www.gizmochina.com/2026/11/27/anbernic-rg-47g1-teased-snapdragon-120hz-vertical-handheld/",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "Phone 'gen 2' already covered in: مراجعة vivo Y31 5G: بطارية 6500 مللي أمبير وحماية IP69 ومعالج Snapdragon 4 Gen 2"
-  },
-  {
-   "title": "Honor’s Robot Phone 2 faces production delay as company develops another camera-focused device",
-   "url": "https://www.gizmochina.com/2026/11/27/honors-robot-phone-2-faces-production-delay-as-company-develops-another-camera-focused-device/",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (521 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "Xiaomi’s new global 4K 120Hz monitor appears to be China’s Redmi A27U 2027",
-   "url": "https://www.gizmochina.com/2026/11/27/xiaomi-a27ui-120hz-appears-to-be-redmi-a27u-2027/",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
    "title": "OnePlus Open starts getting the ColorOS 17 stable update in Europe",
    "url": "https://www.gizmochina.com/2026/11/27/coloros-17-stable-update-oneplus-open-eu/",
    "at": "2026-11-28",
@@ -3188,6 +3165,27 @@
    "at": "2026-12-03",
    "ok": false,
    "reason": "Recent story overlap on key terms ['whatsapp', 'users', 'iphone', 'security']"
+  },
+  {
+   "title": "I tested the Snapdragon 8 Elite Gen 6 and Extreme, and cooling matters more than ever",
+   "url": "https://www.androidauthority.com/snapdragon-8-elite-gen-6-vs-extreme-benchmarks-3737723/",
+   "at": "2026-12-03",
+   "ok": false,
+   "reason": "Phone 'snapdragon 8' already covered in: موتورولا تحيي سلسلة Moto One بهاتف خارق بمعالج Snapdragon 8 Gen 5"
+  },
+  {
+   "title": "Vivo V80 FE launched in the Philippines with 50MP cameras, 7,000mAh battery - 91Mobiles",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPY2FuYUJYdjhjQlpDWkFxdXpkZVFaMkZKenYyU2VyYVdEUUJtWHJkN2ZaSU1hMTU3Mkh0X2Q0TkIzQjFILW9mdlducF9KNXEtRGxGdndxX2d0SmNGSzMtMnFGNDJaVnVYSk92VkFZdFNIV3AxU2pabDVVakw2RldmR0ZXQzg4N1dHdEs0dtIBkgFBVV95cUxPNjRlUVhweGNRYXZXNTBhRWx6emo4TDAyT1dIdDNVb09FaE5LTzZ1RkZLbVFqNi1BVGtnSXhPSkZvQVFIdEE4NWxaTkt5YjV0YWg4UkVadENwN0lvMVNsaF9zRy1qNTIyWGVYNVlKWjFhaFV6Tm1pajF6ODI5NHRRckFZbWRVc2dNbjgwRjAwN05ZUQ?oc=5",
+   "at": "2026-12-03",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['50mp', 'cameras', '000mah']"
+  },
+  {
+   "title": "[PRNewswire] Huawei Global Innovative Product Launch Set - Yonhap News Agency",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yaXVDX0xuRWp2c2lqYktxVkpYdlUyN3ZscXlyQzBKSmc2cU41SmRvNmluNFBLWkxJU1lXTU8tMEVzMzVKR1FVWDJkZVZNTjNfajlvZDZFbVd0MzRFT3NGRF81Vno3N2ZzMFAtM01ld0huRjd1V1ZhOS15ODR6bFE?oc=5",
+   "at": "2026-12-03",
+   "ok": false,
+   "reason": "out_of_phone_scope"
   }
  ]
 }
