@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Huawei Mate X8 vs ZTE Blade A35e",
-   "url": "https://www.gsmarena.com/huawei_mate_x8_5g-15022.php||https://www.gsmarena.com/zte_blade_a35e-15111.php",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "Phone 'x8' already covered in: مراجعة POCO X8 2026: بطارية حتى 9000 ومقاومة IP69K وشاشة AMOLED والسعر"
-  },
-  {
    "title": "Galaxy S26 Ultra falls to $949.99 on Amazon US, $450 off list",
    "url": "https://www.gizmochina.com/2026/11/27/galaxy-s26-ultra-black-friday-amazon-deal/",
    "at": "2026-11-28",
@@ -3188,6 +3181,13 @@
    "reason": [
     "طول المقال قصير (578 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
    ]
+  },
+  {
+   "title": "A Google app update locked iPhone users out of their accounts: Why some people could not access their ver - The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPNlRoYm1vaEp2azVaeUVfdFVfMFZ3XzRMUkNORnRBZjVxeWtsbXNQSWJCTnZqVGgtWDFUZDY4X3BZdk5YdVdHTFZKRjdPOVhNdFFsdDhpYzRVbFNfYk5KY3BfVTZPRzFxRXgzRzYtZDNoemR0ckEwNEI4VkhieGNGdEQxNS1aZXRSa2RXaUEtTGFyc0FQa2NMOVRQZ1l0VEMzWklOR2J4NG5jRGYyc1ktREFUaE55d3oyeW1uMk5rcFdnYUJIZVhSVEl4RGpReWpPalphRDJKS2Q0dEFNU2NiQnBnSmU0eE4yMW9hV3NhMjB5bVp5Q0d5RlZBSk8wTnA4eDU0cktBRXAxeUpNLVk1VmdPRElWSEdSMGVYYlBEWHBDZDVPWDdwd3pNb2FlYm9vWmfSAbcCQVVfeXFMUHNHX0NLbG1BOE5wVGQ2REdYNFI4X09MdlVVUFQ1RkY5ZjQ2N1NRM0kyX2ZvdGtKOUljY3RLdWhpR3Mzd3hLaE1yeXlUWkZDRXlSUk5xVm1CZWV0ckV2VjdPZGZQTnVndnlBSEhteUJSRklpY21vRkJaX0JPRi1NRG4wU3ZEVDh1MDI0cUZDYkVqLVVzWnJrNmZNMHNDU0lzZk92dGV5eGFDTkR0MEFNY0J0YUNKbFNZVG0zQU8weC1vbnZUTjNWS3JSUzcyb1Zoa0hIV0NtVlpESmZVWWJaTEw1RzVzTFZ6LVRrUkZVS2VZUDQ3MXpoaEpURzVyNGU3N1MzWmozNEp6d2V1S3hGQ3FUZm5QTkh5Q3NTRmVxR2tFYU5QVVV1YTFwQWdibXFJRUR6eGtMQ1k?oc=5",
+   "at": "2026-12-03",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['some', 'iphone', 'users']"
   }
  ]
 }
