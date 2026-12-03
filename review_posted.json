@@ -1,20 +1,6 @@
 {
  "done": [
   {
-   "title": "Oppo is planning three wide candybar phones for 2027 - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOXRRai1yZVZpQnpVSVU1SnFIaDlqYW9hSjVBZVRIS0xEZVZWWk4xZ1VYa0pxUUx6NFEwcWVUZ1BKWEt3ZFVqZXd0dzVNYmxBekpFSEx3NTBBSFp5dVg0dDhybkFIX1haSlVJR1NiUFE0a05XWGwxbzhKYzQ1SndtYUVUS2Y2bWp3S3dRNnhDcUdsUGUzelRn0gGTAUFVX3lxTE51NzQ3VzIyc0NPMi1rcEwxQVNtWm1DQ2xPZG9QdEMxUUkxNl9pMnp6UG1xUWFrZV9NSl9SdG9TOUpmOWR5alRtLVNhd0hBb2RwczI4ck9oNjdIVHJrMlMxaFRUYVRvYkE5UGgxSm9oekdSVml0anEyczFkUC16UG9hLUZrdEVMeUFCZlA1dFRPVWw5WQ?oc=5",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['wide', 'planning', '2027', 'three']"
-  },
-  {
-   "title": "vivo X500s rumored to launch with Dimensity 9600 Pro - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY3haUmRVSHp3TDZyTkhqSHdGTHl2Y0xkTkxGVzVrR04wbk1QeDdVSldfck5kaU1MY2VUNU9YbldDaldYYS1SQ0F2LV9BbDZHNUZSZmpsQWtJalo0ZTJnV0lTanBVVzlVWEdaUHp3dFhpRU0xTFVzaEpXdHR5VEJzbjQ5TFhoaFNCOEl4bVVYaHl5bHNQY3hj0gGTAUFVX3lxTE9Icl9ZMUs1QjFmcXR6aWRDMjlMNGM3OVBnYWVLRmxxc1NMYXloSWJoTXBmT01fVU15dEQzX2VDdWE1eFE0NzJpMGtyaXNDVmdGVUdhVEdmRXI4ekM5c0x4dXBqamJHQkotb21VRlpvZmdBWG9aX3owLVlWeFgxM05KRll3NGJtV0c1bUJaZGhhc2RHZw?oc=5",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "Phone 'x500s' already covered in: تفاصيل vivo X500s المسربة: هل يغير قواعد أداء الهواتف الرائدة؟"
-  },
-  {
    "title": "Honor Magic10 Pro Max could have three 200MP cameras - GSMArena.com news - GSMArena.com",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcnl5Y19yTWV2d05HSW9UYzhrWU1peUk4c1pZbjh5d19MOG5GVWg2cGowdncxd190TlpkNUhvcTN3U2VyUm9yM19mTnFmdGVZd3JUeURxbFZRSWNhY21Jd1ZZMjU2QXppMTVuQ0pQTW1SMVlQVU1iRnRxU251UU9XLVdsbHVCc000eTFsUjQ5NDB6Rjl0ZU9j0gGTAUFVX3lxTE9tWVB3ZWhFOUZ5VXpIek80NkVxQ2Y3UTdXQlhRQlRvTWgwaFdtM0FHelFZekRFRmdfX1p2ZE5jN0w3WDFINFB5TUNzZ01ZeE9kUEF6cUlacU9wbThZaDN5d0M3bENLeVNBWUhWSk15cnJzU3hXbm5yX3ZhVjBpWEpUYWdKcmRIYk9ieHAxX0dDUG81MA?oc=5",
    "at": "2026-11-28",
@@ -3176,6 +3162,24 @@
    "reason": [
     "طول المقال قصير (596 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
    ]
+  },
+  {
+   "title": "Xiaomi 18 design, camera specs, and launch timeline revealed",
+   "url": "https://www.gsmarena.com/xiaomi_18_design_camera_specs_and_launch_timeline_revealed-news-75759.php",
+   "at": "2026-12-03",
+   "ok": false,
+   "reason": "Phone 'xiaomi 18' already covered in: حجز مسبق لـ Xiaomi 18 بالصين: المواصفات الكاملة والموعد"
+  },
+  {
+   "title": "أزمة حادة بسوق الهواتف.. تراجع المبيعات وانخفاض الإصدارات",
+   "cand_title": "China's October Smartphone Shipments Fall 8.1% Year-on-Year; New Model Launches More Than Halve - BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hTXZyNkpQOVVZN05RYlVEWFdVbWU2ZFY0aWk0RDhzdHZCWnVMS1ItRDh1NmFvamdsM045UldERTlpZXhIRUpNRlFtdURRQ0llc1VVY2xMRXdYWHhMOHJfektHNGNtNWllVGhJTGVIaU43WHE4elE?oc=5",
+   "raw_photo": "https://img.biggo.com/6S-5Jny3wGY9YUvN9O3mOALeKiAen7gjisWTjWjnWOM/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzMwNWIwMTk4LTBhMDctNGIwMy1iNzkwLWZlM2NkMTc1NGIzN18xNzk2MzIyMTQ2X2RlZmF1bHQuanBn.jpg",
+   "post_url": "https://www.review-mobile.com/2026/12/china-smartphone-shipments-fall-october.html",
+   "at": "2026-12-03T22:01:37+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "اخرى"
   }
  ]
 }
