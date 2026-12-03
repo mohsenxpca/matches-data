@@ -1,26 +1,6 @@
 {
  "done": [
   {
-   "title": "Oppo is planning three wide candybar phones for 2027",
-   "url": "https://www.gsmarena.com/oppo_is_planning_three_wide_candybar_phones_for_2027-news-75664.php",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (564 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "لغز ون بلس Nord N7 Pro: تسريبات تفضح بطارية عملاقة ومواصفات مربكة",
-   "cand_title": "OnePlus Nord N7 Pro leaks and it's a confusing one",
-   "url": "https://www.gsmarena.com/oneplus_nord_n7_pro_leaks_and_its_a_confusing_one-news-75660.php",
-   "raw_photo": "https://fdn.gsmarena.com/imgroot/news/26/11/oneplus-nord-n7-pro-leak/-952x498w6/gsmarena_000.jpg",
-   "post_url": "https://www.review-mobile.com/2026/11/oneplus-nord-n7-pro-leaks-analysis.html",
-   "at": "2026-11-28T00:02:27+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "وان بلس"
-  },
-  {
    "title": "Xiaomi Redmi K100 Ultra vs Huawei Mate X8",
    "url": "https://www.gsmarena.com/xiaomi_redmi_k100_ultra_5g-15106.php||https://www.gsmarena.com/huawei_mate_x8_5g-15022.php",
    "at": "2026-11-28",
@@ -3180,6 +3160,20 @@
    "at": "2026-12-03",
    "ok": false,
    "reason": "Recent story overlap on key terms ['launches', '200mp', 'month', 'cameras']"
+  },
+  {
+   "title": "Google Pixel 11 Pro XL stays $400 off at its Black Friday price",
+   "url": "https://www.androidauthority.com/pixel-11-pro-xl-deal-3742648/",
+   "at": "2026-12-03",
+   "ok": false,
+   "reason": "Phone 'pixel 11 pro' already covered in: مراجعة Google Pixel 11 Pro 2026: نتائج الاختبار والبطارية والسعر"
+  },
+  {
+   "title": "HakiOS - Booting a real iOS on an Android smartphone - Korben",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10aFU3MlNhY1RpRk9CZzNIQ21BZW5NYzNqdVQ4TE9ua2tqQWw3QVEwSEQySzFfY1ZwZWpwZ3dGdmZRYkQ4dlluTXpEU21Dd3hmcm5NN0VIVHhzNDFidzl1NUYxSGIwSTFZMnl3Q2NhMkJsVGlYdWc?oc=5",
+   "at": "2026-12-03",
+   "ok": false,
+   "reason": "out_of_phone_scope"
   }
  ]
 }
