@@ -1,31 +1,6 @@
 {
  "done": [
   {
-   "title": "OnePlus Open starts getting the ColorOS 17 stable update in Europe",
-   "url": "https://www.gizmochina.com/2026/11/27/coloros-17-stable-update-oneplus-open-eu/",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (587 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "Apple iPhone 18 Pro Max vs. Google Pixel 11 Pro XL",
-   "url": "https://www.gsmarena.com/iphone_18_pro_max_vs_pixel_11_pro_xl_battery_camera_price_compared-news-75304.php",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "Phone 'pixel 11 pro' already covered in: مراجعة Google Pixel 11 Pro 2026: نتائج الاختبار والبطارية والسعر"
-  },
-  {
-   "title": "TCL teams up with Rebel in the UK to make a social media-less kids phone",
-   "url": "https://www.gsmarena.com/tcl_teams_up_with_rebel_in_the_uk_to_make_a_social_medialess_kids_phone-news-75672.php",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (697 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
    "title": "Deal: Amazon increases its Black Friday discounts for the Galaxy S26, S26+ and S26 Ultra",
    "url": "https://www.gsmarena.com/deal_amazon_increases_its_black_friday_discounts_for_the_galaxy_s26_s26_and_s26_ultra-news-75671.php",
    "at": "2026-11-28",
@@ -3186,6 +3161,27 @@
    "at": "2026-12-03",
    "ok": false,
    "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "iPhone 20 Pro vs iPhone 18 Pro: what the anniversary model changes",
+   "url": "https://www.gizmochina.com/2026/12/03/iphone-20-pro-vs-iphone-18-pro-what-the-anniversary-model-changes/",
+   "at": "2026-12-03",
+   "ok": false,
+   "reason": "Phone 'iphone 20 pro' already covered in: تسريب iPhone 20 Pro: هل نودع الحواف التقليدية في ذكرى أبل العشرين؟"
+  },
+  {
+   "title": "It’s official: Xiaomi 18 launches later this month with two 200MP cameras",
+   "url": "https://www.androidauthority.com/xiaomi-18-launch-camera-details-3742507/",
+   "at": "2026-12-03",
+   "ok": false,
+   "reason": "Phone 'xiaomi 18' already covered in: حجز مسبق لـ Xiaomi 18 بالصين: المواصفات الكاملة والموعد"
+  },
+  {
+   "title": "vivo iQOO 16s",
+   "url": "https://www.gsmarena.com/vivo_iqoo_16s-15115.php",
+   "at": "2026-12-03",
+   "ok": false,
+   "reason": "Model code [16s] with variants set() found in review: مراجعة vivo iQOO 16s: تحليل شامل للمواصفات، السعر، والتقييم النهائي"
   }
  ]
 }
