@@ -1,20 +1,6 @@
 {
  "done": [
   {
-   "title": "Exclusive: Samsung is working on a private cloud for Galaxy AI, and it could look a lot like Apple’s - Android Authority",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ2trMlRsMFlvWUNTU1V3VjNCbXBlN2hrNUNfOXpRMDEtNDNWOVJvOGMxZFhIc3g0S043blhmekgxZzd6TTJJRHhUVk9VZXhlTEJ5eWI2RFBjV0dfUk5VRjFmU1d3T1Y2N3JReXZkZlQyZUxJNVZtVTFXR1NMYUFCQnpnTlVUZDJRRzBTdEl0cGdIYVdrcjZxUDhKdG5NU0o3RGotbQ?oc=5",
-   "at": "2026-11-27",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['exclusive', 'could', 'working', 'look']"
-  },
-  {
-   "title": "The best Black Friday Android flagship smartphone deals: find the right phone for you - Android Central",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMnJIZHBaTmtGNXFPcjNDV01xVm9NMjR0WVV3ck5DMUtibUpmRl9wLUVZWmpQaWtRMlNkQTRoeHlTZlM1cDRJZWJXbld5RWgwalEwZTF2UjNsdFJtWjU0RGNuUzVTR3RmNXJ2UlRraEplWVlzc3RxbUsxX0gyZkx2RnJFSFJNQktsNzJCaUp6LUZad05EYjdRVGtZUnc0SVFMMER3b1ByRkxLTHMwVjVGWVFvZTZCUUt4NVdDYXR1WQ?oc=5",
-   "at": "2026-11-27",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['friday', 'black', 'deals', 'best']"
-  },
-  {
    "title": "Samsung is building a private AI cloud that could make Galaxy AI far more powerful - Android Police",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdk9rYXFGUGxidFVyelBqdEJvQTc4UzlhLV9TYk1IUjhULTRCUDc2M25xSk5XeEg1bGR4RFZWZFRVc3cxTHhJRUJLN19YUjQteVRsc0k1RFU3Qnd4X3ZsZXJBaHVEX0kwZTFpWFR4RndYdjZQR3BHQS1sMDNsTDJGWjZCdDBRaHpsNXZWOU5YSjZ2UnBTUGNXdWxrSVYtalliTWNsSnlvSQ?oc=5",
    "at": "2026-11-27",
@@ -3181,6 +3167,23 @@
    "at": "2026-12-03",
    "ok": false,
    "reason": "Phone 's26 ultra' already covered in: خصم هائل على Samsung Galaxy S26 Ultra قبل الجمعة البيضاء"
+  },
+  {
+   "title": "Will your Galaxy phone get Quick Share’s Tap to Share? Google just dropped a big clue",
+   "url": "https://www.sammobile.com/news/google-reveals-galaxy-devices-quick-share-tap-to-share-eligibility/",
+   "at": "2026-12-03",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (508 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)",
+    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
+   ]
+  },
+  {
+   "title": "[New Overseas Model] Suzuki Indonesia's First Scooter with TFT and Smartphone Connectivity! New \"Burgman Street\" Launched Locally - Webike Japan",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMENxSDBYUHBZR2FHNzg3NWszZ2xzQmNHYlJzZVBZY1VDNk50dmV2cFlRQlZtaDJ0VHppTlJXUXJSSVlqNDZEWXVDOHFKQjBFektMUHdRSXhIczFlb0ZFNzU4RUpEcTNWeldmSmpEVGJVSVRIaFM3cHAtTE1aNXJGT09nUVZsRzlGTXdlSDBBNzlrWlFZM0FkcDNxZDgwM3hYeDVMb3g1QXpiNGgxdXNWdzEtYkRfOU9va3gxWUJzV2w4ZzBiSXZWZEZpUnoza2VLX3VXTEpQd0ZWYXFiZ3U3bHRZaGxqSzA0R29JaGp2aFQ?oc=5",
+   "at": "2026-12-03",
+   "ok": false,
+   "reason": "out_of_phone_scope"
   }
  ]
 }
