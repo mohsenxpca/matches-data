@@ -1,20 +1,6 @@
 {
  "done": [
   {
-   "title": "Huawei Osta O1 Pro",
-   "url": "https://www.gsmarena.com/huawei_osta_o1_pro-15088.php",
-   "at": "2026-11-27",
-   "ok": false,
-   "reason": "Model code [o1] with variants {'pro'} found in review: مراجعة Huawei Osta O1 Pro: ثورة في التصميم والشاشة بتجربة بصرية"
-  },
-  {
-   "title": "Q3 2026 US Smartphone Shipments Fell 9% YoY as Memory Costs Squeeze Android; Apple Share Climbs to 57% - Counterpoint Research",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX1Nwc09vQm5XQjgtaGYzdUM0V1dqTGhsX0FvR2FXVmJiVWdLSUNmSU9FSnExOXdBQlVyZzFHdkg0RFE4NXBNVV83dHhqWXRkdHB3dGZoYWUxZDl6VnBzZ08yR2lvMFRTVXVMTGh0dmgyZ21iMGJFQkxlQ1U3c2JuUHlEOFRjVWJMWDBib0s4a3ZMQ0Y3YlVJMG00WGZJeHl0X1ptaFRfVEFPLU1PeWJkLUNvamxfTFlHa1Qw?oc=5",
-   "at": "2026-11-27",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['shipments', 'counterpoint', '2026']"
-  },
-  {
    "title": "أفضل أوقات شراء هاتف ذكي جديد لتوفير المال",
    "cand_title": "These are the best times to buy a new phone if you want to save money - Android Authority",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUE4tbzJRZFMzMVljU083X21WSTBfZEFoRE01bFdhNWJlZk1YNmRPU1NZRl9UT0YzLUNrNkkwaW1nV1dhSFRMdWJSWFZoMWtIVmx0SGYtUGFwRlJ5eUE2Q3oyTUNJYi1CRDdKOTB5UHdEVV9wSkFYWEVONmttcEltMGk5cw?oc=5",
@@ -3190,6 +3176,20 @@
    "ok": true,
    "kind": "news",
    "brand": "اخرى"
+  },
+  {
+   "title": "Pixel 11 gains the missing security feature that held back GrapheneOS support",
+   "url": "https://www.androidauthority.com/grapheneos-pixel-11-december-update-3742435/",
+   "at": "2026-12-03",
+   "ok": false,
+   "reason": "Phone 'pixel 11' already covered in: مراجعة Pixel 11 2026: مواصفات وسعر بيكسل 11"
+  },
+  {
+   "title": "New report says your next phone could be up to 30% more expensive in 2027 - Android Authority",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOck0xU3YxMjA2UTVlajBlQW9Kb0NRd2Vwc1kyMzI0aWEwYktqallUUlNkNkhrQ3BXYmUyQWkyazBtSUhRaWlRZERNVmQ1aGhCMVgzSmpWYjBWaUdiQXQzWXplNGZFU19UcUJUaGNHZEc5YWdHZ0hMNTRwa28zalBzZ0JqMDNPREtnODhFTm1BWVlpUlB6WnFN?oc=5",
+   "at": "2026-12-03",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['next', 'expensive', 'says', 'could']"
   }
  ]
 }
