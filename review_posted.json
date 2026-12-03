@@ -1,31 +1,6 @@
 {
  "done": [
   {
-   "title": "A few lucky customers bought the Galaxy S26 Ultra for just $130 before Amazon caught the pricing error",
-   "url": "https://www.sammobile.com/news/few-lucky-customers-bought-galaxy-s26-ultra-130-usd-amazon-pricing-error/",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['galaxy', 'amazon', 'ultra']"
-  },
-  {
-   "title": "سامسونج تفاجئ الأسواق بكاميرا 50 ميجابكسل لهاتف Galaxy XCover",
-   "cand_title": "Galaxy XCover FR/Scan to feature a 50MP rear camera",
-   "url": "https://www.sammobile.com/news/galaxy-xcover-fr-scan-feature-50mp-rear-camera/",
-   "raw_photo": "https://www.sammobile.com/wp-content/uploads/2026/07/Galaxy-Z-Fold-8-Ultra-cream-white-2.jpg",
-   "post_url": "https://www.review-mobile.com/2026/11/samsung-galaxy-xcover-scan-50mp-camera.html",
-   "at": "2026-11-28T01:01:53+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "سامسونج"
-  },
-  {
-   "title": "Huawei Mate 90 Air vs Cubot A60",
-   "url": "https://www.gsmarena.com/huawei_mate_90_air_5g-15099.php||https://www.gsmarena.com/cubot_a60-15108.php",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "Phone 'mate 90 air' already covered in: مراجعة Huawei Mate 90 Air: هل يقدم ثورة تقنية في عالم الهواتف"
-  },
-  {
    "title": "Galaxy Z Flip 6, Z Fold 6 get November 2026 security update",
    "url": "https://www.sammobile.com/news/galaxy-z-flip-6-z-fold-6-get-november-2026-security-update/",
    "at": "2026-11-28",
@@ -3178,6 +3153,29 @@
    "reason": [
     "طول المقال قصير (624 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
    ]
+  },
+  {
+   "title": "iPhone 18 and 18e could share the same RAM and A20 chip, narrowing the gap between them",
+   "url": "https://www.gizmochina.com/2026/12/03/iphone-18-and-18e-could-share-the-same-ram-and-a20-chip-narrowing-the-gap-between-them/",
+   "at": "2026-12-03",
+   "ok": false,
+   "reason": "Phone 'iphone 18' already covered in: موعد إطلاق iPhone 18 و iPhone Air 2: تسريبات تكشف خطة أبل الجديدة"
+  },
+  {
+   "title": "Which Samsung Galaxy Phone Should You Buy? - WIRED",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iTXFzckd2U2RMdnczdHgwemw2UGR3SnpuUGpWQmtBZnNFM2t4NjRobVhKMldUbzNkOXpTYWZwcy0tbHZXeTlPUWVuVDVKWml0Sk1NbWx4YjN4R0NNdkww?oc=5",
+   "at": "2026-12-03",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (680 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "Xiaomi 18 is official and its specs are phenomenal - Tech Advisor",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcHY4S3JOdTBrb0R0RmlDZ0NKelZEQnVmWUNmX3dpLWlZZHZFbzZzZzZxZ0JZMFl2ZVhvV2VvLThzcXMtY0NiaDZiZHM2MWdLU2lDdnEwNlRONVF6TDhrY2dvNnNuMElxTzl2ckwwcDRIRWlOY2tLV2xTR19ENTVGZXlMbkQ?oc=5",
+   "at": "2026-12-03",
+   "ok": false,
+   "reason": "Model code [18] with variants set() found in review: مراجعة Xiaomi 18 Fold 2026: معالج Xring O3 وبطارية 6000 والسعر"
   }
  ]
 }
