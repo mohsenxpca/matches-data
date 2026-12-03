@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Samsung is building a private AI cloud that could make Galaxy AI far more powerful - Android Police",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdk9rYXFGUGxidFVyelBqdEJvQTc4UzlhLV9TYk1IUjhULTRCUDc2M25xSk5XeEg1bGR4RFZWZFRVc3cxTHhJRUJLN19YUjQteVRsc0k1RFU3Qnd4X3ZsZXJBaHVEX0kwZTFpWFR4RndYdjZQR3BHQS1sMDNsTDJGWjZCdDBRaHpsNXZWOU5YSjZ2UnBTUGNXdWxrSVYtalliTWNsSnlvSQ?oc=5",
-   "at": "2026-11-27",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['galaxy', 'private', 'cloud', 'could']"
-  },
-  {
    "title": "مراجعة Xiaomi Redmi K100 Ultra: مواصفات عملاق شاومي الجديد وسعره",
    "cand_title": "Xiaomi Redmi K100 Ultra",
    "url": "https://www.gsmarena.com/xiaomi_redmi_k100_ultra_5g-15106.php",
@@ -3184,6 +3177,17 @@
    "at": "2026-12-03",
    "ok": false,
    "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "ثورة في كاميرات الهواتف: تقنية TECNO الجديدة تغير قواعد التصوير",
+   "cand_title": "TECNO’s new camera concept rotates 3 lenses over a single 200MP sensor",
+   "url": "https://www.androidauthority.com/tecno-camera-concepts-future-lens-3741565/",
+   "raw_photo": "https://www.androidauthority.com/wp-content/uploads/2026/03/tecno-modular-concept-phone-mwc-2026-15-scaled.jpg",
+   "post_url": "https://www.review-mobile.com/2026/12/tecno-new-camera-concept-explained.html",
+   "at": "2026-12-03T04:22:00+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "تيكنو"
   }
  ]
 }
