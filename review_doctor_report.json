@@ -1,23 +1,41 @@
 {
-  "timestamp": "2026-12-01 22:37:53",
+  "timestamp": "2026-12-03 03:49:02",
   "dry_run": false,
   "scanned": 500,
-  "repaired": 16,
+  "repaired": 9,
   "fixes": {
-    "broken_links": 13,
+    "broken_links": 8,
     "disclaimers": 0,
     "internal_links": 0,
-    "thin_posts": 1,
+    "thin_posts": 2,
     "alt_tags": 0,
-    "labels": 4
+    "labels": 3
   },
   "details": [
     {
-      "id": "664904449118816926",
-      "title": "هاتف تكنو كامون سليم 4G: السعر والمواصفات الكاملة",
-      "url": "https://www.review-mobile.com/2026/12/tecno-camon-slim-4g-specs-price.html",
+      "id": "252139212261306503",
+      "title": "أفضل موبايل شاومي في حدود 15000 جنيه 2026",
+      "url": "https://www.review-mobile.com/2026/12/15000-2026.html",
       "fixes": [
-        "Standardized specs/review label ['أخبار هواتف'] -> [تيكنو]"
+        "Fixed broken link: /2026/11/xiaomi-15-ultra-review.html -> /2026/11/is-xiaomi-18-ultra-cancelled.html",
+        "Enriched thin content (528 words -> FAQ & buying guide added)",
+        "Standardized news label ['شاومي'] -> ['أخبار هواتف']"
+      ]
+    },
+    {
+      "id": "3376754480890749711",
+      "title": "صدمة أسعار هاتف موتورولا الشهير.. تفاصيل الزيادة الكبيرة",
+      "url": "https://www.review-mobile.com/2026/12/motorola-signature-price-hike-analysis.html",
+      "fixes": [
+        "Standardized specs/review label ['أخبار هواتف'] -> [موتورولا]"
+      ]
+    },
+    {
+      "id": "4919642220962665516",
+      "title": "هاتف آبل القابل للطي بسعر 2000 دولار.. هل تضحي بالمميزات؟",
+      "url": "https://www.review-mobile.com/2026/12/iphone-ultra-2026-foldable-features.html",
+      "fixes": [
+        "Standardized specs/review label ['أخبار هواتف'] -> [اخرى]"
       ]
     },
     {
@@ -25,72 +43,15 @@
       "title": "الفرق بين هاتفين 2026: دليلك الشامل للاختيار الصحيح",
       "url": "https://www.review-mobile.com/2026/12/2026.html",
       "fixes": [
-        "Enriched thin content (535 words -> FAQ & buying guide added)",
-        "Standardized news label ['اخرى'] -> ['أخبار هواتف']"
+        "Enriched thin content (682 words -> FAQ & buying guide added)"
       ]
     },
     {
-      "id": "9199458320126189040",
-      "title": "هاتف TCL الجديد لـ 5G: المتانة الخارقة وأبرز المواصفات",
-      "url": "https://www.review-mobile.com/2026/12/tcl-new-5g-phone-specs-features.html",
+      "id": "2157514237145566440",
+      "title": "مواصفات سامسونج Galaxy Z Fold Special Edition الرسمية والأسعار",
+      "url": "https://www.review-mobile.com/2026/10/samsung-galaxy-z-fold-special-edition.html",
       "fixes": [
-        "Standardized specs/review label ['أخبار هواتف'] -> [اخرى]"
-      ]
-    },
-    {
-      "id": "2556984283211207842",
-      "title": "مواصفات Apple iPhone Air الكاملة وأبرز مزاياه التقنية",
-      "url": "https://www.review-mobile.com/2026/12/apple-iphone-air-full-specifications.html",
-      "fixes": [
-        "Standardized specs/review label ['أخبار هواتف'] -> [أبل]"
-      ]
-    },
-    {
-      "id": "6437179818859145726",
-      "title": "ميزة خطيرة بهواتف سامسونج تحذرك للنسخ الاحتياطي عند البلل",
-      "url": "https://www.review-mobile.com/2026/12/samsung-galaxy-wet-backup-warning.html",
-      "fixes": [
-        "Fixed broken link: /2026/11/samsung-galaxy-s25-ultra-leaks-specs.html -> /2025/01/samsung-galaxy-s25-ultra-samsung-galaxy.html"
-      ]
-    },
-    {
-      "id": "3212692854086743110",
-      "title": "تخفيضات صدمة لـ سامسونج وجوجل: كيف تقتني أقوى هواتف بأقل سعر؟",
-      "url": "https://www.review-mobile.com/2026/11/cyber-monday-samsung-google-deals.html",
-      "fixes": [
-        "Fixed broken link: /2026/11/samsung-galaxy-s25-ultra-leaks-specs.html -> /2025/01/samsung-galaxy-s25-ultra-samsung-galaxy.html"
-      ]
-    },
-    {
-      "id": "2674108935378100260",
-      "title": "أبل تباغت الجميع: تسريب هواتف iPhone 18 و Air 2.. هل هذا هو",
-      "url": "https://www.review-mobile.com/2026/11/iphone-18-air-2-dummy-leaks.html",
-      "fixes": [
-        "Fixed broken link: /2024/10/iphone-16-pro-max.html -> /2025/01/apple-iphone-16-pro-max-samsung-galaxy.html"
-      ]
-    },
-    {
-      "id": "430174118879110281",
-      "title": "مراجعة Google Pixel 11 Pro 2026: نتائج الاختبار والبطارية والسعر",
-      "url": "https://www.review-mobile.com/2026/10/google-pixel-11-pro-tested-battery-price.html",
-      "fixes": [
-        "Fixed broken link: /2024/10/google-pixel-9-pro-xl.html -> /2026/10/google-pixel-11-pro-tested-battery-price.html"
-      ]
-    },
-    {
-      "id": "4901825249196566572",
-      "title": "مراجعة Pixel 11 2026: مواصفات وسعر بيكسل 11",
-      "url": "https://www.review-mobile.com/2026/10/google-pixel-11-review-specs.html",
-      "fixes": [
-        "Fixed broken link: /2024/10/google-pixel-9-pro-xl.html -> /2026/10/google-pixel-11-pro-tested-battery-price.html"
-      ]
-    },
-    {
-      "id": "226440891815569076",
-      "title": "مراجعة Xiaomi 17T Pro: كاميرات Leica وبطارية 7000 مللي أمبير وشحن 100 وات",
-      "url": "https://www.review-mobile.com/2026/10/xiaomi-17t-pro-review.html",
-      "fixes": [
-        "Fixed broken link: /2024/10/iph-16.html -> /2026/11/is-xiaomi-18-ultra-cancelled.html"
+        "Fixed broken link: /2024/10/samsung-galaxy-z-fold-6.html -> /2026/11/samsung-galaxy-z-fold-9-imei.html"
       ]
     },
     {
@@ -98,23 +59,7 @@
       "title": "تقييم هاتف Vivo V60 Lite 5G: بطارية 6500mAh وشحن 90W والسعر",
       "url": "https://www.review-mobile.com/2025/10/vivo-v60-lite-5g-review.html",
       "fixes": [
-        "Fixed broken link: /2024/10/v40.html -> /2026/11/vivo-first-wide-candybar-smartphone.html"
-      ]
-    },
-    {
-      "id": "6096675988450693698",
-      "title": "مقارنة شاملة بين Apple iPhone 16 Pro Max وSamsung Galaxy S25 Ultra",
-      "url": "https://www.review-mobile.com/2025/01/apple-iphone-16-pro-max-samsung-galaxy.html",
-      "fixes": [
-        "Fixed broken link: /2024/10/iphone-16-pro-max.html -> /2025/01/apple-iphone-16-pro-max-samsung-galaxy.html"
-      ]
-    },
-    {
-      "id": "5741883632986564339",
-      "title": "iPhone 17 Air أنحف هاتف في تاريخ آبل يثير دهشة العالم",
-      "url": "https://www.review-mobile.com/2025/01/iphone-17-air.html",
-      "fixes": [
-        "Fixed broken link: /2024/10/iphone-16-plus.html -> /2026/10/realme-16-pro-plus-review-2026.html"
+        "Fixed broken link: /2024/10/vivo-y28.html -> /2026/12/vivo-iqoo-16s-review-specs.html"
       ]
     },
     {
@@ -122,24 +67,25 @@
       "title": "أقوى وأفضل هواتف يمكنك شراؤها في عام 2025",
       "url": "https://www.review-mobile.com/2025/01/best-phones-buying-2025.html",
       "fixes": [
-        "Fixed broken link: /2024/10/v40.html -> /2026/11/vivo-first-wide-candybar-smartphone.html",
-        "Fixed broken link: /2024/10/iphone-16-pro-max.html -> /2025/01/apple-iphone-16-pro-max-samsung-galaxy.html"
+        "Fixed broken link: /2024/10/samsung-galaxy-z-fold-6.html -> /2026/11/samsung-galaxy-z-fold-9-imei.html",
+        "Fixed broken link: /2024/10/realme-12-4g.html -> /p/compare-phones.html",
+        "Fixed broken link: /2024/10/honor-200.html -> /p/compare-phones.html"
       ]
     },
     {
-      "id": "6430186265937186025",
-      "title": "عائلة iPhone 17 بالكامل ستاتى بشاشات بتحديث عالي",
-      "url": "https://www.review-mobile.com/2025/01/iphone-17-news.html",
+      "id": "6584269294878737283",
+      "title": "مراجعة Realme 14 Pro plus: الأداء ببطارية 6000mAh وهل يستحق؟",
+      "url": "https://www.review-mobile.com/2024/12/realme-14-pro-plus.html",
       "fixes": [
-        "Fixed broken link: /2024/10/iphone-16-pro.html -> /2025/01/apple-iphone-16-pro-max-samsung-galaxy.html"
+        "Fixed broken link: /2024/10/realme-12-4g.html -> /2026/10/realme-gt7-pro-underwater-camera-specs.html"
       ]
     },
     {
-      "id": "684993693933392275",
-      "title": "مقارنة شاملة بين Realme 13 Pro Plus و Vivo V40: من الأفضل؟",
-      "url": "https://www.review-mobile.com/2024/12/realme-13-pro-plus-vivo-v40.html",
+      "id": "3340500084123080437",
+      "title": "مراجعة Oppo Find X8 Pro الشاملة: شاشة 6.78 بوصة وكاميرا 50MP",
+      "url": "https://www.review-mobile.com/2024/11/oppo-find-x8-pro.html",
       "fixes": [
-        "Fixed broken link: /2024/10/v40.html -> /2026/11/vivo-first-wide-candybar-smartphone.html"
+        "Fixed broken link: /2024/10/oppo-reno-12-f-4g.html -> /2025/01/oppo-reno13-f-4g.html"
       ]
     }
   ]
