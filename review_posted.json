@@ -1,17 +1,6 @@
 {
  "done": [
   {
-   "title": "كيف تستعيد واجهة أندرويد القديمة على هاتفك الحديث؟",
-   "cand_title": "Android used to have personality, so I gave my phone a Gingerbread makeover - How-To Geek",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVF8xa1duRVhoZlRLSm5UUldESTFBcTR6VnlHVWlsa052RzhfLUxqZ2ltcXVxenUteWFyX0IxVWE0VWQwSUNCUkRrNU41OE5rakctNVcxb3BhSVRyeUxaODYzQ3RkaHlQMnZHMjg2bTZXdzB4cXZYYzlLeWpJRXBLcHFqSE5ZZGh2Q3p3WHVnRnVXdUJJUkN4MS15SUMxLXdSUU40?oc=5",
-   "raw_photo": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/gingerbread.jpg?w=1600&h=900&fit=crop",
-   "post_url": "https://www.review-mobile.com/2026/11/android-gingerbread-makeover-modern.html",
-   "at": "2026-11-27T02:31:33+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "اخرى"
-  },
-  {
    "title": "Cubot KingKong 12",
    "url": "https://www.gsmarena.com/cubot_kingkong_12_5g-15107.php",
    "at": "2026-11-27",
@@ -3190,6 +3179,13 @@
    "ok": true,
    "kind": "news",
    "brand": "اخرى"
+  },
+  {
+   "title": "Vivo V80 FE launched in the Philippines with 50MP cameras, 7,000mAh battery - 91Mobiles",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPY2FuYUJYdjhjQlpDWkFxdXpkZVFaMkZKenYyU2VyYVdEUUJtWHJkN2ZaSU1hMTU3Mkh0X2Q0TkIzQjFILW9mdlducF9KNXEtRGxGdndxX2d0SmNGSzMtMnFGNDJaVnVYSk92VkFZdFNIV3AxU2pabDVVakw2RldmR0ZXQzg4N1dHdEs0dtIB4AJBVV95cUxNekUyN3NsYjFXcTA2Z0lGX0ZwZmtLQTd4TFdJdE9JT1BOSzZvckZjYTZIZ2NaZWRSakl6UHdfZEJjcWxaX0MyLXBsMXMxYk5vNDgtcnNOYjN0NmxfUDVDYXZCblhWU2twWUhBVEFRM2ZFMC1KRVVIYTg0MTgxazZiYlhSMGFybl9TaW5iQ2kwbDJ1dUM4YlFWMXItNmR3ZEFJSjdQUGdqeVB1N05mbmV6R0VEd0RzOVhRdUVhMkZab3YwMkduT0kzNlhDQUpIbl83MG93YzdScXhiekg2Q0NUQjFsMnppSGpyUGpya1E5cWRURENtV1lYcHU2ZEdfbll2NmVTRkM3SF90YlFvVERGaXU4QzY4V0Zia2NtazFZTzYxVmlYeDdkc1U1ay1sdXRfTmlxeUJObDhOVXQ4ajNaekh4OEZhcUpxU3YxUjFOR0hUWEVRaV9YeGxvd3htOWJu?oc=5",
+   "at": "2026-12-03",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['cameras', '000mah', '50mp']"
   }
  ]
 }
