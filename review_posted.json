@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "Samsung becomes lone Android phone brand to improve US market share",
-   "url": "https://www.sammobile.com/news/samsung-improve-us-smartphone-market-share-q3-2026/",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (578 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
    "title": "Samsung Galaxy A38 runs Geekbench, confirms its chipset - GSMArena.com news - GSMArena.com",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMlIwMVVwV0RycEk5N1pPVEZuc2NKTXRWNklMSG9DZ0NSdjJYaHJYR3NzcHRuOWMtMmJvYkJVVVlzdXNNVS0xdHVnOE1ROGM2RFFGZ0FFbVc0YVJWTlVzSEpoOHlKTTFVbXVQMGdOSVAzb1dGWklXWFBBX1RvalNqd0JLbUktWTRQOFBaaEZZck5DaGIwNWxSWEl30gGWAUFVX3lxTE9vVUJuemgyUlJNOXhFdnhjb29keDlpRnVxNE5rdDdqMk5BcjBJcHV1Yllxa0xEMnV2MU5QVElOV0Q1R2VIU1ZSSTdCTkt2MnVqMlUwUjBydk1wbmg5bU43VEVKREY0SnFsdjFFVG9iVWJ1UU1hSnR3MXRsUGNzdUV6OVBwbzhXRXhITjNMUWhHeWRYQjBQZw?oc=5",
    "at": "2026-11-28",
@@ -3172,6 +3163,17 @@
    "at": "2026-12-03",
    "ok": false,
    "reason": "Phone 'fold 8' already covered in: سامسونج Galaxy Z Fold 8 بإصدار GTA VI: فخامة استثنائية بسعر فلكي"
+  },
+  {
+   "title": "فخ خفي في أندرويد.. حصان طروادة TZRat يبث شاشتك للمخترقين",
+   "cand_title": "ESET finds Android trojan TZRat that secretly streams phone screens to attackers - mediasat.info",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOX205clU1blluVUY1Qm80ZkJtYlIteGNlcTl1LTVQRk00dmI0NF9WV0Y2QkpXWlF5M2JFUVdHTFZONE5qSW5NRjY2WnItZEh5TGRFZXpJUFhEcFk2VWJzdi1ncVVaeTBJUEFoRFN2aTgxNjNzRENwWllwUnRmZlpOdHJpR2FLM1Rjalh6NlBtT1ktbng4QWp6YV9QT2NOOGJiRUdEcXU3RDhMV0ZUZzJNekhQQkNzbEw4?oc=5",
+   "raw_photo": "https://mediasat.info/wp-content/uploads/2026/12/malware-tzrat-screen-stream-takeover-android.webp",
+   "post_url": "https://www.review-mobile.com/2026/12/tzrat-android-trojan-screens-streaming.html",
+   "at": "2026-12-03T20:31:58+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "اخرى"
   }
  ]
 }
