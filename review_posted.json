@@ -1,24 +1,6 @@
 {
  "done": [
   {
-   "title": "أفضل أوقات شراء هاتف ذكي جديد لتوفير المال",
-   "cand_title": "These are the best times to buy a new phone if you want to save money - Android Authority",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUE4tbzJRZFMzMVljU083X21WSTBfZEFoRE01bFdhNWJlZk1YNmRPU1NZRl9UT0YzLUNrNkkwaW1nV1dhSFRMdWJSWFZoMWtIVmx0SGYtUGFwRlJ5eUE2Q3oyTUNJYi1CRDdKOTB5UHdEVV9wSkFYWEVONmttcEltMGk5cw?oc=5",
-   "raw_photo": "https://www.androidauthority.com/wp-content/uploads/2026/11/Side-by-side-design-comparison-of-the-Galaxy-S26-Ultra-and-iPhone-18-Pro.jpg",
-   "post_url": "https://www.review-mobile.com/2026/11/best-times-to-buy-new.html",
-   "at": "2026-11-27T04:01:31+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "اخرى"
-  },
-  {
-   "title": "Xiaomi Redmi K100 Ultra vs TCL K70",
-   "url": "https://www.gsmarena.com/xiaomi_redmi_k100_ultra_5g-15106.php||https://www.gsmarena.com/tcl_k70_5g-15110.php",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['k100', 'ultra', 'redmi']"
-  },
-  {
    "title": "Huawei Mate X8 vs ZTE Blade A35e",
    "url": "https://www.gsmarena.com/huawei_mate_x8_5g-15022.php||https://www.gsmarena.com/zte_blade_a35e-15111.php",
    "at": "2026-11-28",
@@ -3190,6 +3172,22 @@
    "at": "2026-12-03",
    "ok": false,
    "reason": "Recent story overlap on key terms ['next', 'expensive', 'says', 'could']"
+  },
+  {
+   "title": "Xiaomi 18 camera samples, sensor details emerge ahead of launch",
+   "url": "https://www.gizmochina.com/2026/12/03/xiaomi-18-camera-samples/",
+   "at": "2026-12-03",
+   "ok": false,
+   "reason": "Phone 'xiaomi 18' already covered in: حجز مسبق لـ Xiaomi 18 بالصين: المواصفات الكاملة والموعد"
+  },
+  {
+   "title": "Fully bezel-less design unlikely for the 20th-anniversary iPhone, new rumor says",
+   "url": "https://www.gsmarena.com/fully_bezelless_design_unlikely_for_the_20thanniversary_iphone_new_rumor_says-news-75746.php",
+   "at": "2026-12-03",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (578 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
   }
  ]
 }
