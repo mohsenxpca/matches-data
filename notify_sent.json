@@ -1,7 +1,6 @@
 {
  "sent": [],
  "indexed": [
-  "https://www.egyptaway.com/2026/11/samsung-galaxy-watch-6-beta-update.html",
   "https://www.egyptaway.com/2026/11/housing-cost-and-transport-plan.html",
   "https://www.egyptaway.com/2026/11/cairo-giza-traffic-update-today.html",
   "https://www.egyptaway.com/2026/11/new-obour-housing-projects-updates.html",
@@ -400,10 +399,10 @@
   "https://www.egyptaway.com/2026/12/arsenal-festive-schedule-advantage.html",
   "https://www.egyptaway.com/2026/12/higher-education-map-2025-2026.html",
   "https://www.egyptaway.com/2026/12/raphinha-barcelona-record-la-liga.html",
-  "https://www.egyptaway.com/2026/12/alexandria-university-weather-decisions.html"
+  "https://www.egyptaway.com/2026/12/alexandria-university-weather-decisions.html",
+  "https://www.egyptaway.com/2026/12/iphone-duo-repair-shortage.html"
  ],
  "tg": [
-  "https://www.egyptaway.com/2026/11/samsung-galaxy-watch-6-beta-update.html",
   "https://www.egyptaway.com/2026/11/housing-cost-and-transport-plan.html",
   "https://www.egyptaway.com/2026/11/cairo-giza-traffic-update-today.html",
   "https://www.egyptaway.com/2026/11/new-obour-housing-projects-updates.html",
@@ -802,7 +801,8 @@
   "https://www.egyptaway.com/2026/12/arsenal-festive-schedule-advantage.html",
   "https://www.egyptaway.com/2026/12/higher-education-map-2025-2026.html",
   "https://www.egyptaway.com/2026/12/raphinha-barcelona-record-la-liga.html",
-  "https://www.egyptaway.com/2026/12/alexandria-university-weather-decisions.html"
+  "https://www.egyptaway.com/2026/12/alexandria-university-weather-decisions.html",
+  "https://www.egyptaway.com/2026/12/iphone-duo-repair-shortage.html"
  ],
  "fb": [
   "https://www.egyptaway.com/2026/11/samsung-galaxy-tab-a11-plus-android-17.html",
@@ -1976,6 +1976,13 @@
    "title": "ثورة في كاميرات الهواتف: تقنية TECNO الجديدة تغير قواعد التصوير",
    "at": "2026-12-03T09:16:23+02:00",
    "story_id": "2127857011198722"
+  },
+  {
+   "date": "2026-12-03",
+   "url": "https://www.review-mobile.com/2026/12/vivo-iqoo-16s-review-specs.html",
+   "title": "مراجعة vivo iQOO 16s: تحليل شامل للمواصفات، السعر، والتقييم النهائي",
+   "at": "2026-12-03T12:46:11+02:00",
+   "story_id": "1532419485366336"
   }
  ],
  "fb_reels": [
