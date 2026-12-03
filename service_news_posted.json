@@ -1,26 +1,6 @@
 {
   "done": [
     {
-      "title": "دليل إصدار وتجديد رخص العمل بالسعودية عبر منصة قوى",
-      "orig": "السعودية توضح شروط إصدار وتجديد رخص العمل للوافدين عبر منصة قوى ورسوم الخدمة ومواعيد التجديد",
-      "url": "https://www.akhbrna.ae/services/alsawdya-twdh-shrwt-isdar-wtjdyd/",
-      "post_url": "https://www.egyptaway.com/2026/11/saudi-work-permit-qiwa-guide.html",
-      "topic": "gulf_visas",
-      "has_real_photo": false,
-      "at": "2026-11-14T03:41:09.447157+02:00",
-      "ok": true
-    },
-    {
-      "title": "البنك الأهلي يطرح 50 جائزة نقدية: تفاصيل وشروط مسابقة المعاملات",
-      "orig": "«كتر معاملات تكسب ألوفات».. البنك الأهلي يفتح باب المنافسة على 50 جائزة| شروط الفوز",
-      "url": "https://www.bankygate.com/202515",
-      "post_url": "https://www.egyptaway.com/2026/11/nbe-cash-prizes-digital-banking.html",
-      "topic": "banks",
-      "has_real_photo": false,
-      "at": "2026-11-14T03:41:09.447157+02:00",
-      "ok": true
-    },
-    {
       "title": "الإسكان في أسبوع.. 98 مهندسًا معاونين لرؤساء 30 جهاز مدينة",
       "url": "https://www.masrawy.com/news/realestate-news/details/2026/11/14/3078402/%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D8%A7%D9%86-%D9%81%D9%8A-%D8%A3%D8%B3%D8%A8%D9%88%D8%B9-98-%D9%85%D9%87%D9%86%D8%AF%D8%B3-%D8%A7-%D9%85%D8%B9%D8%A7%D9%88%D9%86%D9%8A%D9%86-%D9%84%D8%B1%D8%A4%D8%B3%D8%A7%D8%A1-30-%D8%AC%D9%87%D8%A7%D8%B2-%D9%85%D8%AF%D9%8A%D9%86%D8%A9",
       "at": "2026-11-14T04:11:01.898464+02:00",
@@ -2883,6 +2863,24 @@
       "has_real_photo": false,
       "at": "2026-12-02T23:21:12.876508+02:00",
       "ok": true
+    },
+    {
+      "title": "شهادة العائلة — البنك العقاري المصري العربي",
+      "url": "https://www.bankygate.com/products/cds/1088",
+      "at": "2026-12-03T12:21:05.939326+02:00",
+      "ok": false,
+      "err": [
+        "طول المقال قصير جداً (379 كلمة، المطلوب 450+)"
+      ]
+    },
+    {
+      "title": "البنزين 92 بكام؟ أسعار الوقود في مصر اليوم الخميس",
+      "url": "https://www.youlyou.com/108559",
+      "at": "2026-12-03T12:21:05.939326+02:00",
+      "ok": false,
+      "err": [
+        "طول المقال قصير جداً (418 كلمة، المطلوب 450+)"
+      ]
     }
   ]
 }
