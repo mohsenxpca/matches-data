@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "u": "https://www.youm7.com/story/2026/11/8/نظام-iOS-27-2-يضيف-ثلاث-طرق-جديدة-لتخصيص-هاتف/7610333",
-   "t": "نظام iOS 27.2 يضيف ثلاث طرق جديدة لتخصيص هاتف iPhone",
-   "at": "2026-11-08",
-   "ok": false,
-   "reason": [
-    "الأرقام دي مش موجودة في المصدر، احذفها: 1، 2"
-   ]
-  },
-  {
    "u": "https://www.youm7.com/story/2026/11/8/إطلاق-هاتف-iPhone-18-فى-مطلع-عام-2027-التصميم-والسعر/7610722",
    "t": "إطلاق هاتف iPhone 18 فى مطلع عام 2027.. التصميم والسعر والبطارية",
    "title": "تفاصيل إطلاق iPhone 18 في 2027.. السعر والتصميم والبطارية",
@@ -3401,6 +3392,16 @@
    "url": "https://www.egyptaway.com/2026/12/iphone-duo-repair-shortage.html",
    "photo": "https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
    "at": "2026-12-03T12:17:52.676511+02:00",
+   "ok": true,
+   "type": "publisher_rss"
+  },
+  {
+   "u": "https://www.youm7.com/story/2026/12/4/اعرف-مكان-أحبائك-واطمئن-عليهم-كيف-تشارك-موقعك-المباشر-عبر/7641593",
+   "t": "اعرف مكان أحبائك واطمئن عليهم.. كيف تشارك موقعك المباشر عبر واتساب وخرائط جوجل؟",
+   "title": "كيف تشارك موقعك المباشر عبر واتساب وخرائط جوجل للاطمئنان على أحبائك",
+   "url": "https://www.egyptaway.com/2026/12/share-live-location-whatsapp-google-maps.html",
+   "photo": "https://wsrv.nl/?url=https%3A//img.youm7.com/xlarge/202512011153285328.jpg&w=1200&output=webp&q=80",
+   "at": "2026-12-04T00:16:49.576143+02:00",
    "ok": true,
    "type": "publisher_rss"
   }
