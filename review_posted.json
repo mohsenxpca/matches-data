@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Samsung Galaxy A38 runs Geekbench, confirms its chipset",
-   "url": "https://www.gsmarena.com/samsung_galaxy_a38_runs_geekbench_confirms_its_chipset-news-75662.php",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "Phone 'a38' already covered in: سامسونج تضع اللمسات الأخيرة على Galaxy A38: البطارية العملاقة قادمة"
-  },
-  {
    "title": "If Samsung kills the Galaxy Z Flip 9, AI could bring iback stronger than ever",
    "url": "https://www.sammobile.com/opinion/if-samsung-kills-galaxy-z-flip-9-ai-could-bring-flip-back-stronger/",
    "at": "2026-11-28",
@@ -3175,6 +3168,15 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (436 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "Realme 17 Ultra surfaces on Geekbench with 12GB of RAM and a disappointing choice of chipset",
+   "url": "https://www.gsmarena.com/realme_17_ultra_surfaces_on_geekbench_with_12gb_of_ram_and_a_disappointing_choice_of_chipset-news-75761.php",
+   "at": "2026-12-03",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (577 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
    ]
   }
  ]
