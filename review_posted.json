@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "If Samsung kills the Galaxy Z Flip 9, AI could bring iback stronger than ever",
-   "url": "https://www.sammobile.com/opinion/if-samsung-kills-galaxy-z-flip-9-ai-could-bring-flip-back-stronger/",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (640 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
    "title": "A few lucky customers bought the Galaxy S26 Ultra for just $130 before Amazon caught the pricing error",
    "url": "https://www.sammobile.com/news/few-lucky-customers-bought-galaxy-s26-ultra-130-usd-amazon-pricing-error/",
    "at": "2026-11-28",
@@ -3177,6 +3168,15 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (577 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "Razr Flex 27 leak displays Motorola’s wide foldable from every angle",
+   "url": "https://www.androidauthority.com/motorola-razr-flex-green-and-white-renders-3742675/",
+   "at": "2026-12-03",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (624 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
    ]
   }
  ]
