@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Cubot KingKong 12",
-   "url": "https://www.gsmarena.com/cubot_kingkong_12_5g-15107.php",
-   "at": "2026-11-27",
-   "ok": false,
-   "reason": "Model code [12] with variants set() found in review: مراجعة RedMagic 12 Pro+ 2026: تبريد سائل وشاشة 185 هرتز والسعر"
-  },
-  {
    "title": "Huawei Osta O1 Pro",
    "url": "https://www.gsmarena.com/huawei_osta_o1_pro-15088.php",
    "at": "2026-11-27",
@@ -3186,6 +3179,17 @@
    "at": "2026-12-03",
    "ok": false,
    "reason": "Recent story overlap on key terms ['cameras', '000mah', '50mp']"
+  },
+  {
+   "title": "هل ستدفع أكثر؟ هواتف 2027 ستكون أغلى بنسبة 30% والسبب مفاجئ",
+   "cand_title": "New report says your next phone could be up to 30% more expensive in 2027",
+   "url": "https://www.androidauthority.com/idc-report-smartphone-pc-shipments-2027-ram-crisis-3742430/",
+   "raw_photo": "https://www.androidauthority.com/wp-content/uploads/2026/12/Flagship-Smartphones-2026.jpg",
+   "post_url": "https://www.review-mobile.com/2026/12/smartphone-prices-hike-2027-crisis.html",
+   "at": "2026-12-03T09:22:55+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "اخرى"
   }
  ]
 }
