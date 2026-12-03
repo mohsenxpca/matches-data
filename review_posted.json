@@ -1,20 +1,6 @@
 {
  "done": [
   {
-   "title": "BBSS Launches \"Miyaburu Phone,\" a Japan Anti-Fraud App That Uses AI to Analyze Call Content in Real Time - BigGo Finance",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vN3A0bzBacEs4ajk5WjFHRGVfbEhGTUdwR1ZDWG05Y0k0WkZOX2xRdkFoTlRNOU40OHlOa1hWWDlIdk03b05CM2dQZzlfdmxrRGJURUxJRzRkSk1ZNWVjZExZcFR4cVVTOTVnLTFHSEFjb2VkakE?oc=5",
-   "at": "2026-11-27",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['biggo', 'japan', 'finance']"
-  },
-  {
-   "title": "Rail users in Wales can now get journey alerts on their phone - RailAdvent",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWUdnV1BablN5Z0JKcTFjazJDMHZ4RW9XcUtJYWZfXzJ1V051UDlOZHgydFFNREYya2hNaFozVmhvU0VqUzdxazRYRjRrNU53a09jblNQcDMtZ1ZsNHdMUVhiY2dRNXN2aXktcmk1aU5ESDYzY0ppMi1DRjlaNjNyejhhS0cxaUNMYnhQelRRYkh0WHBTcUhkcXNzZFRMZTZWOFJyRlVB?oc=5",
-   "at": "2026-11-27",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
    "title": "هل إلغاء شاومي 18 ألترا حقيقي؟ الموعد والمواصفات",
    "cand_title": "Is the Xiaomi 18 Ultra Cancelled? Release Date, Specs, Leaks - Gizmochina",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYVZkQWk5ZzVkMVBSUkFOVU91bmxzUFM1eEFGcGI5VVNXSVNNRWMtMHRaRzZ1aVhIV3V3b0lhNzVIOS1VeVUzZ2NXeFRaVDdJeXZUYXB0LXdJZEhic2E3enVuQWdyVUVpZ0ZzMno1a2t0eFBPUVpaMHJmSUFyVHV2U09nZEc3M21sSWhKY2dEMTRIWm5pU083Sy1nMkF0S3JfbXVFU0pn?oc=5",
@@ -3188,6 +3174,20 @@
    "reason": [
     "طول المقال قصير (680 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
    ]
+  },
+  {
+   "title": "Here’s your first look at Xiaomi 18 and its camera hardware",
+   "url": "https://www.gizmochina.com/2026/12/03/heres-your-first-look-at-xiaomi-18-and-its-camera-hardware/",
+   "at": "2026-12-03",
+   "ok": false,
+   "reason": "Phone 'xiaomi 18' already covered in: حجز مسبق لـ Xiaomi 18 بالصين: المواصفات الكاملة والموعد"
+  },
+  {
+   "title": "Tecno introduces switchable lenses and two more extravagant smartphone camera concepts - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLTNUaDI1dDhmOTQ3WjU3RXcybFJpQm1TMFNfQzhaTTM5akY1aEFoaEw5ZUVpWHRMcEwxWmNGY2FCQ3liZDhRNENEQ0ZJWVZaYVBjYUpnY1BkU25PSV9tNUhGc04teTRpSE9WMXJxcExIaG5vVnhCWlRHa3A4aWJlQXJEajNHVmIyVDVvVUQxdTBFMFU3YXRqQkdPUWtBZTd2alBOWkZ3VWhTbURfMXBlN2dIYkhNel9sNWYzdWpIdWpoUdIBvgFBVV95cUxPdnBqcFNGQjVfQWZMVzZWVnlLcEFkSkFoeHpwdVk4UHhpZktLalRHZmRzM25aMEEzenZtalJGLW9EY1dQM1hsUEgxXzI3blJJN0otWWNvVm1pXzEyaUJWaWpESVhsdm80aU9Ga3VFdEdaTVU2bkZNWEVyVDFJMG45UUdDem9XdjUtU250SHJuN3FhdDZJbjAxSVNRelJDY1hMeGZfbVhsRDhHQ0tKMXpJSndJM2NZVmktNDBONnN3?oc=5",
+   "at": "2026-12-03",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['tecno', 'introduces', 'concepts', 'lenses']"
   }
  ]
 }
