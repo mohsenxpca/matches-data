@@ -1,31 +1,6 @@
 {
  "done": [
   {
-   "title": "Galaxy Z Flip 6, Z Fold 6 get November 2026 security update",
-   "url": "https://www.sammobile.com/news/galaxy-z-flip-6-z-fold-6-get-november-2026-security-update/",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (506 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "Galaxy A38 could deliver longer battery life with its modern MediaTek chip",
-   "url": "https://www.sammobile.com/news/galaxy-a38-mediatek-processor-longer-battery-life/",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "Phone 'a38' already covered in: سامسونج تضع اللمسات الأخيرة على Galaxy A38: البطارية العملاقة قادمة"
-  },
-  {
-   "title": "Galaxy S23 FE gets another update that’s not the one everyone’s waiting for",
-   "url": "https://www.sammobile.com/news/galaxy-s23-fe-gets-another-update-thats-not-one-everyones-waiting-for/",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (552 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
    "title": "Samsung becomes lone Android phone brand to improve US market share",
    "url": "https://www.sammobile.com/news/samsung-improve-us-smartphone-market-share-q3-2026/",
    "at": "2026-11-28",
@@ -3176,6 +3151,27 @@
    "at": "2026-12-03",
    "ok": false,
    "reason": "Model code [18] with variants set() found in review: مراجعة Xiaomi 18 Fold 2026: معالج Xring O3 وبطارية 6000 والسعر"
+  },
+  {
+   "title": "Pixel 11 Pro holds its Black Friday low of $749 on Amazon",
+   "url": "https://www.androidauthority.com/pixel-11-pro-deal-2-3742649/",
+   "at": "2026-12-03",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['pixel', 'friday', 'black']"
+  },
+  {
+   "title": "Here's how much more your next Android phone will cost in 2027, and it won't get better in 2028 - 9to5Google",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMmhyRXZqUzh1MTI0a3ZXZ2FHY2dQZUN0Rzk0MFlzQzVMTFFlY2xLTzNsOTJrMEdpNjFuaVA0MWprRXpvWDFKUE81UFJyQ0ViNmNYSTdXSWx4c1k5ZWgyTmp6cmpXcldEclpQRXVVX0ZDaWVUdHFGekw0X2g1OFV5NTNn?oc=5",
+   "at": "2026-12-03",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['2027', 'next', 'your']"
+  },
+  {
+   "title": "It may be your last chance to score $450 off the Samsung Galaxy Z Fold 8 - Android Police",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNM1BZZ3hqN2VaYkw1a3VGQVJFa1laeHg4S3JZeWpqeGRtUXlncEY5Z3g4OUxIekVSdW9zZk5FazAzbTYzcWJZTXItWHNHWWZqQTJOd1RrRnJZZ3NzeDhZb2Y4b2VoZm4zTGNnd0JlVDJlVUw2UThMYk5JRndkQTlLOVJUT011dDFtY2toMzBwekxtQ2RqaVJtV3RfOUdvNkpaSlE?oc=5",
+   "at": "2026-12-03",
+   "ok": false,
+   "reason": "Phone 'fold 8' already covered in: سامسونج Galaxy Z Fold 8 بإصدار GTA VI: فخامة استثنائية بسعر فلكي"
   }
  ]
 }
