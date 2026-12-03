@@ -1,17 +1,6 @@
 {
  "done": [
   {
-   "title": "مراجعة Xiaomi Redmi K100 Ultra: مواصفات عملاق شاومي الجديد وسعره",
-   "cand_title": "Xiaomi Redmi K100 Ultra",
-   "url": "https://www.gsmarena.com/xiaomi_redmi_k100_ultra_5g-15106.php",
-   "raw_photo": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-k90-ultra.jpg",
-   "post_url": "https://www.review-mobile.com/2026/11/xiaomi-redmi-k100-ultra-review.html",
-   "at": "2026-11-27T01:31:40+02:00",
-   "ok": true,
-   "kind": "review",
-   "brand": "شاومي"
-  },
-  {
    "title": "Global Xiaomi 17 Ultra starts receiving HyperOS 4 - GSMArena.com news - GSMArena.com",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdktBLTREdWs5eG5Ka3hRajc3LXhNNk5qb1BIMV9zUTlrTGt4aDV2dlZRMVlrYzhDcDNSdWF6UE9qYzQwbnBMSVI0d1Y2S0R0VnZhR0M4cFlUQjcwLTlpQlVQc2JNaDliMGZsenJldDlER1dlRWJMeG9mbmtrZUdrTDY0N2E5ZzI1X2JCMWtfU0NzNE3SAY8BQVVfeXFMTzRZN1RjMk5ac1ExTTF0YjB6eE9RRmt2R3FwN0JyaF9PcE1jd2NJZlhUUUpfQmNLUi1hM0Nta2N2YXFrcHMzd0p3eHIyY2k4bzE2Y1RKd1pVMGJLZmNDWmVISHhVdTI4TUJIZjRNWUdjUjF0TkJKQVBZUXl6dmctcmdhTUc3TVdOdThhNVU1dDg?oc=5",
    "at": "2026-11-27",
@@ -3188,6 +3177,15 @@
    "ok": true,
    "kind": "news",
    "brand": "تيكنو"
+  },
+  {
+   "title": "Tecno introduces switchable lenses and two more extravagant smartphone camera concepts",
+   "url": "https://www.gsmarena.com/tecno_introduces_three_new_mobile_camera_concepts_one_of_which_has_switchable_lenses-news-75740.php",
+   "at": "2026-12-03",
+   "ok": false,
+   "reason": [
+    "العنوان مكرر أو قريب جداً من مقال منشور: ثورة في كاميرات الهواتف: تقنية TECNO الجديدة تغير قواعد التصوير"
+   ]
   }
  ]
 }
