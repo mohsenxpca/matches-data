@@ -1,24 +1,6 @@
 {
  "done": [
   {
-   "title": "مقارنة TCL K70 ضد ZTE Blade A35e 2026: أيهما أفضل للشراء؟",
-   "cand_title": "TCL K70 vs ZTE Blade A35e",
-   "url": "https://www.gsmarena.com/tcl_k70_5g-15110.php||https://www.gsmarena.com/zte_blade_a35e-15111.php",
-   "raw_photo": "https://fdn2.gsmarena.com/vv/pics/tcl/tcl-k70-5g-2.jpg",
-   "post_url": "https://www.review-mobile.com/2026/11/compare-tcl-k70-vs-zte-blade.html",
-   "at": "2026-11-28T00:31:32+02:00",
-   "ok": true,
-   "kind": "compare",
-   "brand": "اخرى"
-  },
-  {
-   "title": "iPhone 18 and iPhone 18e production reportedly delayed again",
-   "url": "https://www.gsmarena.com/iphone_18_and_iphone_18e_production_reportedly_delayed_again-news-75682.php",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "Phone 'iphone 18' already covered in: موعد إطلاق iPhone 18 و iPhone Air 2: تسريبات تكشف خطة أبل الجديدة"
-  },
-  {
    "title": "Samsung Galaxy A38 runs Geekbench, confirms its chipset",
    "url": "https://www.gsmarena.com/samsung_galaxy_a38_runs_geekbench_confirms_its_chipset-news-75662.php",
    "at": "2026-11-28",
@@ -3178,6 +3160,22 @@
    "ok": true,
    "kind": "news",
    "brand": "أبل"
+  },
+  {
+   "title": "4 Phones With Better Cameras Than The Samsung Galaxy S26 Ultra - BGR",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbUVucVl5c2VlTmlLa2NMMGZ3NmFMVWJydEpqTDJ1amhnUjlQajBwT0xJbnlpeXp2X0RNUVZURUliQ1hiZzQ3b2xpNXloTC1ISjJBNnRwZWRkcHZhanZSZHJtdVB1Uk1mRi1iRDdidG1UTnV1YmRqOFFZOHpTdWdTOU5scTdHNnM?oc=5",
+   "at": "2026-12-03",
+   "ok": false,
+   "reason": "Phone 's26 ultra' already covered in: خصم هائل على Samsung Galaxy S26 Ultra قبل الجمعة البيضاء"
+  },
+  {
+   "title": "Home Assistant can silence your phone automatically, even on an iPhone - How-To Geek",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcXVLbnJGbHBkMTh6V1pfNm50Rkt6NkZZTkx1SV9zSFowbV9rNUg0RzkzSnBFYlRXLWZtU0ZGc2RLUkNrR3V5Z2FNbnFudzkyVWotQW9Ib05mbDIyUmFzNmxldnFSdDlRakZIbzU1RlhxcmJvNFF5LUR2WDg4eE5RR3h2UXdFUkZCVmc?oc=5",
+   "at": "2026-12-03",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (436 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
   }
  ]
 }
