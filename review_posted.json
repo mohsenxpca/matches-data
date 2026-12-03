@@ -1,20 +1,6 @@
 {
  "done": [
   {
-   "title": "Deal: Amazon increases its Black Friday discounts for the Galaxy S26, S26+ and S26 Ultra",
-   "url": "https://www.gsmarena.com/deal_amazon_increases_its_black_friday_discounts_for_the_galaxy_s26_s26_and_s26_ultra-news-75671.php",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['galaxy', 'black', 'friday']"
-  },
-  {
-   "title": "Deal: the Poco F9 Ultra is on sale for Black Friday with discounts up to 25%",
-   "url": "https://www.gsmarena.com/deal_the_poco_f9_ultra_is_on_sale_for_black_friday_with_discounts_up_to_25-news-75670.php",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['ultra', 'deal', 'discounts', 'black']"
-  },
-  {
    "title": "Realme 17 Ultra's memory configurations and colors tipped",
    "url": "https://www.gsmarena.com/realme_17_ultra_ram_storage_colors_tipped-news-75669.php",
    "at": "2026-11-28",
@@ -3182,6 +3168,22 @@
    "at": "2026-12-03",
    "ok": false,
    "reason": "Model code [16s] with variants set() found in review: مراجعة vivo iQOO 16s: تحليل شامل للمواصفات، السعر، والتقييم النهائي"
+  },
+  {
+   "title": "Fully bezel-less design unlikely for the 20th-anniversary iPhone, new rumor says - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcDR3MkVQOGF2MmwzYUctQWtWY2ZmczhCYUZYbWRTN2E0end0S2R4NHB3WTUxWDJxdTZCcXFWXzU0RDNMbml4enZuNFVyWjc0SGlMLVBXUWFwUGphRUFRN2FpSkxxT3UzV19pNHdFaTd4LUlSYkhEMklnUFhYY1dzMFBmUVNfbUhrNnpnV0pZYXhJRVgzM3BJeFZtclRqbjdveGkxZlN4SXp4bDVUWnh2aEpTQzlUWFJF0gG0AUFVX3lxTE5IdGRZZEMyX0RwRTU3WkpOejF6UmtxMTVjQ2VpOF9EVEVMSWhVWWFxOGpPejA5MHNGQUM3YWdZbXNPRWFrNEdIY1NUeDZVWjNQY2NKOXcwaEtMUHBrTkxjbHFrTUNhQUVmdTdBbG5Za25XQy1mZ2VSYkw4N000YTJzREFhV080M2NWTmhDb01aSV9raWF6NUJjQ2dOOGt6SnJtNElDSHBBZlBGMG9seXBYb3lCdA?oc=5",
+   "at": "2026-12-03",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['bezel', 'unlikely', 'fully', 'design']"
+  },
+  {
+   "title": "Dynamic Island may shrink even further on iPhone 20, leak suggests - Kursiv Media Узбекистан",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40ZG1EaW9JdXpfZlBlZE1zZGEwbXhfaDhsRWY1QnJfTTVhZmdPYjJ0VTlvcTg0YU5YS09Tc1BlWXpRb2RTb3BfeVRaWVJDUkdkRG55WWtkR3lsZGhBa0VDd1hfcFBmaXVZVWw3ak1QVi1hYUZ4ckIwWDdkaEVPUU0?oc=5",
+   "at": "2026-12-03",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (553 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
   }
  ]
 }
