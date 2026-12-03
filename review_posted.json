@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Xiaomi Redmi K100 Ultra vs Huawei Mate X8",
-   "url": "https://www.gsmarena.com/xiaomi_redmi_k100_ultra_5g-15106.php||https://www.gsmarena.com/huawei_mate_x8_5g-15022.php",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['redmi', 'k100', 'ultra']"
-  },
-  {
    "title": "مقارنة TCL K70 ضد ZTE Blade A35e 2026: أيهما أفضل للشراء؟",
    "cand_title": "TCL K70 vs ZTE Blade A35e",
    "url": "https://www.gsmarena.com/tcl_k70_5g-15110.php||https://www.gsmarena.com/zte_blade_a35e-15111.php",
@@ -3174,6 +3167,17 @@
    "at": "2026-12-03",
    "ok": false,
    "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "أندرويد ضد آيفون 2026: أيهما تشتري بنفس السعر؟",
+   "cand_title": "Android vs iPhone in 2026: what to buy for the same money - Andro-News",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVk9Pc3N6Rk1icFB4SXRrWk9PWnc2M3lWNFFsbldfVzRLeUlhLTBqSEM0REoxV2poZmVRV1lJTjZ3NkM2WXpWSDZpaG4ya2NQaGhlVWpYaG5yWDNWd19XblVheUhOQ2hiSjZUYUVCX1RGbHFXQUFUdG1SQVlvalZMV2hSRlA2QQ?oc=5",
+   "raw_photo": "https://andro-news.com/wp-content/uploads/2026/12/android-vs-iphone.jpg",
+   "post_url": "https://www.review-mobile.com/2026/12/android-vs-iphone-2026-what-to.html",
+   "at": "2026-12-03T17:02:01+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "أبل"
   }
  ]
 }
