@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "KT launches 'Sanrio Characters Kids Phone' based on Galaxy A18… priced at 450,000 won - 머니투데이",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwcGRYSkZVb3R2eHRrSTFpZS02dl9QX3JuMkMxSVRuYTFZejNxdkh2dmlGbW14VUktQ1Q0elhaYVhjQnJCVmFqZTU2RDZnRkJXZndyVVNzQS1Eb3BiT0xYWW4yZDcxTDA1Q0xr?oc=5",
-   "at": "2026-11-27",
-   "ok": false,
-   "reason": "Phone 'a18' already covered in: مراجعة Samsung Galaxy A18 4G: معالج Exynos 1610 وشاشة AMOLED و6 تحديثات أندرويد"
-  },
-  {
    "title": "كيف تستعيد واجهة أندرويد القديمة على هاتفك الحديث؟",
    "cand_title": "Android used to have personality, so I gave my phone a Gingerbread makeover - How-To Geek",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVF8xa1duRVhoZlRLSm5UUldESTFBcTR6VnlHVWlsa052RzhfLUxqZ2ltcXVxenUteWFyX0IxVWE0VWQwSUNCUkRrNU41OE5rakctNVcxb3BhSVRyeUxaODYzQ3RkaHlQMnZHMjg2bTZXdzB4cXZYYzlLeWpJRXBLcHFqSE5ZZGh2Q3p3WHVnRnVXdUJJUkN4MS15SUMxLXdSUU40?oc=5",
@@ -3186,6 +3179,17 @@
    "reason": [
     "طول المقال قصير (681 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
    ]
+  },
+  {
+   "title": "هل انتهى عصر الهواتف الذكية للأطفال؟ تعرف على شبكة Wowtel الجديدة",
+   "cand_title": "Bournemouth entrepreneur develops new mobile phone network for schoolchildren - Bournemouth Echo",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbmJudGZ4dmtYV3NFOHN2QW9qd05GQU1VUWVMVnhPckpJUlhLSFV5NFNSMm1RdXFNQWI1SXBkYmdLbE93WUlIQWxvMGJTWFAtaldBY0lnODdiVUpOblRUSk84S1RodlZwdDcyZDJZeDFCZVl3djh4SkdhSzZVb195ZnYtbHVfSnJtUGE1Wk5GUHhaajZXWmZOcWJFdkJXUQ?oc=5",
+   "raw_photo": "https://www.bournemouthecho.co.uk/resources/images/21790431.jpg?type=og-image&xType=0&yType=217",
+   "post_url": "https://www.review-mobile.com/2026/12/wowtel-network-schoolchildren-safety.html",
+   "at": "2026-12-03T08:22:11+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "اخرى"
   }
  ]
 }
