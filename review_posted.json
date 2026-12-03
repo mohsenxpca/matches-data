@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Honor Magic10 Pro Max could have three 200MP cameras - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcnl5Y19yTWV2d05HSW9UYzhrWU1peUk4c1pZbjh5d19MOG5GVWg2cGowdncxd190TlpkNUhvcTN3U2VyUm9yM19mTnFmdGVZd3JUeURxbFZRSWNhY21Jd1ZZMjU2QXppMTVuQ0pQTW1SMVlQVU1iRnRxU251UU9XLVdsbHVCc000eTFsUjQ5NDB6Rjl0ZU9j0gGTAUFVX3lxTE9tWVB3ZWhFOUZ5VXpIek80NkVxQ2Y3UTdXQlhRQlRvTWgwaFdtM0FHelFZekRFRmdfX1p2ZE5jN0w3WDFINFB5TUNzZ01ZeE9kUEF6cUlacU9wbThZaDN5d0M3bENLeVNBWUhWSk15cnJzU3hXbm5yX3ZhVjBpWEpUYWdKcmRIYk9ieHAxX0dDUG81MA?oc=5",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['200mp', 'cameras', 'have', 'magic10']"
-  },
-  {
    "title": "This Compact Phone Project Upped Storage and RAM Without a Price Hike - Yahoo Tech",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN2ZyaWdQUjdSU29LSm5ZV2ZjaFFNWUJPS1FtNm85SnVCOEtnUXg3UEZqWlFRT0tQRUJSYWdvTGVlQUVVSVQtNVROZURUSzRPQzJmZXJhWjREdTVDNlpoMUNKSUpOU2gzQlFBNDdRVlA3NDVOMUxRSHJLZjBnX2M4dE0xMWlJVk5MQklQZGhkSi13SE0?oc=5",
    "at": "2026-11-28",
@@ -3180,6 +3173,17 @@
    "ok": true,
    "kind": "news",
    "brand": "اخرى"
+  },
+  {
+   "title": "أفضل بديل لتكامل آيفون على أندرويد.. ما هو تطبيق AirSync؟",
+   "cand_title": "AirSync is Android's answer to iPhone Continuity, and I love it - How-To Geek",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUVNIdFlELVJVcHZBc2lBODlCRnVINW9Ea1p1RTNteTNQODU5YVdfUnhseWI4WTBNUGs3bnFyS0o1VzVqQjlxNUhQMlhDcDNESHZZTGFkZkljY0hDeGlScDJ1NWMzUkN2YnBrczlZSzZqdnV4STNmcXJfejdQQnNURW5KX1dIMGpZTnhXcGNBYVE1QQ?oc=5",
+   "raw_photo": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/airsync-on-pixel-11-and-macbook.jpg?w=1600&h=900&fit=crop",
+   "post_url": "https://www.review-mobile.com/2026/12/airsync-android-iphone-continuity.html",
+   "at": "2026-12-03T22:31:49+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "أبل"
   }
  ]
 }
