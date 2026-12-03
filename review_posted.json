@@ -1,22 +1,6 @@
 {
  "done": [
   {
-   "title": "Deal: Amazon Germany drops the Galaxy S26 Ultra price even further",
-   "url": "https://www.gsmarena.com/deal_amazon_germany_drops_the_galaxy_s26_ultra_price_even_further-news-75666.php",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['galaxy', 'ultra', 'amazon']"
-  },
-  {
-   "title": "Honor Magic10 Pro Max could have three 200MP cameras",
-   "url": "https://www.gsmarena.com/honor_magic10_pro_max_could_have_three_200mp_cameras-news-75663.php",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (679 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
    "title": "Oppo is planning three wide candybar phones for 2027",
    "url": "https://www.gsmarena.com/oppo_is_planning_three_wide_candybar_phones_for_2027-news-75664.php",
    "at": "2026-11-28",
@@ -3182,6 +3166,20 @@
    "at": "2026-12-03",
    "ok": false,
    "reason": "Phone 'xiaomi 18' already covered in: حجز مسبق لـ Xiaomi 18 بالصين: المواصفات الكاملة والموعد"
+  },
+  {
+   "title": "Buy your next phone now, because prices are only going up - Android Police",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNHBYWWtYc3JYcHVTTmw0eldITTZfZDRvNWRiRnJMTmdLQUpLNlBiRmNiaFFaY21mc0pONERpRHFvbG1EY24xV2M0c1FSZFRVR2hQT0dPcl94S01md2ZIZWt6c18wSWg5MVdHZGI2YnhZTFBKbGxZVkdxRmRtSWpkSXRYWlRGNk5DUWFTTlRRZXBrMXNzYzR4X1YwZ0pqdWs?oc=5",
+   "at": "2026-12-03",
+   "ok": false,
+   "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "It’s official: Xiaomi 18 launches later this month with two 200MP cameras - Android Authority",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZVkpBaHVfVTduZTBaYlNydHZ6R0N1Zk1ORUkwcjN4UEliam45TWVud2VsMUNZUDNJU2RESGswajNqWHdkeUlWT3FHWGVJNHVuOVZTVW91bEItSHVhbEJUdjBtTFhmZEdFYjhLaUZsN1h0SGlPeHg1M2pjazRDZw?oc=5",
+   "at": "2026-12-03",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['launches', '200mp', 'month', 'cameras']"
   }
  ]
 }
