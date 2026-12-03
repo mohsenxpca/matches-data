@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Galaxy S26 Ultra falls to $949.99 on Amazon US, $450 off list",
-   "url": "https://www.gizmochina.com/2026/11/27/galaxy-s26-ultra-black-friday-amazon-deal/",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "Phone 's26 ultra' already covered in: خصم هائل على Samsung Galaxy S26 Ultra قبل الجمعة البيضاء"
-  },
-  {
    "title": "Anbernic teases the RG 47G1 vertical handheld with Snapdragon G1 Gen 2",
    "url": "https://www.gizmochina.com/2026/11/27/anbernic-rg-47g1-teased-snapdragon-120hz-vertical-handheld/",
    "at": "2026-11-28",
@@ -3188,6 +3181,13 @@
    "at": "2026-12-03",
    "ok": false,
    "reason": "Recent story overlap on key terms ['some', 'iphone', 'users']"
+  },
+  {
+   "title": "Update Your iPhone Now: WhatsApp Will Log Out Vulnerable Users - Security Affairs",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOanNuSmpFQk9zLXlJX1JibXFHMDNoZ2xHTlRRc3ZQNzdmcmplZlJEdmsxU3FoajFhS05ZcUtHX0dJckVzZWdNWGJPYlpkcElnTnVnYUZDdlpJTDBtbXRrWTN0R2E0NGlBUmJBT3VTbzdJMlA3SDVBc00tcDZ1ZTU2TjRyaGphZ1BoY0x0c3Z2RE9IWm9YUlNweFZMMThiek9IYk9UUFNrT0hVZ3lPdWYzUUNKWVpUZ9IBuwFBVV95cUxPQkloaTVTbE40R2VzbHFFWlotTU8zal9ONDlWZXpramgwaS03aUI0Zk5mc3R2LVo2anVaaXBrRmtIOUJTcUFBRHpEVkpCbElOeGNsZ3NmM0xLMzFGdUl0TWxhYU41a05kcGRLTmtVVWVyS094RUFrZTVFbUZzMlJ0U0FzLTBUNENOR0hHVWV2eGZlaXdCSElVREwxaTB4anpjRFNPejRiWi1CSU9MWDc3Z0VxdGF0SV9ZRS1v?oc=5",
+   "at": "2026-12-03",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['whatsapp', 'users', 'iphone', 'security']"
   }
  ]
 }
