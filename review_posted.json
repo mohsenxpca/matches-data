@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Japanese brand unveils 5G smartphone for seniors with physical buttons and AI scam call detection - Notebookcheck",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOU1phQmRMdThQQ09uSHNWY1RmTmtkSWdVbUlacmZZY3FmSXBXNElmYUJyOG9zeGNFNHJFVWVlVWRxX2J1UjBjVkJrT3k1SmJPckFjdWZfVXJKMkhvMEtLV3JPekJ1VkY0dGJ1ZlhKR3BFV2t0LUwyTXNZbjhaVmMzcGVkaEwyV1FRdGZFT1dTTVBPQWpqTFN2WXNmaldnRFdrMThqU1k2OUF1S1U1UkRpWk1WcU9XWGlFTlhPZjJER0YzVVJaT2lqazF3TnF4X3BVTlQwMFNBNXNIQQ?oc=5",
-   "at": "2026-11-27",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['detection', 'scam', 'unveils']"
-  },
-  {
    "title": "KT launches 'Sanrio Characters Kids Phone' based on Galaxy A18… priced at 450,000 won - 머니투데이",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwcGRYSkZVb3R2eHRrSTFpZS02dl9QX3JuMkMxSVRuYTFZejNxdkh2dmlGbW14VUktQ1Q0elhaYVhjQnJCVmFqZTU2RDZnRkJXZndyVVNzQS1Eb3BiT0xYWW4yZDcxTDA1Q0xr?oc=5",
    "at": "2026-11-27",
@@ -3184,6 +3177,15 @@
    "at": "2026-12-03",
    "ok": false,
    "reason": "Phone 'v80 fe' already covered in: مراجعة شاملة لهاتف vivo V80 FE: مواصفات عملاق الفئة المتوسطة"
+  },
+  {
+   "title": "THSRC updates app to let one phone scan up to 10 tickets - Taipei Times",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9vUEZ1Z2FYeFhiZDIxU3hYTTZVa1J3cUNhdTNLTTdTR2w0M3l3dEZwa0ExOXdkaFZTM0ZXcUNPendtbUZlS01hZWZ5NUtCS1dzQnVNMGlCLXJtZHM5RW9QM1M2akpEX2Z6UnFMVk9OZnZEUVBMVWNLZ0JB?oc=5",
+   "at": "2026-12-03",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (681 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
   }
  ]
 }
