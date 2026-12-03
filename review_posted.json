@@ -1,24 +1,6 @@
 {
  "done": [
   {
-   "title": "This Compact Phone Project Upped Storage and RAM Without a Price Hike - Yahoo Tech",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN2ZyaWdQUjdSU29LSm5ZV2ZjaFFNWUJPS1FtNm85SnVCOEtnUXg3UEZqWlFRT0tQRUJSYWdvTGVlQUVVSVQtNVROZURUSzRPQzJmZXJhWjREdTVDNlpoMUNKSUpOU2gzQlFBNDdRVlA3NDVOMUxRSHJLZjBnX2M4dE0xMWlJVk5MQklQZGhkSi13SE0?oc=5",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (654 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)",
-    "العنوان مكرر أو قريب جداً من مقال منشور: هاتف ذكي بحجم صغير.. ترقية مفاجئة للرام والتخزين بلا زيادة بالسعر",
-    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
-   ]
-  },
-  {
-   "title": "Honor has not set Robot Phone 2 production timing as another imaging device takes shape - Mezha.net",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5YMjVpNU9mUHdjckQyMW14SWpDRjZvWVA3NjBMdDNpTFp2SEJhaE8ySXp0YUxBT0h4SWtBdThsYnA5Z2JnSzJmV29feHd5VXJjdl9GRjJvdTZTQ3A0R3hxYkVKQV93NUJqMWJkbExuMVVFbzlWS09rbHR4dkM?oc=5",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['production', 'another', 'robot']"
-  },
-  {
    "title": "HMD Rise Brings Sarvam’s Indus AI to a ₹9,999 Smartphone - Elets CIO",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZlB1UmxhZGJhZ0ZyODNjbk03eFBiUXpMYi1sWkdfMWVUaGc2clNncXd4ZzZ6ZlJWeGpiamJEU1VTbkJPa2F2emt0N1BBNnRDd2dTQVczTnFvWjluTkxxRWtzcUttZDdYQTUwcEJ1Mzk1b1BTdkk5LVI3SnQxYjVHUU5IUlFOU2o2VlpV?oc=5",
    "at": "2026-11-28",
@@ -3184,6 +3166,20 @@
    "ok": true,
    "kind": "news",
    "brand": "أبل"
+  },
+  {
+   "title": "Xiaomi 18 Pro officially teased for India, arriving in 2027 with a 200MP 1/1.28″ Leica camera",
+   "url": "https://www.gizmochina.com/2026/12/03/xiaomi-18-pro-series-india-launch-confirmed-for-early-2027-expected-specifications-features/",
+   "at": "2026-12-03",
+   "ok": false,
+   "reason": "Phone 'xiaomi 18 pro' already covered in: مراجعة Xiaomi 18 Pro 2026: المواصفات والسعر"
+  },
+  {
+   "title": "Motorola's wide foldable appears in new official-looking renders",
+   "url": "https://www.gsmarena.com/motorolas_wide_foldable_appears_in_new_officiallooking_renders-news-75766.php",
+   "at": "2026-12-03",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['motorola', 'wide', 'foldable']"
   }
  ]
 }
