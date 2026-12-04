@@ -1,20 +1,6 @@
 {
  "done": [
   {
-   "title": "Deal: Black Friday brings even bigger discounts for the Galaxy Z Fold8 and Galaxy Z Fold8 Ultra",
-   "url": "https://www.gsmarena.com/deal_black_friday_brings_even_bigger_discounts_for_the_galaxy_z_fold8_and_galaxy_z_fold8_ultra-news-75673.php",
-   "at": "2026-11-29",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['black', 'friday', 'ultra', 'galaxy']"
-  },
-  {
-   "title": "Report: Apple to offer the iPhone 20 Pro in a special ceramic version",
-   "url": "https://www.gsmarena.com/report_apple_to_offer_the_iphone_20_pro_in_a_special_ceramic_version-news-75686.php",
-   "at": "2026-11-29",
-   "ok": false,
-   "reason": "Phone 'iphone 20 pro' already covered in: تسريب iPhone 20 Pro: هل نودع الحواف التقليدية في ذكرى أبل العشرين؟"
-  },
-  {
    "title": "Samsung Galaxy S26 Ultra 512GB drops by $450 on Amazon",
    "url": "https://www.androidauthority.com/galaxy-s26-ultra-512gb-deal-2-3741049/",
    "at": "2026-11-29",
@@ -3176,6 +3162,20 @@
    "at": "2026-12-04",
    "ok": false,
    "reason": "Phone 's70' already covered in: مراجعة هاتف vivo S70: المواصفات الكاملة والتحليل الشامل للكاميرات"
+  },
+  {
+   "title": "Simsima Launches Its Travel eSIM App on iPhone and Android for Trips to Nearly 200 Countries - Yahoo Finance UK",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOEtlUjJLTm4waEFUQzVneVZXMGdUWHF5NjNvc0dISENyeDJoNXhYaVRXcWZjVnMxRTVjSmhuWmdSRWtoYVVTRnctZG1DTW43VUJSUWZpc25oNGtTeU5vSnc2WFFyM1ZlZ1ZyWXVKNXhUWHpWd0JMdlc5ay1FMHRoaXRESFFnZjhF?oc=5",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "Xiaomi 18: Leica portraits, first hands-on photos, and benchmark leaks - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYVlFMEo3b0FWMVZOLWZ4Y0x4SXBNYmQ2SFZMYklVUzJoV1Jla0U5TElEaXctRHlhTTR1aVhlc19DRjhJVGdLMlphaDhPRlNwOS1NUExRTUFOR0NpOWloVEJwemVuZ2R2QXUxcWtGZDI3V3g2S1dCc01LUjZzQmg2RlVsZ3dOWmp3QnpCUTJ6RmdVM1g5MUZtUVRGaVllVFBQZEZydTY2WW42dl9RR1hld1pB?oc=5",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": "Phone 'xiaomi 18' already covered in: حجز مسبق لـ Xiaomi 18 بالصين: المواصفات الكاملة والموعد"
   }
  ]
 }
