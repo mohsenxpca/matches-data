@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Telegram issues security warning to iPhone users running older iOS versions - 9to5Mac",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVnFneU1ocEtic3JIb2EzaDR0cC1wVWlCcVdjNUFnM0ZUcUdHX09RSDh0MUVvVFFVT0NZdXRaT1hmUnpSRHdrRzZjZjQtX3V2M1FBeF9yT1EtQjJGTmRLc2pMNENrd3liUHFMajZITW1fMW5SNjhaWGFjemtLRjNfVmF1WS1IMGVORzR2MFVVVW1jaW1vamM5TWptU3dPTGZNYURaRU9HZWdpbDg?oc=5",
-   "at": "2026-11-29",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['warning', 'older', 'iphone', 'telegram']"
-  },
-  {
    "title": "Best last-minute Black Friday phone deals 2026: Up to 32% off iPhones, Pixels and more - ZDNET",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kUzI4WVJXSm9VUjAxTndJQU5oVUVQRl9pa19TMFRHb0wyelRMb3BWQnBienZWSFVQQTV6QjVpUzdwdzlKaUxsTFJ5VTRJR2xSZ2ZqWlRTYXRqN3lTSWRBZUlkVG5hcnBfRVFQVU9UMjBtb3NoUDdqOUJrMlN6MWM?oc=5",
    "at": "2026-11-29",
@@ -3178,6 +3171,13 @@
    "at": "2026-12-04",
    "ok": false,
    "reason": "Phone 'gen 5' already covered in: موتورولا تحيي سلسلة Moto One بهاتف خارق بمعالج Snapdragon 8 Gen 5"
+  },
+  {
+   "title": "Meta is considering a smartphone as part of its Muse hardware plans - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUjd6cTFNTFJ3NXlJZ1o2R2FwdFM4Uy1EQ3lMLVBBckkxTmNEbmZFWHQ5NHhpM3NjNFdzaWpmU2NnN3ZGeHVmeHhDaGYtMFNoTXU5X0ZaRGdqa2VXM2RuUVIyTkNoU1RmOTV4Ti1GWTQtbVNodXlaSER0VTJRR1ZYRDdPZ3YwN3NBdkY2MXJHNHBuaWdGUDNyN2dBeklGM0xxZEE5RE9KZHBfZjjSAacBQVVfeXFMTlVORnE3SUlCNnRhUkNsN3Fib1U1NW5jdGxJNnBqWDNac0RNQktlcjhiaEM4ek1GVFhjamRiaFFPNG5ZQmNKQUFzU0RMblhQbURUalRBbjhaQ1gyT1Z1S3R3STZacC1fWlR1M1o1eG1RWGlmV0owQTkwWXdycmMzQ3pyODVndy0zVENlM3cwbS1pQlBpRE5uWXVMa3kwZWtDR3hKYnFtajQ?oc=5",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": "out_of_phone_scope"
   }
  ]
 }
