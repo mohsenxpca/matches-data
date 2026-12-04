@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Samsung Galaxy S26 Ultra Drops to $1,050 on Amazon, a Record Low for the Flagship - BigGo Finance",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DMTRjR0NuVlNVa0I3Yk44WV96Z2VRT2FUU01ya0lfU0RhdlB1MERnRWE5RkNkSERjQWpjNHRObUdvaThNSkpNT3JZblIwRHRUN0JEaHJOZ1IyaExleUVkYVNvZ21weXZCT0NIbkQySmZ4N2RJSkE?oc=5",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['ultra', 'amazon', 'galaxy']"
-  },
-  {
    "title": "مراجعة Cubot A60 الشاملة: تحليل الأداء، المواصفات التقنية، والسعر",
    "cand_title": "Cubot A60",
    "url": "https://www.gsmarena.com/cubot_a60-15108.php",
@@ -3175,6 +3168,15 @@
    "at": "2026-12-04",
    "ok": false,
    "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "OnePlus’ upcoming phone will have a higher refresh rate than any Samsung or iPhone flagship",
+   "url": "https://www.gizmochina.com/2026/12/04/oneplus-turbo-7-prooneplus-turbo-7-pro-165hz-185hz-refresh-rate-galaxy-iphone-165hz-185hz-refresh-rate-galaxy-iphone/",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (593 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
   }
  ]
 }
