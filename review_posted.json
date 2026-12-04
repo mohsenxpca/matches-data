@@ -1,22 +1,6 @@
 {
  "done": [
   {
-   "title": "Best last-minute Black Friday phone deals 2026: Up to 32% off iPhones, Pixels and more - ZDNET",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kUzI4WVJXSm9VUjAxTndJQU5oVUVQRl9pa19TMFRHb0wyelRMb3BWQnBienZWSFVQQTV6QjVpUzdwdzlKaUxsTFJ5VTRJR2xSZ2ZqWlRTYXRqN3lTSWRBZUlkVG5hcnBfRVFQVU9UMjBtb3NoUDdqOUJrMlN6MWM?oc=5",
-   "at": "2026-11-29",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (537 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "My Samsung Galaxy Z Fold 8 felt like a regular phone, until I discovered these tricks - Android Police",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41N3hkN1FBYUQ2TnJBdXc1YWRrMmpHN1diNUd0VjE2NjZCc2dqRzNPVXpEN2xmQkNzR0JTbXVldFR0b2JWNjlyQ3l5WlRsMWtRRXFzVnE5TUx0N1NCRF8wbzMwZkFsN3UtbF9kdlNWMWRNVHJ5ZmRMQXJkckM?oc=5",
-   "at": "2026-11-29",
-   "ok": false,
-   "reason": "Phone 'fold 8' already covered in: سامسونج Galaxy Z Fold 8 بإصدار GTA VI: فخامة استثنائية بسعر فلكي"
-  },
-  {
    "title": "UPDATE: PHONE AND INTERNET OUTAGES – WESTERN SIERRA COUNTY - SierraDailyNews.com",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZXlqWVk1Zm5xZHE1dnNrMXlaRFp3bDhaUmNJUFAyeUJyUV9yNlQ5TzNqX1Y3dmgtOThUdWtpV24xOEhXbldiaG9HcVIyblJ3ZzZkS2o0Q2hrQzBZRlNuRWcwXzdDQ2RZR1gxOEozWm5HUUNvd0lWUzRqcFNVQ3dBcC1sa1B1Q2l0aGNVb213R2FqcjV2OGxLZmpR?oc=5",
    "at": "2026-11-29",
@@ -3178,6 +3162,24 @@
    "at": "2026-12-04",
    "ok": false,
    "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "Samsung Galaxy A18 5G may debut in 3 familiar colors",
+   "url": "https://www.androidauthority.com/samsung-galaxy-a18-5g-colors-leak-3743063/",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": "Phone 'a18' already covered in: مراجعة Samsung Galaxy A18 4G: معالج Exynos 1610 وشاشة AMOLED و6 تحديثات أندرويد"
+  },
+  {
+   "title": "لماذا يجب إيقاف التحديثات السنوية للهواتف الذكية؟",
+   "cand_title": "Yearly phone upgrades don't need to happen; it's time companies stopped pretending they do - Android Police",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUnI1WEdXYXlIVXk2SF9vZ3oyS2U5bFdHblpJTjROaXRNTEE1UjFMcGpNUXRfcnVJTENPOE5BSmp4dUdqVkI2WlhCWlFqTmxaX2FYNzZNM3lPbDgyR05oR3FJVGNBdEYxYV9qR2VEdzF3dmZmTHZzcE1pWEgtQU42ekhkdTJZZG1SZkNyLVh1bFdfYUF0bEFZbEVB?oc=5",
+   "raw_photo": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/12/pile-of-phones.jpg?w=1600&h=900&fit=crop",
+   "post_url": "https://www.review-mobile.com/2026/12/stop-yearly-phone-upgrades.html",
+   "at": "2026-12-04T18:51:49+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "اخرى"
   }
  ]
 }
