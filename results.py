@@ -114,7 +114,7 @@ def main():
         bg_url = f.PEX.format(i=random.choice(f.IMAGES)[0])
         lead_img_url = None
         if f.make_club_logo_cover(team_tuples, bg_url, p):
-            lead_img_url = f.CDN + p
+            lead_img_url = f.ensure_cdn_image_live(p, f.CDN + p, fallback_url=bg_url)
         else:
             lead_img_url = bg_url
         html_out = f.build_html(art, rows, random.choice(f.IMAGES), None, (), real_img_url=lead_img_url)

@@ -738,6 +738,89 @@ def process_sports_photo(img_url, slug, out_dir="img"):
         return None, None
 
 
+def ensure_cdn_image_live(local_path, cdn_url, fallback_url=None, live_ids=None):
+    """Pushes a freshly generated img/*.jpg to GitHub main BEFORE publishing to Blogger,
+    verifies raw GitHub + jsDelivr HTTP 200, and falls back to a verified HTTP-200 image
+    if push/CDN fails so a 404 image can NEVER be published."""
+    if DRY or not cdn_url:
+        return cdn_url or fallback_url
+
+    def _is_live(u, timeout=10):
+        if not u:
+            return False
+        try:
+            r = requests.get(u, headers=HEAD, timeout=timeout)
+            return r.status_code == 200 and len(r.content) >= 1500
+        except Exception:
+            return False
+
+    # Already live on CDN?
+    if _is_live(cdn_url, timeout=8):
+        return cdn_url
+
+    rel_path = (local_path or "").replace("\\", "/").lstrip("./")
+    if rel_path and os.path.exists(rel_path):
+        import subprocess
+        try:
+            # Only push automatically on CI runners (GitHub Actions) or when matches-data origin is configured
+            if os.environ.get("GITHUB_ACTIONS") == "true":
+                subprocess.run(["git", "config", "user.name", "matches-bot"], check=False, capture_output=True)
+                subprocess.run(["git", "config", "user.email", "matches-bot@users.noreply.github.com"], check=False, capture_output=True)
+                subprocess.run(["git", "checkout", "--", "news.json"], check=False, capture_output=True)
+                subprocess.run(["git", "add", rel_path], check=False, capture_output=True)
+                diff_chk = subprocess.run(["git", "diff", "--cached", "--quiet", "--", rel_path], capture_output=True)
+                if diff_chk.returncode != 0:
+                    subprocess.run(["git", "commit", "-m", f"img: {os.path.basename(rel_path)}"], check=False, capture_output=True)
+                for _attempt in range(6):
+                    subprocess.run(["git", "fetch", "origin", "main"], check=False, capture_output=True)
+                    rb = subprocess.run(["git", "rebase", "--autostash", "-X", "theirs", "origin/main"], capture_output=True)
+                    if rb.returncode != 0:
+                        subprocess.run(["git", "rebase", "--abort"], check=False, capture_output=True)
+                        time.sleep(3)
+                        continue
+                    ps = subprocess.run(["git", "push", "origin", "main"], capture_output=True)
+                    if ps.returncode == 0:
+                        print(f"  [ensure_cdn_image_live] Pushed {rel_path} to origin/main before publish")
+                        break
+                    time.sleep(3)
+        except Exception as e:
+            print("  [ensure_cdn_image_live] git push warning:", e)
+
+        # Wait for raw.githubusercontent.com first so jsDelivr NEVER caches a 404!
+        raw_url = f"https://raw.githubusercontent.com/mohsenxpca/matches-data/main/{rel_path}"
+        raw_ok = False
+        for _w in range(5):
+            if _is_live(raw_url, timeout=8):
+                raw_ok = True
+                break
+            time.sleep(2)
+        if raw_ok:
+            for _w in range(4):
+                if _is_live(cdn_url, timeout=10):
+                    return cdn_url
+                try:
+                    requests.get(f"https://purge.jsdelivr.net/gh/mohsenxpca/matches-data@main/{rel_path}", timeout=6)
+                except Exception:
+                    pass
+                time.sleep(2.5)
+            # Raw GitHub is verified 200 even if jsDelivr edge is lagging — return raw_url instead of dead 404
+            print(f"  [ensure_cdn_image_live] jsDelivr slow, using verified raw GitHub URL for {rel_path}")
+            return raw_url
+
+    # Zero-404 safety fallback: never publish an unpushed jsDelivr 404 URL!
+    print(f"  [ensure_cdn_image_live] WARNING {cdn_url} not reachable; falling back to verified image")
+    if fallback_url and _is_live(fallback_url, timeout=10):
+        return fallback_url
+    used_set = set(live_ids or ())
+    for cand in image_guard.POOLS.get("football", []):
+        m_id = re.search(r'pexels-photo-(\d+)', cand)
+        if m_id and m_id.group(1) in used_set:
+            continue
+        if _is_live(cand, timeout=10):
+            return cand
+    return fallback_url or image_guard.POOLS["football"][0]
+
+
 def make_player_action_shot(img_url, out_path, team_logo_url=None):
     try:
         from PIL import Image, ImageDraw, ImageFilter
@@ -1031,6 +1114,8 @@ def main():
         teams = story_teams(c["t"] + " " + art["title"], src)
         raw_i = (c.get("i") or "").strip()
         lead_img_url = None
+        lead_local_p = None
+        lead_fallback_src = None
 
         # 1. First priority: Real match/player action shot from Yallakora/source
         candidate_sources = []
@@ -1043,7 +1128,7 @@ def main():
         for c_img in candidate_sources:
             cdn_u, local_p = process_sports_photo(c_img, art['slug'])
             if cdn_u:
-                lead_img_url = cdn_u
+                lead_img_url, lead_local_p, lead_fallback_src = cdn_u, local_p, c_img
                 print(f"  Processed genuine sports photo with watermark -> {local_p}")
                 break
 
@@ -1067,15 +1152,20 @@ def main():
                     if wiki_pic:
                         cdn_u, local_p = process_sports_photo(wiki_pic, art['slug'])
                         if cdn_u:
-                            lead_img_url = cdn_u
+                            lead_img_url, lead_local_p, lead_fallback_src = cdn_u, local_p, wiki_pic
                             print(f"  Processed Wikipedia photo for {ar_name} -> {local_p}")
                             break
 
-        # 3. Final Fallback: Branded football action photo from verified pool
+        # 3. Final Fallback: Branded football action photo from verified pool (no duplicates with last 20 posts)
         if not lead_img_url:
-            fallback_src = image_guard.POOLS["football"][0]
+            pool_cands = [u for u in image_guard.POOLS["football"] if not any(lid in u for lid in live_ids) and str(img[0]) not in u]
+            fallback_src = random.choice(pool_cands or image_guard.POOLS["football"])
             cdn_u, local_p = process_sports_photo(fallback_src, art['slug'])
-            lead_img_url = cdn_u or fallback_src
+            lead_img_url, lead_local_p, lead_fallback_src = (cdn_u or fallback_src), local_p, fallback_src
+
+        # Guarantee the hero image is pushed to GitHub & HTTP 200 BEFORE publishing to Blogger!
+        if lead_local_p and lead_img_url and "cdn.jsdelivr.net" in lead_img_url:
+            lead_img_url = ensure_cdn_image_live(lead_local_p, lead_img_url, fallback_url=lead_fallback_src, live_ids=live_ids)
 
         print("  teams:", teams, "| lead_img:", lead_img_url[:60])
         html_out = build_html(art, rows, img, rel, (), real_img_url=lead_img_url)
@@ -1357,22 +1447,26 @@ def _instant_thumbfix(tok, post_info):
         m_img = re.search(r'(?is)(<img\b[^>]*?(?<![\w\-])src=)(["\'])([^"\']+)(\2)', content)
         if not m_img or re.search(r'(?i)googleusercontent\.com|blogspot\.com|ggpht\.com', m_img.group(3)):
             return post_info
-        time.sleep(1.5)
+        time.sleep(2.5)
         host, path = re.match(r"https?://([^/]+)(/.*)?$", url).groups()
         tr_url = "https://" + host.replace("-", "--").replace(".", "-") + ".translate.goog" + (path or "/") + "?_x_tr_sl=ar&_x_tr_tl=en&_x_tr_hl=en"
-        r = None
-        for u in (url, tr_url):
-            try:
-                r = requests.get(u, headers=HEAD, timeout=15)
-                if r.status_code == 200:
+        pm = None
+        for _try in range(2):
+            r = None
+            for u in (url, tr_url):
+                try:
+                    r = requests.get(u, headers=HEAD, timeout=15)
+                    if r.status_code == 200:
+                        break
+                except Exception:
+                    continue
+            if r and r.status_code == 200:
+                og = re.search(r"""<meta[^>]+property=['"]og:image['"][^>]+content=['"]([^'"]+)""", r.text) or \
+                     re.search(r"""<meta[^>]+content=['"]([^'"]+)['"][^>]+property=['"]og:image""", r.text)
+                pm = re.search(r"(https://lh3\.googleusercontent\.com/blogger_img_proxy/[A-Za-z0-9_\-]+)", og.group(1) if og else "")
+                if pm:
                     break
-            except Exception:
-                continue
-        if not r or r.status_code != 200:
-            return post_info
-        og = re.search(r"""<meta[^>]+property=['"]og:image['"][^>]+content=['"]([^'"]+)""", r.text) or \
-             re.search(r"""<meta[^>]+content=['"]([^'"]+)['"][^>]+property=['"]og:image""", r.text)
-        pm = re.search(r"(https://lh3\.googleusercontent\.com/blogger_img_proxy/[A-Za-z0-9_\-]+)", og.group(1) if og else "")
+            time.sleep(3)
         if not pm:
             return post_info
         proxy_url = pm.group(1) + "=s1600"
@@ -1442,7 +1536,7 @@ def make_previews(previews, data, existing, state, tok, times, today):
         bg_url = PEX.format(i=random.choice(IMAGES)[0])
         lead_img_url = None
         if make_club_logo_cover(team_tuples, bg_url, p):
-            lead_img_url = CDN + p
+            lead_img_url = ensure_cdn_image_live(p, CDN + p, fallback_url=bg_url)
         else:
             lead_img_url = bg_url
         html_out = build_html(art, rows, random.choice(IMAGES), None, (), real_img_url=lead_img_url, live=m)

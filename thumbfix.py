@@ -58,6 +58,68 @@ def proxy_for(url):
     return proxy_url
 
 
+FIRST_IMG_TAG = re.compile(r"(?is)<img\b[^>]*>")
+ORIG_SRC = re.compile(r"""(?is)\bdata-orig-src=(["'])([^"']+)\1""")
+
+
+def restore_expiring_proxies(tok):
+    """Google expires hardcoded lh3.googleusercontent.com/blogger_img_proxy tokens after ~30 days (HTTP 403).
+    Before a post hits day 30 (window: 24-33 days old), restore its permanent data-orig-src URL so
+    the in-post hero image never 403s and Blogger dynamically signs fresh thumbnails forever."""
+    now = datetime.datetime.now(datetime.timezone.utc)
+    if os.environ.get("REFRESH_EXPIRED") != "1" and now.minute >= 7:
+        return 0
+    start = (now - datetime.timedelta(days=33)).isoformat()
+    end = (now - datetime.timedelta(days=24)).isoformat()
+    restored = 0
+    for name, (blog, site) in BLOGS.items():
+        try:
+            res = f.api("GET", f"/blogs/{blog}/posts", tok, {
+                "status": "live", "startDate": start, "endDate": end, "maxResults": 100,
+                "fetchBodies": "true", "fields": "items(id,url,content)"
+            })
+        except RuntimeError as e:
+            print(name, "anti-expiry scan skipped:", e)
+            continue
+        items = res.get("items", [])
+        cand = []
+        for p in items:
+            html_s = p.get("content", "")
+            mt = FIRST_IMG_TAG.search(html_s)
+            if not mt:
+                continue
+            tag = mt.group(0)
+            ms = FIRST_IMG.search(tag)
+            mo = ORIG_SRC.search(tag)
+            if ms and mo and "blogger_img_proxy/" in ms.group(3):
+                cand.append((p, mt, ms, mo))
+        print(f"{name} anti-expiry (24-33d): {len(items)} posts checked, {len(cand)} with expiring proxy + data-orig-src")
+        for p, mt, ms, mo in cand[:20]:
+            orig = mo.group(2).replace("&amp;", "&")
+            try:
+                chk = requests.get(orig, headers=f.HEAD, timeout=12)
+                if chk.status_code != 200 or len(chk.content) < 1500:
+                    print("  orig not 200, keeping proxy:", orig[:70])
+                    continue
+            except Exception:
+                continue
+            if DRY:
+                print("  DRY would restore permanent src:", p["url"])
+                continue
+            html_s = p["content"]
+            tag = mt.group(0)
+            new_tag = tag[:ms.start(3)] + mo.group(2) + tag[ms.end(3):]
+            new_html = html_s[:mt.start()] + new_tag + html_s[mt.end():]
+            out = f.api("PATCH", f"/blogs/{blog}/posts/{p['id']}", tok, None, {"content": new_html})
+            if out.get("url") != p["url"]:
+                print("  WARNING url changed on restore:", p["url"], "->", out.get("url"))
+            else:
+                print("  restored permanent src (anti-30d-403):", p["url"])
+                restored += 1
+            time.sleep(0.8)
+    return restored
+
+
 def main():
     tok = f.token()
     since = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=HOURS)).isoformat()
@@ -83,7 +145,12 @@ def main():
                 print("  DRY would fix", p["url"])
                 continue
             orig_src = m.group(3)
-            new_attr = f'{new}{m.group(4)} data-orig-src={m.group(2)}{orig_src}'
+            mt = FIRST_IMG_TAG.search(html)
+            has_orig = bool(mt and ORIG_SRC.search(mt.group(0)))
+            if has_orig:
+                new_attr = new
+            else:
+                new_attr = f'{new}{m.group(4)} data-orig-src={m.group(2)}{orig_src}'
             out = f.api("PATCH", f"/blogs/{blog}/posts/{p['id']}", tok, None, {"content": html[:m.start(3)] + new_attr + html[m.end(3):]})
             if out.get("url") != p["url"]:
                 print("  WARNING url changed:", p["url"], "->", out.get("url"))
@@ -91,7 +158,8 @@ def main():
                 print("  fixed", p["url"])
                 fixed += 1
             time.sleep(1)
-    print("done:", fixed, "fixed")
+    restored = restore_expiring_proxies(tok)
+    print("done:", fixed, "fixed,", restored, "restored (anti-30d-403)")
 
 
 if __name__ == "__main__":
