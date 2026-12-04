@@ -1,17 +1,6 @@
 {
  "done": [
   {
-   "title": "ثورة سامسونج في 2027: 6 هواتف قابلة للطي ومواصفات الكاميرات",
-   "cand_title": "Samsung Could Launch Six Foldable Phones in 2027, Camera Specs Revealed - PhoneWorld",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONk50M0RaY3FYY0ZidzNpVEpIQ2xGZ2JBRnJLTE4xaGxGcnVaRGRPS2ZsQUlmUW54Q19HLWVfcWJlb2hVSzltVDR6VnpxMjZuZkJ5Rk9GLW9lNmVHa3pzaFRub2J2WTZoVTBFYmZCX3JiNHplN1ZtVzdxUWN0VWtKcDlRdlRYNjRMVmo5cHd1R0JGS0s3aG1ONXNXdHpNZHRxUnY4?oc=5",
-   "raw_photo": "https://www.phoneworld.com.pk/wp-content/uploads/2026/11/Samsung-Foldable-Phones-2027.jpg",
-   "post_url": "https://www.review-mobile.com/2026/11/samsung-six-foldable-phones-2027.html",
-   "at": "2026-11-28T13:46:34+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "سامسونج"
-  },
-  {
    "title": "Vivo X500e launches with 6.59-inch 1.5K AMOLED, 50MP 3x periscope, 7,200mAh battery",
    "url": "https://www.gizmochina.com/2026/11/28/vivo-x500e-launched/",
    "at": "2026-11-29",
@@ -3180,6 +3169,13 @@
    "at": "2026-12-04",
    "ok": false,
    "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "Xiaomi 18 key details surface ahead of confirmed imminent debut - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV04yYldQRWpTdkhJTzRrM2J0NHdSX0dfa0YtR1Y3WkFrRlVVNDJSVnkwWjhTX29wM18yMjNGcEF0dDNpNlRGb0lENHFfTTAweVhnR3h4Tm9RajZSSEZsZVJKNGc5NkRRNFl0ajl6MUppaG9FWFFiaDlVUnZUdk1hZ3B3SzZpUlFfeVF3c2tSSGtLaV9DWmVYOVNERlgyeHZSdEJSeU5wdWNGNmpM?oc=5",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": "Phone 'xiaomi 18' already covered in: حجز مسبق لـ Xiaomi 18 بالصين: المواصفات الكاملة والموعد"
   }
  ]
 }
