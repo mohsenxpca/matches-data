@@ -1,24 +1,6 @@
 {
  "done": [
   {
-   "title": "Compact Android Phone Project Raises Storage, Battery - Wisevoter",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeUxkTHQxbzdKckxqeUFkNTNOeVN1RGFRaUlaS1FsVGRyR1Nvdi1Zd3BpZFdHRmNaU2ctYVZZaGdZa2pNREljRHdsNGU5YlRtTHh6OV9nRXB3QjR6X2RkU0UwVDNzWTFfN2lWQkVRaE1xRnd2YmFJNllhMVViRXlOTjdzSS1zcTlrd0tEcW1YT2s?oc=5",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['storage', 'project', 'compact']"
-  },
-  {
-   "title": "سامسونج جالاكسي زد رول: تفاصيل هاتف المستقبل القابل للطي والسحب",
-   "cand_title": "Samsung Galaxy Z Roll 5G Surfaces with Rumored Specs and Price - Geeky Gadgets",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVE5hN0p3V2FRR1BFQ1lXSW50Tng1VXJIWWxpT1BuTEJUVE1qT2Z1R1JiZjh6TEU2a1pLa1lmSGhVNEt2R2NPSUtqdzFSSHN5dndZb0sxNkwwcnBBbEkyaEk1WS1CemhiQm96dHJUYjloN2g1WVdCc3dGVlMwWWtIVkxfcjhqN2s?oc=5",
-   "raw_photo": "https://www.geeky-gadgets.com/wp-content/uploads/2026/11/samsung-galaxy-z-roll-5g-design.jpg",
-   "post_url": "https://www.review-mobile.com/2026/11/samsung-galaxy-z-roll-5g-specs.html",
-   "at": "2026-11-28T01:33:12+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "سامسونج"
-  },
-  {
    "title": "This Compact Phone Project Upped Storage and RAM Without a Price Hike - PCMag Middle East",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbVpyT3lFSmZ5cWFNaHdrekxGNzRXNFF1S3JfRlEtQjhDa014QlJpMUtVX0N2bXJ0MHE2YW94aGhEMDRfa0hJUWc5SElBR2RpcEY4U1FnZDg0cWs2MklyYWQ2LUhIWU9VWVZMOWZSVWdQMnNpTlJCZVlKejl4RlRkMXBmMFhjUVJGSHlNN3d0UDhNUTZfRzV0Z3ZOd0tzMmtHSjF2SUxCQkc1R1lrY0JFNFJyUQ?oc=5",
    "at": "2026-11-28",
@@ -3177,6 +3159,22 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (588 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "Motorola's wide foldable appears in new official-looking renders - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcTFzajNIeVJqZ2tZX3BrV3JnRWY3em5wNHFvenJ2ZllpdmxGNTd1NkdVQ3dSMVNVYm14R1pZQUNVdXJRQ2ZVOU5iT1RocHVRNmZ2Y2VWWlR3MDY3bXhJc2lUXzR2ZjJPSFZtQVRraVRUUmlsUmFjTUVnQkxfNDBXM1M0YmlMdHZZekstcU1aTUQzTnFZSENoSXRnZ05mVTFDS0NaMNIBoAFBVV95cUxNM2d6UDFrd213dmRXZnlBRUJFQmh0eWd3UURxaGRwMTNPTXdzb3VDWkF0WHhvbEVMdXFZc0QzOVlrNVNqOXdyV2pyRnBSbUdPbUoyazF3YVVZYVAtd3R2YjdLNlZCcjBONUtaQnpDUG02ZVQwR1dzZ05MWHMzWDg3eEVJQXpoeHNMZEl0R2x3d3lGUUtaTFNaV0YxcmxjX1NN?oc=5",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['motorola', 'foldable', 'wide']"
+  },
+  {
+   "title": "Meta put a $299 AI pendant on sale to bring its Muse agent off the phone - Quartz",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfd0ZkVGpEQWV5aVdBdXRId2pCRkNvLXBsYW5Za2dSRHBXUFAtUGhFTVowcG5QQXNmSXJGcEdobUNhTzJrYjVNdDJPUDlWT3B3SmI0Ti11eUd4MUtKNkc4VGRsTWd4ZnhL?oc=5",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (624 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
    ]
   }
  ]
