@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Vivo X500e launches with 6.59-inch 1.5K AMOLED, 50MP 3x periscope, 7,200mAh battery",
-   "url": "https://www.gizmochina.com/2026/11/28/vivo-x500e-launched/",
-   "at": "2026-11-29",
-   "ok": false,
-   "reason": "Phone '3x' already covered in: مراجعة vivo V70: تليفوتو ZEISS بتقريب 3x ومعالج Snapdragon 7 Gen 4 وبطارية 6500"
-  },
-  {
    "title": "Deal: Black Friday brings even bigger discounts for the Galaxy Z Fold8 and Galaxy Z Fold8 Ultra",
    "url": "https://www.gsmarena.com/deal_black_friday_brings_even_bigger_discounts_for_the_galaxy_z_fold8_and_galaxy_z_fold8_ultra-news-75673.php",
    "at": "2026-11-29",
@@ -3176,6 +3169,13 @@
    "at": "2026-12-04",
    "ok": false,
    "reason": "Phone 'xiaomi 18' already covered in: حجز مسبق لـ Xiaomi 18 بالصين: المواصفات الكاملة والموعد"
+  },
+  {
+   "title": "vivo S70 series launch date is now official",
+   "url": "https://www.gsmarena.com/vivo_s70_series_launch_date_is_now_official-news-75774.php",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": "Phone 's70' already covered in: مراجعة هاتف vivo S70: المواصفات الكاملة والتحليل الشامل للكاميرات"
   }
  ]
 }
