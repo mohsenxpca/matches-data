@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Telegram warns iPhone users on older iOS versions to update, saying just opening a website can get you hacked - TweakTown",
-   "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQZFcwTTA2eDJnQmdJSU41WmlZMF9rTTZPX29icG9mX3h2dnpSS291YWdXYlpKdlhWMkhZeE1OaTlkYTVTQUkyRldndlFrT3k5VElOVGFsbzJ3STN4R25nN09aNTRvdWE5SGJQeEp6a0JKdFZCMEhBMTM4Q08xMC1hdGNGck9jVlBuNkJUd3ljNHpHSzV5WVRRMVBzWmZfb0xXeTlEWW10Z3lBZjZqTm1YaGgzTjFhLUdxUTdtelZieFltVGo3Y3k1eWsyT3NpV05ndW5iVWFsRzdlemtfbm0xLUdCRFlCUy1Ob0xpZTh5Zy1aY0lkVEJleVJxc3dLSHhWNHg5NTVCT1dYVFlMblNPSkF3Yldtd2Zxbjh2VWUtX3NuYVlPMVFyMWdmVGM2Zk9Pal9F?oc=5",
-   "at": "2026-11-29",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['older', 'telegram', 'iphone']"
-  },
-  {
    "title": "مراجعة هاتف TCL P80 Ultra: ثورة تكنولوجيا NXTPAPER بشاشة مخصصة",
    "cand_title": "Review: TCL P80 Ultra — a mid-range flagship smartphone that brings innovation and value for money - EFTM",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeEVWNTdFTmY1cEI5YWdXVU15WWpGU3JVcFJtaEpiUTNuajlIYlFrbERuNk51aXFrV1ZDcHF0cy0xdjZmSmItSWIwNFVrdzk0amNzMWpqU3g1ajdFQ1E4N1hpOWVIR1BFSzRjaHl6Q0kyOG1iME5HZzhJcE9DUnhlbU9ZaE1nckgybW11NEQ0bnJ5Y3hRVnM2dkdfdjRveGgtVDBHZXA5b1hLMHhNV3RuT0tNSXJnXzDSAbwBQVVfeXFMTmlDSk1DR1Z4ME1PQWlMaVNMNDJOQ1U0X1BBMGx6aVpsMVotMjdCbThVVTFTWm85QTNfWVdMQXVYTGR3UjBSWDN6TXpWaVAzV1NfdzFlVF8wUllsdkN4dzdHdHVkNFRCdVFubTcwbzdxU3lVV1lqN0drZWNXMXc2LUJheERGc05fTUc3dlpSVVphVXhPYlIxaWFWM3RhalpOVmoxRGFldXFvMkhXX21qekhpcE1EY3JWZ0FRNF8?oc=5",
@@ -3176,6 +3169,17 @@
    "at": "2026-12-04",
    "ok": false,
    "reason": "Recent story overlap on key terms ['flip', 'service', 'commodore']"
+  },
+  {
+   "title": "شاهد الهاتف المنسي: كيف كان سيبدو Pixel 2 XL من تصنيع HTC؟",
+   "cand_title": "Here’s a rare look at the prototype Pixel 2 XL HTC made",
+   "url": "https://www.androidauthority.com/htc-made-pixel-2-xl-prototype-3743084/",
+   "raw_photo": "https://www.androidauthority.com/wp-content/uploads/2017/10/google-pixel-2-and-2-xl-review-aa-2-of-19-e1796406952286.jpg",
+   "post_url": "https://www.review-mobile.com/2026/12/pixel-2-xl-htc-prototype-revealed.html",
+   "at": "2026-12-04T21:07:05+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "بيكسل"
   }
  ]
 }
