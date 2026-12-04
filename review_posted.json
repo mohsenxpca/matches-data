@@ -1,48 +1,6 @@
 {
  "done": [
   {
-   "title": "Samsung Galaxy S26 Ultra",
-   "url": "https://www.gsmarena.com/samsung_galaxy_s26_ultra-14320.php",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "Model code [s26] with variants {'ultra'} found in review: مراجعة Samsung Galaxy S26 Ultra: كاميرا 200 ميجابكسل وشاشة الخصوصية وشحن 60 وات"
-  },
-  {
-   "title": "Samsung Galaxy A57",
-   "url": "https://www.gsmarena.com/samsung_galaxy_a57-14379.php",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "Model code [a57] with variants set() found in review: مراجعة ZTE nubia A57 2026: موبايل اقتصادي بشاشة 120 هرتز والسعر"
-  },
-  {
-   "title": "Samsung Galaxy A17",
-   "url": "https://www.gsmarena.com/samsung_galaxy_a17-14041.php",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "Model code [a17] with variants set() found in review: مراجعة Samsung Galaxy A17 5G: شاشة AMOLED وكاميرا بمثبت بصري و6 تحديثات أندرويد"
-  },
-  {
-   "title": "Honor Magic9 Pro Max",
-   "url": "https://www.gsmarena.com/honor_magic9_pro_max-14940.php",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "Model code [magic9] with variants {'max', 'pro'} found in review: مراجعة Honor Magic9 Pro Max: وحش الكاميرات بشراكة ARRI وبطارية"
-  },
-  {
-   "title": "OnePlus 15",
-   "url": "https://www.gsmarena.com/oneplus_15-14206.php",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "Model code [15] with variants set() found in review: مراجعة Huawei nova 15 Max 2026: بطارية 8500 وشاشة 120Hz"
-  },
-  {
-   "title": "Xiaomi 17 Pro Max",
-   "url": "https://www.gsmarena.com/xiaomi_17_pro_max-14181.php",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "Model code [17] with variants {'max', 'pro'} found in review: مراجعة Redmi Note 17 Pro Max 2026: بطارية 10000 وشحن 100 واط والسعر"
-  },
-  {
    "title": "Xiaomi 17 Ultra",
    "url": "https://www.gsmarena.com/xiaomi_17_ultra-14380.php",
    "at": "2026-11-28",
@@ -3185,6 +3143,50 @@
    "ok": true,
    "kind": "news",
    "brand": "أبل"
+  },
+  {
+   "title": "Product showcase: AVO Phone Security checks iPhone settings and flags signs of a scam - Help Net Security",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSGc5NkZCRVFvWEFMTjR1T1Yzb3VQNlprZnlTeHhyMTJ5bTBRam5LUjVhMVZqTEwtUDE5SEtYbkRuX0VEck5XRVEtRFJPTWNIaEJHNm1KNHczQ0lDUEZRS0N5alhNblBqQkVnUDN2Si1VWGdsMGFrY0poMkh6N0hPNjlTZHZkQQ?oc=5",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (583 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "Motorola Edge 70 Neo",
+   "url": "https://www.gsmarena.com/motorola_edge_70_neo_5g-15040.php",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": "Model code [70] with variants {'neo'} found in review: مراجعة Motorola Edge 70 Neo: المواصفات الكاملة، السعر، والمميزات"
+  },
+  {
+   "title": "Oppo Find X10 Pro Max",
+   "url": "https://www.gsmarena.com/oppo_find_x10_pro_max-14939.php",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": "Model code [x10] with variants {'max', 'pro'} found in review: مراجعة OPPO Find X10 Pro Max: أفضل هاتف ذكي بتسعير خاطئ"
+  },
+  {
+   "title": "Apple iPhone 18 Pro Max",
+   "url": "https://www.gsmarena.com/apple_iphone_18_pro_max-14716.php",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": "Model code [18] with variants {'max', 'pro'} found in review: مراجعة iPhone 18 Pro Max 2026: أداء أقوى وتصميم مألوف"
+  },
+  {
+   "title": "Oppo Find X10",
+   "url": "https://www.gsmarena.com/oppo_find_x10-14953.php",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": "Model code [x10] with variants set() found in review: مراجعة OPPO Find X10 Pro Max: أفضل هاتف ذكي بتسعير خاطئ"
+  },
+  {
+   "title": "Xiaomi 18 Pro Max",
+   "url": "https://www.gsmarena.com/xiaomi_18_pro_max-14958.php",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": "Model code [18] with variants {'max', 'pro'} found in review: مراجعة iPhone 18 Pro Max 2026: أداء أقوى وتصميم مألوف"
   }
  ]
 }
