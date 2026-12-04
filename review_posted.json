@@ -1,27 +1,6 @@
 {
  "done": [
   {
-   "title": "مراجعة هاتف TCL P80 Ultra: ثورة تكنولوجيا NXTPAPER بشاشة مخصصة",
-   "cand_title": "Review: TCL P80 Ultra — a mid-range flagship smartphone that brings innovation and value for money - EFTM",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeEVWNTdFTmY1cEI5YWdXVU15WWpGU3JVcFJtaEpiUTNuajlIYlFrbERuNk51aXFrV1ZDcHF0cy0xdjZmSmItSWIwNFVrdzk0amNzMWpqU3g1ajdFQ1E4N1hpOWVIR1BFSzRjaHl6Q0kyOG1iME5HZzhJcE9DUnhlbU9ZaE1nckgybW11NEQ0bnJ5Y3hRVnM2dkdfdjRveGgtVDBHZXA5b1hLMHhNV3RuT0tNSXJnXzDSAbwBQVVfeXFMTmlDSk1DR1Z4ME1PQWlMaVNMNDJOQ1U0X1BBMGx6aVpsMVotMjdCbThVVTFTWm85QTNfWVdMQXVYTGR3UjBSWDN6TXpWaVAzV1NfdzFlVF8wUllsdkN4dzdHdHVkNFRCdVFubTcwbzdxU3lVV1lqN0drZWNXMXc2LUJheERGc05fTUc3dlpSVVphVXhPYlIxaWFWM3RhalpOVmoxRGFldXFvMkhXX21qekhpcE1EY3JWZ0FRNF8?oc=5",
-   "raw_photo": "https://eftm.com/wp-content/uploads/2026/11/IMG20261125194833-EDITf.jpg",
-   "post_url": "https://www.review-mobile.com/2026/11/tcl-p80-ultra-review.html",
-   "at": "2026-11-29T04:16:29+02:00",
-   "ok": true,
-   "kind": "review",
-   "brand": "تيكنو"
-  },
-  {
-   "title": "HMD launches affordable Android smartphone with 5,000mAh battery for ~$108 - Notebookcheck",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa1lzYjhLVUNXQnpVelQ3X0d2dnJXb05XSGd5Rzg2SFREU0p5bHNMblRhQjUtRTAzRDhCVldqYmxpM1p1MVoyYmxyek9IZGEzWTVHMHIxVF9sdkhIUnFEN2E2LTVYcElMa2pmYU9WSEkxQ19ZbTY3ZWpTbE1UalZEdS1JRXppOHpSQkFRM2dUWTM5ZElSOTl2M1pST3RhYVlmWWtwVXY1dVpaLVVVS216MXpkMnp1Ry1M?oc=5",
-   "at": "2026-11-29",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (593 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)",
-    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
-   ]
-  },
-  {
    "title": "Oppo Find X9 Pro",
    "url": "https://www.gsmarena.com/oppo_find_x9_pro-14094.php",
    "at": "2026-11-29",
@@ -3180,6 +3159,26 @@
    "ok": true,
    "kind": "news",
    "brand": "بيكسل"
+  },
+  {
+   "title": "Deal: the Galaxy S26 FE is £240 off and Samsung UK is offering £150 cashback",
+   "url": "https://www.gsmarena.com/deal_the_galaxy_s26_fe_is_240_off_and_samsung_uk_is_offering_150_cashback-news-75785.php",
+   "at": "2026-12-05",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (570 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "هل تنافس ميتا هاتف آيفون؟ تصريحات CTO تكشف خطة مستقبلية",
+   "cand_title": "Could Meta Take On the iPhone? Its CTO Says He’d Consider a Phone-Like Device - 24/7 Wall St.",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSjZzYkVqWll6QUpQWjlkOHR4Z2pKRTZDZEtBWEd3RjR3ekhMcFg4QUJ4TDhaa0tBRTBmeEJwTDNnQk9TMVJXTXU0N2xsNnRsaXM5ekhOaUt6V0dfVEVEZ19aLTFlWFltSE1ITGV6aGFwWXRBT19qa0RjeFVxOVF1SkU0Wm1oS0FtTU1FdWVvNWJVSTNCNkMxdGoxOFExTEI3MzZ3Q21uaEt2NENwNjRNYTg1QXRwVmFhUURR?oc=5",
+   "raw_photo": "https://247wallst.com/wp-content/uploads/2026/12/could-meta-take-on-the-iphone-its-cto-says-he-d-co-featured-1796358575540.webp",
+   "post_url": "https://www.review-mobile.com/2026/12/meta-could-launch-phone-device.html",
+   "at": "2026-12-05T00:09:22+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "أبل"
   }
  ]
 }
