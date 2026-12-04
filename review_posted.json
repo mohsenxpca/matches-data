@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "I found 36 of the best Black Friday phone deals on iPhones, Samsung Galaxy, Google Pixel, and more - Mashable",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBsQ3UxaGs1MGQ3Qmw5NGhWSXJPMDdzS0lhOWFOMVJ0NURJWUlyRWd0aTN0MlAzSWNwOExMczNJQVg0WUU3TWxrSXVrRnZRc255NWRhMi15dVk4SEJ1TEQ1SGhYN3V0dzVRZUdKMkN0bnpGalMxMDhHcg?oc=5",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['galaxy', 'friday', 'black']"
-  },
-  {
    "title": "Apple gains smartphone share as memory crunch squeezes budget Android phones - Yahoo Finance",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZ2pSTEc2SDJ2dUdVNnN4cXVLNW1IUW1xSm9qQ2h1UWE3TjRxek9iOVFGRjVoNHcteGNycUEzaDFKSk5uRnBqZkVfUktqMmxKX3pDN0o4dmQ3dC1nbldleThiZkh6ajVNOHJuNUpVd0VDTC01M2VMV1F0Q0p2WURwWmZnNnlEQWp3ZUF0Qy05RllGNFlPaDhJQnhvbmJtVWVQRWM5NWh2c2Zvc0xFazJOYTJHaGEybEZfNzJ3SWJfRVhfeVhTbUZoYWtjbERZRzFtVnc?oc=5",
    "at": "2026-11-28",
@@ -3176,6 +3169,13 @@
    "at": "2026-12-04",
    "ok": false,
    "reason": "Phone 'iphone 18 pro' already covered in: مراجعة iPhone 18 Pro 2026: الحجم المدمج ومعالج A20 Pro والسعر"
+  },
+  {
+   "title": "Alleged OnePlus Turbo 7 appears on Geekbench, reveals its chipset",
+   "url": "https://www.gsmarena.com/alleged_oneplus_turbo_7_appears_on_geekbench_reveals_its_chipset-news-75760.php",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": "Phone 'turbo 7' already covered in: تسريب مواصفات OnePlus Turbo 7: قفزة تقنية هائلة للأداء"
   }
  ]
 }
