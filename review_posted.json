@@ -1,42 +1,6 @@
 {
  "done": [
   {
-   "title": "My old Android phone solved my biggest PC gaming annoyance, and it cost me nothing - XDA",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQV3ZXT3Q2VXRvWDJNVHBNSEd5VGFPQ2JIU3NxUFpGdmwyVmtWTHFkaVVBanR3M2ZWLW5MLWJfY3YyYUFHZXp0UmVHYW9yanplbWpZNTFyTUs4aWJ3WmtUeWg5cC01UE5JbllnWkRraVZGbVdKOHJDQmx0UklQWWdnQlZ5YTZLdkFnZTY3cDUtU1FudjBFYkJjbQ?oc=5",
-   "at": "2026-11-29",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
-   "title": "كيف تحول هاتفك إلى ماسح ضوئي ذكي؟ دليلك الشامل لاستخدام الباركود",
-   "cand_title": "Using Your Phone To Scan A Barcode And Identify Products Is Surprisingly Easy - Engadget",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaVJGVVZqWlluSklFcFczNXJGQjE4S0xnSmkwaDFPclpfX3hoMmJHWEh2M2E0M2JSbXJtaHpzenpXOE1JRXM1amdmSHVzSnZBVHgxc2tPSi1LZWl6alpmMWZUR0lVTjdGSnBLWE1CbVRuX2tqamd1b2FZT1FJWXVkbFhZeUhNOVVaSGc4UDF0dlZDZWR3aW9J?oc=5",
-   "raw_photo": "https://www.engadget.com/img/gallery/using-your-phone-to-scan-a-barcode-and-identify-products-is-surprisingly-easy/l-intro-1795031599.jpg",
-   "post_url": "https://www.review-mobile.com/2026/11/how-to-use-phone-barcode-scanner.html",
-   "at": "2026-11-29T01:21:06+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "اخرى"
-  },
-  {
-   "title": "خدعة أندرويد: لماذا يستهلك هاتفك البطارية رغم إغلاق الواي فاي؟",
-   "cand_title": "Your Android phone is lowkey scanning for Wi-Fi and Bluetooth even when they’re off, because of one default setting - MakeUseOf",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUkQwd3RrXy1IUUwtT29DRTl0eHVjWHluZkkwNnZGOU9CS1lnM3pTcEpkYklINFZyam53R2lGaFUyeHVRZmtrZGdkaktabWN2MWNyNEx6ZDBDYVJGc3JpU2NDS0pveXVYQTNSaE13RUdpckVXOGVOM2dCWUE1b3poS2N1bjY?oc=5",
-   "raw_photo": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/quick-settings-panel-on-samsung-phone.jpg?w=1600&h=900&fit=crop",
-   "post_url": "https://www.review-mobile.com/2026/11/android-wifi-bluetooth-scanning-battery.html",
-   "at": "2026-11-29T01:47:04+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "اخرى"
-  },
-  {
-   "title": "The iPhone Air 2 won't bring the upgrades everyone is hoping for",
-   "url": "https://www.gsmarena.com/the_iphone_air_2_wont_bring_the_upgrades_everyone_is_hoping_for-news-75685.php",
-   "at": "2026-11-29",
-   "ok": false,
-   "reason": "Phone 'air 2' already covered in: موعد إطلاق iPhone 18 و iPhone Air 2: تسريبات تكشف خطة أبل الجديدة"
-  },
-  {
    "title": "Samsung Galaxy Z Flip 9 release date expectations, price estimates, and upgrades - PhoneArena",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZkNlLTFCRDZHTGNtLUpIZ3ZRMUFPY0F4aFdaSkYyOFFsS1NYV3dHN01uTHlnYXc2YkVNWmZ4UkZ5Q2l4ZFFtdC0zanYwZVVrR1JmcVpTX05uTjA4NDJLLXlQcldjY0hIeV90Zk1WZENmLVdIMnl3MHE2NU00T05UTg?oc=5",
    "at": "2026-11-29",
@@ -3180,6 +3144,40 @@
    "at": "2026-12-04",
    "ok": false,
    "reason": "Recent story overlap on key terms ['esim', 'countries', 'simsima', 'launches']"
+  },
+  {
+   "title": "OnePlus’ upcoming sub-flagship spotted running last year’s Snapdragon chip",
+   "url": "https://www.gizmochina.com/2026/12/04/oneplus-upcoming-sub-flagship-spotted-running-last-years-snapdragon-chip/",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (622 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "T-Mobile’s latest trade-in deal gets you a free Pixel 11, even on older plans",
+   "url": "https://www.androidauthority.com/t-mobile-free-pixel-11-any-trade-in-3743067/",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (611 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "Commodore Launches 'Commodore Mobile' Cellular Service as its Callback 8020 Flip Phone Starts to Ship in Select Territories - PR Newswire",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNX2tLd0NCWF9KcURpSFBYRC1mQ1p0RHI2MEJpZ3hPV0xvVnpmUmVpSVBVYUpSOEc1Tk5zc282ekd2NG9NSnY3NUdaSDNZRmY5dEtYVnN5LS10ejBGUFR0MktFSy00UThmYVh5X0pSTDFqMmVnRkkydXZLczBWWF9DbVMySmxVZ1ZvLWVxV3cxQnl3cEpja3ViZWt6ZXlwM0xsNVJQU2p2ZGVxNlBDNlFwZjNBYVZWQzlERUZBc19tZXBkNjBkT0hJeHo5S2dQblFueGlvOHIxdTF0Z0Y5a0NwYkNxdm5zRl9KYTVQQ1FhTlhzcGNrN2tmQzRlaHdNZTU3bFdBVGZETEM?oc=5",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (699 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "Pixel's tap to share is finally coming to Samsung, Xiaomi, Oppo, and more - Android Central",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPTG9POEVnZkRBbGtJblBIcjlWZllBMWd3MWxoRzhocF91SDV4b2FiTk1WX01Od3RSLU83S0ttb0x1eVItRmpoT016VjRMQ3I0RnpNX1YzazU2OXZocng1aHJMQmF5X290dDVaVXF3NzNrSDBlX1RBU1E1czhINjJKQlBpQzY5WXJ4RDhPQ0c0MkpTZkFiZGt2NXpFU3BSUm43aVkyYmdZc0Q1dU5UNEhFblYtdFZNa2wxWEhXdFhUZk5ON1d1Qk9LZE5McldIdnRTcU9oc0FnUmFXZzhrYnk0T25OZUhUTnJyZGRseDF3cXk3MUFUNmI0SS01RU5zTlpNY2c?oc=5",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": "out_of_phone_scope"
   }
  ]
 }
