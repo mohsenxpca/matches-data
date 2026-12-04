@@ -1,20 +1,6 @@
 {
  "done": [
   {
-   "title": "UPDATE: PHONE AND INTERNET OUTAGES – WESTERN SIERRA COUNTY - SierraDailyNews.com",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZXlqWVk1Zm5xZHE1dnNrMXlaRFp3bDhaUmNJUFAyeUJyUV9yNlQ5TzNqX1Y3dmgtOThUdWtpV24xOEhXbldiaG9HcVIyblJ3ZzZkS2o0Q2hrQzBZRlNuRWcwXzdDQ2RZR1gxOEozWm5HUUNvd0lWUzRqcFNVQ3dBcC1sa1B1Q2l0aGNVb213R2FqcjV2OGxLZmpR?oc=5",
-   "at": "2026-11-29",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
-   "title": "As an Android user, these are the first 5 settings I changed on the iPhone 18 Pro - Android Authority",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQWhad3BxUVk2Q19yRENqMHQ0TDBHaU9EUmc5YjVudlRfNnBZakpGRm1YUlBFVXIteXE5WTRrSm95MWpieHZEd1dPVFdVU1NWYWVfN1dLUXA5RHd2QnVzaFA1MUJ2X2RQRWNpbVQtVUdEaDNCRlNvU3ZNRE5MM2w4aks2U2R2MmJfSXc?oc=5",
-   "at": "2026-11-29",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['these', 'changed', 'user', 'settings']"
-  },
-  {
    "title": "My old Android phone solved my biggest PC gaming annoyance, and it cost me nothing - XDA",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQV3ZXT3Q2VXRvWDJNVHBNSEd5VGFPQ2JIU3NxUFpGdmwyVmtWTHFkaVVBanR3M2ZWLW5MLWJfY3YyYUFHZXp0UmVHYW9yanplbWpZNTFyTUs4aWJ3WmtUeWg5cC01UE5JbllnWkRraVZGbVdKOHJDQmx0UklQWWdnQlZ5YTZLdkFnZTY3cDUtU1FudjBFYkJjbQ?oc=5",
    "at": "2026-11-29",
@@ -3180,6 +3166,20 @@
    "ok": true,
    "kind": "news",
    "brand": "اخرى"
+  },
+  {
+   "title": "Xiaomi 18 seemingly shows up on Geekbench confirming its chipset - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTGNuQmg2TUhuNlRZVTc3OGhnRmItMkszRFlqaWlSaE1VVnp0eG9YazNjUkNnYUJweXRoV21nM1RXX01VR3VVUk5ZanVab0VyYTZ3UVJ3V0VLSDFEZHMtOWloN0s3YmJ3UXBzSnJOYWJqd3Y5NkxnQjJENVNTQ2ZISGNMM29yMTNpSkt6WEMtSTlRQ2tvdXhwbFhHM1Jsc2kybzhHQTg2a9IBowFBVV95cUxPMGV4dDJEb0pWUXcweUhmT3VEVlVJdFF2ZzZvb1lBU0NBRk41X3BMQ0xfRDBYc3VaX2ZkVHhlWllXVnhpZ2JIdFk0RmFBV2M2NmdQbDRRQnRrY3VXcWFmNzZNQmxrUHU4YUt5YWVOTzBrUUozN21mSWZfSldzcW1YOUpHRTBCd3BpRlM2ZFZ5TUJaVFZJOGhCc1laMWstZy0xRTgw?oc=5",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['seemingly', 'confirming', 'geekbench', 'chipset']"
+  },
+  {
+   "title": "Simsima Launches Its Travel eSIM App on iPhone and Android for Trips to Nearly 200 Countries - TMCnet",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQa0FUWm1lNHU2UjQ1dVJ4bWVxckRFNWtLQjktOVNuZUZDSDZtb210N05PQUhTcFdzd21XbHFYWjFFZWFSNloxV1k0MC1BTzljNGszQ2ozSWw4ZEFlS2tLWFg3enpJRkhxNkRXUTBGMTN4NWJkUGd5ZTRiaXVPYlhLT2lzSS1LMm8yNHhsQVZmaHVEUE1JWFkwX2ZmcGM0VFRRWFcyTHkzaUpPLWpj?oc=5",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['esim', 'countries', 'simsima', 'launches']"
   }
  ]
 }
