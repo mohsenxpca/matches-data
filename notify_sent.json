@@ -917,7 +917,8 @@
   "https://www.review-mobile.com/2026/12/vivo-iqoo-16s-review-specs.html",
   "https://www.review-mobile.com/2026/12/tecno-new-camera-concept-explained.html",
   "https://www.review-mobile.com/2026/12/android-vs-iphone-2026-what-to.html",
-  "https://www.review-mobile.com/2026/12/airsync-android-iphone-continuity.html"
+  "https://www.review-mobile.com/2026/12/airsync-android-iphone-continuity.html",
+  "https://www.review-mobile.com/2026/12/xiaomi-tag-vs-airtag-review.html"
  ],
  "fb_history": [
   {
@@ -1710,6 +1711,13 @@
    "mode": "native",
    "at": "2026-12-03T22:51:25+02:00",
    "fb_id": "1959788610952661_1650783380396209"
+  },
+  {
+   "url": "https://www.review-mobile.com/2026/12/xiaomi-tag-vs-airtag-review.html",
+   "title": "شاومي تطلق تتبع الأغراض Xiaomi Tag: أرخص من AirTag ويعمل مع",
+   "mode": "native",
+   "at": "2026-12-04T12:46:38+02:00",
+   "fb_id": "1959788610952661_1651421610332386"
   }
  ],
  "fb_stories": [
@@ -2020,6 +2028,13 @@
    "title": "أفضل بديل لتكامل آيفون على أندرويد.. ما هو تطبيق AirSync؟",
    "at": "2026-12-04T09:21:10+02:00",
    "story_id": "1463609869251432"
+  },
+  {
+   "date": "2026-12-04",
+   "url": "https://www.review-mobile.com/2026/12/xiaomi-tag-vs-airtag-review.html",
+   "title": "شاومي تطلق تتبع الأغراض Xiaomi Tag: أرخص من AirTag ويعمل مع",
+   "at": "2026-12-04T12:46:24+02:00",
+   "story_id": "4170263613109005"
   }
  ],
  "fb_reels": [
@@ -2155,6 +2170,13 @@
    "title": "أفضل بديل لتكامل آيفون على أندرويد.. ما هو تطبيق AirSync؟",
    "at": "2026-12-04T10:21:23+02:00",
    "video_id": "1176707311489218"
+  },
+  {
+   "date": "2026-12-04",
+   "url": "https://www.review-mobile.com/2026/12/xiaomi-tag-vs-airtag-review.html",
+   "title": "شاومي تطلق تتبع الأغراض Xiaomi Tag: أرخص من AirTag ويعمل مع",
+   "at": "2026-12-04T12:46:38+02:00",
+   "video_id": "1453902769676747"
   }
  ]
 }
