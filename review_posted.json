@@ -1,71 +1,6 @@
 {
  "done": [
   {
-   "title": "Xiaomi 17 Ultra",
-   "url": "https://www.gsmarena.com/xiaomi_17_ultra-14380.php",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "Model code [17] with variants {'ultra'} found in review: مراجعة شاملة لهاتف Xiaomi 17 Ultra: وحش التصوير بمعالج خارق"
-  },
-  {
-   "title": "iPhone 18 and iPhone 18e production reportedly delayed again - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUEtsS1YwcDgtVVVXazRBODJkcW5aZWNDTWRLYTA1YTI4VDhPLWVoYnFZX1BManJaRjFKMGRDZjM3WFBtZUZBTGUwYXhQR3M5UE1TVWtYRVRBbW0xckNDemsyV1hmejI1MnIzNjRYcUNiNGFscVl0ZUdnVnltVFpZWVBwQ2pBaFdGUWxIQ0paaDZJOXRNV2NCWmU3YjNRajU0WmfSAZ4BQVVfeXFMUENGeUgyalJVYXhJU0h2b3RmNndjQ1pkWERtTl9ueEpFTVV6Y0c2WGpBMzR5eDl4UXlCOHZqWklTZFBIWUxHWTFVUGFtQ3JZb1hSdkNKckpMSXlDUV9ZUW0wdnp4aEFqX2RyV0tRN2tqNDgtdEVkTDVVTXUtTWUyY2tMamR2cnprbDctOG4zSTZpMVhEMTd4NW03VndjWkE?oc=5",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "Phone 'iphone 18' already covered in: موعد إطلاق iPhone 18 و iPhone Air 2: تسريبات تكشف خطة أبل الجديدة"
-  },
-  {
-   "title": "ZTE Blade A35e",
-   "url": "https://www.gsmarena.com/zte_blade_a35e-15111.php",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (562 كلمة، والمطلوب 850+ كلمة للتوافق مع معايير أدسنس)",
-    "العنوان مكرر أو قريب جداً من مقال منشور: مراجعة Motorola Edge 70 Neo: المواصفات الكاملة، السعر، والمميزات"
-   ]
-  },
-  {
-   "title": "Redmi K100 Ultra Leak 2026: 2nm Chip, 3 Cameras, 10,000mAh - Memeburn",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HdEtoZ0VNelVOMTNoNE1qc004UzhrWEZoY3pTU00xRzdHQ0dNSVM0a2w5ZWpsVjE4UFJnc0NkdF8ydF9RcXN5RFpzX190dnBMM1BVbk9tbnc1Q0Z2bkJfeHAtYkM5NkVoVWRycEZzWQ?oc=5",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "Phone 'k100 ultra' already covered in: مراجعة Xiaomi Redmi K100 Ultra: مواصفات عملاق شاومي الجديد وسعره"
-  },
-  {
-   "title": "iQOO 16 India Launch Confirmed: Snapdragon 8 Elite Extreme Gen 6 Chipset and Expected December Release - UdaipurTimes.com",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUWhqVlVXVVJiWWJVakdBYkg3Nkx3Zy10SHZFTnBYQ2E0aFdOa2pxZU91YzlkbWdtZE9MTFg4SXpGRTVDVUQ4MHNUQ0xiTUFPRzVIOEwybHFHNG03MGJtRE5odEtNeVBBWXVDd29SUmRJYkMtV1hKaWNMYkJpa3NDRW1kbmJ2QXFPQjVYU3NtclNEbWFjNkFsQ2kwYS00WnFjYTdhcFF1OGc?oc=5",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "Phone 'snapdragon 8' already covered in: موتورولا تحيي سلسلة Moto One بهاتف خارق بمعالج Snapdragon 8 Gen 5"
-  },
-  {
-   "title": "Apple iPhone 18 Pro Max vs. Google Pixel 11 Pro XL - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNU1ZbDNzSFpwQ21KNXA0Zy1TLVR1UG15cXRUbllXOFVEa3hEQUY1VDFQbDJfRGZWWXZVSXNqYnNZczZhNERqZFAzT3Q0bndNUmExUjdmdHhsUFlkY1ljTFNPcUg1MFVQbW44VlZ1WHU0WmdYUkdtY0QzS1BUR3VwQnFMVm9IM1N5Y2pHVFdjTlFTUTZuRnlBTGw4OUM0TktkdWZSWWVaZTkzdw?oc=5",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "Phone 'pixel 11 pro' already covered in: مراجعة Google Pixel 11 Pro 2026: نتائج الاختبار والبطارية والسعر"
-  },
-  {
-   "title": "The trendiest folding phone of the summer has plummeted by $400 and is now at a new Amazon lowest-ever price - Android Central",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbkNSUE1ZU05IWTQtYTlqSlFtNkVncVNDVGdJc1RES250NGZWS1NsMGcyVDFMcWFYV2NITU84d0x6Z08yVDJiYjBnN2FBTUFrZHY3VUZJUUQ2SkZNbU5Mbl96anFXa2JtN1BLTXVUT0I3d3l2U1VpaEtOVmkxWkRUQmFrLWJBZzhBQmJfLW9wQUhVOWtwTW9sTUpXYWF1ZF9ra3prbVFwMzhwUFdKMjVod3FIeFMzRmRUUVJnVWlhRlVSZlF6amJ6b1BSVF9TNFhUN1NqUmRwSlllMTkwbkVENmwxOGZuQ3RZUnFSd2lMemRZTkRXNlE?oc=5",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (650 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "أبل تسيطر على 57% من سوق الهواتف الأمريكي: ما القصة؟",
-   "cand_title": "Apple’s US smartphone market share climbs to 57% as memory crisis hits Android rivals - Notebookcheck",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNX2JoYTdqdEF5aU56N19qbGpCZ1A5cERRLVNpa3BnQVVHTlZYV1dzSWVoWlJGSjd5VDFENVRPX3RPbWRqTlNZN3czbXlWaFFSVkRONnhwYmdBd3cxek10bFFKRnppY2kyMzdkQm93NzhaMi1aR3VveVF2M01XUGFybHpWdDM2N0l3VnJjakNjVTUxenl0NlRmOE16WmZjTFN6M0dHdmdxVFZ1eElJYXlZWU85bU8wMDF6VVdMWjBmU3hZUEl3NXBlSw?oc=5",
-   "raw_photo": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Unsplash-iPhone-Air-combo-Nov-2026.webp",
-   "post_url": "https://www.review-mobile.com/2026/11/apple-market-share-57-percent-surge.html",
-   "at": "2026-11-28T09:19:34+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "أبل"
-  },
-  {
    "title": "WhatsApp Now Allows Scheduled Messages Even When Phone Is Off, Here Is How - Aktualita.co",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZGNKMmoxMWZYVFVsdWhVQ1dSSzZ4NTdrdHNLNDRMSEw4STJLa2FOYzVHVjE5eFJuQjlWakRlQ056N0NhZFdMY09SbEFfM0xaRmVkR210aEhYbXBwRkJNTnR5RHptLW83dmYySEQ3bnFFd29zVXNBWFVUMEdQYVFUamdn?oc=5",
    "at": "2026-11-28",
@@ -3187,6 +3122,66 @@
    "at": "2026-12-04",
    "ok": false,
    "reason": "Model code [18] with variants {'max', 'pro'} found in review: مراجعة iPhone 18 Pro Max 2026: أداء أقوى وتصميم مألوف"
+  },
+  {
+   "title": "itel launches card-sized feature phone Nano Pro with metal frame and Type-C charging",
+   "url": "https://www.gsmarena.com/itel_nano_pro_features_price_sale_date-news-75775.php",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (699 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "Pixel 11 Pro XL vs iPhone 18 Pro Max camera shootout: Which is the best pocket camera?",
+   "url": "https://www.androidauthority.com/pixel-11-pro-xl-vs-iphone-18-pro-max-camera-3741698/",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": "Phone 'pixel 11 pro' already covered in: مراجعة Google Pixel 11 Pro 2026: نتائج الاختبار والبطارية والسعر"
+  },
+  {
+   "title": "GameNative now puts your Snapdragon device’s NPU to good use for upscaling graphics",
+   "url": "https://www.androidauthority.com/gamenative-anticheat-fsr-upscaling-3742912/",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (500 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "Samsung Galaxy S26 Ultra",
+   "url": "https://www.gsmarena.com/samsung_galaxy_s26_ultra-14320.php",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": "Model code [s26] with variants {'ultra'} found in review: مراجعة Samsung Galaxy S26 Ultra: كاميرا 200 ميجابكسل وشاشة الخصوصية وشحن 60 وات"
+  },
+  {
+   "title": "Samsung Galaxy A57",
+   "url": "https://www.gsmarena.com/samsung_galaxy_a57-14379.php",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": "Model code [a57] with variants set() found in review: مراجعة ZTE nubia A57 2026: موبايل اقتصادي بشاشة 120 هرتز والسعر"
+  },
+  {
+   "title": "Samsung Galaxy A17",
+   "url": "https://www.gsmarena.com/samsung_galaxy_a17-14041.php",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": "Model code [a17] with variants set() found in review: مراجعة Samsung Galaxy A17 5G: شاشة AMOLED وكاميرا بمثبت بصري و6 تحديثات أندرويد"
+  },
+  {
+   "title": "OnePlus 15",
+   "url": "https://www.gsmarena.com/oneplus_15-14206.php",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": "Model code [15] with variants set() found in review: مراجعة Huawei nova 15 Max 2026: بطارية 8500 وشاشة 120Hz"
+  },
+  {
+   "title": "Xiaomi 17 Pro Max",
+   "url": "https://www.gsmarena.com/xiaomi_17_pro_max-14181.php",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": "Model code [17] with variants {'pro', 'max'} found in review: مراجعة Redmi Note 17 Pro Max 2026: بطارية 10000 وشحن 100 واط والسعر"
   }
  ]
 }
