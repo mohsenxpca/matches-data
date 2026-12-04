@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "The Galaxy S26 Ultra just got a massive $450 discount with no trade-in required - Android Central",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSnNtSUJRRERENVRGRkY2OHF5X3ZKREF4TEtrSUQ0REhrYkVZb21JczBrd1kzb2R0R3IxN2JleHdmaE92Z01aaUE5S2pUNzVjdjNwRzFpcWlZd0hkM256QjQ4RmoyQXNPU0NURWw3U1RZcl9MNml6MnBxQXVuWTVaTjM5dVMwMlk3aVBJaG1tVnhHMDU1UkdkZE9iWm1IbGh4eTh4UldJaDBqajlyWXBjZ3F1SkxCMmJmQlJJ?oc=5",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['galaxy', 'just', 'ultra']"
-  },
-  {
    "title": "مراجعة هاتف TCL K70: التحليل الشامل للمواصفات، الأسعار، المميزات",
    "cand_title": "TCL K70",
    "url": "https://www.gsmarena.com/tcl_k70_5g-15110.php",
@@ -3179,6 +3172,13 @@
    "at": "2026-12-04",
    "ok": false,
    "reason": "Phone 's26 ultra' already covered in: خصم هائل على Samsung Galaxy S26 Ultra قبل الجمعة البيضاء"
+  },
+  {
+   "title": "Pixel 11 buyers are receiving empty boxes and struggling to get refunds",
+   "url": "https://www.androidauthority.com/google-pixel-11-empty-box-delivery-issues-3742885/",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": "Phone 'pixel 11' already covered in: مراجعة Pixel 11 2026: مواصفات وسعر بيكسل 11"
   }
  ]
 }
