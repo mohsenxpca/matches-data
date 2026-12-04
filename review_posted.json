@@ -1,27 +1,6 @@
 {
  "done": [
   {
-   "title": "Apple iPhone 18 Pro Max",
-   "url": "https://www.gsmarena.com/apple_iphone_18_pro_max-14716.php",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "Model code [18] with variants {'max', 'pro'} found in review: مراجعة iPhone 18 Pro Max 2026: أداء أقوى وتصميم مألوف"
-  },
-  {
-   "title": "Oppo Find X10",
-   "url": "https://www.gsmarena.com/oppo_find_x10-14953.php",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "Model code [x10] with variants set() found in review: مراجعة OPPO Find X10 Pro Max: أفضل هاتف ذكي بتسعير خاطئ"
-  },
-  {
-   "title": "Xiaomi 18 Pro Max",
-   "url": "https://www.gsmarena.com/xiaomi_18_pro_max-14958.php",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "Model code [18] with variants {'max', 'pro'} found in review: مراجعة iPhone 18 Pro Max 2026: أداء أقوى وتصميم مألوف"
-  },
-  {
    "title": "Samsung Galaxy S26 Ultra",
    "url": "https://www.gsmarena.com/samsung_galaxy_s26_ultra-14320.php",
    "at": "2026-11-28",
@@ -3181,6 +3160,31 @@
    "ok": true,
    "kind": "news",
    "brand": "اخرى"
+  },
+  {
+   "title": "iQOO tells the design story of the iQOO 16s - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93SkdfYUdobkZkVUloQkZlSlV4VnRvdlhfbE91VGRYbU0yYVpuRWZrZVlqWE85TjFmeWpDai0tZjduaG9qQUNvaXFkNjVjeEJUTjhSN1NLcVRwSXpSemlmZEloUWRuNmNwV1hqa1pyaE85TlByckNmTmlnNnVwUdIBekFVX3lxTE1RU2NXQkVQSjZteDNoSno4bHZabGlrcWltT25EUG8zeXItT05GMHNHN2ptZHRFclVBZGVOSFIzXzdkUk8wTHpUQnpoNEtPTGtUYUNpenVFZ0pEcVRPMkJxMElLd1ctLWpNQzBWc2JQcjgxMnRnWjJ4WE1n?oc=5",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['design', 'iqoo', 'tells', 'story']"
+  },
+  {
+   "title": "Xiaomi 18 reportedly isn't coming to India - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLWxFQnBfRzd2cFBIaGc4eUxUYzQ4NDBzZmNOOEJIYUFZRDVYTEc5S3MwVVIzTm4tWFJBeFlfcjA4NTRKQy1reDFwWmt5MlprYUZvSnUxcjhPRUpqWk1FbWJPbk9WTEg2VnZsRGtlenE2aXgyMkwybG5LS0x1dDhDMENfZVd3LUJw0gGEAUFVX3lxTFA5ZjZPRVhYUjUxaHhzZkpuWGxhVEtJNFNNZHVRdzhFdkZ3Zm5RTmlHTTZySjBkQ1JXcXZjOG1Ga0Z5cmpSbndKc0tSYjRmRVBIMkRiWGhZOXJwRURtTjQ5eWpVQk1TeTN2Z2dsUWRqaDVHX05jX0w0M1UwNEZlWDRmaS1XRw?oc=5",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": "Phone 'xiaomi 18' already covered in: حجز مسبق لـ Xiaomi 18 بالصين: المواصفات الكاملة والموعد"
+  },
+  {
+   "title": "شاومي تطلق تتبع الأغراض Xiaomi Tag: أرخص من AirTag ويعمل مع",
+   "cand_title": "Xiaomi's Lost-Item Tag \"Xiaomi Tag\" Priced at ¥2,180, Works With Both iPhone and Android, Less Than Half the Price of Apple's AirTag - BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XcWFadHI2aTRmX3NzenE5VE1FNVRQNTY2ZVBtVFR4bl9lZjZwMVhfZ3A5SUdhYnFtOVd6RXZWUzA3XzN0UF9mVDNtX2dXSXQxQkI0X053SmpMRmdySXhaQWExOG5YeWhyanBiU0NoeWJMb0lscFE?oc=5",
+   "raw_photo": "https://img.biggo.com/3h79OHY13fXAU5Q7v_BSTdnWuIxMCyE62HamX8Zwk-E/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzk5ZmIzNGIzLTYwMjUtNDU2Zi05ZjhkLWE0NmRjMWUyODEwNl8xNzk2Mzc3Mjc4X2RlZmF1bHQud2VicA.jpg",
+   "post_url": "https://www.review-mobile.com/2026/12/xiaomi-tag-vs-airtag-review.html",
+   "at": "2026-12-04T12:23:02+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "أبل"
   }
  ]
 }
