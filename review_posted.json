@@ -1,45 +1,6 @@
 {
  "done": [
   {
-   "title": "Samsung Galaxy S26 Ultra 512GB drops by $450 on Amazon",
-   "url": "https://www.androidauthority.com/galaxy-s26-ultra-512gb-deal-2-3741049/",
-   "at": "2026-11-29",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['amazon', 'ultra', 'galaxy']"
-  },
-  {
-   "title": "As an Android user, these are the first 5 settings I changed on the iPhone 18 Pro",
-   "url": "https://www.androidauthority.com/iphone-18-pro-settings-for-android-users-3738127/",
-   "at": "2026-11-29",
-   "ok": false,
-   "reason": "Phone 'iphone 18 pro' already covered in: مراجعة iPhone 18 Pro 2026: الحجم المدمج ومعالج A20 Pro والسعر"
-  },
-  {
-   "title": "TCL teams up with Rebel in the UK to make a social media-less kids phone - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOHV3Yk9VaFRXSFdjTlE0V05jNkhvcTJHS2FLNmtuMy1UTU9DU21LSVg0SWFaU3N0RDlTd3lnNUdGeVdrNUZ6WEQ2cWtoQmxkVHpkVXAtMnRYWjhaYVgxLW8ycUItMEZfaHhpenZrS2poX1BMMHNrUG4zRk5lNVFYNUxncUM1QlZ5WFpPby1odkFlajZELU5JUEo3TnBPS29hUTlZd1VRTVBSczV6OXhCYtIBrAFBVV95cUxQOUxGa0ZWZzRaNmM5Q0VtcGZCendGU1YwZ2pNUzVOY0NsUzRxMElDSWVsQVhxaUp6MEdvVkFjYnRPVDQ2UEZRNkhMNjB0NC1PMlpBU0lEeEI3TnVvYmhKYUw4WF96V2tpTUgzTV9DMDF1SEswdmcwTWJZWDhoci1mRlRhT3ZDMWJmSzNOc24ybHBkREh3ZWhaWWdjWnJYcV82SWVGbTBQTFRMZlN5?oc=5",
-   "at": "2026-11-29",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (654 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "Deal: Amazon Germany drops the Galaxy S26 Ultra price even further - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZjVNUndhYm1iRXdSRGxJRDQzQndTRW1pWFZzenB6MFNxaDliV3piV1J1MkU3bDAtOTVCX2djNmpUYnpDUHVTaDRud1NuZEdFdFFMbTM1a2Jiek9YcGEtUDhSSW5UX2RWZldSV19fbjBKNWtxZkdlRG9ncEVvWEpBVU5QQVItQl93QmpZTWFxNTNodXBISUctc0RNLUZWVUlyWi16SU1qZVnSAaQBQVVfeXFMTTRVVlc2WXp3RDQ4aWpSVUxzQUdITDYtVVZTR1R4ZmhSZ1VQcjRtZzB2emxjVVZ5VFI3N2xONW1iekZWa2RsSEd2N0Y3bTQ1OFJ1eFpNMlNxTnl4YWN2Q21lYVhQSnFubXB5OFlKMFdsWFhUY0xaa2x6Y1g0S0Z2U205TW9uZ0p1Rm1QMmZqSDdBRlRhWEpyREJRaHN3dmp5OEJISXQ?oc=5",
-   "at": "2026-11-29",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['amazon', 'ultra', 'drops', 'galaxy']"
-  },
-  {
-   "title": "Sharp Simple Smartphone 8 Flags Scam Calls From Dec. 4 - shattered.io",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVXgxbGJ6NFBIanFkeVlhajUxUlRfLW0tT1M5dXV2Vzc4cVBKaEFpbnQwSE9kN1U4S0pyU3RwalF6YzdZWTcxWnE0bGJRVHlacnFMaWZpNjZfLXExWkdnaXNJQ1RyMUZJdzBCbWpBWUZPR3ItMEZud2lYcmJWWmJVWHhsY1J0RHEtTlJtN2toQWVXZEE1RWRUSlFqcFdoOWc?oc=5",
-   "at": "2026-11-29",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (480 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
    "title": "Infinix Smart Power 5G قادم ببطارية ضخمة؟ كشف حقيقة التسريبات",
    "cand_title": "Infinix Smart Power 5G Tipped: 2 Model IDs, 0 Specs - shattered.io",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdkIxb3RmcUc5Z2xkTmtPMUlQb1RFc3VJSWRRRk5QX3Fad1gtQ3VDZHUyTW50Umg2RzlIZnJHcEUzS1owbUo4TkJBMnB2a2p3Zm0yZnR4RGhtVGlTQmtzclRSNDIxUVFNWTZyNHRfMEgwWVRYRWpUTFRTcGUxTGFFRnBmWDVJc0djcW5LOHNXZEJQcll0?oc=5",
@@ -3176,6 +3137,47 @@
    "at": "2026-12-04",
    "ok": false,
    "reason": "Phone 'xiaomi 18' already covered in: حجز مسبق لـ Xiaomi 18 بالصين: المواصفات الكاملة والموعد"
+  },
+  {
+   "title": "Top 5 upcoming smartphone launches in December 2026",
+   "url": "https://www.gizmochina.com/2026/12/04/top-5-upcoming-smartphone-launches-in-december-2026/",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": [
+    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
+   ]
+  },
+  {
+   "title": "Xiaomi 18 seemingly shows up on Geekbench confirming its chipset",
+   "url": "https://www.gsmarena.com/xiaomi_18_seemingly_shows_up_on_geekbench_confirming_its_chipset-news-75773.php",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": "Phone 'xiaomi 18' already covered in: حجز مسبق لـ Xiaomi 18 بالصين: المواصفات الكاملة والموعد"
+  },
+  {
+   "title": "iPhone 20 Pro may get a 3D-printed titanium mid-frame - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZjBYWS1QR1J3TjhuMHZYZkNQV0dwcVlqclBZdmt2eXp5ZXdDcF9TeWhNVEVtaENoa0RhNzlJRXNWNUN6cUx5V201VWhqWXV4bkxYOXV0UjB2WlZpM1BoMGRoMnh1UEpOSUFKakdJQk5vbGNVTkVKcnhIWURTOXE2Qm9JWjYxVlNhNjlfOWhhTlMzSnZXbVHSAZIBQVVfeXFMUEpaaGhYUHRWOU5qdThzdkp5a3Rha2ZTazQ1UHpUWGFyTHRMVDl4dnVUVUI5eHo2WmhFR192VkxFeTNJSko0QW5YMFNiN0tNbGxXN3hzSk90R3RXYl9LQnJhOGdRTnV0eUpKWThtV0d3TEkzUFZUSE9RQi04S2hIYUJsajdWcDBXSnFiYjZ6YThKRlE?oc=5",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['iphone', 'printed', 'titanium', 'frame']"
+  },
+  {
+   "title": "Simsima Launches Its Travel eSIM App on iPhone and Android for Trips to Nearly 200 Countries - markets.businessinsider.com",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVVg2S05RZUpndElkaWpNWXpTZndRR0NMRTk2Z09DT2oyaXVZbUdHNWRlYXlwRU4zTTFzU3A0QnBXcnJSWVN2NHQ0bW9peGZzX0VDWnQ2bDh3UjRhUzV5RVRXbXVUOWhGVDFJTV9RU3hsRGdDMDVkdVg4U0l0MWRqZHhaU1JMeDBqQUl5dEtQVmlfckhYamM1TEdvQXFQNl9kQW80RGhtVi03ZFBpb0dENUNWSWxQOWFxWWpObE1DTGdQd1h5bzBZMXBGRWpmZERoQ3BJWkozdk44VUlqVXJDQ0tNMUVjZw?oc=5",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['launches', 'countries', 'iphone', 'simsima']"
+  },
+  {
+   "title": "لماذا يتفوق KDE Connect على Phone Link في ربط الأندرويد بالكمبيوتر؟",
+   "cand_title": "KDE Connect ties my Android phone to my Linux PC better than Phone Link ever managed on Windows - XDA",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbUlPSGh1bDRLOUNwVzZRYVNxcURDRjFyd0RMT0VueDVxeUNxTk5VTDhYTldTcUlPVUhhZTdCQ0pKZ2k2S25tY1BSUEljRUtudVp0MzBRaHI0U096UWZ2eDJQamFOWnJZTEVBckhOVFlaQld5azZDNGVzaUpMZms0eDJ3czRuYXh2YzhmYmFLX095TWxQZmZfTXFHdXNYVHFyb0JhVkEtbWVrc1E5ekNzMDV3SzNISUk2bFI2WVQtXzV2dkdRSnc?oc=5",
+   "raw_photo": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/06/shows-kde-connect-on-android-with-windows-11-laptop.png?w=1600&h=900&fit=crop",
+   "post_url": "https://www.review-mobile.com/2026/12/kde-connect-beats-phone-link.html",
+   "at": "2026-12-04T16:26:17+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "اخرى"
   }
  ]
 }
