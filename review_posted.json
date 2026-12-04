@@ -1,24 +1,6 @@
 {
  "done": [
   {
-   "title": "Oppo Find X9 Ultra",
-   "url": "https://www.gsmarena.com/oppo_find_x9_ultra-14548.php",
-   "at": "2026-11-29",
-   "ok": false,
-   "reason": "Model code [x9] with variants {'ultra'} found in review: مراجعة Oppo Find X9 Ultra: العملاق الجديد يغزو الأسواق العالمية"
-  },
-  {
-   "title": "موتورولا رازر فليكس القادم: هل يغير قواعد الهواتف القابلة للطي؟",
-   "cand_title": "Motorola Razr Flex: What we know so far",
-   "url": "https://www.gizmochina.com/2026/11/29/motorola-razr-flex-what-we-know-so-far/",
-   "raw_photo": "https://www.gizmochina.com/wp-content/uploads/2026/11/featured-motorola-razr-flex-1200x675-1.jpg",
-   "post_url": "https://www.review-mobile.com/2026/11/motorola-razr-flex-leaks-specs.html",
-   "at": "2026-11-29T07:07:16+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "موتورولا"
-  },
-  {
    "title": "Honor Choice T20 - Full phone specifications - GSMArena.com",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1odlhkWU1LTU1NTXAxYzlBM2tXVEdvcVU4N211MXllREtmM0dWODlET0JnRGQwMmg1WEVMcnhZXzJ3UWJPSUhvWlQ2c0hwcjgzUWsyUkh6dFpSYnROMVlGdQ?oc=5",
    "at": "2026-11-29",
@@ -3183,6 +3165,20 @@
    "at": "2026-12-05",
    "ok": false,
    "reason": "Model code [f7] with variants set() found in review: مراجعة Xiaomi Poco F7 الشاملة: مواصفات عملاق الأداء والسعر في السوق"
+  },
+  {
+   "title": "vivo S70 series launch date is now official - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWHpxekdEWUpKS3psUDFzMDFhWkdPRjExdF9xVHBhS0JfalhFa19xMDBkVmxvNTI2Mi0xV0pCS05oQWZNcWhZSWQ0XzJ2YW5UVm9pV0dCTUNLTzJHeDgwTmo0cGk1cXJpTzdaclR6dmlIaW9zVzR0QzBsaWZLTW84aGZud3VsMkhkR0dB0gGHAUFVX3lxTFBiejliVkszWkNLZERWVmh4SUFtcEo0UGlqZXZRakZOTVI4QWZVUEhxMEFKNU9nSzlsa0ZyQmJJQWxRVGY1eEk4WU04aE15YWZtbjZfTnh0NFd0X0FlR1I2eXJHV3NaNDAxZ0h5SVRIa0p5MG1GZmtSSmEwV01Fd2c5OVMtd2NGdw?oc=5",
+   "at": "2026-12-05",
+   "ok": false,
+   "reason": "Phone 's70' already covered in: مراجعة هاتف vivo S70: المواصفات الكاملة والتحليل الشامل للكاميرات"
+  },
+  {
+   "title": "Xiaomi 17",
+   "url": "https://www.gsmarena.com/xiaomi_17-14134.php",
+   "at": "2026-12-05",
+   "ok": false,
+   "reason": "Model code [17] with variants set() found in review: مراجعة شاملة لهاتف Xiaomi 17 Ultra: وحش التصوير بمعالج خارق"
   }
  ]
 }
