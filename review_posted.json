@@ -1,20 +1,6 @@
 {
  "done": [
   {
-   "title": "I'm trading my Samsung Galaxy S25 Ultra for a Pixel 11 Pro for this single feature - Android Police",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRjRzMmJmOFNQNl9ScDZqRGxHN0Q4QUpDelZKRHNHU2tSWXZTNmNqUEp6WVhZUWk4RzljemdZTHRkdjJyZWhwY3M5cVo0MW9lYmVpZ1lQY1ctQkR2ZmhuVXFLdmttS214WDZ0TWl5S1ktU0NISkhZNFRRZE9HZVhyYXZ3aVA5elNmRThOSkE5QXpjdmdDaFFSd0w3SDV2enVOeEhtLU5mTWJLd29RaHNZczNIX05VWmxB?oc=5",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "Phone 'pixel 11 pro' already covered in: مراجعة Google Pixel 11 Pro 2026: نتائج الاختبار والبطارية والسعر"
-  },
-  {
-   "title": "Forget the iPhone – these Black Friday Android phone deals are too good to miss - PC Guide",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWnRpWVFsanBucmFjeTFRUk5lelhEVmxtam44ZWZUOG1qUFBEeXdWMW9Tamx3Q1hvM2Jzd25oZnpnTlhfZDB0eDFsZERPT0Y5V0Yxa0kxSnVQOHFRTUxoQk5qZUhOcnhVbVRsM3pzbFBrZFdad3hnYlVKbFRqYzFCbHA4Mjl6QTRpV2NSUzItbkNheHBncHNEMVFESU9COWFZWVExNS15TS1PakZM?oc=5",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['deals', 'friday', 'black']"
-  },
-  {
    "title": "Black Friday knocks $450 off the Samsung Galaxy S26 Ultra - Android Authority",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbk0tcVZlZDRDRTZPYS1qTUVlZ1h1NGtvVjRLeWhyc0M5Uld5OFBqcDBUM0o1WGlDQXZnMks1WW5SYWZTVVVaclVBWGEyNHRaeFFqR2ZJYXBCcGh6d3F2NVd1Qk5naVVsYXpDcHBpcDJQUUlRWjlHM1VhanVCTFdnRzR3?oc=5",
    "at": "2026-11-28",
@@ -3176,6 +3162,22 @@
    "reason": [
     "طول المقال قصير (611 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)",
     "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
+   ]
+  },
+  {
+   "title": "Alleged OnePlus Turbo 7 appears on Geekbench, reveals its chipset - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQkp0MFBiSG9YNjFNcVpMX1hzX19tanVaa09wOXBYQ0tkX2RRSTZVWGpwZ2F1SEtRX2dpcGV3ZXRaRzdjSXFNVmNiMVl3Z3JVVXN5QVM3RlVVbFZaY0htczBoc1dHanlIOTRqWnFVRWZ4N0JIaThORmpDMllfNVpYUHAybnZiUklQRzczRi11Yklrb2lvYlNQM3RaUFRoV3ZqMHZsLThvTdIBowFBVV95cUxNZ0s3SDlNTEVZUGRMb1NVX2NRYmpDYW5rbng3VGtKa2VkSTBwU2tiMmNBWE1mTXdSZFJXNzlPSEZyMDNJeVdWTjhtX1B4SVBSTjQwaXl2dEI0ZmR2a3VuYm9admlCc2wyUHpzLWkxRVNJMzJONm9YdXhEZE85WHhpY1dDS2JLZ1NRcDJwallEN2NZWVNHUDhRX01BOEU5bk50cHhR?oc=5",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['appears', 'oneplus', 'alleged', 'geekbench']"
+  },
+  {
+   "title": "Cambridgeshire MP launches petition for better phone signal - BBC",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83cEEtU1NtV1R3N2syRXZMbHpRY0k0UGlFSnpEUXJtbDBOM2tyeFZiemozU2EyWWdGWnBkSTdJTDBPOWtMZGFMU2V3XzBMZnFyYkJXYlMtMVA2X00?oc=5",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (684 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
    ]
   }
  ]
