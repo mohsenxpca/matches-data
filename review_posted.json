@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Deal: Amazon increases its Black Friday discounts for the Galaxy S26, S26+ and S26 Ultra - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbUlISU4yQnNlYzAyTGpwXy1Ec2xtamVVZ2N0SzF4TjNvZG9IOVo1YnU3ZlotQ0VyRElueG1ncmlHN2oxUEJTZGZ1dHRacmkzbW1lVzJHdURIc0g3NTB5WEdPbWxMTjRWampBNHY0Znk5U09hVVVlTkxMWG1iVjN6QmRMeTVlaWlHWVl3Vjg5dC1uZ0V3SWxDMkJkZ19FclNiT3FzeVZ0SmlZc29iSkR0dHhmYm1UUF82N1RlV25tOEhKRXPSAb8BQVVfeXFMTVI0b0tFWWR0M2pfeDJ6b2lvMFhtczNlbzEtcEd5UlMxTkFtdG9rbmFfLXRsdE9QV192MWgzU0E2NXY4SktYUWFOOVU2V3FhZ2o4SENJU2lzZnBsbDBjWVR6QXNVQTAxckdhcDBJUlpFMVlFT0lSaFJucUh3S09NanRZd1hGa2o4bjJIY0xXMno5X0ZhWVVVMVpJdE9NZ1c4TVZ3SXJJYUkzQlF4YmVpQWtCZ0JCQmFHZFBMYWdlWm8?oc=5",
-   "at": "2026-11-29",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['galaxy', 'friday', 'discounts', 'ultra']"
-  },
-  {
    "title": "Telegram issues security warning to iPhone users running older iOS versions - 9to5Mac",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVnFneU1ocEtic3JIb2EzaDR0cC1wVWlCcVdjNUFnM0ZUcUdHX09RSDh0MUVvVFFVT0NZdXRaT1hmUnpSRHdrRzZjZjQtX3V2M1FBeF9yT1EtQjJGTmRLc2pMNENrd3liUHFMajZITW1fMW5SNjhaWGFjemtLRjNfVmF1WS1IMGVORzR2MFVVVW1jaW1vamM5TWptU3dPTGZNYURaRU9HZWdpbDg?oc=5",
    "at": "2026-11-29",
@@ -3178,6 +3171,13 @@
    "ok": true,
    "kind": "news",
    "brand": "شاومي"
+  },
+  {
+   "title": "Realme 17 Ultra is getting Snapdragon 8 Gen 5, 12GB RAM onboard",
+   "url": "https://www.gizmochina.com/2026/12/04/realme-17-ultra-is-getting-snapdragon-8-gen-5-12gb-ram-onboard/",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": "Phone 'gen 5' already covered in: موتورولا تحيي سلسلة Moto One بهاتف خارق بمعالج Snapdragon 8 Gen 5"
   }
  ]
 }
