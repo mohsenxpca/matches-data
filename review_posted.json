@@ -1,24 +1,6 @@
 {
  "done": [
   {
-   "title": "مراجعة هاتف TCL K70: التحليل الشامل للمواصفات، الأسعار، المميزات",
-   "cand_title": "TCL K70",
-   "url": "https://www.gsmarena.com/tcl_k70_5g-15110.php",
-   "raw_photo": "https://fdn2.gsmarena.com/vv/pics/tcl/tcl-k70-5g-2.jpg",
-   "post_url": "https://www.review-mobile.com/2026/11/tcl-k70-comprehensive-review-specs.html",
-   "at": "2026-11-28T02:32:24+02:00",
-   "ok": true,
-   "kind": "review",
-   "brand": "اخرى"
-  },
-  {
-   "title": "Android app developers will have to publicly post address, phone number in 2027 - 9to5Google",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ2t6QXJEY0dZVzNtcGZTQURIYzlTbnNrNE5xRGVyTmRoVDkySEdLTmwwV3VPWFN1N010N09lS0JWTkJ0NnhraVFRdnNwOWJDWlhRNVY2OVJYRHdwTXFsb0VDNjBmRUxhd1RmdXBtYmt0YzJUS0ttSEcxYk9sREkxTE5BbmhoT1pWVkhELXkyUDhXUS1HV01fcTdXblZTdWxuSGFVRlgtTGtHVEhqMi0zVFRWNA?oc=5",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
    "title": "Samsung Galaxy S26 Ultra Drops to $1,050 on Amazon, a Record Low for the Flagship - BigGo Finance",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DMTRjR0NuVlNVa0I3Yk44WV96Z2VRT2FUU01ya0lfU0RhdlB1MERnRWE5RkNkSERjQWpjNHRObUdvaThNSkpNT3JZblIwRHRUN0JEaHJOZ1IyaExleUVkYVNvZ21weXZCT0NIbkQySmZ4N2RJSkE?oc=5",
    "at": "2026-11-28",
@@ -3179,6 +3161,20 @@
    "at": "2026-12-04",
    "ok": false,
    "reason": "Phone 'pixel 11' already covered in: مراجعة Pixel 11 2026: مواصفات وسعر بيكسل 11"
+  },
+  {
+   "title": "iQOO tells the design story of the iQOO 16s",
+   "url": "https://www.gsmarena.com/iqoo_16s_vector_grey_design_story-news-75771.php",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": "Phone '16s' already covered in: مراجعة vivo iQOO 16s: تحليل شامل للمواصفات، السعر، والتقييم النهائي"
+  },
+  {
+   "title": "Phone threat triggers lockdown at Western International High School in Detroit - ClickOnDetroit | WDIV Local 4",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRmNaZ2FkVy1YeFlobHY2eHZpaDBpVjN3dWlWQmVxejIwNTRjdTl0SDgyZXhfbnZBcGNENDhNTFRtSnVQWlFOeURjaS0tZVZScS1SVnlxcUw3RlBtTlZSZlFRcGlFYldzbjJvUU9YZ09XeDRqOVZkSmY5UXRzUXdkdS1WOFUtb1RYZzVfMmpGb0ZzaWkxT0hEVkpSU2FQb2drR2VHTm9ZQXkxLXhBVWQyQ2c2V1dzVWZ1alRGMUo2RHNTNmllaUFIM2hwaGUtWU94Ymo0UnFXZFJWc0F2b2c?oc=5",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": "out_of_phone_scope"
   }
  ]
 }
