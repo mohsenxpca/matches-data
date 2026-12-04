@@ -1,17 +1,6 @@
 {
  "done": [
   {
-   "title": "Infinix Smart Power 5G قادم ببطارية ضخمة؟ كشف حقيقة التسريبات",
-   "cand_title": "Infinix Smart Power 5G Tipped: 2 Model IDs, 0 Specs - shattered.io",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdkIxb3RmcUc5Z2xkTmtPMUlQb1RFc3VJSWRRRk5QX3Fad1gtQ3VDZHUyTW50Umg2RzlIZnJHcEUzS1owbUo4TkJBMnB2a2p3Zm0yZnR4RGhtVGlTQmtzclRSNDIxUVFNWTZyNHRfMEgwWVRYRWpUTFRTcGUxTGFFRnBmWDVJc0djcW5LOHNXZEJQcll0?oc=5",
-   "raw_photo": "https://shattered.io/wp-content/uploads/2026/11/infinix-smart-power-5g-two-model-ids-zero-specs-global-launch-nov-28-img13.webp",
-   "post_url": "https://www.review-mobile.com/2026/11/infinix-smart-power-5g-specs-leak.html",
-   "at": "2026-11-29T00:17:33+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "انفينكس"
-  },
-  {
    "title": "Apple iPhone 20 Pro Max release date expectations, price estimates, and upgrades - PhoneArena",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZHBuUzhRVUUxR3U4SmtGWmVqWktSLWJkR01DZHdzSG90QUM3SUZ3aU5BR2RTa0t2eDBtWWVUNkgzV1lIX3BLaHpZUks5blJJYVZOU3VzZzRsbzFxc0psY2xOT0c3cnRzaE1KNDFHNWZRdFZKN0s5clBMN3lweGtTLVBoVQ?oc=5",
    "at": "2026-11-29",
@@ -3178,6 +3167,15 @@
    "ok": true,
    "kind": "news",
    "brand": "اخرى"
+  },
+  {
+   "title": "iPhone 18 production delay claims: latest update - NeoTeo",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOVJvVTE4SDJPZEMwTklrSWlOcFJJMC1KMndTaTE0dlNabHBTZmlINi1FOUkzQV80aU1DSXdmSXBhMjdESFozck5qUVVzS3NNcHpWTU1xVUdjOU1LTDloQkRsYi12bS1OS2Y3VGE3RDA1X0pZaUt3WWR0NDVQTUQyU2plMEpQdHM?oc=5",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (678 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
   }
  ]
 }
