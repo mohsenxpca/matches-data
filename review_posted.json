@@ -1,20 +1,6 @@
 {
  "done": [
   {
-   "title": "Black Friday knocks $450 off the Samsung Galaxy S26 Ultra - Android Authority",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbk0tcVZlZDRDRTZPYS1qTUVlZ1h1NGtvVjRLeWhyc0M5Uld5OFBqcDBUM0o1WGlDQXZnMks1WW5SYWZTVVVaclVBWGEyNHRaeFFqR2ZJYXBCcGh6d3F2NVd1Qk5naVVsYXpDcHBpcDJQUUlRWjlHM1VhanVCTFdnRzR3?oc=5",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['galaxy', 'friday', 'black']"
-  },
-  {
-   "title": "Galaxy S26 Ultra Sinks to an All-Time Low on Amazon, Leaving the iPhone 18 Out of the Black Friday Bargain Race - Gizmodo",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQX1ZnR3ZFYWhqaHh6czVZNVJjREUwYVMxRk40V1ZiTXRycThGNjdLUW92TFhyZnZQblV3VERwSm1uRGpKcVRwd2ZCZEd2bmppV3pfY3VoT1JHSmdzaEE5cW93U2tKUjU0LVlueFI0RmRUdDZ0SXAzbk9aSUx3SDVmSmM3OVBka2NGTHpHVEgzZFl0VXBZZXJ0RkVKcUtsaXZvWnpXTmsyRGxKS3daOU9DajdCNUdVbmt3Mk1zeU92RkpzeDFsczkwalhYM3JnZGszdUxXMzk2ZGo?oc=5",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['galaxy', 'amazon', 'ultra']"
-  },
-  {
    "title": "The Galaxy S26 Ultra just got a massive $450 discount with no trade-in required - Android Central",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSnNtSUJRRERENVRGRkY2OHF5X3ZKREF4TEtrSUQ0REhrYkVZb21JczBrd1kzb2R0R3IxN2JleHdmaE92Z01aaUE5S2pUNzVjdjNwRzFpcWlZd0hkM256QjQ4RmoyQXNPU0NURWw3U1RZcl9MNml6MnBxQXVuWTVaTjM5dVMwMlk3aVBJaG1tVnhHMDU1UkdkZE9iWm1IbGh4eTh4UldJaDBqajlyWXBjZ3F1SkxCMmJmQlJJ?oc=5",
    "at": "2026-11-28",
@@ -3179,6 +3165,20 @@
    "reason": [
     "طول المقال قصير (684 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
    ]
+  },
+  {
+   "title": "Xiaomi 18 reportedly isn't coming to India",
+   "url": "https://www.gsmarena.com/xiaomi_18_reportedly_isnt_coming_to_india-news-75769.php",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": "Phone 'xiaomi 18' already covered in: حجز مسبق لـ Xiaomi 18 بالصين: المواصفات الكاملة والموعد"
+  },
+  {
+   "title": "iPhone 18 Pro Max vs. Samsung Galaxy S26 Ultra: Battle of the flagships - Mashable",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNLV9SQ3lSOWZVaWNGSjhFZ3Z3QkJtemJSUFJvV0xsUzdkTTRCTC1yNEVIU29NQzhqWTd2a1dZZlJSMUFZalhoTnhNNmpIUDktcHloNldreC1OUjBDVFRIT3Z1WVljMzdWMHdXck9aMlE2TWFuV0duWjBrajlzcy1oLQ?oc=5",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": "Phone 's26 ultra' already covered in: خصم هائل على Samsung Galaxy S26 Ultra قبل الجمعة البيضاء"
   }
  ]
 }
