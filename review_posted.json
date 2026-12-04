@@ -1,27 +1,6 @@
 {
  "done": [
   {
-   "title": "Best Black Friday phone deals 2026: Save up to 32% on iPhone, Samsung, Google, more - ZDNET",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Mc010Uy02aXkweEpCcTJ0bW1SMGpWdzN0WjhDb2lqSlAwVnJORjRiaDdVVWJHX3hMN3huX0RGZ0xaN1lkeVE0SDZwX2VSWWh0U0JoQjI0SmFFMV92S1NORzR6N3lfQWhUaE81WlNMUm1nU2FYN0pUOA?oc=5",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['black', 'best', 'friday', 'deals']"
-  },
-  {
-   "title": "Motorola Edge 70 Neo",
-   "url": "https://www.gsmarena.com/motorola_edge_70_neo_5g-15040.php",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "Model code [70] with variants {'neo'} found in review: مراجعة Motorola Edge 70 Neo: المواصفات الكاملة، السعر، والمميزات"
-  },
-  {
-   "title": "Oppo Find X10 Pro Max",
-   "url": "https://www.gsmarena.com/oppo_find_x10_pro_max-14939.php",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "Model code [x10] with variants {'max', 'pro'} found in review: مراجعة OPPO Find X10 Pro Max: أفضل هاتف ذكي بتسعير خاطئ"
-  },
-  {
    "title": "Apple iPhone 18 Pro Max",
    "url": "https://www.gsmarena.com/apple_iphone_18_pro_max-14716.php",
    "at": "2026-11-28",
@@ -3174,6 +3153,31 @@
    "raw_photo": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/-952x498w6/gsmarena_000.jpg",
    "post_url": "https://www.review-mobile.com/2026/12/meta-muse-smartphone-plans-analysis.html",
    "at": "2026-12-04T11:22:05+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "اخرى"
+  },
+  {
+   "title": "Motorola Edge 70 Neo vs HMD Rise",
+   "url": "https://www.gsmarena.com/motorola_edge_70_neo_5g-15040.php||https://www.gsmarena.com/hmd_rise-15113.php",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": "Phone 'edge 70 neo' already covered in: سعر ومواصفات Motorola Edge 70 Neo رسميًا.. كشف التفاصيل الكاملة"
+  },
+  {
+   "title": "vivo iQOO 16s vs Motorola Edge 70 Neo",
+   "url": "https://www.gsmarena.com/vivo_iqoo_16s_5g-15115.php||https://www.gsmarena.com/motorola_edge_70_neo_5g-15040.php",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": "Phone '16s' already covered in: مراجعة vivo iQOO 16s: تحليل شامل للمواصفات، السعر، والتقييم النهائي"
+  },
+  {
+   "title": "ميزة جديدة في هاتف جوجل: تخصيص بطاقات الاتصال بالذكاء الاصطناعي",
+   "cand_title": "Google Phone could soon let you create personalized Calling Cards with Nano Banana",
+   "url": "https://www.androidauthority.com/google-phone-calling-cards-remix-apk-teardown-3742917/",
+   "raw_photo": "https://www.androidauthority.com/wp-content/uploads/2025/08/google-calling-cards-hero-6-scaled.jpg",
+   "post_url": "https://www.review-mobile.com/2026/12/google-phone-calling-cards-remix-feature.html",
+   "at": "2026-12-04T11:52:45+02:00",
    "ok": true,
    "kind": "news",
    "brand": "اخرى"
