@@ -90,12 +90,22 @@ def restore_expiring_proxies(tok):
                 continue
             tag = mt.group(0)
             ms = FIRST_IMG.search(tag)
+            if not ms or "blogger_img_proxy/" not in ms.group(3):
+                continue
             mo = ORIG_SRC.search(tag)
-            if ms and mo and "blogger_img_proxy/" in ms.group(3):
-                cand.append((p, mt, ms, mo))
-        print(f"{name} anti-expiry (24-33d): {len(items)} posts checked, {len(cand)} with expiring proxy + data-orig-src")
-        for p, mt, ms, mo in cand[:20]:
-            orig = mo.group(2).replace("&amp;", "&")
+            orig_url = mo.group(2) if mo else None
+            if not orig_url:
+                # Fallback for pre-Nov-17 posts without data-orig-src: check if local repo img/ has the exact slug image
+                slug = re.sub(r"\.html$", "", (p.get("url") or "").rstrip("/").split("/")[-1])
+                for fn in (f"sports-{slug}.jpg", f"{slug}.jpg", f"review-{slug}-0.jpg"):
+                    if os.path.exists(os.path.join("img", fn)):
+                        orig_url = f"https://cdn.jsdelivr.net/gh/mohsenxpca/matches-data@main/img/{fn}"
+                        break
+            if orig_url:
+                cand.append((p, mt, ms, orig_url))
+        print(f"{name} anti-expiry (24-33d): {len(items)} posts checked, {len(cand)} with expiring proxy + recoverable permanent src")
+        for p, mt, ms, orig_attr in cand[:20]:
+            orig = orig_attr.replace("&amp;", "&")
             try:
                 chk = requests.get(orig, headers=f.HEAD, timeout=12)
                 if chk.status_code != 200 or len(chk.content) < 1500:
@@ -108,7 +118,7 @@ def restore_expiring_proxies(tok):
                 continue
             html_s = p["content"]
             tag = mt.group(0)
-            new_tag = tag[:ms.start(3)] + mo.group(2) + tag[ms.end(3):]
+            new_tag = tag[:ms.start(3)] + orig_attr + tag[ms.end(3):]
             new_html = html_s[:mt.start()] + new_tag + html_s[mt.end():]
             out = f.api("PATCH", f"/blogs/{blog}/posts/{p['id']}", tok, None, {"content": new_html})
             if out.get("url") != p["url"]:
