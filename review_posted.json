@@ -1,17 +1,6 @@
 {
  "done": [
   {
-   "title": "مراجعة Cubot A60 الشاملة: تحليل الأداء، المواصفات التقنية، والسعر",
-   "cand_title": "Cubot A60",
-   "url": "https://www.gsmarena.com/cubot_a60-15108.php",
-   "raw_photo": "https://fdn2.gsmarena.com/vv/pics/cubot/cubot-a60-1.jpg",
-   "post_url": "https://www.review-mobile.com/2026/11/cubot-a60-review-specs-price.html",
-   "at": "2026-11-28T03:01:57+02:00",
-   "ok": true,
-   "kind": "review",
-   "brand": "اخرى"
-  },
-  {
    "title": "Best Black Friday phone deals 2026: Save up to 32% on iPhone, Samsung, Google, more - ZDNET",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Mc010Uy02aXkweEpCcTJ0bW1SMGpWdzN0WjhDb2lqSlAwVnJORjRiaDdVVWJHX3hMN3huX0RGZ0xaN1lkeVE0SDZwX2VSWWh0U0JoQjI0SmFFMV92S1NORzR6N3lfQWhUaE81WlNMUm1nU2FYN0pUOA?oc=5",
    "at": "2026-11-28",
@@ -3177,6 +3166,17 @@
    "reason": [
     "طول المقال قصير (593 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
    ]
+  },
+  {
+   "title": "هل تقتحم ميتا سوق الهواتف؟ خطة Muse السرية لتغيير قواعد اللعبة",
+   "cand_title": "Meta is considering a smartphone as part of its Muse hardware plans",
+   "url": "https://www.gsmarena.com/meta_is_considering_a_smartphone_as_part_of_its_muse_hardware_plans-news-75767.php",
+   "raw_photo": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/-952x498w6/gsmarena_000.jpg",
+   "post_url": "https://www.review-mobile.com/2026/12/meta-muse-smartphone-plans-analysis.html",
+   "at": "2026-12-04T11:22:05+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "اخرى"
   }
  ]
 }
