@@ -1,27 +1,6 @@
 {
  "done": [
   {
-   "title": "Telegram iPhone Warning: Durov Urges Updates to Older iOS - Bitcoin Foundation",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUWtxaFZGektGT28xSm5IaTQ2MnBvejN5WjlFc0JNbXc5c3JUeXh3cFp1bnB6RkVCV2x4RVJQTHViVEcyMzZxV2FmMkJHQ1pMdWw1WmlqeWhUbmwyQl8yZzY3T2tKSy1pMTZ6TFY5XzNZaHhNaFBZLVJMLUl6eHpXZXRxbmcxMXJtMWJRN1oySHZBWXVNTXJOVDM0bllodTIxcmNZc3pwR2JFLVBLbXdUbEIwckxoR09u?oc=5",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
-   "title": "BoU backs MTN-MOGO smartphone financing drive - The Independent Uganda",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbEpyVEo4Z0o4SzZTRTZQRXA4Q3MwX0hwcU5DM3p0cVBtVHVOSlBpQTZWblJOT1NpQ0wzcERHTzhfNFV4SmpKNjc5d0F5LUlPbEpMMDJ4SjQwTkFsSmhkck42V2Z2bmtsMWNudTBVWEVDN1ZuODc5SUkwTHJjc1dzeDhn?oc=5",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
-   "title": "The Galaxy S26 FE price drop is all the proof I need that mid-range phones beat flagships in 2027 - Android Police",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUU9JX2dFZUdtWGdTUWVMN2VRd2YtU1JWS05KWGZPcVluaGdpZnUtMFUzb3R2aHhjaHM3LS1laTcxT0hqS3ZOeGdJbVFlMU1yX2tmYUE3T1FmbTl1akdEcmQ0UVdfakxQODRrbTUxZHJOcUVzeUl6NjB1QTBvQnFEdjlOc2ltRFFSVE5OejZ1MGY5b1RkVE1vaHVuVEg3dw?oc=5",
-   "at": "2026-11-28",
-   "ok": false,
-   "reason": "Phone 's26 fe' already covered in: مراجعة Samsung Galaxy S26 FE: بديل أرخص لـ S26 2026"
-  },
-  {
    "title": "ثورة سامسونج في 2027: 6 هواتف قابلة للطي ومواصفات الكاميرات",
    "cand_title": "Samsung Could Launch Six Foldable Phones in 2027, Camera Specs Revealed - PhoneWorld",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONk50M0RaY3FYY0ZidzNpVEpIQ2xGZ2JBRnJLTE4xaGxGcnVaRGRPS2ZsQUlmUW54Q19HLWVfcWJlb2hVSzltVDR6VnpxMjZuZkJ5Rk9GLW9lNmVHa3pzaFRub2J2WTZoVTBFYmZCX3JiNHplN1ZtVzdxUWN0VWtKcDlRdlRYNjRMVmo5cHd1R0JGS0s3aG1ONXNXdHpNZHRxUnY4?oc=5",
@@ -3180,6 +3159,27 @@
    "at": "2026-12-04",
    "ok": false,
    "reason": "Model code [17] with variants {'ultra'} found in review: مراجعة شاملة لهاتف Xiaomi 17 Ultra: وحش التصوير بمعالج خارق"
+  },
+  {
+   "title": "iPhone 20 Pro may get a 3D-printed titanium mid-frame",
+   "url": "https://www.gsmarena.com/iphone_20_pro_may_get_a_3dprinted_titanium_midframe-news-75768.php",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": "Phone 'iphone 20 pro' already covered in: تسريب iPhone 20 Pro: هل نودع الحواف التقليدية في ذكرى أبل العشرين؟"
+  },
+  {
+   "title": "Itel Nano Pro Feature Phone with Card-Sized Metal Body Launched in India - Beebom Gadgets",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbE9QdlhqVkVIckhoTEVYOGxJYXA3Ui1OZTRjYXU4eFZZMVBqQjlrMHFYUTJ2ZE5aeWZ0czNSdFByWkJFTVZBVGpneXhSZ3NZTERSdkx1c3pTbDY5Wko3YXhPVnZxY1JqcjBCaDdXVlNobWFsOHFwZDNzT0xDV0tUMXFWWDZFNVNUWmVUc1lTb240WVhjT0E?oc=5",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['metal', 'nano', 'sized', 'card']"
+  },
+  {
+   "title": "FIDO Alliance to develop carrier-backed phone number checks based on proven Android technology - Telecompaper",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMWx2SkZEWjNCdjZ5YnFkMU12OVBkV3pxNHFRUXVveTJ1NG9qMGRDNnNDNVFQeENmUzJlbkhDdTBXUG54ZGVkbkRnQVdMYjdaOWVUZXcyOVNNS3JmUGhHbkRsZ056a1lEd3VURFBhSDJHamZmSkZScHYzWHR3cC01bUl4ZFB3RUM2WlY0bU1EOEMzN2JSNGRwTVE4Q2VTVGhMbG51bEYwMEFtekhoZ25DWHpNa0VjbV94WGI5N295Zy1POG9MWDdJQy1sU2d0US1FM0x3?oc=5",
+   "at": "2026-12-04",
+   "ok": false,
+   "reason": "out_of_phone_scope"
   }
  ]
 }
