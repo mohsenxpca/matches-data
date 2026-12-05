@@ -922,7 +922,8 @@
   "https://www.review-mobile.com/2026/12/xiaomi-raises-device-prices-memory-costs.html",
   "https://www.review-mobile.com/2026/12/pixel-2-xl-htc-prototype-revealed.html",
   "https://www.review-mobile.com/2026/12/meta-could-launch-phone-device.html",
-  "https://www.egyptaway.com/2026/12/egyptians-spending-on-mobile.html"
+  "https://www.egyptaway.com/2026/12/egyptians-spending-on-mobile.html",
+  "https://www.review-mobile.com/2026/12/meta-openai-challenge-samsung.html"
  ],
  "fb_history": [
   {
@@ -1750,6 +1751,13 @@
    "mode": "link",
    "at": "2026-12-05T02:32:05+02:00",
    "fb_id": "1959788610952661_1652107903597090"
+  },
+  {
+   "url": "https://www.review-mobile.com/2026/12/meta-openai-challenge-samsung.html",
+   "title": "عمالقة الذكاء الاصطناعي يهددون سامسونج: هل تقترب نهاية الهواتف",
+   "mode": "native",
+   "at": "2026-12-05T09:26:59+02:00",
+   "fb_id": "1959788610952661_1652451453562735"
   }
  ],
  "fb_stories": [
@@ -2081,6 +2089,13 @@
    "title": "لماذا رفعت شاومي أسعار هواتفها للمرة الثالثة هذا العام؟",
    "at": "2026-12-04T20:16:09+02:00",
    "story_id": "1453125353114834"
+  },
+  {
+   "date": "2026-12-05",
+   "url": "https://www.review-mobile.com/2026/12/meta-openai-challenge-samsung.html",
+   "title": "عمالقة الذكاء الاصطناعي يهددون سامسونج: هل تقترب نهاية الهواتف",
+   "at": "2026-12-05T09:26:07+02:00",
+   "story_id": "1752601446431639"
   }
  ],
  "fb_reels": [
