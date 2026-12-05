@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Durov and CZ Urge iPhone Users to Update iOS - Cointribune",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUHgwRmF2N3NoSnpFRmg1Z1hOOVNXdGRkME1JbnhwR1ZDbWhZVUFFbVh5Q1RwaTZiczlobXJ4eGxydXNIRFZsSHNFOXhoSWt3T1NwRjNvblgyUVd3UGVfNUZSWUJRN3NpQjJUMC00RWNGVkJfSDJTS0x3QUFORlhXcldn?oc=5",
-   "at": "2026-11-29",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
    "title": "Driving in Singapore? Simply holding your phone while driving will be illegal from Dec 1 - Yahoo",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNc2V1MkpjUXJodWZOSVQzUkx4LXBRYi1neVRFS05SRm9kN1piczNJbzZYT0h4b3BBMzU5QjFVbXdlNkpCblUtV1o1dHQyY25iVmNtYjdZTXNGYUxmMmFVdEVLeUNRTmtvRU96MFY1cWlwMDFzSy1pbWtMSzJOZldzMm9CWmtla0QwSFhmT2Zn?oc=5",
    "at": "2026-11-29",
@@ -3183,6 +3176,17 @@
    "at": "2026-12-05",
    "ok": false,
    "reason": "Recent story overlap on key terms ['cashback', 'deal', 'galaxy', 'offering']"
+  },
+  {
+   "title": "عمالقة الذكاء الاصطناعي يهددون سامسونج: هل تقترب نهاية الهواتف",
+   "cand_title": "Meta and OpenAI could become Samsung’s newest smartphone rivals",
+   "url": "https://www.sammobile.com/news/meta-openai-become-samsung-newest-smartphone-rivals/",
+   "raw_photo": "https://www.sammobile.com/wp-content/uploads/2026/08/Galaxy-S26-FE-hands-on-20.jpg",
+   "post_url": "https://www.review-mobile.com/2026/12/meta-openai-challenge-samsung.html",
+   "at": "2026-12-05T09:03:25+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "سامسونج"
   }
  ]
 }
