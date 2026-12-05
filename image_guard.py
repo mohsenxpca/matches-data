@@ -646,6 +646,47 @@ def brand_and_save_photo(img_source, slug, category="general", is_portrait=False
         final_im.save(out_path, "JPEG", quality=88, optimize=True)
         raw_gh = f"https://raw.githubusercontent.com/mohsenxpca/matches-data/main/img/{filename}"
         cdn_url = f"https://wsrv.nl/?url={urllib.parse.quote(raw_gh, safe='')}&w=1200&output=webp&q=85"
+        # Push generated image to GitHub main BEFORE publishing on CI so wsrv/Blogger NEVER cache 404!
+        if os.environ.get("GITHUB_ACTIONS") == "true" and os.environ.get("DRY_RUN") != "1":
+            try:
+                import subprocess
+                rel_p = f"img/{filename}"
+                subprocess.run(["git", "config", "user.name", "matches-bot"], check=False, capture_output=True)
+                subprocess.run(["git", "config", "user.email", "matches-bot@users.noreply.github.com"], check=False, capture_output=True)
+                subprocess.run(["git", "add", rel_p], check=False, capture_output=True)
+                chk_d = subprocess.run(["git", "diff", "--cached", "--quiet", "--", rel_p], capture_output=True)
+                if chk_d.returncode != 0:
+                    subprocess.run(["git", "commit", "-m", f"img: {filename}"], check=False, capture_output=True)
+                pushed = False
+                for _att in range(5):
+                    subprocess.run(["git", "fetch", "origin", "main"], check=False, capture_output=True)
+                    rb = subprocess.run(["git", "rebase", "--autostash", "-X", "theirs", "origin/main"], capture_output=True)
+                    if rb.returncode != 0:
+                        subprocess.run(["git", "rebase", "--abort"], check=False, capture_output=True)
+                        time.sleep(2.5)
+                        continue
+                    ps = subprocess.run(["git", "push", "origin", "main"], capture_output=True)
+                    if ps.returncode == 0:
+                        pushed = True
+                        break
+                    time.sleep(2.5)
+                raw_ok = False
+                if pushed:
+                    for _w in range(4):
+                        try:
+                            rr = requests.get(raw_gh, headers=HEADERS, timeout=8)
+                            if rr.status_code == 200 and len(rr.content) > 1500:
+                                raw_ok = True
+                                break
+                        except Exception:
+                            pass
+                        time.sleep(2)
+                if not raw_ok:
+                    print(f"  [image_guard] WARNING {rel_p} not reachable on raw GitHub; falling back to source URL")
+                    return None, None, None
+            except Exception as pe:
+                print(f"  [image_guard] pre-publish push warning ({slug}): {pe}")
+                return None, None, None
         return cdn_url, out_path, dhash
     except Exception as e:
         print(f"Error in brand_and_save_photo ({slug}): {e}")

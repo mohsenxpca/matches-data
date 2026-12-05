@@ -663,6 +663,8 @@ def process_clean_image(img_url, slug, index, out_dir=IMG_DIR, phone_name="", su
         out_path = os.path.join(out_dir, fname)
         target.save(out_path, format="JPEG", quality=88, optimize=True)
         cdn_url = f"{CDN}img/{fname}"
+        if os.environ.get("GITHUB_ACTIONS") == "true" and os.environ.get("DRY_RUN") != "1":
+            cdn_url = f.ensure_cdn_image_live(f"img/{fname}", cdn_url, fallback_url=img_url)
         return cdn_url, out_path
     except Exception as e:
         print(f"  process_clean_image error ({img_url[:60]}...): {e}")
