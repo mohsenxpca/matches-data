@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Honor Choice T20 - Full phone specifications - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1odlhkWU1LTU1NTXAxYzlBM2tXVEdvcVU4N211MXllREtmM0dWODlET0JnRGQwMmg1WEVMcnhZXzJ3UWJPSUhvWlQ2c0hwcjgzUWsyUkh6dFpSYnROMVlGdQ?oc=5",
-   "at": "2026-11-29",
-   "ok": false,
-   "reason": "Phone 't20' already covered in: هونر تشويس T20: بطارية عملاقة 7000 مللي أمبير وأندرويد جو"
-  },
-  {
    "title": "OnePlus officially launches 7,000mAh smartphone with 144Hz display - Notebookcheck",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZVF2MTdmZ0s1SF9pOXZLb0UxaWpKM2NfbnAwSDk5eEVJUnNfczF5ZE5zMy1PaU1CVTZlZ1hJN2JRWUJHZjJ6dVE5Rkh2alp1aDRUMlM4T1d4bWhOaldFdEh2YkdHLWRmNDIyNmNZOXBNMUp4SG1RSmxVUHlVUnJ2YzNlS0phTUNORkx4REZzSEFqRTNQbjNTSS1nMWN5N2VBMFNpMEtNZUEteE1LTnhHOA?oc=5",
    "at": "2026-11-29",
@@ -3179,6 +3172,13 @@
    "at": "2026-12-05",
    "ok": false,
    "reason": "Model code [17] with variants set() found in review: مراجعة شاملة لهاتف Xiaomi 17 Ultra: وحش التصوير بمعالج خارق"
+  },
+  {
+   "title": "Oppo Find X9 Ultra",
+   "url": "https://www.gsmarena.com/oppo_find_x9_ultra-14548.php",
+   "at": "2026-12-05",
+   "ok": false,
+   "reason": "Model code [x9] with variants {'ultra'} found in review: مراجعة Oppo Find X9 Ultra: العملاق الجديد يغزو الأسواق العالمية"
   }
  ]
 }
