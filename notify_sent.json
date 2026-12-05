@@ -1,7 +1,6 @@
 {
  "sent": [],
  "indexed": [
-  "https://www.egyptaway.com/2026/11/banking-certificates-comparison-egypt.html",
   "https://www.egyptaway.com/2026/11/iphone-duo-ios-27-3-beta.html",
   "https://www.egyptaway.com/2026/11/dj-khaled-xbox-doctors-notes.html",
   "https://www.egyptaway.com/2026/11/medieval-call-of-duty-secrets.html",
@@ -400,10 +399,10 @@
   "https://www.egyptaway.com/2026/12/vodafone-cash-transfer-limit-2026_083192956.html",
   "https://www.egyptaway.com/2026/12/egyptians-spending-on-mobile.html",
   "https://www.egyptaway.com/2026/12/al-masry-club-elections-results.html",
-  "https://www.egyptaway.com/2026/12/cheapest-gasoline-prices-africa-2026.html"
+  "https://www.egyptaway.com/2026/12/cheapest-gasoline-prices-africa-2026.html",
+  "https://www.egyptaway.com/2026/12/manchester-united-january-budget.html"
  ],
  "tg": [
-  "https://www.egyptaway.com/2026/11/banking-certificates-comparison-egypt.html",
   "https://www.egyptaway.com/2026/11/iphone-duo-ios-27-3-beta.html",
   "https://www.egyptaway.com/2026/11/dj-khaled-xbox-doctors-notes.html",
   "https://www.egyptaway.com/2026/11/medieval-call-of-duty-secrets.html",
@@ -802,7 +801,8 @@
   "https://www.egyptaway.com/2026/12/vodafone-cash-transfer-limit-2026_083192956.html",
   "https://www.egyptaway.com/2026/12/egyptians-spending-on-mobile.html",
   "https://www.egyptaway.com/2026/12/al-masry-club-elections-results.html",
-  "https://www.egyptaway.com/2026/12/cheapest-gasoline-prices-africa-2026.html"
+  "https://www.egyptaway.com/2026/12/cheapest-gasoline-prices-africa-2026.html",
+  "https://www.egyptaway.com/2026/12/manchester-united-january-budget.html"
  ],
  "fb": [
   "https://www.egyptaway.com/2026/11/samsung-galaxy-tab-a11-plus-android-17.html",
@@ -2288,6 +2288,13 @@
    "title": "أيفون ولا سامسونج؟ المصريون أنفقوا 3.5 مليار جنيه على الموبايلات",
    "at": "2026-12-05T12:51:21+02:00",
    "video_id": "2140933333216857"
+  },
+  {
+   "date": "2026-12-05",
+   "url": "https://www.review-mobile.com/2026/12/tecno-three-wild-camera-concepts.html",
+   "title": "ثورة كاميرات تكنو: عدسة واحدة بدقة 200 ميجابكسل للجميع",
+   "at": "2026-12-05T15:21:19+02:00",
+   "video_id": "1706221484566128"
   }
  ]
 }
