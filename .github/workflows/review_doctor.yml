@@ -12,7 +12,7 @@ on:
       limit:
         description: "الحد الأقصى للمقالات المفحوصة"
         required: false
-        default: "500"
+        default: "2000"
 
 permissions:
   contents: write
@@ -38,7 +38,7 @@ jobs:
           if [ "${{ github.event.inputs.dry_run }}" = "1" ]; then
             DRY_FLAG="--dry-run"
           fi
-          LIMIT="${{ github.event.inputs.limit || '500' }}"
+          LIMIT="${{ github.event.inputs.limit || '2000' }}"
           python -u review_doctor.py $DRY_FLAG --limit "$LIMIT"
         env:
           BLOGGER_CLIENT_ID: ${{ secrets.BLOGGER_CLIENT_ID }}

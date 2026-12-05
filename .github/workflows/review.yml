@@ -20,7 +20,7 @@ on:
         required: false
         default: "0"
   schedule:
-    - cron: "15 */2 * * *"  # كل ساعتين على مدار الـ 24 ساعة (فواصل طبيعية لحماية أدسنس وضمان استقرار النشر)
+    - cron: "15 */6 * * *"  # كل 6 ساعات على مدار الـ 24 ساعة (3 مقالات يومياً عالية القيمة لحماية أدسنس)
   push:
     branches:
       - main
@@ -46,7 +46,9 @@ jobs:
       - run: pip install requests beautifulsoup4 lxml pillow numpy arabic-reshaper python-bidi
       - run: python -u review_engine.py
         env:
-          COUNT: ${{ github.event.inputs.count || '2' }}
+          COUNT: ${{ github.event.inputs.count || '1' }}
+          REVIEW_DAY_CAP: "3"
+          REVIEW_NEWS_CAP: "1"
           DRY_RUN: ${{ github.event.inputs.dry_run || '0' }}
           PHONE_MODEL: ${{ github.event.inputs.phone_model || '' }}
           MODE: ${{ github.event.inputs.mode || 'all' }}

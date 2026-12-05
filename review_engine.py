@@ -36,8 +36,9 @@ GSMA_UA = {**UA, "Referer": "https://www.gsmarena.com/"}
 REVIEW_BLOG = "2997328666613207792"
 REVIEW_HOST = "www.review-mobile.com"
 STATE_FILE = "review_posted.json"
-REVIEW_CAP = int(os.environ.get("REVIEW_DAY_CAP", "8"))
-COUNT = int(os.environ.get("COUNT", "2"))
+REVIEW_CAP = int(os.environ.get("REVIEW_DAY_CAP", "3"))
+NEWS_DAY_CAP = int(os.environ.get("REVIEW_NEWS_CAP", "1"))
+COUNT = int(os.environ.get("COUNT", "1"))
 CDN = "https://cdn.jsdelivr.net/gh/mohsenxpca/matches-data@main/"
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 IMG_DIR = os.path.join(BASE_DIR, "img")
@@ -61,7 +62,7 @@ DISCLAIMER = "هذه المراجعة مبنية على المواصفات ال�
 BRANDS = [
     ("ريد ماجيك", re.compile(r"red ?magic|ريد ماجيك|nubia", re.I)),
     ("سامسونج", re.compile(r"samsung|galaxy|سامسونج", re.I)),
-    ("أبل", re.compile(r"\b(iphone|apple)\b|(?:\b|(?<=[\s,.:]))(أبل|ابل|آيفون|ايفون)(?:\b|(?=[\s,.:]))", re.I)),
+    ("أبل", re.compile(r"\b(iphone|apple)\b|(?:\b|(?<=[\s,.:]))(أبل|آبل|ابل|آيفون|ايفون)(?:\b|(?=[\s,.:]))", re.I)),
     ("شاومي", re.compile(r"xiaomi|redmi|poco|شاومي|ريدمي|بوكو", re.I)),
     ("اوبو", re.compile(r"oppo|اوبو|أوبو|find x|reno", re.I)),
     ("فيفو", re.compile(r"vivo|iqoo|فيفو|آيكو", re.I)),
@@ -86,9 +87,56 @@ HALLUCINATED_OR_FAKE_EXCLUSIONS = re.compile(
 )
 
 NON_PHONE_EXCLUSIONS = re.compile(
-    r"\b(watch(?:es)?|smartwatch(?:es)?|smart\s*ring|band\b|buds\d*|earbuds\d*|airpods\d*|headphones?\d*|earphones?\d*|headsets?\d*|speakers?|soundbars?|laptops?|macbooks?|imac|mac\s*mini|chromebooks?|windows\s*11|copilot\+?\s*pc|ipads?|tablets?|pads?|tab\b|tvs?|television|apple\s*tv|apple\s*watch|carplay|vision\s*pro|vacuum|cleaners?|cars?|ev\b|auto\b|ring\b|projectors?|doorbells?|drones?|refrigerators?|washers?|washing|shoes?|massag(?:er|es|ing)?|waist|heater|heating|purifier|toothbrush|blanket|pillow|shaver|clipper|cooker|kettle|oven|fryer|humidifier|dehumidifier|scale|thermometer|lamp|light|bulb|fan\b|desk|table|chair|backpack|jacket|coat|umbrella|pen\b|bottle|eyewear|glasses)\b",
+    r"\b(watch(?:es)?|smartwatch(?:es)?|smart\s*ring|band\b|buds\d*|earbuds\d*|airpods\d*|headphones?\d*|earphones?\d*|headsets?\d*|speakers?|soundbars?|laptops?|macbooks?|imac|mac\s*mini|chromebooks?|windows\s*11|windows\s*pc|copilot\+?\s*pc|kde\s*connect|phone\s*link|ipads?|tablets?|pads?|tab\b|tvs?|television|apple\s*tv|apple\s*watch|carplay|vision\s*pro|airtag|smarttag\d*|xiaomi\s*tag|pixel\s*tag|tracker|power\s*banks?|chargers?|cables?|dock\b|screen\s*protector|stylus|e-?readers?|boox|kindle|podcasts?|himart|lotte|walmart|best\s*buy|target\s*deal|black\s*friday|cyber\s*monday|vacuum|cleaners?|cars?|ev\b|auto\b|ring\b|projectors?|doorbells?|drones?|refrigerators?|washers?|washing|shoes?|massag(?:er|es|ing)?|waist|heater|heating|purifier|toothbrush|blanket|pillow|shaver|clipper|cooker|kettle|oven|fryer|humidifier|dehumidifier|scale|thermometer|lamp|light|bulb|fan\b|desk|table|chair|backpack|jacket|coat|umbrella|pen\b|bottle|eyewear|glasses)\b",
     re.I
 )
+
+LOW_QUALITY_SOURCE_DOMAINS = (
+    "247wallst.com", "biggo.com", "msn.com", "yahoo.com", "newscord.org",
+    "koreaherald.com", "pulsenews.co.kr", "chosun.com", "dealabs.com",
+    "slickdeals.net", "aol.com", "fool.com", "benzinga.com", "barchart.com",
+    "forbes.com/sites", "businessinsider.com", "seekingalpha.com"
+)
+
+SOURCE_DISPLAY_NAMES = {
+    "gsmarena.com": "GSMArena",
+    "sammobile.com": "SamMobile",
+    "gizmochina.com": "Gizmochina",
+    "androidauthority.com": "Android Authority",
+    "phonearena.com": "PhoneArena",
+    "9to5google.com": "9to5Google",
+    "9to5mac.com": "9to5Mac",
+    "notebookcheck.net": "Notebookcheck",
+    "masrawy.com": "مصراوي",
+    "theverge.com": "The Verge",
+    "androidcentral.com": "Android Central",
+    "androidpolice.com": "Android Police",
+    "xda-developers.com": "XDA Developers",
+    "macrumors.com": "MacRumors",
+    "appleinsider.com": "AppleInsider",
+    "techradar.com": "TechRadar",
+    "tomsguide.com": "Tom's Guide",
+    "wired.com": "WIRED",
+    "cnet.com": "CNET",
+    "engadget.com": "Engadget",
+}
+
+
+def source_name_from_url(url):
+    """Returns a real human-readable publisher name from the source URL."""
+    try:
+        host = (urllib.parse.urlparse(url).netloc or "").lower().lstrip("www.")
+        for dom, name in SOURCE_DISPLAY_NAMES.items():
+            if host == dom or host.endswith("." + dom):
+                return name
+        return host or "المصدر الرسمي"
+    except Exception:
+        return "المصدر الرسمي"
+
+
+def is_low_quality_source(url):
+    u = (url or "").lower()
+    return any(dom in u for dom in LOW_QUALITY_SOURCE_DOMAINS)
 
 NON_MOBILE_NEWS_EXCLUSIONS = re.compile(
     r"\b(linkedin|facebook|instagram|tiktok|snapchat|twitter|x\.com|reddit|discord|netflix|spotify|youtube|antitrust|lawsuit|court|judge|ruling|verdict|trial|regulator|congress|senate|FTC|DOJ|SEC|copyright|journalist|journalists|election|politics|layoff|layoffs|merger|acquisition|ipo|stock\s*price|cyberattack|ransomware|data\s*breach|workplace|hiring|subscription\s*hike|streaming\s*service|social\s*network|privacy\s*ruling)\b",
@@ -181,7 +229,7 @@ REVIEW_PROMPT_TEMPLATE = """أنت محرر ومراجع هواتف محترف �
 {{
   "kind": "review",
   "phone_name": "{topic_title}",
-  "title": "مراجعة {topic_title} 2026: المواصفات الكاملة والسعر والمميزات والعيوب",
+  "title": "مراجعة {topic_title}: المواصفات الكاملة والسعر والمميزات",
   "slug": "english-slug-3-to-6-words",
   "desc": "وصف دقيق للبحث من 140 إلى 160 حرف يبدأ بأهم مواصفة والسعر الرسمي بالجنيه والريال.",
   "brand": "اسم الماركة بالعربي فقط (مثال: سامسونج، شاومي، هونر، أوبو، فيفو)",
@@ -202,8 +250,8 @@ NEWS_PROMPT_TEMPLATE = """أنت صحفي تقني وخبير هواتف ذكي�
 {src_text}
 
 قواعد التحرير الصارمة لرفيو:
-1. الجاذبية في Google Discover (Curiosity Gap): صياغة عنوان مشوق يثير فضول القارئ بمصداقية كاملة (بين 45 و 68 حرفاً) يجيب على التساؤل الفعلي ويوضح الفائدة المباشرة (أمثلة: التفاصيل الكاملة لما تخفيه مواصفات Galaxy S27 Ultra.. موعد الإطلاق الرسمي وأهم المزايا، أو: هل يستحق الترقية؟ ما الفارق الحقيقي بين الجيلين.. المراجعة الشاملة). ممنوع العناوين المضللة أو المبهمة.
-2. العمق والتحليل: اشرح تفاصيل الخبر وسياقه التقني، ماذا تعني هذه الميزة أو المواصفة للمستخدم، وكيف ستؤثر على سوق الهواتف الذكية وتجربة الاستخدام اليومية.
+1. العنوان الصحفي الدقيق: صُغ عنواناً عربياً تام المعنى ودقيقاً بين 45 و 64 حرفاً يذكر اسم الهاتف أو الشركة والمعلومة الأساسية بوضوح. ممنوع تماماً العناوين المقطوعة أو المبهمة أو أسلوب الإثارة الرخيصة (ممنوع كلمات مثل: «صدمة»، «والسبب مفاجئ»، «لن تصدق»، «فرصتك الذهبية»).
+2. العمق والتحليل الأصيل: اشرح تفاصيل الخبر وسياقه التقني بأسلوب صحفي طبيعي بعيد عن المقدمات الكليشيهية (ممنوع جمل مثل «في خطوة استراتيجية جريئة» أو «تشهد صناعة الهواتف الذكية تطوراً متسارعاً»)، ووضّح ماذا تعني هذه الميزة للمستخدم في السوق العربي.
 3. هيكل التقرير (أقسام H2 و H3):
    - تفاصيل الخبر أو التسريب أو الإعلان الرسمي بدقة
    - التحليل التقني والمواصفات المرتبطة وتأثيرها على الأداء
@@ -218,7 +266,7 @@ NEWS_PROMPT_TEMPLATE = """أنت صحفي تقني وخبير هواتف ذكي�
 رجّع الرد بتنسيق JSON صالح فقط كالتالي دون أي زيادات:
 {{
   "kind": "news",
-  "title": "عنوان إخباري جذاب ودقيق أقل من 68 حرف",
+  "title": "عنوان إخباري تام المعنى ودقيق بين 45 و64 حرفاً",
   "slug": "english-slug-3-to-6-words",
   "desc": "وصف دقيق للبحث من 140 إلى 160 حرف يبدأ بجوهر الخبر التقني وأهم تفاصيله.",
   "brand": "اسم الماركة أو الشركة المعنية بالعربي (مثال: سامسونج، شاومي، كوالكوم، أبل)",
@@ -722,11 +770,33 @@ def model_keys(text):
     return keys
 
 
+TOPIC_CLUSTERS = {
+    "water_backup": (r"\b(water|wet|moisture|liquid|backup|submerg)\b|ماء|بلل|نسخ احتياطي|رطوبة",),
+    "malware_screen": (r"\b(malware|trojan|tzrat|spyware|ghostmap|exploit|screen\s*stream|reboot\s*loop)\b|برمجية خبيثة|حصان طروادة|ثغرة|بث الشاشة|شاشتك",),
+    "camera_concept": (r"\b(200\s*mp|single\s*sensor|camera\s*concept|future\s*lens|full[- ]focal)\b|عدسة واحدة|مفاهيم.*كاميرا|تقنية.*تصوير",),
+    "meta_phone": (r"\b(meta)\b.*?\b(phone|iphone|smartphone|muse)\b|ميتا.*?(هاتف|آيفون|ايفون)",),
+    "wide_screen": (r"\b(wide[- ]screen|candybar)\b|شاشة عريضة|شاشات عريضة|بتصميم عريض",),
+    "price_hike": (r"\b(price\s*hike|raise\s*prices|more\s*expensive|memory\s*cost|prices?\s*rise)\b|رفع أسعار|رفعت.*أسعار|أغلى بنسبة|زيادة.*أسعار",),
+}
+
+
+def _topic_cluster_tags(text):
+    t = (text or "").lower()
+    brand = extract_brand(t)
+    tags = set()
+    for cname, pats in TOPIC_CLUSTERS.items():
+        if any(re.search(p, t, re.I) for p in pats):
+            tags.add(f"{brand}:{cname}")
+            if cname in ("malware_screen", "meta_phone", "wide_screen"):
+                tags.add(f"any:{cname}")
+    return tags
+
+
 def is_already_covered(cand, existing_titles, done_urls, done_items=None):
     """
     Strict deduplication logic:
-    - For reviews: Ensures this specific phone model hasn't been reviewed already (handles models with or without digits).
-    - For news: Checks candidate link, distinctive topic terms against previously published posts, done history and URLs.
+    - For reviews: Ensures this specific phone model hasn't been reviewed/covered already across ALL live titles & done history.
+    - For news: Checks candidate link, distinctive English keywords, brand+topic clusters, and model keys.
     """
     cand_title = cand["title"]
     cand_link = cand["link"]
@@ -735,7 +805,7 @@ def is_already_covered(cand, existing_titles, done_urls, done_items=None):
     if cand_link in done_urls:
         return True, "URL already processed in done history"
 
-    done_list = (done_items or [])[-80:]
+    done_list = (done_items or [])[-100:]
 
     if cand_kind == "review":
         before_rev = re.split(r'\b(?:review|specs|tested|hands[\s-]on|in[\s-]depth)\b', cand_title, flags=re.I)[0]
@@ -743,27 +813,29 @@ def is_already_covered(cand, existing_titles, done_urls, done_items=None):
         model_codes = [t for t in model_terms if re.search(r'\d', t)]
         variants = {'pro', 'max', 'ultra', 'plus', 'lite', 'fe', 'mini', 'neo', 'air', 'prime'}
         cand_vars = set(model_terms) & variants
+        cand_brand = extract_brand(cand_title)
 
         for t in existing_titles:
-            if not t.startswith("مراجعة"):
-                continue
             t_words = set(re.findall(r'[a-zA-Z0-9]+', t.lower()))
+            t_brand = extract_brand(t)
+            if cand_brand != "اخرى" and t_brand != "اخرى" and cand_brand != t_brand:
+                continue
             if model_codes:
                 for code in model_codes:
-                    if code in t_words and (not cand_vars or cand_vars == (t_words & variants)):
-                        return True, f"Model code [{code}] with variants {cand_vars} found in review: {t}"
+                    if code in t_words and cand_vars == (t_words & variants):
+                        return True, f"Model code [{code}] with variants {cand_vars} already covered in: {t}"
             else:
                 distinctive = [w for w in model_terms if w not in variants and len(w) >= 3]
                 if distinctive and all(w in t_words for w in distinctive):
-                    return True, f"Non-digit model {distinctive} found in review: {t}"
+                    return True, f"Non-digit model {distinctive} already covered in: {t}"
 
         for d in done_list:
-            if d.get("kind") == "review":
+            if d.get("kind") in ("review", "compare"):
                 d_text = (d.get("cand_title", "") + " " + d.get("title", "") + " " + d.get("post_url", "")).lower()
                 d_words = set(re.findall(r'[a-zA-Z0-9]+', d_text))
                 if model_codes:
                     for code in model_codes:
-                        if code in d_words and (not cand_vars or cand_vars == (d_words & variants)):
+                        if code in d_words and cand_vars == (d_words & variants):
                             return True, f"Model code [{code}] found in done review history: {d.get('title')}"
                 else:
                     distinctive = [w for w in model_terms if w not in variants and len(w) >= 3]
@@ -775,27 +847,43 @@ def is_already_covered(cand, existing_titles, done_urls, done_items=None):
                         'xiaomi', 'oppo', 'vivo', 'honor', 'realme', 'huawei', 'google', 'device', 'devices',
                         'tech', 'technology', 'report', 'reports', 'reportedly', 'details', 'about', 'phone',
                         'phones', 'smartphone', 'smartphones', 'specs', 'feature', 'features', 'camera',
-                        'battery', 'display', 'screen', 'update', 'edition', 'launch', 'release'}
+                        'battery', 'display', 'screen', 'update', 'edition', 'launch', 'release', 'model', 'models'}
 
-        # Compare only with recent 35 done items (title-to-title, ignore URLs)
-        for d in done_list[-35:]:
-            d_raw = (d.get("cand_title", "") + " " + d.get("title", "")).lower()
+        cand_clusters = _topic_cluster_tags(cand_title)
+        if cand_clusters:
+            for d in done_list[-50:]:
+                if not d.get("ok"):
+                    continue
+                d_raw = (d.get("cand_title", "") + " " + d.get("title", "") + " " + d.get("post_url", "")).lower()
+                hit = cand_clusters & _topic_cluster_tags(d_raw)
+                if hit:
+                    return True, f"Same recent news topic cluster {sorted(hit)[0]!r}: {d.get('title')}"
+            for t in existing_titles[:60]:
+                hit = cand_clusters & _topic_cluster_tags(t)
+                if hit:
+                    return True, f"Same live topic cluster {sorted(hit)[0]!r}: {t}"
+
+        # Compare with recent 50 published done items (cand_title + title + post_url slug)
+        for d in done_list[-50:]:
+            if not d.get("ok"):
+                continue
+            slug_part = urllib.parse.urlparse(d.get("post_url", "")).path.split("/")[-1].replace(".html", "").replace("-", " ")
+            d_raw = (d.get("cand_title", "") + " " + d.get("title", "") + " " + slug_part).lower()
             d_words = {w for w in re.findall(r'[a-zA-Z0-9]{4,}', d_raw)} - STOP_WORDS
             overlap = (cand_words & d_words) - generic_news
-            # 3 or more distinctive specific words indicate identical news event
-            if len(overlap) >= 3:
-                return True, f"Recent story overlap on key terms {list(overlap)[:4]!r}"
+            if len(overlap) >= 2:
+                return True, f"Recent story overlap on key terms {sorted(overlap)[:4]!r}: {d.get('title')}"
 
         # Title similarity against live posts
         cand_norm = f.norm(cand_title)
         for t in existing_titles:
-            if difflib.SequenceMatcher(None, cand_norm, f.norm(t)).ratio() >= 0.70:
+            if difflib.SequenceMatcher(None, cand_norm, f.norm(t)).ratio() >= 0.68:
                 return True, f"High title similarity with live post: {t}"
 
         if not any(w in cand_title.lower() for w in NEWS_EVENT_WORDS):
             keys = model_keys(cand_title)
             if keys:
-                for t in existing_titles:
+                for t in existing_titles[:120]:
                     if keys & model_keys(t):
                         return True, f"Phone {sorted(keys & model_keys(t))[0]!r} already covered in: {t}"
 
@@ -928,11 +1016,10 @@ def fetch_phone_candidates():
     except Exception as e:
         print("Masrawy Tech RSS error:", e)
 
-    # 6. Google News Targeted Phone RSS
+    # 6. Google News Targeted Phone RSS (strictly vetted smartphone authorities)
     gn_urls = [
         "https://news.google.com/rss/search?q=site:gsmarena.com+when:48h&hl=en-US&gl=US&ceid=US:en",
-        "https://news.google.com/rss/search?q=(smartphone+OR+phone)+(launched+OR+announced+OR+specs)+when:48h&hl=en-US&gl=US&ceid=US:en",
-        "https://news.google.com/rss/search?q=(smartphone+OR+phone+OR+samsung+OR+iphone+OR+xiaomi)+(leak+OR+update+OR+snapdragon+OR+android)+when:48h&hl=en-US&gl=US&ceid=US:en"
+        "https://news.google.com/rss/search?q=(site:phonearena.com+OR+site:notebookcheck.net+OR+site:9to5google.com+OR+site:9to5mac.com)+(smartphone+OR+phone+OR+galaxy+OR+iphone)+when:48h&hl=en-US&gl=US&ceid=US:en",
     ]
     for gu in gn_urls:
         try:
@@ -1472,25 +1559,53 @@ def check_content(art, cand_title, existing_titles, ea_phone_titles=None, kind="
             desc = desc[:170].rsplit(" ", 1)[0] + "..."
     art["desc"] = desc
 
-    # 3. Auto-sanitize title
-    title = str(art.get("title") or "").strip()
-    if len(title) > 68:
-        title = title[:67].rsplit(" ", 1)[0]
+    # 3. Validate title (NEVER blindly chop mid-sentence!)
+    title = re.sub(r"\s+", " ", str(art.get("title") or "")).strip().rstrip("،,:;")
     art["title"] = title
 
     # 4. Check word count strictly without repetitive boilerplate
-    min_words = 850 if kind in ("review", "compare") else 700
+    min_words = 900 if kind in ("review", "compare") else 750
     body_text = BeautifulSoup(art.get("body", ""), "html.parser").get_text(" ")
     words = len(body_text.split())
 
     errs = []
-    if words < min_words:
-        errs.append(f"طول المقال قصير ({words} كلمة، والمطلوب {min_words}+ كلمة للتوافق مع معايير أدسنس)")
+    if len(title) < 20:
+        errs.append("العنوان قصير جداً أو غير مكتمل")
+    elif len(title) > 70:
+        errs.append(f"العنوان طويل ({len(title)} حرفاً، والحد الأقصى 70 حرفاً): اختصره كجملة عربية كاملة ومفيدة بدون قطع")
 
-    for ex in (existing_titles + (ea_phone_titles or [])):
-        if difflib.SequenceMatcher(None, f.norm(title), f.norm(ex)).ratio() >= 0.75:
+    if re.search(r"(\s(مع|في|من|على|إلى|عن|أو|و|هل|كيف|بسبب|بعد|قبل|عند|حول|بدون|تحت|فوق|بين|ضد|خلال|ذات))$", title):
+        errs.append("العنوان مقطوع وينتهي بحرف جر غير مكتمل؛ أعد صياغته كجملة تامة المعنى")
+
+    if re.search(r"(والسبب مفاجئ|لن تصدق|صدمة كبرى|فرصتك الذهبية)", title):
+        errs.append("العنوان يحتوي على أسلوب إثارة رخيص (Clickbait)؛ استبدله بعنوان صحفي واضح ودقيق")
+
+    if words < min_words:
+        errs.append(f"طول المقال قصير ({words} كلمة، والمطلوب {min_words}+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)")
+
+    ar_generic = {
+        "هاتف", "هواتف", "موبايل", "موبايلات", "مراجعة", "مواصفات", "الكاملة", "الشاملة",
+        "الجديد", "الجديدة", "الذكية", "السعر", "الأسعار", "سعر", "أسعار", "ثورة", "تفاصيل",
+        "أندرويد", "اندرويد", "شاشة", "بطارية", "كاميرا", "تحديث", "ميزة", "تسريب", "تسريبات",
+        "قواعد", "اللعبة", "تغير", "يغير", "تطلق", "يصل", "قريباً", "رسمياً", "رسميا",
+        "2026", "2027", "السوق", "المستخدم", "الشراء", "مقارنة", "تحليل", "أفضل", "افضل"
+    }
+    title_toks = {w for w in re.findall(r"[\u0600-\u06FFa-zA-Z0-9]{4,}", title.lower()) if w not in ar_generic}
+    title_clusters = _topic_cluster_tags(title)
+
+    for idx_ex, ex in enumerate(existing_titles + (ea_phone_titles or [])):
+        if difflib.SequenceMatcher(None, f.norm(title), f.norm(ex)).ratio() >= 0.72:
             errs.append(f"العنوان مكرر أو قريب جداً من مقال منشور: {ex}")
             break
+        if idx_ex < 60:
+            ex_toks = {w for w in re.findall(r"[\u0600-\u06FFa-zA-Z0-9]{4,}", ex.lower()) if w not in ar_generic}
+            shared = title_toks & ex_toks
+            if len(shared) >= 3:
+                errs.append(f"الموضوع مكرر مع مقال حديث منشور ({', '.join(sorted(shared)[:4])}): {ex}")
+                break
+            if title_clusters and (title_clusters & _topic_cluster_tags(ex)):
+                errs.append(f"نفس الحدث الإخباري منشور مؤخراً: {ex}")
+                break
 
     full_text = (title + " " + body_text + " " + desc).lower()
     for b in f.BANNED:
@@ -1538,6 +1653,7 @@ def main():
 
     today_str = datetime.datetime.now(CAIRO).date().isoformat()
     today_posts = [d for d in state.get("done", []) if d.get("at", "").startswith(today_str) and d.get("ok") and not d.get("reverted")]
+    today_news_posts = [d for d in today_posts if d.get("kind") == "news"]
 
     if len(today_posts) >= REVIEW_CAP and not custom_query and not dry:
         print(f"Review daily cap ({REVIEW_CAP}) reached today. Exiting.")
@@ -1568,16 +1684,19 @@ def main():
     done_urls = {d.get("url") for d in state.get("done", []) if d.get("url")}
     viable = [c for c in candidates if c["link"] not in done_urls]
 
-    # Filter by mode if requested; in 'all' mode promote a compare post periodically (every ~3 runs)
+    # Filter by mode if requested; in 'all' mode strongly prioritize high-value reviews & comparisons over translated news
     if mode in ("news", "review", "compare"):
         viable = [c for c in viable if c.get("kind") == mode]
     else:
+        review_items = [c for c in viable if c.get("kind") == "review"]
+        vs_items = [c for c in viable if c.get("kind") == "compare"]
+        news_items = [] if (len(today_news_posts) >= NEWS_DAY_CAP and not dry) else [c for c in viable if c.get("kind") == "news"]
         recent_ok = [d for d in state.get("done", [])[-5:] if d.get("ok")]
-        has_recent_vs = any("vs" in (d.get("url") or "").lower() or "مقارنة" in (d.get("title") or "") for d in recent_ok[-3:])
+        has_recent_vs = any(d.get("kind") == "compare" or "مقارنة" in (d.get("title") or "") for d in recent_ok[-2:])
         if not has_recent_vs:
-            vs_items = [c for c in viable if c.get("kind") == "compare"]
-            other_items = [c for c in viable if c.get("kind") != "compare"]
-            viable = vs_items[:2] + other_items
+            viable = vs_items[:2] + review_items + news_items
+        else:
+            viable = review_items + vs_items[:2] + news_items
 
     print(f"Viable candidates found: {len(viable)} (News: {sum(1 for c in viable if c.get('kind')=='news')}, Reviews: {sum(1 for c in viable if c.get('kind')=='review')}, Compare: {sum(1 for c in viable if c.get('kind')=='compare')})")
 
@@ -1635,8 +1754,9 @@ def main():
                 else:
                     pub_url = cand["link"]
 
-                if not custom_query and NON_MOBILE_NEWS_EXCLUSIONS.search(cand_title):
-                    print("  Skipped (Non-smartphone domain topic).")
+                if not custom_query and (NON_MOBILE_NEWS_EXCLUSIONS.search(cand_title) or is_low_quality_source(pub_url)):
+                    print(f"  Skipped (Non-smartphone topic or low-quality source: {pub_url[:60]}).")
+                    state["done"].append({"title": cand_title, "url": cand["link"], "at": today_str, "ok": False, "reason": "low_quality_source"})
                     continue
 
                 src_text, raw_photos = fetch_article_data(pub_url)
@@ -1705,27 +1825,7 @@ def main():
                 state["done"].append({"title": cand_title, "url": cand["link"], "at": today_str, "ok": False, "reason": "out_of_phone_scope"})
                 continue
 
-            # Auto-expand body if only word count was slightly short
-            if errs and art and art.get("body") and all(("قصير" in e) for e in errs):
-                brand_label = html.escape(art.get("brand", "الهواتف الذكية"))
-                if cand_kind in ("review", "compare"):
-                    art["body"] += f'''
-<h2>تحليل إضافي وتوقعات الأداء للمستخدم</h2>
-<p>بالنظر إلى مواصفات {cand_title}، يبرز الهاتف كخيار استراتيجي من شركة {brand_label} يستهدف تقديم تجربة متوازنة تجمع بين كفاءة استهلاك الطاقة والأداء القوي في المهام المتعددة والتصوير اليومي.</p>
-<p>كما تساهم الواجهة المحدثة ودعم التحديثات الأمنية المنتظمة في تعزيز القيمة الاستثمارية للهاتف على المدى الطويل، مما يجعله منافساً جديراً بالمتابعة في فئته السعرية خلال عام 2026.</p>
-'''
-                else:
-                    art["body"] += f'''
-<h2>الأثر المتوقع على المنافسة وتجربة المستخدم</h2>
-<p>يمثل هذا التطور خطوة استراتيجية هامة في مسار شركة {brand_label} لمواكبة التنافسية المحتدمة في قطاع الهواتف الذكية لعام 2026، حيث بات المستخدم يبحث عن حلول متكاملة تجمع بين قوة العتاد وسرعة الاستجابة وكفاءة استهلاك البطارية اليومية.</p>
-<p>ومن المتوقع أن يدفع هذا الإعلان الشركات المنافسة في نفس الفئة السعرية إلى تسريع وتيرة ابتكاراتها وتقديم ميزات حصرية تعزز من القيمة التنافسية للمستهلكين في الشرق الأوسط ومصر.</p>
-<h3>نصيحة محرري «رفيو» للمقبلين على الشراء</h3>
-<p>إن كنت تفكر في اقتناء هاتف جديد أو الترقية قريباً، فإن متابعة هذه التطورات التقنية تمنحك رؤية أوضح لاختيار التوقيت الأنسب للشراء والاستفادة من أفضل توازن بين السعر والمواصفات الرسمية دون تسرع.</p>
-'''
-                errs = check_content(art, cand_title, existing_titles, ea_phone_titles, kind=cand_kind)
-                if not errs:
-                    print("  [Auto-Expanded] Body topped up successfully; proceeding to publish!")
-
+            # NEVER pad short drafts with canned copy-paste paragraphs (AdSense Scaled Content policy!)
             if errs:
                 print(f"  Draft check failed ({errs}). Skipping.")
                 state["done"].append({"title": cand_title, "url": cand["link"], "at": today_str, "ok": False, "reason": errs})
@@ -1756,9 +1856,7 @@ def main():
 
             # Build Figure HTML
             p0 = clean_photos[0]
-            lead_caption = (f'الهاتف {html.escape(art.get("brand", ""))} في أحدث ظهور له'
-                            if cand_kind == "review"
-                            else f'صورة تفصيلية توضح عتاد ومواصفات {html.escape(art.get("brand", ""))}')
+            lead_caption = html.escape(art.get("phone_name") or art["title"])
             lead_img_html = (f'<figure class="rv-fig">'
                              f'<img src="{p0}" alt="{html.escape(art["title"])}" width="1200" height="675" fetchpriority="high"/>'
                              f'<figcaption>{lead_caption}</figcaption>'
@@ -1782,11 +1880,16 @@ def main():
                                   f'<figcaption>{cap2}</figcaption>'
                                   f'</figure>')
 
-            # 5. Interactive Tool, Scorecard, User Poll & Disclaimer
+            # 5. Interactive Tool, Scorecard, User Poll & Disclaimer (contextual only — no phone price tools on non-price news!)
             tid = "rv" + str(random.randint(100, 999))
-            price_val = art.get("price_eur", 0) or 400
-            tool_html = build_interactive_tool(tid, price_val, kind=cand_kind)
-            score_vote_html = build_scorecard_and_vote_html(art, tid, cand_title, cand_kind)
+            raw_price = art.get("price_eur", 0) or 0
+            try:
+                numeric_price = float(raw_price) if isinstance(raw_price, (int, float)) else float((re.findall(r"\d+", str(raw_price)) or [0])[0])
+            except Exception:
+                numeric_price = 0
+            show_price_tool = cand_kind in ("review", "compare") or (numeric_price >= 50)
+            tool_html = build_interactive_tool(tid, numeric_price or 400, kind=cand_kind) if show_price_tool else ""
+            score_vote_html = build_scorecard_and_vote_html(art, tid, cand_title, cand_kind) if cand_kind in ("review", "compare") else ""
             body_html = inject_diff_toggle(art["body"], tid) if cand_kind == "compare" else art["body"]
             body_html = inject_jump_ids(body_html)
             disclaimer_html = (f'<div class="rv-box"><strong>تنويه تحريري:</strong> {DISCLAIMER}</div>'
@@ -1797,7 +1900,7 @@ def main():
             tldr_html = ""
             if takeaways:
                 li = "".join(f"<li style='margin-bottom:6px;'>{html.escape(t)}</li>" for t in takeaways[:4])
-                tldr_title = "📌 خلاصة المراجعة السريعة في 30 ثانية (الإجابة المباشرة):" if cand_kind == "review" else "📌 الزبدة والخلاصة السريعة في سطرين (الإجابة المباشرة):"
+                tldr_title = "📌 خلاصة المراجعة السريعة:" if cand_kind == "review" else "📌 أبرز النقاط في سطور:"
                 tldr_html = (
                     f'<div class="rv-tldr">'
                     f'<div style="font-weight:900;font-size:16px;color:#1e40af;margin-bottom:8px;">{tldr_title}</div>'
@@ -1805,14 +1908,14 @@ def main():
                     f'</div>'
                 )
 
-            # 5.6 Interactive Funnel CTA (Comparison & Budget Hubs)
+            # 5.6 Interactive Funnel CTA (only on phone reviews & comparisons, not general tech news)
             cta_html = (
                 f'<div class="rv-cta">'
                 f'<div class="rv-cta-title">⚖️ محتار بين هذا الهاتف وأي هاتف منافس آخر؟</div>'
                 f'<p class="rv-cta-p">يمكنك وضع مواصفات أي هاتفين جنباً إلى جنب ومقارنة الشاشة، المعالج، الكاميرات، البطارية، والأسعار في مصر والخليج عبر أداة المقارنة المباشرة:</p>'
                 f'<a href="https://www.review-mobile.com/p/compare-phones.html" class="rv-cta-btn">⚖️ قارن الآن في أداة مقارنة الهواتف راس براس</a>'
                 f'</div>'
-            )
+            ) if cand_kind in ("review", "compare") else ""
 
             # 6. Internal Links
             brand_label = extract_brand(art["title"] + " " + cand_title)
@@ -1844,7 +1947,7 @@ def main():
                 cta_html +
                 interlink_html +
                 faq_html +
-                f'<p style="font-size:14px;color:#64748b;margin-top:24px">المصادر الرسمية: <a href="{pub_url}" rel="nofollow noopener" target="_blank">المصدر التقني المعلن</a>.</p>' +
+                f'<p style="font-size:14px;color:#64748b;margin-top:24px">المصدر: <a href="{pub_url}" rel="nofollow noopener" target="_blank">{html.escape(source_name_from_url(pub_url))}</a>.</p>' +
                 '</div>' +
                 CSS
             )

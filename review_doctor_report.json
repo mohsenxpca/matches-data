@@ -1,97 +1,37 @@
 {
-  "timestamp": "2026-12-05 13:19:38",
+  "timestamp": "2026-12-05 17:04:07",
   "dry_run": false,
-  "scanned": 500,
-  "repaired": 10,
+  "scanned": 617,
+  "repaired": 2,
   "fixes": {
-    "broken_links": 9,
+    "broken_links": 0,
+    "boilerplate_stripped": 0,
+    "widgets_cleaned": 0,
+    "sources_named": 0,
+    "captions_cleaned": 0,
+    "titles_fixed": 0,
     "disclaimers": 0,
     "internal_links": 0,
-    "thin_posts": 2,
     "alt_tags": 0,
-    "labels": 1
+    "labels": 2
   },
+  "thin_posts_count": 0,
+  "thin_posts": [],
   "details": [
     {
-      "id": "387985654040529337",
-      "title": "عمالقة الذكاء الاصطناعي يهددون سامسونج: هل تقترب نهاية الهواتف",
-      "url": "https://www.review-mobile.com/2026/12/meta-openai-challenge-samsung.html",
+      "id": "8358321616847150810",
+      "title": "مراجعة Galaxy Fit 4: تسريبات التطبيق تكشف المواصفات الكاملة والسعر والمتوقع",
+      "url": "https://www.review-mobile.com/2026/11/galaxy-fit-4-leaks-review.html",
       "fixes": [
-        "Fixed broken link: /2026/11/samsung-galaxy-s25-ultra-leaks-specs.html -> /2025/01/samsung-galaxy-s25-ultra-samsung-galaxy.html"
+        "Standardized review/specs label ['أخبار هواتف'] -> [سامسونج]"
       ]
     },
     {
-      "id": "9101116593887517757",
-      "title": "لماذا يجب إيقاف التحديثات السنوية للهواتف الذكية؟",
-      "url": "https://www.review-mobile.com/2026/12/stop-yearly-phone-upgrades.html",
+      "id": "3908817501838101945",
+      "title": "مراجعة OPPO K15x 2026: أرخص هاتف في سلسلة K15",
+      "url": "https://www.review-mobile.com/2026/10/oppo-k15x-6500mah-ip64.html",
       "fixes": [
-        "Fixed broken link: /2026/11/samsung-galaxy-s25-ultra-leaks-specs.html -> /2025/01/samsung-galaxy-s25-ultra-samsung-galaxy.html"
-      ]
-    },
-    {
-      "id": "361614015820454426",
-      "title": "لماذا رفعت شاومي أسعار هواتفها للمرة الثالثة هذا العام؟",
-      "url": "https://www.review-mobile.com/2026/12/xiaomi-raises-device-prices-memory-costs.html",
-      "fixes": [
-        "Standardized specs/review label ['أخبار هواتف'] -> [شاومي]"
-      ]
-    },
-    {
-      "id": "8960714498890411452",
-      "title": "حل مشكلة سخونة الهاتف بسرعة 2026",
-      "url": "https://www.review-mobile.com/2026/12/2026_0743716955.html",
-      "fixes": [
-        "Enriched thin content (650 words -> FAQ & buying guide added)"
-      ]
-    },
-    {
-      "id": "252139212261306503",
-      "title": "أفضل موبايل شاومي في حدود 15000 جنيه 2026",
-      "url": "https://www.review-mobile.com/2026/12/15000-2026.html",
-      "fixes": [
-        "Enriched thin content (822 words -> FAQ & buying guide added)"
-      ]
-    },
-    {
-      "id": "6849412589535318899",
-      "title": "مراجعة itel Zeno 10: الأداء ببطارية 5000mAh وهل يستحق؟",
-      "url": "https://www.review-mobile.com/2025/01/itel-zeno-10.html",
-      "fixes": [
-        "Fixed broken link: /2024/12/xiaomi-redmi-13c.html -> /2026/11/xiaomi-redmi-k100-ultra-review.html",
-        "Fixed broken link: /2024/11/realme-note-60.html -> /p/compare-phones.html",
-        "Fixed broken link: /2024/11/realme-13-5g.html -> /2026/10/realme-c85-5g-review.html"
-      ]
-    },
-    {
-      "id": "7709725160799576568",
-      "title": "أقوى وأفضل هواتف يمكنك شراؤها في عام 2025",
-      "url": "https://www.review-mobile.com/2025/01/best-phones-buying-2025.html",
-      "fixes": [
-        "Fixed broken link: /2024/12/realme-p1-pro.html -> /2026/10/realme-16x-7000mah-144hz-review.html"
-      ]
-    },
-    {
-      "id": "1779084745910005329",
-      "title": "تقييم Infinix Hot 50 Pro+ 4G: مقارنة مع المنافسين وهل يستحق سعره؟",
-      "url": "https://www.review-mobile.com/2024/12/infinix-hot-50-pro-4g.html",
-      "fixes": [
-        "Fixed broken link: /2024/11/infinix-smart-9.html -> /2026/11/infinix-smart-power-5g-specs-leak.html"
-      ]
-    },
-    {
-      "id": "6584269294878737283",
-      "title": "مراجعة Realme 14 Pro plus: الأداء ببطارية 6000mAh وهل يستحق؟",
-      "url": "https://www.review-mobile.com/2024/12/realme-14-pro-plus.html",
-      "fixes": [
-        "Fixed broken link: /2024/11/realme-note-60.html -> /2026/10/realme-gt7-pro-underwater-camera-specs.html"
-      ]
-    },
-    {
-      "id": "6223394403014124625",
-      "title": "مراجعة vivo Y29: شاشة IPS LCD 90Hz والسعر والمواصفات",
-      "url": "https://www.review-mobile.com/2024/12/vivo-y29.html",
-      "fixes": [
-        "Fixed broken link: /2024/11/vivo-y19s.html -> /2026/12/vivo-iqoo-16s-review-specs.html"
+        "Standardized review/specs label ['أخبار هواتف'] -> [اوبو]"
       ]
     }
   ]
