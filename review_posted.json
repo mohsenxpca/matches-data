@@ -1,24 +1,6 @@
 {
  "done": [
   {
-   "title": "Samsung Galaxy A58's chipset leaks",
-   "url": "https://www.gsmarena.com/samsung_galaxy_a58s_chipset_leaks-news-75680.php",
-   "at": "2026-11-29",
-   "ok": false,
-   "reason": "Phone 'a58' already covered in: تسريب يكشف قدرات الشحن في هاتف Samsung Galaxy A58 القادم"
-  },
-  {
-   "title": "فخ عروض استبدال الهواتف: كيف تحمي جهازك وتضمن خصم الـ 1000 دولار؟",
-   "cand_title": "Carrier phone deals sound like charity until your trade-in shows up locked; here's how I prep mine - Android Police",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oMkF4VV8tQ1Q5T0JWQXNpUkhjVW9qeHE4OGdjcW1PRjRpeUV5QVBLWGtrU2R2RENrZnNBTlJfaElwcm5sNmg4UHJWR3RXdTFkNlJob3JiTTRVR0NRc1Y1ZzZaRUZ6emlD?oc=5",
-   "raw_photo": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2026/03/two-hands-holding-google-pixel-phones-with-floating-dollar-bills-and-gold-coins-on-a-patterned-green-background.png?w=1600&h=900&fit=crop",
-   "post_url": "https://www.review-mobile.com/2026/11/how-to-prep-phone-for-trade.html",
-   "at": "2026-11-29T14:36:26+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "اخرى"
-  },
-  {
    "title": "مراجعة TCL P80 Ultra: هاتف متوسط الخصائص بابتكار ثوري للشاشة وسعر",
    "cand_title": "Review: TCL P80 Ultra — a mid-range flagship smartphone that brings innovation and value for money - EFTM",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaUNKTUNHVngwTU9BaUxpU0w0Mk5DVTRfUEEwbHppWmwxWi0yN0JtOFVVMVNabzlBM19ZV0xBdVhMZHdSMFJYM3pNelZpUDNXU193MWVUXzBSWWx2Q3h3N0d0dWQ0VEJ1UW5tNzBvN3FTeVVXWWo3R2tlY1cxdzYtQmF4REZzTl9NRzd2WlJVWmFVeE9iUjFpYVYzdGFqWk5WajFEYWV1cW8ySFdfbWp6SGlwTURjclZnQVE0X9IBvAFBVV95cUxOaUNKTUNHVngwTU9BaUxpU0w0Mk5DVTRfUEEwbHppWmwxWi0yN0JtOFVVMVNabzlBM19ZV0xBdVhMZHdSMFJYM3pNelZpUDNXU193MWVUXzBSWWx2Q3h3N0d0dWQ0VEJ1UW5tNzBvN3FTeVVXWWo3R2tlY1cxdzYtQmF4REZzTl9NRzd2WlJVWmFVeE9iUjFpYVYzdGFqWk5WajFEYWV1cW8ySFdfbWp6SGlwTURjclZnQVE0Xw?oc=5",
@@ -3193,6 +3175,20 @@
    "reason": [
     "طول المقال قصير (627 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
    ]
+  },
+  {
+   "title": "Honor’s next X-series phone could be a 7.5-inch phablet",
+   "url": "https://www.gizmochina.com/2026/12/05/honor-x10-note-7-5-inch-phablet-8800mah-battery-specs-image-leak/",
+   "at": "2026-12-05",
+   "ok": false,
+   "reason": "Phone '7 5' already covered in: مراجعة HONOR X8d: بطارية 7000 مللي أمبير بسُمك 7.5 ملم وكاميرا 108 ميجابكسل"
+  },
+  {
+   "title": "This is (literally) the coolest Galaxy Z Fold 8 case I’ve tested",
+   "url": "https://www.androidauthority.com/the-coolest-galaxy-z-fold-8-case-3736522/",
+   "at": "2026-12-05",
+   "ok": false,
+   "reason": "Phone 'fold 8' already covered in: سامسونج Galaxy Z Fold 8 بإصدار GTA VI: فخامة استثنائية بسعر فلكي"
   }
  ]
 }
