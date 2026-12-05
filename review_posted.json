@@ -1,20 +1,6 @@
 {
  "done": [
   {
-   "title": "OnePlus officially launches 7,000mAh smartphone with 144Hz display - Notebookcheck",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZVF2MTdmZ0s1SF9pOXZLb0UxaWpKM2NfbnAwSDk5eEVJUnNfczF5ZE5zMy1PaU1CVTZlZ1hJN2JRWUJHZjJ6dVE5Rkh2alp1aDRUMlM4T1d4bWhOaldFdEh2YkdHLWRmNDIyNmNZOXBNMUp4SG1RSmxVUHlVUnJ2YzNlS0phTUNORkx4REZzSEFqRTNQbjNTSS1nMWN5N2VBMFNpMEtNZUEteE1LTnhHOA?oc=5",
-   "at": "2026-11-29",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['000mah', 'notebookcheck', 'launches']"
-  },
-  {
-   "title": "Deal: Galaxy S26+ receives a big price cut on Amazon UK for Black Friday",
-   "url": "https://www.gsmarena.com/deal_galaxy_s26_receives_a_big_price_cut_on_amazon_uk_for_black_friday-news-75676.php",
-   "at": "2026-11-29",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['deal', 'amazon', 'galaxy']"
-  },
-  {
    "title": "Report: Apple to offer the iPhone 20 Pro in a special ceramic version - GSMArena.com news - GSMArena.com",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQblVKODdfbHhTTGUwYkFqVURLU1dNU3phY3g4dFREbTFBaXFUYVBvX251MGhCTmUxZ1A5SEhJZW1TbDNxRkNzLXBxMVRNbzFKZExOOS1iTTFINFJrYzlNcFNsaU5hVmR1YjNFTTVzY3J5bzh4QjRpTzFYcjFyZmJobW9EaEhJXzk5TTdCRDRqNmVONE5yOU5xT1BaUGJ4Z3l2UHA0aU1TZGQ5elo20gGoAUFVX3lxTE04VHlyalJLVWhNS3lMdGRrZ2FkUUFmS3NhSGU3U2xHNnRMMzhXZ0x6aElydmtTTjg1d25Fd3RzRlFOdkZUWmVDRzVDZlhQa1praXRTcFRibXlkWUxXcXIzT0o0amN0YUxTR3NwaEUzaDJOOTNDZm1FSV93bF9ZYmJqZl9WSW9qeW9KSWVBREZQRUpvNnVYOVJlZDdpcU04UDhrSFUwQjhlaw?oc=5",
    "at": "2026-11-29",
@@ -3179,6 +3165,20 @@
    "at": "2026-12-05",
    "ok": false,
    "reason": "Model code [x9] with variants {'ultra'} found in review: مراجعة Oppo Find X9 Ultra: العملاق الجديد يغزو الأسواق العالمية"
+  },
+  {
+   "title": "Samsung Galaxy S26 FE vs. Galaxy S26 Plus",
+   "url": "https://www.gsmarena.com/samsung_galaxy_s26_fe_vs_galaxy_s26_plus_battery_camera_price_compared-news-75379.php",
+   "at": "2026-12-05",
+   "ok": false,
+   "reason": "Phone 's26 fe' already covered in: مراجعة Samsung Galaxy S26 FE: بديل أرخص لـ S26 2026"
+  },
+  {
+   "title": "Here's why iPhone 18 production keeps getting delayed - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVk5ZbGsta21GR01OdXNWaEpwY1RXUFZzSUNKeWdZcWltRE1WZTZ3WnZPYWxRMzZ0MXZtR1FUaUVReEtvVU83aTNDX3gzWThIUnJkUzQ2ZTFoMXV5aC1nWmlaTGNzSnQ5U3g1SkxfZm05QmU4M3NFOTVQX19mUHNVck9QQzJlXzJON3hhallkRktiVnVxVFQ00gGTAUFVX3lxTFBrNHJVaTVQNkFhNC1PQTdielQ5VEJ6VnBvcjVYejRrODNOellCcFdNYkNZV3g1RG1Tc0RYT3BmdG10dXZXRFVNeWxrVnBTZER4QnQzcjI3TVFVWkdlY0R5RXZxZE1oYUkyT2Q0RUZTb2lsWEVENHlLMmRvb2c0OGFfcEZaakdnRllYdE9kbkVQZXF1MA?oc=5",
+   "at": "2026-12-05",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['production', 'delayed', 'iphone', 'keeps']"
   }
  ]
 }
