@@ -1,20 +1,6 @@
 {
  "done": [
   {
-   "title": "Report: Apple to offer the iPhone 20 Pro in a special ceramic version - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQblVKODdfbHhTTGUwYkFqVURLU1dNU3phY3g4dFREbTFBaXFUYVBvX251MGhCTmUxZ1A5SEhJZW1TbDNxRkNzLXBxMVRNbzFKZExOOS1iTTFINFJrYzlNcFNsaU5hVmR1YjNFTTVzY3J5bzh4QjRpTzFYcjFyZmJobW9EaEhJXzk5TTdCRDRqNmVONE5yOU5xT1BaUGJ4Z3l2UHA0aU1TZGQ5elo20gGoAUFVX3lxTE04VHlyalJLVWhNS3lMdGRrZ2FkUUFmS3NhSGU3U2xHNnRMMzhXZ0x6aElydmtTTjg1d25Fd3RzRlFOdkZUWmVDRzVDZlhQa1praXRTcFRibXlkWUxXcXIzT0o0amN0YUxTR3NwaEUzaDJOOTNDZm1FSV93bF9ZYmJqZl9WSW9qeW9KSWVBREZQRUpvNnVYOVJlZDdpcU04UDhrSFUwQjhlaw?oc=5",
-   "at": "2026-11-29",
-   "ok": false,
-   "reason": "Phone 'iphone 20 pro' already covered in: تسريب iPhone 20 Pro: هل نودع الحواف التقليدية في ذكرى أبل العشرين؟"
-  },
-  {
-   "title": "Telegram Urges iPhone Users to Update iOS Amid Web Hack Warning - The Mac Observer",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMjlxTlI4TERRY08xUHIwNE1QUWo3cnEyZzdPZ2xEWEJOOXViUFQxdlk3NkJrYW5IeThhZHRCOHdSbVdnc3V4amVlZTZpSzR3bTZYWjNKcDl5ZWpKU0s1b2tLdUNSMlRPOE92VVloa053Q1NfVEhHQVJCS0VwUFpCSnJybnV2UHRMalVIMmJtVUxzVmZPNHNGOGwxREYwZw?oc=5",
-   "at": "2026-11-29",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['users', 'telegram', 'iphone', 'warning']"
-  },
-  {
    "title": "Weekly poll results: Xiaomi 18 Pro support surges, Xiaomi 18 Pro Max loses ground",
    "url": "https://www.gsmarena.com/weekly_poll_results_xiaomi_18_pro_support_surges_xiaomi_18_pro_max_loses_ground-news-75658.php",
    "at": "2026-11-29",
@@ -3179,6 +3165,24 @@
    "at": "2026-12-05",
    "ok": false,
    "reason": "Recent story overlap on key terms ['production', 'delayed', 'iphone', 'keeps']"
+  },
+  {
+   "title": "Huawei's wide Pura flagship said to feature dual periscope cameras",
+   "url": "https://www.gsmarena.com/huaweis_wide_pura_flagship_said_to_feature_dual_periscope_cameras-news-75780.php",
+   "at": "2026-12-05",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (657 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
+  },
+  {
+   "title": "Street Fighter: Duel Smartphone RPG to End Global Service on March 1 - Anime News Network",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeHdtWFpFd1BoWGw4RDdmX2dfTmJKR1BzYTJpaEVYZmZ6YXpkOTQ4MWtSS2psNU9CZUxRMmlJNG9BOTV4VUNoMlI3ZmQtU3hGNDNLWjlQd0VDSXpDMHVGeS1yNWNyZDN3YWppZmlGUFJ4SGwxeV83b1AxLTV4dUVQUEg2Ylpwc2VSU291enptRHpGMXhad1Itd3l3bVBWMk1zRmItSG9WbHMwZi1udVBjM1hlalJJWEt6U21XNXNFdWxhZw?oc=5",
+   "at": "2026-12-05",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (567 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
+   ]
   }
  ]
 }
