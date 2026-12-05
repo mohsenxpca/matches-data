@@ -1,17 +1,6 @@
 {
  "done": [
   {
-   "title": "مراجعة TCL P80 Ultra: هاتف متوسط الخصائص بابتكار ثوري للشاشة وسعر",
-   "cand_title": "Review: TCL P80 Ultra — a mid-range flagship smartphone that brings innovation and value for money - EFTM",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaUNKTUNHVngwTU9BaUxpU0w0Mk5DVTRfUEEwbHppWmwxWi0yN0JtOFVVMVNabzlBM19ZV0xBdVhMZHdSMFJYM3pNelZpUDNXU193MWVUXzBSWWx2Q3h3N0d0dWQ0VEJ1UW5tNzBvN3FTeVVXWWo3R2tlY1cxdzYtQmF4REZzTl9NRzd2WlJVWmFVeE9iUjFpYVYzdGFqWk5WajFEYWV1cW8ySFdfbWp6SGlwTURjclZnQVE0X9IBvAFBVV95cUxOaUNKTUNHVngwTU9BaUxpU0w0Mk5DVTRfUEEwbHppWmwxWi0yN0JtOFVVMVNabzlBM19ZV0xBdVhMZHdSMFJYM3pNelZpUDNXU193MWVUXzBSWWx2Q3h3N0d0dWQ0VEJ1UW5tNzBvN3FTeVVXWWo3R2tlY1cxdzYtQmF4REZzTl9NRzd2WlJVWmFVeE9iUjFpYVYzdGFqWk5WajFEYWV1cW8ySFdfbWp6SGlwTURjclZnQVE0Xw?oc=5",
-   "raw_photo": "https://eftm.com/wp-content/uploads/2026/11/IMG20261125194833-EDITf.jpg",
-   "post_url": "https://www.review-mobile.com/2026/11/tcl-p80-ultra-review_0363280191.html",
-   "at": "2026-11-29T15:06:36+02:00",
-   "ok": true,
-   "kind": "review",
-   "brand": "اخرى"
-  },
-  {
    "title": "Telegram warns iPhone users of widespread hacking risk, urges them to update iOS immediately",
    "url": "https://www.gizmochina.com/2026/11/29/telegram-warns-iphone-users-of-widespread-hacking-risk-urges-them-to-update-ios-immediately/",
    "at": "2026-11-30",
@@ -3189,6 +3178,16 @@
    "at": "2026-12-05",
    "ok": false,
    "reason": "Phone 'fold 8' already covered in: سامسونج Galaxy Z Fold 8 بإصدار GTA VI: فخامة استثنائية بسعر فلكي"
+  },
+  {
+   "title": "I turned my old Android phone into a streaming stick for free – in just 6 steps - ZDNET",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU1JDWm5fLUtXMFZyMmRNVHBqSFVVbF85R3N0bEViMWV4VlRUM19rTTI2cFBRZmRKSVhzV1pwTU1BbHRURVJ1Z29fNlhQQmN2dDRlVHZpRlhVY01tVWY4aTR5Tnp3OVRtWXVPUUxIMUJ1eHZ2U1BzeGhPWXhNbkJsRGwtSE5lUTZOTHc0?oc=5",
+   "at": "2026-12-05",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (491 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)",
+    "العنوان مكرر أو قريب جداً من مقال منشور: كيف تحول هاتفك الأندرويد القديم إلى قارئ إلكتروني ذكي؟"
+   ]
   }
  ]
 }
