@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Weekly poll results: Xiaomi 18 Pro support surges, Xiaomi 18 Pro Max loses ground - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdWwxMzRVY1dUMGlLY2pEc2ZPb1phUVhIdUdxYzNvYVdMOWh1ZHE1cG85elFIbE0xV0pCWlk2NUhUbHhVM2ZKVWtOT1N4T1hnblFXS3k1UVM0ekhBYmFQRjN5ZTVsZDA2b3kyTDlMVGFrN1VPTV9ZbVBNdHhudXJpQlhIdTY1LThiSUJvOTNIR19HcVdTal9nR29mRzRHM1o5dmVDTHhQSzhfV2F2MWFSRHVKMVVYRWlhNGVR0gG3AUFVX3lxTE5IdnVkSXkxeHJHd1dRbVRjbXFuZEdIYjQ5cE94Z3V5QUtCR3B0T2ZpcTFqSHdfV3RobHdSVEZqZ1ktMmVEMVhIR0xNaDB0d2VrYnNYVkFGQmVETzhhUUVSTFZrcmplRnY0SUhZSDJYZ0R3QjZUZ25lWUd3R0s2ZGFjcEFEMEZ6cXNpQVNZejl6ZjFHaGhxdnFOVEtLRi1xN2FIY0dGZFZPNDk5WWlwWkxOd0FKQUlEZw?oc=5",
-   "at": "2026-11-30",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['weekly', 'results', 'surges', 'loses']"
-  },
-  {
    "title": "Apple announces first-ever foldable iPhone, starting at $1,999 - ABC News - Breaking News, Latest News and Videos",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUndmcnBXT0RUR3lObFJ6clFkYUxfNVNJOU5FdWR2ZWo3UHBzOWhhaFJMbTZ5Nm5ZOVMtNGN1NVFzZzhxMm80QWZibTRyVlhtNFRIM3BGOEtfQmRWbkE2T1NocXI0NXphaUhNM1U3eU5UZXFMUU1IQl93QjRjb1hHM2RJLXFRUdIBiwFBVV95cUxOZkFrUHVlN1M5ZmNtTVpfZnkwZHNESmVkUUkxODFQWkk2X0VjM0llVGZuUnV4TnQxbFdJaF8xZ191YWotSm5kNjd4ZXJDSEVJVXVOYk5GRWk0U3AtZjVUSGxGSzd1YWc5bDlVQXBTM2pfeEdYNEJhb1NTNnR6QkRBMkRjLVZGdHM1bVFz?oc=5",
    "at": "2026-11-30",
@@ -3194,6 +3187,16 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (571 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Samsung has these three colors planned for its upcoming Galaxy A18 5G",
+   "url": "https://www.sammobile.com/news/samsung-three-colors-upcoming-galaxy-a18-5g/",
+   "at": "2026-12-06",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (427 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "الموضوع مكرر مع مقال حديث منشور (galaxy, سامسونج, لهاتف): سامسونج تفاجئ الأسواق بكاميرا 50 ميجابكسل لهاتف Galaxy XCover"
    ]
   }
  ]
