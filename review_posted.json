@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Realme 17 Ultra's specs and image surface - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE54NTQ1RmpTME15VU96V21YNll3ejM4RWtzdFFwbjE3Mnc4eG5DQUNobXlFaUFrLVY5MXc3cmRQWTl0eXRQQ0ZjaU9LLVZBX2FHVUhXOGFIUVkydVhwYkhXRkhvTms1dFQ5OEx5LUlOeUxzdDc0ZWZr0gFzQVVfeXFMUDFkZHRfRTYzZGl3S05vTzVsalpvdkxIbU5OOWw0UG1vLXhZeWdxbFJXcjNNMnBCYVJsU3FZbmRQMXcyRFFzeWdKczdDbl9SQzE0Wmw2ZU5fOTFVXzF0Q2JONXk0R3kxYml1cUF0c1kya2pNSQ?oc=5",
-   "at": "2026-11-30",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['image', 'surface', 'ultra']"
-  },
-  {
    "title": "Weekly poll results: Xiaomi 18 Pro support surges, Xiaomi 18 Pro Max loses ground - GSMArena.com news - GSMArena.com",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdWwxMzRVY1dUMGlLY2pEc2ZPb1phUVhIdUdxYzNvYVdMOWh1ZHE1cG85elFIbE0xV0pCWlk2NUhUbHhVM2ZKVWtOT1N4T1hnblFXS3k1UVM0ekhBYmFQRjN5ZTVsZDA2b3kyTDlMVGFrN1VPTV9ZbVBNdHhudXJpQlhIdTY1LThiSUJvOTNIR19HcVdTal9nR29mRzRHM1o5dmVDTHhQSzhfV2F2MWFSRHVKMVVYRWlhNGVR0gG3AUFVX3lxTE5IdnVkSXkxeHJHd1dRbVRjbXFuZEdIYjQ5cE94Z3V5QUtCR3B0T2ZpcTFqSHdfV3RobHdSVEZqZ1ktMmVEMVhIR0xNaDB0d2VrYnNYVkFGQmVETzhhUUVSTFZrcmplRnY0SUhZSDJYZ0R3QjZUZ25lWUd3R0s2ZGFjcEFEMEZ6cXNpQVNZejl6ZjFHaGhxdnFOVEtLRi1xN2FIY0dGZFZPNDk5WWlwWkxOd0FKQUlEZw?oc=5",
    "at": "2026-11-30",
@@ -3192,6 +3185,15 @@
    "reason": [
     "طول المقال قصير (544 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
     "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
+   ]
+  },
+  {
+   "title": "Xiaomi Clip unboxing and hands-on",
+   "url": "https://www.gsmarena.com/xiaomi_clip_handson-news-75762.php",
+   "at": "2026-12-06",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (571 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
