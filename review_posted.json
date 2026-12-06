@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "HMD Rise launched in India: 5,000 mAh battery, Android 16 Go Edition, priced at approximately 2.77 million VND. - Vietnam.vn",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcy04OE1jQkdUUDNSSllzSjAzbGlVSm15bE50TTF0WUZRQ3BMc01qay1nUHh0NkpRektEZWUtbWlUNFBtZTR0ZkpLUTk1eldXZmZDVW4xM2hjbmREclV5LV8yOVIyUE1EYW16ZGFCMGJhWEFSd1ZHYy1ONUZjM3ZTWWJ3czloSlF1ZU01emM2S1JhVnc5bzVUOEhUNHlqb2t1SkJQTGtKdjl3c3lwS242TXBfZVk?oc=5",
-   "at": "2026-11-30",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (655 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
    "title": "OnePlus 13s: هل يستحق الشراء بهذا السعر والمواصفات؟",
    "cand_title": "OnePlus 13s: ₹54,999 Launch Price, 5,850mAh Battery - shattered.io",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE12aEEtOG1HWGtCVU9SSHBzRXl6MW92NzZmREtrMXNNMG9YT0JYTC1VN0N1ek1vQklRYVYyeDZWWE11dTIyX1lTY0NMNFFJaUdUdHVsaVVHeExfR2swMHNTV1pnWExKYnNTX0pKdF8zNXdkQnVyRXRsOEpmZXU2Zw?oc=5",
@@ -3198,6 +3189,17 @@
    "at": "2026-12-06",
    "ok": false,
    "reason": "Phone 'x10' already covered in: فرصة ذهبية: خصم 200 جنيه إسترليني على Oppo Find X10 بمناسبة الجمعة"
+  },
+  {
+   "title": "أفضل أغطية حماية لهواتف Pixel 11: تجربة عملية مع خيارات Bellroy",
+   "cand_title": "I have a dozen Pixel 11 series cases, and these are the ones I ended up using",
+   "url": "https://www.androidauthority.com/pixel-11-series-cases-bellroy-3741756/",
+   "raw_photo": "https://www.androidauthority.com/wp-content/uploads/2026/12/bellroy-pixel-2-scaled.jpg",
+   "post_url": "https://www.review-mobile.com/2026/12/best-pixel-11-series-cases-review.html",
+   "at": "2026-12-06T12:09:22+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "بيكسل"
   }
  ]
 }
