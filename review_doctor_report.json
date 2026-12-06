@@ -1,37 +1,29 @@
 {
-  "timestamp": "2026-12-05 17:04:07",
+  "timestamp": "2026-12-06 13:29:16",
   "dry_run": false,
-  "scanned": 617,
-  "repaired": 2,
+  "scanned": 618,
+  "repaired": 1,
   "fixes": {
     "broken_links": 0,
     "boilerplate_stripped": 0,
-    "widgets_cleaned": 0,
+    "widgets_cleaned": 1,
     "sources_named": 0,
     "captions_cleaned": 0,
     "titles_fixed": 0,
     "disclaimers": 0,
     "internal_links": 0,
     "alt_tags": 0,
-    "labels": 2
+    "labels": 0
   },
   "thin_posts_count": 0,
   "thin_posts": [],
   "details": [
     {
-      "id": "8358321616847150810",
-      "title": "مراجعة Galaxy Fit 4: تسريبات التطبيق تكشف المواصفات الكاملة والسعر والمتوقع",
-      "url": "https://www.review-mobile.com/2026/11/galaxy-fit-4-leaks-review.html",
+      "id": "9048354011441306857",
+      "title": "أفضل أغطية حماية لهواتف Pixel 11: تجربة عملية مع خيارات Bellroy",
+      "url": "https://www.review-mobile.com/2026/12/best-pixel-11-series-cases-review.html",
       "fixes": [
-        "Standardized review/specs label ['أخبار هواتف'] -> [سامسونج]"
-      ]
-    },
-    {
-      "id": "3908817501838101945",
-      "title": "مراجعة OPPO K15x 2026: أرخص هاتف في سلسلة K15",
-      "url": "https://www.review-mobile.com/2026/10/oppo-k15x-6500mah-ip64.html",
-      "fixes": [
-        "Standardized review/specs label ['أخبار هواتف'] -> [اوبو]"
+        "Removed misplaced phone price/CTA/poll widgets from news post"
       ]
     }
   ]
