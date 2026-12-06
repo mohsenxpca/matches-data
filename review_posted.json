@@ -1,83 +1,6 @@
 {
  "done": [
   {
-   "title": "OnePlus 13s: هل يستحق الشراء بهذا السعر والمواصفات؟",
-   "cand_title": "OnePlus 13s: ₹54,999 Launch Price, 5,850mAh Battery - shattered.io",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE12aEEtOG1HWGtCVU9SSHBzRXl6MW92NzZmREtrMXNNMG9YT0JYTC1VN0N1ek1vQklRYVYyeDZWWE11dTIyX1lTY0NMNFFJaUdUdHVsaVVHeExfR2swMHNTV1pnWExKYnNTX0pKdF8zNXdkQnVyRXRsOEpmZXU2Zw?oc=5",
-   "raw_photo": "https://shattered.io/wp-content/uploads/2026/11/oneplus-13s-india-price-54999-launch-5850mah-nov-29-img13.webp",
-   "post_url": "https://www.review-mobile.com/2026/11/oneplus-13s-price-and-specs-review.html",
-   "at": "2026-11-30T00:21:59+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "وان بلس"
-  },
-  {
-   "title": "I ran the same local LLM on Android and iPhone, and the winning phone blindsided me - How-To Geek",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS29Qa1dab21xeWFaWE1ZclZZQjRwd0FOSXczVkMzS29NU09GU0RjaXdXRkZkejI3eTlqS2Y2Znd2VHdCZlZ4TVBlMU1RTlpwTFQ0WHRTVXVaVWJvVko5eFpONXFBTGdGTHVOdXFDdkh3VUs2TlJSOF9LeUVhN2w0RnM5cGxkN3hBcUk0TmtVMDRIWUlUNjRuM2dGSQ?oc=5",
-   "at": "2026-11-30",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (556 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "How To Block Spam Texts On iPhone And Android - Engadget",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9RSWhEZjgyODVLd0pJd0wza0pHa3hwLUVyUXlZQ3dFVkhrVkgtUzU2UlBHQldINnh2RFBtNmxpZlNxQl90WVJqNXlhQUdhVGJDS3hwLVB4bm9iMm8taEpxdG8tb2Z1UVZteFlqYzV5eWg2VVl2b29CTEdVc2Q?oc=5",
-   "at": "2026-11-30",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
-   "title": "5 phone settings I change before every interstate road trip - Android Police",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpc1c3aVlYY1dwTUtIRWt6d0FVV0lZdzJoc19EaDAyZW9Uem9YX3VyaXB3Y1hoMEdNbklnTEROMFc3dzFublVPTWdZeXpndl9hYWRheEhzSXVGTzFfck9UaEtWZDFUVGowbXc?oc=5",
-   "at": "2026-11-30",
-   "ok": false,
-   "reason": "Phone '5' already covered in: 5 نصائح ذهبية لشراء هاتف أندرويد في الجمعة السوداء"
-  },
-  {
-   "title": "Android phones just can’t stop copying iOS as Motorola is the latest to succumb - 9to5Google",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nMmRfNTV5cERrMFZZSkN1eVNXYy0xQmdwbTktRW54LUJILVpfRUJPZGJIaG9teEtobElGWkNSR2l6MFdNTHpTOE9kRGFxTm1jTFl5SVcwSkQwVzNDX211S1dGS1ZhNmEzLUtJXw?oc=5",
-   "at": "2026-11-30",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (655 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "How a Galaxy S26 FE suddenly becomes a great buy for Samsung fans in our review - Notebookcheck",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVmxHaHh6R1dwMUZVaGRsTUo1bms4MTYzcWRyUDl2U3czNHlNUktwbW5IZlJjdkIyM0F2MHJZQTNmVUJVQUhpaEVLQ0c1enY3VkFPLThraER6dTAxbU5nbUE1THJpbi0yMGVsVmpid0VIRU92a2ptT1JHOXVHT1NyMWpoOEtuR0VyNTQtQ0xWRjdPOWplTm1zRUJYSHYwUGlkNTM5NTZ4ZnlqS2ExN1JjVW1iQlJGdW5GU01ZaHo4cjJCQQ?oc=5",
-   "at": "2026-11-30",
-   "ok": false,
-   "reason": "Model code [s26] with variants {'fe'} found in review: مراجعة Samsung Galaxy S26 FE: بديل أرخص لـ S26 2026"
-  },
-  {
-   "title": "4 Samsung Galaxy features that badly need an update - How-To Geek",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUkRhcTZWTlM1b2VWaFp1ZHhZMHZjYjk2S0VYRkRIVDNxQzBoVUs0ZUtxU0xTeHlWNTV0UjlrVXB3RWluZzl4V21kd2Vkc0l2WXB0a0J0Sml3V2cxYUxad29KV3pVVW5MbUc2RUJ6UEsxMDg4Q0I0UTVVRTJ2UkxCeUpn?oc=5",
-   "at": "2026-11-30",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (660 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "How To Block Bad Ads On Your Android Phone With An Ad Blocker - Engadget",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Vc0lWTmNWYWR1SU5aWWxraHVtdlk5cGZnT3JwVlJLMUU2R1VrWXhfQUlIWXVXaWhpejF2bjQ1ZnRJYnROdlpwckVUYjdRcUxqT2s2MVJ2SGVobXFlTzY0R0dsZjBWdTZjdFpLRl8tejdqOEd5NTJR?oc=5",
-   "at": "2026-11-30",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
-   "title": "مراجعة Samsung Galaxy A38: المواصفات الكاملة والسعر والعيوب",
-   "cand_title": "Samsung Galaxy A38",
-   "url": "https://www.gsmarena.com/samsung_galaxy_a38_5g-15095.php",
-   "raw_photo": "https://fdn2.gsmarena.com/vv/big[ic/samsung-galaxy-a37.jpg",
-   "post_url": "https://www.review-mobile.com/2026/11/samsung-galaxy-a38-full-review.html",
-   "at": "2026-11-30T00:52:29+02:00",
-   "ok": true,
-   "kind": "review",
-   "brand": "سامسونج"
-  },
-  {
    "title": "What You Should Check If Gmail Isn't Working On Your Android Phone - Engadget",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE12SHdkUHkxYzFNX1pBd3ZYVVI1U1JmeVBOU3N1ZldSd0IyX0wzdE5MYkxBejhaWUljbm5DVjVJQzZ0SzdzdC1aNUJhYWM0RkVadWxqa05mcExCemE1VnVkcF85dzJZYXZSQmZMMkFkTUpUUEhqUkhCdUNrM28ydw?oc=5",
    "at": "2026-11-30",
@@ -3200,6 +3123,89 @@
    "ok": true,
    "kind": "news",
    "brand": "بيكسل"
+  },
+  {
+   "title": "Mangmi unveils Air X Pro gaming handheld with Snapdragon 865 & 8GB RAM, arriving December 10",
+   "url": "https://www.gizmochina.com/2026/12/06/mangmi-air-x-pro-handheld-unveiled-specs-price/",
+   "at": "2026-12-07",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (572 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Vote on your favorite phone of 2026: final round",
+   "url": "https://www.gsmarena.com/fanfavorite_phones_of_2026_round_1_results_here_are_the_top_3_in_each_category-news-75751.php",
+   "at": "2026-12-07",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (474 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Samsung Galaxy A18 5G to launch in three familiar colors",
+   "url": "https://www.gsmarena.com/samsung_galaxy_a18_5g_to_launch_in_three_familiar_colors-news-75788.php",
+   "at": "2026-12-07",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (347 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Samsung Galaxy A18 5G to launch in three familiar colors - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc2VmbVlKQy1laXZaY25VeWl3Z3ZZQThrT0ZHSWQzeXBtZHJ0UG5pUlE1UTFKRFZIVUVCNzJBQ2VZLXlDZG95S1MtT3JfQnAyM0VpTTNoWkNEcTBsUzlnWjNMYUtqd1B0UnNFNkFiSDlaRUpFdk5zN3ljRHNwdGYzTmZjZVpDeE9UVEVzanFZWTlpUDBwMC1pLXhCbnTSAZgBQVVfeXFMUEpoQWpZcHJGTFJEVzg2dUxzRlN3Vm9PdVUzVDY5U1o1OU9oZWNWcHAxel9uUllaZHE4eDdZYW9WNC1lTGVSOWI5Q05oOHdPbmZRVnlCUnhnQ3JYS0pKNlZDTzYzQktpRGxaMUVNTVBIQjBCbV82VE1TY1p3dXhuMFBMOGQtUkk2X3duczdjLVd1Q3phU0ZGME4?oc=5",
+   "at": "2026-12-07",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (462 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Vote on your favorite phone of 2026: final round - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeVI5X1BacGNhaVZRZDBQbE1la1RQRTNWRmVOZjU1UXRLR0NaYTBhMXd6S0lxT1hXdklsemtkMVVFcU01a2Q1Z2F0MFNyTUJIeXd2eDRZejZzUk1oS09JVE8xZzc2ZldWRTR6Z1ZLZkkwUTVaS2IwVGl4cW1FWFBsQ0Z1eF9kcTBlRHIweXA5Z2tPNDczaGxpZlFnUTdsWnZialNwd2dkbnk5aUR5c0JXclV0MEZ3d2FYb2fSAbYBQVVfeXFMT2dVSWJVSmducGpUeFJCZzk4OS1FTFc0NVRYUFJjRkVDcjNlaGpSWm1SWUVfb24xTDl1NmFscTFXYjdhenhleWRWV2RLczhGSFZqa2ZYU2NXd0tpZXpOY0FEV2RGdXhUd1lUd2RxMTUzczIyYm1jRFB5ZmFMQjRsYUJNdmxSNnMybHl0cDVjZXNKTk01a0plLTctTndoenBpY1BlcEh6b3hJVlhjLXBtckZaUHZzc0E?oc=5",
+   "at": "2026-12-07",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (442 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Xiaomi Clip unboxing and hands-on - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RVkc3ZnR3WDBPWDJVV0pCMzlDRU9LaDYyYVZod3BwSW54czZ1VFZBLXNtQUtQbHk0RWcxZ0hWc1k1MjBaeVc2WktQekFqUE02MDRQSlB1WUNiSWYtNzBSS2J5ZjJIaGZGNE9N0gFnQVVfeXFMTm9rbkdSQ3ctTzZYYnh0YXRKRzFhY0hIUEtkUEFIRExrZFptQUxVNDR1TWx5TXo0WGdCeFpheHUzN0JONEdoaE9OdXZQS1FiYmI3dGdYTmUtSEVKeFpmZVAxQTRNc2doRQ?oc=5",
+   "at": "2026-12-07",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (543 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Deal: the Galaxy S26 Ultra is £460 off and Samsung UK is offering £200 cashback - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcnJmeThCbzQtWGdPQl9iMThFNHNjS00waTg5Z3NLMmdIblJTSjNSQ3YwQnlaa2ZXM1JJWjk2NEJZODV2UnBWNDNXN3o4SHdDbkJCYVVqOWIwbFFvbUthbGtLQ1V0akkyZU5TNU1kM0hQNF9lV01xbEdCVTlkeURmNjlpRi1oZnMzYllvWjI1MDV6SDBDUWowRzF0VHhnelJUSGlhTXRuREJsSV80eVlTQV9vR25vMUHSAbMBQVVfeXFMTmNPcVpySWtlNFVIUVhBd3AyRWR6NzloaDdlX19faGFNQTY3ME1aZzVlajR3VGI4Z3VoeXdkZmczaWI1R3VCSm83MGZaaHo0YXhMc0FDanJjdEhsM3V6aGFnTklaR2pfYml6SldPTlNpRUxRbFY0VUkydF90YVRzZGR4Z2FPOXVaM3EzWnpVZEFKMG50dHNGb3NFVHJXQlI5XzlwRy1leDZtQW5vNWhQeEY0a2s?oc=5",
+   "at": "2026-12-07",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (394 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
+   ]
+  },
+  {
+   "title": "Next-gen Linux smartphone gets more powerful RISC-V processor at no extra cost - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZE9kb0dxMi1YclZHMms4OUx4ZDdfdklpMVZOTkVhWDJLODIxSkdabEVUTW9oRU4zNDA4MjNHbml1ZktmOXlwdzB6bkVkLTV2YVZ1UF9Bcmd3d2dkX2YyVWlhWlBlNkthdkpMeGxocXAxeHp2dlZZa2ZTeExlbVVmQTdvamJHaTZBWExoU28yS0NQTkVXZzROeVNHa3NDVHNDUzQxa2xRMHBPTW1UdDFPSGVrZHFUbDVxeU9NbWttcGs?oc=5",
+   "at": "2026-12-07",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (456 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Our best look yet at Motorola’s upcoming, compact flagship - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaURDTmZYT2VxcjNFSFNWSF9OTlNNU0c0Y3NCSVUyRVNsMUZUVVF1WTg0WjVHcndwRjZwbk1naGU5bjliaUNrTkszZzhnLUtMWWlpTEdaMXZjZUVRYkUycWduNHg4YThjVWdQSzcxWjlHQ3JSQVcxNmpwZjI3aHZYZF9YMWtaYUdpWmJ0WWZmUG5FbUp4Vm1weEdMZ2xQbTJITU1GNQ?oc=5",
+   "at": "2026-12-07",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (364 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "الموضوع مكرر مع مقال حديث منشور (القادم, رازر, فليكس, موتورولا): موتورولا رازر فليكس القادم: هل يغير قواعد الهواتف القابلة للطي؟"
+   ]
   }
  ]
 }
