@@ -1,16 +1,6 @@
 {
  "done": [
   {
-   "u": "https://www.elbalad.news/7173200",
-   "t": "تحديث مفاجئ لهاتف موتورولا Razr Fold.. هل يخذل توقعات المستخدمين؟",
-   "title": "تحديث مفاجئ لهاتف موتورولا Razr Fold.. هل يخذل التوقعات؟",
-   "url": "https://www.egyptaway.com/2026/11/motorola-razr-fold-update-surprise.html",
-   "photo": "https://images.pexels.com/photos/607812/pexels-photo-607812.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200&amp;h=675&amp;fit=crop",
-   "at": "2026-11-09T00:31:52.566076+02:00",
-   "ok": true,
-   "type": "publisher_rss"
-  },
-  {
    "u": "https://www.elbalad.news/7173454",
    "t": "طلع لسانه.. بركات وشيكابالا يدافعان عن محمد صلاح بعد الجدل حول صورته",
    "at": "2026-11-09",
@@ -3402,6 +3392,16 @@
    "url": "https://www.egyptaway.com/2026/12/customs-extends-transit-exemption-2027.html",
    "photo": "https://wsrv.nl/?url=https%3A//media.gemini.media/img/large/2025/9/15/2025_9_15_14_22_21_486.webp&w=1200&output=webp&q=80",
    "at": "2026-12-06T00:16:50.697991+02:00",
+   "ok": true,
+   "type": "publisher_rss"
+  },
+  {
+   "u": "https://www.youm7.com/story/2026/12/6/احذر-عند-استخدام-آيفون-تنبيهات-أمنية-مزيفة-باسم-أبل-تسرق/7645249",
+   "t": "احذر عند استخدام آيفون.. تنبيهات أمنية مزيفة باسم أبل تسرق كلمات المرور",
+   "title": "احذر تنبيهات آيفون المزيفة: تسرق كلمات المرور وحسابات أبل",
+   "url": "https://www.egyptaway.com/2026/12/iphone-fake-security-alerts-apple.html",
+   "photo": "https://wsrv.nl/?url=https%3A//img.youm7.com/xlarge/420169101157167hhh.jpg&w=1200&output=webp&q=80",
+   "at": "2026-12-07T00:11:56.091421+02:00",
    "ok": true,
    "type": "publisher_rss"
   }
