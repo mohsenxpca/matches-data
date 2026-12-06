@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Apple announces first-ever foldable iPhone, starting at $1,999 - ABC News - Breaking News, Latest News and Videos",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUndmcnBXT0RUR3lObFJ6clFkYUxfNVNJOU5FdWR2ZWo3UHBzOWhhaFJMbTZ5Nm5ZOVMtNGN1NVFzZzhxMm80QWZibTRyVlhtNFRIM3BGOEtfQmRWbkE2T1NocXI0NXphaUhNM1U3eU5UZXFMUU1IQl93QjRjb1hHM2RJLXFRUdIBiwFBVV95cUxOZkFrUHVlN1M5ZmNtTVpfZnkwZHNESmVkUUkxODFQWkk2X0VjM0llVGZuUnV4TnQxbFdJaF8xZ191YWotSm5kNjd4ZXJDSEVJVXVOYk5GRWk0U3AtZjVUSGxGSzd1YWc5bDlVQXBTM2pfeEdYNEJhb1NTNnR6QkRBMkRjLVZGdHM1bVFz?oc=5",
-   "at": "2026-11-30",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
    "title": "HMD Rise launched in India: 5,000 mAh battery, Android 16 Go Edition, priced at approximately 2.77 million VND. - Vietnam.vn",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcy04OE1jQkdUUDNSSllzSjAzbGlVSm15bE50TTF0WUZRQ3BMc01qay1nUHh0NkpRektEZWUtbWlUNFBtZTR0ZkpLUTk1eldXZmZDVW4xM2hjbmREclV5LV8yOVIyUE1EYW16ZGFCMGJhWEFSd1ZHYy1ONUZjM3ZTWWJ3czloSlF1ZU01emM2S1JhVnc5bzVUOEhUNHlqb2t1SkJQTGtKdjl3c3lwS242TXBfZVk?oc=5",
    "at": "2026-11-30",
@@ -3198,6 +3191,13 @@
     "طول المقال قصير (427 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
     "الموضوع مكرر مع مقال حديث منشور (galaxy, سامسونج, لهاتف): سامسونج تفاجئ الأسواق بكاميرا 50 ميجابكسل لهاتف Galaxy XCover"
    ]
+  },
+  {
+   "title": "Oppo Find X10 gets a new Olive Green colour in the UK, arriving December 10",
+   "url": "https://www.gizmochina.com/2026/12/06/oppo-find-x10-gets-a-new-olive-green-colour-in-the-uk-arriving-december-10/",
+   "at": "2026-12-06",
+   "ok": false,
+   "reason": "Phone 'x10' already covered in: فرصة ذهبية: خصم 200 جنيه إسترليني على Oppo Find X10 بمناسبة الجمعة"
   }
  ]
 }
