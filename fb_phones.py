@@ -37,12 +37,13 @@ CDN = "https://cdn.jsdelivr.net/gh/mohsenxpca/matches-data@main/"
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/124 Safari/537.36"}
 _RESOLVED_TOKEN_CACHE = {}
 
-MIN_GAP_MINUTES = 75
-MAX_GAP_MINUTES = 130
-DAILY_CAP = 10
-DAILY_LINK_CAP = 1
-DAILY_STORIES_CAP = 4
-STORY_MIN_GAP_MINUTES = 180  # 3 hours between Stories -> reliably 4 unique Stories/day
+MIN_GAP_MINUTES = 300        # 5 to 6.5 hours natural human gap between posts
+MAX_GAP_MINUTES = 390
+DAILY_CAP = 3                # Safe human-like limit: max 3 posts/day
+DAILY_LINK_CAP = 1           # Max 1 link-in-comment post/day (rest 100% native no-link)
+DAILY_STORIES_CAP = 2        # Max 2 Stories/day, never same article as a post
+STORY_MIN_GAP_MINUTES = 360  # 6 hours between Stories
+FB_PAUSE_UNTIL = "2026-12-09T00:00:00+02:00"  # 48-hour cool-down to reset Facebook Reach/Recommendations
 
 PHONE_LABELS = {
     "هواتف", "أخبار هواتف", "اخبار هواتف", "موبايلات", "اسعار الموبايلات", "أسعار الموبايلات",
@@ -819,13 +820,14 @@ def design_custom_phone_poster(base_im, title="", content=""):
 
 
 def prepare_fb_branded_jpeg(post_url, img_url, content="", title="", save_preview_path=None):
-    """End-to-end: resolves a clean watermark-free phone photo, designs a unique custom 4:5 studio poster
-       with redesigned background and adaptive «موبايل بالعربى» logo, and returns JPEG bytes for Facebook upload.
+    """End-to-end: resolves a clean watermark-free natural phone photo and applies ONLY the subtle
+       adaptive «موبايل بالعربى» calligraphy logo (no heavy text-covered template graphics,
+       which Facebook's algorithm penalizes for low originality / text overlay).
     """
     base_im = resolve_clean_base_image(post_url, img_url, content=content, title=title)
     if base_im is None:
         return None
-    branded = design_custom_phone_poster(base_im, title=title, content=content)
+    branded = apply_mobile_belaraby_watermark(base_im)
     if save_preview_path:
         try:
             branded.save(save_preview_path, format="JPEG", quality=93, optimize=True)
@@ -993,6 +995,7 @@ def _gemini_fb_copy(title, bullets, paras, specs, mode="native"):
 - السطر التاني: معلومة أو رقم حقيقي مهم من الحقائق فقط (لا تخترع أرقاماً).
 - السطر التالت: دعوة طبيعية: «لو حابب تشوف التفاصيل والمواصفات كاملة سبتهالك في أول تعليق 👇» (بدون وضع أي رابط).
 - ممنوع تماماً لغة الذكاء الاصطناعي والنشرات الصحفية (ممنوع: في خطوة تعكس، أعلنت شركة، مما يجعله خياراً، موضوع يهمك، في هذا المقال).
+- ممنوع نهائياً استخدام الافتتاحيات المكررة المملة زي: (مساء الفل يا شباب، يا مساء الفل، صباح الفل، يا جماعة كنت بتكلم مع واحد صاحبي، بصراحة ومن غير تحيز) — ادخل في الموضوع مباشرة بأسلوب طبيعي متجدد كل مرة!
 - ممنوع تماماً إدخال حروف إنجليزية داخل كلمة عربية — اكتب بعربية سليمة تماماً.
 - الطول الإجمالي: 30 إلى 55 كلمة فقط.
 
@@ -1012,6 +1015,7 @@ def _gemini_fb_copy(title, bullets, paras, specs, mode="native"):
 - التزم بنبرة الأسلوب المطلوب فوق بالظبط (لو الأسلوب هادي أو نصيحة أو تنبيه تحديثات، متستخدمش أي نبرة مستفزة أو هجومية).
 - اتكلم بالعامية المصرية العفوية الطبيعية المفهومة لكل العرب.
 - ممنوع تماماً أسلوب الذكاء الاصطناعي والصحافة الرسمية! (ممنوع جمل زي: في خطوة تعكس، أعلنت الشركة العملاقة، مما يعزز مكانة، يمثل هذا الإعلان، في الختام، موضوع يهمك، اقرأ أيضاً).
+- ممنوع نهائياً تكرار نفس الافتتاحيات المملة زي: (مساء الفل يا شباب، يا مساء الفل، صباح الفل، يا جماعة كنت بتكلم مع واحد صاحبي، بصراحة ومن غير تحيز) — ادخل في صلب الخبر مباشرة بأسلوب طبيعي مختلف كل مرة!
 - اكتب سطور بشرية قصيرة مريحة للعين على الموبايل، مع 2-3 تفاصيل أو أرقام حقيقية من الحقائق فقط (ممنوع اختراع أي رقم أو سعر).
 - قلل الإيموجي (2 أو 3 إيموجي طبيعيين بس في البوست كله).
 - اختم بسؤال طبيعي يناسب أسلوب البوست يشجع المتابعين يشاركوا رأيهم في التعليقات.
@@ -1157,9 +1161,24 @@ def choose_next_mode(state, requested_mode="auto"):
     return "native"
 
 
+def _is_paused(now, force=False):
+    if force or not FB_PAUSE_UNTIL:
+        return False, ""
+    try:
+        until_dt = datetime.datetime.fromisoformat(FB_PAUSE_UNTIL)
+        if now < until_dt:
+            return True, f"48h cool-down active until {FB_PAUSE_UNTIL}"
+    except Exception:
+        pass
+    return False, ""
+
+
 def check_timing_policy(state, now, force=False):
     if force:
         return True, "forced"
+    paused, p_reason = _is_paused(now, force=force)
+    if paused:
+        return False, p_reason
     hist = state.get("fb_history", [])
     today = now.date().isoformat()
     today_posts = [h for h in hist if (h.get("at") or "").startswith(today)]
@@ -1557,9 +1576,12 @@ def build_story_image_bytes(base_im, title, content="", save_preview_path=None):
 
 
 def _can_post_story_now(state, now, force=False, dry=False):
-    """Allows 3-4 Stories per day (DAILY_STORIES_CAP = 4), spaced at least STORY_MIN_GAP_MINUTES (3.5h) apart."""
+    """Allows max 2 Stories per day spaced 6 hours apart, respecting the 48h cool-down."""
     if force:
         return True, "forced"
+    paused, p_reason = _is_paused(now, force=force)
+    if paused and not dry:
+        return False, p_reason
     today = now.date().isoformat()
     today_stories = [s for s in state.get("fb_stories", []) if s.get("date") == today]
     if len(today_stories) >= DAILY_STORIES_CAP:
