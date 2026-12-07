@@ -1,124 +1,6 @@
 {
  "done": [
   {
-   "title": "Honor X90 Pro Max leak reveals 13,500mAh cell, 6.96-inch 1.5K screen, and launch timeframe",
-   "url": "https://www.gizmochina.com/2026/11/30/honor-x90-pro-max-leak-reveals-13500mah-cell-6-96-inch-1-5k-screen-and-launch-timeframe/",
-   "at": "2026-11-30",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (682 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "Motorola Edge 70 Neo vs Xiaomi Redmi K100 Ultra",
-   "url": "https://www.gsmarena.com/motorola_edge_70_neo_5g-15040.php||https://www.gsmarena.com/xiaomi_redmi_k100_ultra_5g-15106.php",
-   "at": "2026-11-30",
-   "ok": false,
-   "reason": "Phone 'k100 ultra' already covered in: مراجعة Xiaomi Redmi K100 Ultra: مواصفات عملاق شاومي الجديد وسعره"
-  },
-  {
-   "title": "Huawei Mate 90 Air vs Xiaomi Redmi K100 Ultra",
-   "url": "https://www.gsmarena.com/huawei_mate_90_air_5g-15099.php||https://www.gsmarena.com/xiaomi_redmi_k100_ultra_5g-15106.php",
-   "at": "2026-11-30",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['ultra', 'k100', 'redmi']"
-  },
-  {
-   "title": "Motorola Edge 70 Neo vs Samsung Galaxy A38",
-   "url": "https://www.gsmarena.com/motorola_edge_70_neo_5g-15040.php||https://www.gsmarena.com/samsung_galaxy_a38_5g-15095.php",
-   "at": "2026-11-30",
-   "ok": false,
-   "reason": "Phone 'a38' already covered in: مراجعة Samsung Galaxy A38: المواصفات الكاملة والسعر والعيوب"
-  },
-  {
-   "title": "Xiaomi Redmi K100 Ultra vs ZTE Blade A35e",
-   "url": "https://www.gsmarena.com/xiaomi_redmi_k100_ultra_5g-15106.php||https://www.gsmarena.com/zte_blade_a35e-15111.php",
-   "at": "2026-11-30",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['ultra', 'k100', 'redmi']"
-  },
-  {
-   "title": "I turned my One UI home screen into a Samsung Notes command center; it's awesome - Android Police",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVnpHM0VFUHY1R0htWWhXZ2l0V3RUaVZXdTRhdEkzR3VSYlhiT2N3VTBuaUJlRDNVTzhvTU9MZTJYbVQwOTBfTkZUYVc0MER1X0t0VU1feFd5NEU3YkZjSnNRM2ZocFhLYmxUZ2V2ZGdVd214cTJReFZNZ3VmSVp2ZmFYMHpEUU9PN0FNWkg4RGJibFZDOUxyOGhMRkpYbzd5SDg5RzJjNmE?oc=5",
-   "at": "2026-11-30",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (673 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "هاتف يغسل بالماء؟ FCNT Rakuraku F-53G يكسر قواعد الهواتف الذكية",
-   "cand_title": "Japanese brand unveils compact washable 5G smartphone with 5.4-inch OLED display and satellite connectivity - Notebookcheck",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaGxNNldSdzJrYkhESmtVNHNHVDNHcjlDVlZ4THJWNU9kUnpXVVBaZzlsM3R0YnV4OWlwRi11QWU4ajNVbjJZY2h0WDBGVkRqUkNqX1E5U25Sb3B5dDRZNkY1WlJ0aWRXRmk1NDF2VEIwazNzbW9WMFRpVE9kZi1tWDBCbXlZMHh6VkFfYU5UREVkUDJ3dDVhVHNTQVJjNTFVNHNHaHlwOVVCaVNDNzFkaFNBZUxxRTZFSko0T1lYQ2ZsWkYxRzZGbjlaVHpTMk5XYmJpdWtYWFo1UUt2YnpNWjdvc2FOYkE?oc=5",
-   "raw_photo": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/fcnt-rakuraku-smartphone-f-53g.png",
-   "post_url": "https://www.review-mobile.com/2026/11/fcnt-rakuraku-f-53g-washable-smartphone.html",
-   "at": "2026-11-30T12:32:45+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "اخرى"
-  },
-  {
-   "title": "Tensor G6 vs. Tensor G5: Benchmarks, specs, and real-world gains",
-   "url": "https://www.gizmochina.com/2026/11/30/tensor-g6-vs-tensor-g5-benchmarks-specs-and-real-world-gains/",
-   "at": "2026-11-30",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (667 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "Qualcomm to reportedly drop LPDDR6 support in next Snapdragon flagship",
-   "url": "https://www.gsmarena.com/qualcomm_to_reportedly_drop_lpddr6_support_in_next_snapdragon_flagship-news-75691.php",
-   "at": "2026-11-30",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['snapdragon', 'drop', 'support', 'lpddr6']"
-  },
-  {
-   "title": "Samsung ends free screen protector replacements for Galaxy Z foldables in the US",
-   "url": "https://www.sammobile.com/news/samsung-ends-free-screen-protector-replacements-for-galaxy-z-foldables-in-the-us/",
-   "at": "2026-11-30",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (576 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)",
-    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
-   ]
-  },
-  {
-   "title": "The next Snapdragon flagship chip may take a weird step backward on memory speeds",
-   "url": "https://www.androidauthority.com/qualcomm-drop-lpddr6-support-next-snapdragon-chip-3741227/",
-   "at": "2026-11-30",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['snapdragon', 'next', 'flagship']"
-  },
-  {
-   "title": "تخفيضات صدمة لـ سامسونج وجوجل: كيف تقتني أقوى هواتف بأقل سعر؟",
-   "cand_title": "Cyber Monday phone deals offer all-time lows on Samsung and Google devices, plus up to 50% off cell plans - Business Insider",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVHhiYTdBUXJ1NTBJSEFyYzhZaFZxSDNnNjdwX25GSFBvV2xCYnlyZkJVTXNLajR4NHRjTUo1dTRlT2ZjUGk0XzZIUWNrTHhEMWVuOG1JUnJTNEdQTFRQOW4xNThNdUtMSWhNNDRSRGhYblRkT0NGdjFhbV9YWU5IdjdiT1dDbHVuV0lsd0xB?oc=5",
-   "raw_photo": "https://i.insider.com/6b0c53640b69407d788a7828?width=1200&format=jpeg",
-   "post_url": "https://www.review-mobile.com/2026/11/cyber-monday-samsung-google-deals.html",
-   "at": "2026-11-30T13:31:41+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "سامسونج"
-  },
-  {
-   "title": "Xiaomi Redmi K100 Ultra vs Honor Choice T20",
-   "url": "https://www.gsmarena.com/xiaomi_redmi_k100_ultra_5g-15106.php||https://www.gsmarena.com/honor_choice_t20-15105.php",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['k100', 'ultra', 'redmi']"
-  },
-  {
-   "title": "Best Motorola phones for every budget: Our picks from $300 to $1,600",
-   "url": "https://www.gizmochina.com/2026/11/30/best-motorola-phones-budget/",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (335 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)",
-    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
-   ]
-  },
-  {
    "title": "Huawei Mate X8 vs Samsung Galaxy Z Fold8: Is Samsung’s Premium Worth the Extra Money?",
    "url": "https://www.gizmochina.com/2026/11/30/huawei-mate-x8-vs-samsung-galaxy-z-fold8/",
    "at": "2026-12-01",
@@ -3220,6 +3102,122 @@
    "at": "2026-12-07",
    "ok": false,
    "reason": "Model code [18] with variants set() already covered in: شاومي 18 ينطلق رسمياً 10 ديسمبر بمواصفات ثورية وبطارية ضخمة"
+  },
+  {
+   "title": "iPhone 20 Pro’s 3D-printed titanium frame is claimed to be 80% more drop-resistant",
+   "url": "https://www.gizmochina.com/2026/12/07/iphone-20-pros-3d-printed-titanium-frame-is-claimed-to-be-80-more-drop-resistant/",
+   "at": "2026-12-08",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (686 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Tensor G6 vs MediaTek Dimensity 9500: Benchmark score, spec sheet, and more",
+   "url": "https://www.gizmochina.com/2026/12/07/tensor-g6-vs-mediatek-dimensity-9500-benchmark-score-spec-sheet-and-more/",
+   "at": "2026-12-08",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (556 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Xiaomi 18 will cost more, says Lu Weibing as memory prices jump over 400%",
+   "url": "https://www.gizmochina.com/2026/12/07/xiaomi-18-standard-model-pro-price-hike/",
+   "at": "2026-12-08",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (692 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Honor Magic9 Pro Max is getting a striking new color",
+   "url": "https://www.gsmarena.com/honor_magic9_pro_max_is_getting_a_striking_new_color-news-75799.php",
+   "at": "2026-12-08",
+   "ok": false,
+   "reason": "Phone 'magic9 pro max' already covered in: مراجعة Honor Magic9 Pro Max: وحش الكاميرات بشراكة ARRI وبطارية"
+  },
+  {
+   "title": "Oppo tipped to bring a surprise with next flagship lineup naming",
+   "url": "https://www.gsmarena.com/the_name_of_oppos_next_flagship_lineup_might_surprise_you-news-75798.php",
+   "at": "2026-12-08",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (695 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Motorola Razr Flex 27 leaks in new set of images",
+   "url": "https://www.gsmarena.com/motorola_razr_flex_27_leaks_in_new_set_of_images_-news-75797.php",
+   "at": "2026-12-08",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['flex', 'motorola', 'razr']: مراجعة Motorola Razr Flex 27: المواصفات الكاملة والسعر والتقييم الشامل"
+  },
+  {
+   "title": "Here's your first look at the upcoming vivo S70 lineup",
+   "url": "https://www.gsmarena.com/heres_your_first_look_at_the_upcoming_vivo_s70_lineup-news-75795.php",
+   "at": "2026-12-08",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (589 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Motorola Razr Flex 27 leaks in new set of images - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc2hSTmRJZEF5VHZYTG5FQllFejR1NVRUajE3Ym05bTdWUENUb04wX0lRb0ZzYm5ndDMxSVNrWEVHU3FlN0Y5cGlYZFRtcFJ3U1dsWkFkd0ZfTUhTR3dXdmU3bWxJamthUFUtWnFwSl9lVnp5UlhKUkNXUUswbEFnU1hEMzdCTUtGajZVblVfclFydnPSAY8BQVVfeXFMTWpoVXZZeDFGSnhJYTVnaThzQlJUUDBSdXVPaHZnRnJvNzlFeld3R3RZVUQyVzhQa0dKM1U4Y3BVU294TUJfV01keDB5dFNVOTc3dDNpU2xXdEhpZ0x3VVNEanQ4aU9raHFFTVVBOW1IRm42d1ZicVRtV3NCZVJXRTh0T0NPSUlsM1QwUi1PVXM?oc=5",
+   "at": "2026-12-08",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['flex', 'motorola', 'razr']: مراجعة Motorola Razr Flex 27: المواصفات الكاملة والسعر والتقييم الشامل"
+  },
+  {
+   "title": "Xiaomi 18 to debut on December 10, new color option revealed - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN0tyQkstRlcwVEwtc25NdDM3aHd6eXNqSGYxbnRkUTBIZnA2R0ZkZXpmUDl1c2FaVXJENXBaYnRZb2xkdFVhSktDOUcxSjlwUTJTc2UtNVNrZkt3MUJjZjMzMDRuZmNzTGZMRjdXaDBTaXdzVEZDM0ZDX0t5akotSDA0bHBZUmpLeUM5aVVDeWE3amdxeDNpdFNYdVo4eHhT0gGcAUFVX3lxTFBmeW02cm54WlNZSWtYb1MwbDFmaXdDUXIyRTllZ1BVc3ROZmsyRXJIU1RqQ2xpSTRBVW1tZEJSdEVpTEFsTzA3cldNcTF5cW5nZkxHbXNmRXN4Sm43VVN2Y050MVhqeU0tWnZzOHVQd0h0OFh5bXVBeDdzX0o1RkxIU243STVfOUtFVkVEdVNuZWl6YzhFa2oyRnpHWg?oc=5",
+   "at": "2026-12-08",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['color', 'debut', 'december', 'option']: شاومي 18 ينطلق رسمياً 10 ديسمبر بمواصفات ثورية وبطارية ضخمة"
+  },
+  {
+   "title": "Honor Magic9 Pro Max is getting a striking new color - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNc3ZyYzU2dUN5NjQtNnV0UlFrX1JWcmpjSmFqWk1wTk5kTy1NUnVCTExZTEZ5aDBwOE5wMG9QZWl3dFBTcmNKZ2hWdjEtUDIzYWFna2piSzhlMzBYOFh4c3hyam5oS0t2VmIybFV3S3FrcDVGOG9Wd3pfbW1uU2gwLXlIYkJjMkJMN0VKVEZqYlJoR2RZamYw0gGTAUFVX3lxTE96R0ctTTZ6dnBiVXNSRENxUHBRUzctb09tN2s1ZkVVNC1qelg2UWJSNnJqVzhkRHV1QWNFMUV1TllBQ3JzMjBRV1NxMTRMZ1ZxbVo4ck1uR19MbW1odjdYSnNGY2JUM3RIdE1WQnVsLW5uUjVSam5IYWxCLVZfM3JqMElQUjhiUnFrZGRwTkRLNThsTQ?oc=5",
+   "at": "2026-12-08",
+   "ok": false,
+   "reason": "Phone 'magic9 pro max' already covered in: مراجعة Honor Magic9 Pro Max: وحش الكاميرات بشراكة ARRI وبطارية"
+  },
+  {
+   "title": "Here's your first look at the upcoming vivo S70 lineup - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNY3ZMbXNUY1NSRmVGRnRTcHNZUlVRZzlOVGpnSnVnZEZKbnFIa2JRU3FleDlCNTE1dFNVSFJJeXFTQjM4aUtmU191aHpjUTJwVkZub2pmSWlMVmUxc2l5Yks2UVlibkRtRlRHTTVMX2pRQURsTnZ5cmh5QWN5aVZlUmdDUTlPbDY0WDZINjJjOXlKUGFzOHV5UdIBlAFBVV95cUxPZEZzYjlQU0NiTFZCN3RsUkhCYXljekdUbi1TSHV4TzFubWxfdjJJZlA4elVWMFNXbk5NUjhLZWV6djJGNk13a0FKb3VUS2FVUUVVaDFyaEU2UFZXUlBfTUV1eTRSM1lITnhNaW1CSlBzYnNzZWh1UVpWX0pBOXNWSVJPV25NSUJ2M0lTM2NNMWxxSC14?oc=5",
+   "at": "2026-12-08",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (646 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Here's the ColorOS 17 December rollout schedule for Oppo, OnePlus, and Realme - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdWlsWUluOUZzUEZhX0dfUzNkZUwxdENaNnQ2SDY2UzVta2VWek5LbEUzRzhsZjI2LTN5bGgxd2JKWU9PeXpPNXdMRzJ5aVprcTdUVFRCTUtyNDhkaVdsTUo5bl93V0o0aTVBNXdBV0V1LUlZeVU5VFdOeWRmTExTenNWYmVsTDFmcVZ5S2JvVW5oSEtmYUFlSjlSWUkwdF9BcmdEbWZvTnptam1XandyN3d0MHLSAbABQVVfeXFMUGV5Y3YxemJDMktJYUU3SHlLOVhPSkdYSkhMZi0zMWRxZHByUzR6dXhlQXg1WkdXRFF1UXAxSXZ2LXc1Y2RVY2xEMGx6eXphY196eDVGNFRpNkxvSmF3TTJObDY0cTlZdUlCcFRybVR0dGdHMlVxN3lueno3NmkzQUg5ZHdhV2JZT0FpbmNMa2xsaWdpazJJM0dBaWJwWXRxdnA2cmN5Yi0yekJMX0tLVTc?oc=5",
+   "at": "2026-12-08",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (416 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Apple launches new way to buy iPhone with ‘Managed Financing’ - 9to5Mac",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeExFSjNlbkY5YXduOHpES3g0VTZhR1dGSGtEODlCTHZWb3g4akJ1TmM2a29BWGc2OU01ZXZfVzZJdDZvTW1yLWR6SlhVanZydk9RSmxXbUE2cGk5VG9UT3F0X21Xb0p0TXdzN0JST2pvbENRWVlkWXcwS0Noc3ZRaElMaDRLRE5lTC1jbVhyMlJaLUwzbkE?oc=5",
+   "at": "2026-12-08",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (635 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Next year’s iPhone Pro adding titanium with two benefits, per leak - 9to5Mac",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSl90YWRjbklseERPRlVReFdzcERTRlBhcVJGaWRKMFBwMFI5VUVEMXhmNVMwRzljQUhVeWR2YzdUTnNLMS1QYzBoOENBM3gtR2lob19reFNlYm1NRk8wRXRBOUI1SENTMzlyWmhlTnFUdFVFYWgyOGRtRnVULVprTUp5VVVQX3dDSGJJYjA3dzB1d0JXeFZjMFBNVXQ?oc=5",
+   "at": "2026-12-08",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (501 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
   }
  ]
 }
