@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "I've tested every foldable phone you can buy in the US, and I ranked them all - MakeUseOf",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE04bnNUNHY4dlZLTmhGLTF6TEhMbklvNWtYdTI3VlNMV2xDa2pXSThuVmVRcUdCbHZEZ0o3Y2RTQ1NBX0xHY1YwLTJkNXduWGdYRHlrWGZSSXhETGIySC1nTXhURDc?oc=5",
-   "at": "2026-11-30",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (489 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
    "title": "Samsung Galaxy S25 series faces a sales ban in the US - GSMArena.com news - GSMArena.com",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOG5YTXJvN2VUYXRKODktcE01YlRQcDhwMkR6STYyTWF5NHh5OHpvX0FBeU5vQ3lWR0xyOWtmXzJwUDAtZEZBWlJVcFZRdkJ2RTdxM01lQ3ZiTkRhNGZ4Z2Mtc3Z4Vk41UlZ4akxPeTRmdXdmTjBJMXBIZExFVWc3SVZ2ZnJjVkFlbmJ1dU9KeFVrcVZZdEpZc9IBlAFBVV95cUxOTHlVVlc0RWZqTGw5SlpvWmh6TndlR1R4RmF4dmtneU92X2pnVld4VDhKc0huZlpWcVVkMWo1dnEzQjdNQ0NkeGlmVUVIbnl4YWdCZHVqVk84XzhpR2lfMW9MVnZhdzk5RkhKX244NTAzajNqUllYd0p1aDlGd1Z6UjBBRWR0Zk5SUmRhLS1TVFFVM0Q1?oc=5",
    "at": "2026-11-30",
@@ -3204,6 +3195,15 @@
    "at": "2026-12-07",
    "ok": false,
    "reason": "Recent story overlap on key terms ['iphone', 'like']: هل تنافس ميتا هاتف آيفون؟ تصريحات CTO تكشف خطة مستقبلية"
+  },
+  {
+   "title": "Xiaomi 18 confirmed to launch this week; official says phone prices will keep rising",
+   "url": "https://www.gizmochina.com/2026/12/07/xiaomi-18-confirmed-to-launch-this-week-official-says-phone-prices-will-keep-rising/",
+   "at": "2026-12-07",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (475 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
   }
  ]
 }
