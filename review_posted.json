@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "Samsung’s Galaxy S25 series could face a US sales ban over a camera patent",
-   "url": "https://www.androidauthority.com/samsung-galaxy-s25-us-sales-ban-3741134/",
-   "at": "2026-11-30",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (678 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
    "title": "Samsung’s first humanoid robot could get a (literal) hand from its Galaxy foldable engineering",
    "url": "https://www.androidauthority.com/samsung-humanoid-robot-ces-2027-3736373/",
    "at": "2026-11-30",
@@ -3217,6 +3208,15 @@
     "العنوان قصير جداً أو غير مكتمل",
     "طول المقال قصير (0 كلمة، والمطلوب 900+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
     "المقال يجب أن يحتوي على عناوين فرعية <h2>"
+   ]
+  },
+  {
+   "title": "vivo S70 vs itel A300+",
+   "url": "https://www.gsmarena.com/vivo_s70_5g-15119.php||https://www.gsmarena.com/itel_a300+-15008.php",
+   "at": "2026-12-07",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (576 كلمة، والمطلوب 900+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
