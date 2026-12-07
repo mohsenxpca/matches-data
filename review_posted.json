@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Samsung Galaxy S25 series faces a sales ban in the US",
-   "url": "https://www.gsmarena.com/samsung_galaxy_s25_series_faces_a_sales_ban_in_the_us-news-75689.php",
-   "at": "2026-11-30",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
    "title": "I've tested every foldable phone you can buy in the US, and I ranked them all - MakeUseOf",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE04bnNUNHY4dlZLTmhGLTF6TEhMbklvNWtYdTI3VlNMV2xDa2pXSThuVmVRcUdCbHZEZ0o3Y2RTQ1NBX0xHY1YwLTJkNXduWGdYRHlrWGZSSXhETGIySC1nTXhURDc?oc=5",
    "at": "2026-11-30",
@@ -3204,6 +3197,13 @@
    "reason": [
     "طول المقال قصير (506 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
+  },
+  {
+   "title": "Indie App Spotlight: ‘Streamlined’ adds the missing widgets you’d like to see on iPhone - 9to5Mac",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTmU0VEVsdmJ2NklGUTdYdUJNcUJqdmRqbWhVSkpWQnNjalRBb2VkelVOZ3U1eXpScHlMVnhleWV0TDVMNGQ2NVYzSjBYd1hhWUpjaldQaU00WFljdWQ0ejJkYUtibGtmTlhFTzEzaUIybXowZFdWcGszdUNxVm1ZSFcwQTNobTZCU014Z1NjNUV3MHBIUlRadF9xT3hqaHRSREhyM0Jhdkp5ajJIQkU3WUpaRWVqUQ?oc=5",
+   "at": "2026-12-07",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['iphone', 'like']: هل تنافس ميتا هاتف آيفون؟ تصريحات CTO تكشف خطة مستقبلية"
   }
  ]
 }
