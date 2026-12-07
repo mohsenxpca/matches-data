@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "What was the best phone of 2026? Vote for your favorites - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcGpFQnFTdktDUFRXUTZHMC1PbnNwUlA3ZlMzdWRoU0IwS2x0bFhkWWQwRDl0ZjREdG9rUUV1MjJObVM1Mk5Ga2l6N0xOeDI4aGVwWjJiT2hQazVnRGlkNDhMMlNqSTNvNUd1cWwzdkwxamlhd2taWldoX0txcHEwekJyelJtUGMyd0FkX1hiU0Q0RVJUV1pwRkhKTdIBlwFBVV95cUxNNUt5cHNFekU4WWZDSnoyQ3NJcHdOTHpDNVc2d1A4VnN4OWxOWFpZWjhYWnJ6TXpUejNwSkktY2F6Uy0zOTZQUFowQVpCZHZHUHhUel9CVll6OWo1d19Oelo3T2lTZWtfc0RFQ3NiT1VKZEZERjBwNTRkbjk3RWg4WnQxM0JiVXlfaTQ3RlY2S25LVnpqVlJn?oc=5",
-   "at": "2026-11-30",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['best', 'favorites', 'your', 'vote']"
-  },
-  {
    "title": "Telegram iPhone warning urges users on older iOS to update now - DNE Africa",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jejRoWm9uVWMxbTFTUUZJU1NmZ1g4WjF5dEw0d1NTV0djM0xodnlTWXRRb1NpNEp4ZDdyUWJSU29qcVlCUjdCbU1EMzgtWHlWaGtIWWRvNFJhTXAwY0tDOXc0am9IOUZGN3c?oc=5",
    "at": "2026-11-30",
@@ -3208,6 +3201,15 @@
    "ok": true,
    "kind": "news",
    "brand": "شاومي"
+  },
+  {
+   "title": "vivo V80 FE vs Huawei Mate X8",
+   "url": "https://www.gsmarena.com/vivo_v80_fe_5g-15061.php||https://www.gsmarena.com/huawei_mate_x8_5g-15022.php",
+   "at": "2026-12-07",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (865 كلمة، والمطلوب 900+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
   }
  ]
 }
