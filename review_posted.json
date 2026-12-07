@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Snapdragon 8 Elite Extreme Gen 6 vs Dimensity 9600 Pro: Specs and Benchmarks - Gizmo Times",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOFNiaTl3X3FDS19IMDJxaEdhNUUxMXBuQ2hob2p0ODcwRlR0TXNWanVDX0lzRTREV0xkRExjSm9JeWt5SmF5VFR4V0M0cUVaeEo1WU1Ydmd1NVlHX3M3YjFBaUg4bFpmV1FKZlV6Tm9BOFZyVGpUYS1uUEFjN0NwaHhCb3d3N3ZtRWxoTE1BLXJVaGVfWVppTEt3WENkZ1E?oc=5",
-   "at": "2026-11-30",
-   "ok": false,
-   "reason": "Phone 'snapdragon 8' already covered in: موتورولا تحيي سلسلة Moto One بهاتف خارق بمعالج Snapdragon 8 Gen 5"
-  },
-  {
    "title": "ثورة 240Hz في الهواتف: 4 شركات صينية تختبر طفرة الشاشات القادمة",
    "cand_title": "240Hz Smartphone Display: 4 Chinese Makers Test - shattered.io",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWHVsaTc0bE1aLU9sbVFoNUdtVXhURkZ6NnU4elNCRk1ieTU3UGUyTzEzVFJMZXBITXI3cUN2MkZwbjlhVGR1Q2l6RXpHZnVLOFJpdDRzMHNVZkxyd1FCSmdyY3FrdmxuWkR6T25ZVTJxeGwtbXRIMkowNU9LQmpYRzVHYndNN1VtMElRbWZKbUgxMllhaFpHa2cyZ0lPb0VO?oc=5",
@@ -3208,6 +3201,15 @@
    "at": "2026-12-07",
    "ok": false,
    "reason": "Model code [18] with variants set() already covered in: شاومي 18 ينطلق رسمياً 10 ديسمبر بمواصفات ثورية وبطارية ضخمة"
+  },
+  {
+   "title": "Huawei Mate X8 vs HMD Rise",
+   "url": "https://www.gsmarena.com/huawei_mate_x8_5g-15022.php||https://www.gsmarena.com/hmd_rise-15113.php",
+   "at": "2026-12-07",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (710 كلمة، والمطلوب 900+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
   }
  ]
 }
