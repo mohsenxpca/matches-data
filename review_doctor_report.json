@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-06 13:29:16",
+  "timestamp": "2026-12-07 15:19:13",
   "dry_run": false,
-  "scanned": 618,
-  "repaired": 1,
+  "scanned": 619,
+  "repaired": 0,
   "fixes": {
     "broken_links": 0,
     "boilerplate_stripped": 0,
-    "widgets_cleaned": 1,
+    "widgets_cleaned": 0,
     "sources_named": 0,
     "captions_cleaned": 0,
     "titles_fixed": 0,
@@ -17,14 +17,5 @@
   },
   "thin_posts_count": 0,
   "thin_posts": [],
-  "details": [
-    {
-      "id": "9048354011441306857",
-      "title": "أفضل أغطية حماية لهواتف Pixel 11: تجربة عملية مع خيارات Bellroy",
-      "url": "https://www.review-mobile.com/2026/12/best-pixel-11-series-cases-review.html",
-      "fixes": [
-        "Removed misplaced phone price/CTA/poll widgets from news post"
-      ]
-    }
-  ]
+  "details": []
 }
