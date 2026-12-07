@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "Samsung’s first humanoid robot could get a (literal) hand from its Galaxy foldable engineering",
-   "url": "https://www.androidauthority.com/samsung-humanoid-robot-ces-2027-3736373/",
-   "at": "2026-11-30",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (657 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
    "title": "Samsung's Galaxy S25 series could face a US sales ban over a camera patent - Android Authority",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBlTC1nS3hvRHFZMjlwenJqU2JQWlRPU0FhX3Nncl9icUsxTXJkN0x4UDMxc2tWSDNQN2hrXzZXUUREOFFUbTh2NUlSTVJwRjg4QXREVWZreW5ydXNQTzVuVTQ0TFZWNkR4dW5pZ2JWUVNORGxGazNiejk2UWlwUQ?oc=5",
    "at": "2026-11-30",
@@ -3218,6 +3209,17 @@
    "reason": [
     "طول المقال قصير (576 كلمة، والمطلوب 900+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
+  },
+  {
+   "title": "مراجعة Motorola Razr Flex 27: المواصفات الكاملة والسعر والتقييم الشامل",
+   "cand_title": "Motorola Razr Flex 27",
+   "url": "https://www.gsmarena.com/motorola_razr_flex_5g-14975.php",
+   "raw_photo": "https://fdn2.gsmarena.com/vv/pics/motorola/motorola-razr-flex-27-0.jpg",
+   "post_url": "https://www.review-mobile.com/2026/12/motorola-razr-flex-27-review.html",
+   "at": "2026-12-07T17:47:51+02:00",
+   "ok": true,
+   "kind": "review",
+   "brand": "موتورولا"
   }
  ]
 }
