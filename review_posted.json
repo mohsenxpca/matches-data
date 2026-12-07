@@ -1,17 +1,6 @@
 {
  "done": [
   {
-   "title": "كيف تطورت أسعار هواتف أوبو بين 2016 و2026؟ مفاجأة الك تكتشفها",
-   "cand_title": "How Much Would It Cost To Buy An Oppo Phone In 2016 Vs. 2026? - BGR",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQX3laQklqVUVaNDc3SEpHaFd1YlpzTy03NkxEb3M4NUtEY1RKdWZfQi1vLUhUZVBNdHI1S1pjWW1qS0U4QndFRmVJeDJ0d1REcndTeTZrQjVlX2NCSm0wbFcyckotTFdxRlU5SG1JMG44QTdPeV9VVDRvT3JGRTZsLWlvcW1RZw?oc=5",
-   "raw_photo": "https://www.bgr.com/img/gallery/how-much-would-it-cost-to-buy-an-oppo-phone-in-2016-vs-2026/l-intro-1795638050.jpg",
-   "post_url": "https://www.review-mobile.com/2026/11/oppo-phone-prices-2016-vs-2026.html",
-   "at": "2026-11-30T01:51:31+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "اوبو"
-  },
-  {
    "title": "Samsung Galaxy S25 series faces a sales ban in the US",
    "url": "https://www.gsmarena.com/samsung_galaxy_s25_series_faces_a_sales_ban_in_the_us-news-75689.php",
    "at": "2026-11-30",
@@ -3206,6 +3195,15 @@
    "at": "2026-12-07",
    "ok": false,
    "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "Flagship phones could lose 24GB RAM option as SK hynix reportedly halts production - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYVN5bUdndFFrekdMZlBuSGxZWFVpa01OeGg5SElkYjRQMXp3alU2TzhxMVR4Qjl2U3NLYjVnRFhxX29IT3dCaC1rajF2ai1SU0hVZ2tMaTZSLVZkRlYydWxXbVIxT21xQ0c2VUk1UVFPQWltSGQzTnVIMWFPaGlEaF8ybjYwNngyMC11T1NPcFJFOTJhWlYybmdBWThkZ2VxR1Z4STluZTc4RHhsX0V3bVFJZGNsVms3clE0ejJVODVJdUNnUFE?oc=5",
+   "at": "2026-12-07",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (506 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
   }
  ]
 }
