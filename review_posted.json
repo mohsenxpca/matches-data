@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Samsung's Galaxy S25 series could face a US sales ban over a camera patent - Android Authority",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBlTC1nS3hvRHFZMjlwenJqU2JQWlRPU0FhX3Nncl9icUsxTXJkN0x4UDMxc2tWSDNQN2hrXzZXUUREOFFUbTh2NUlSTVJwRjg4QXREVWZreW5ydXNQTzVuVTQ0TFZWNkR4dW5pZ2JWUVNORGxGazNiejk2UWlwUQ?oc=5",
-   "at": "2026-11-30",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['sales', 'patent', 'face', 'could']"
-  },
-  {
    "title": "Honor X90 Pro Max leak reveals 13,500mAh cell, 6.96-inch 1.5K screen, and launch timeframe",
    "url": "https://www.gizmochina.com/2026/11/30/honor-x90-pro-max-leak-reveals-13500mah-cell-6-96-inch-1-5k-screen-and-launch-timeframe/",
    "at": "2026-11-30",
@@ -3220,6 +3213,13 @@
    "ok": true,
    "kind": "review",
    "brand": "موتورولا"
+  },
+  {
+   "title": "Xiaomi 18",
+   "url": "https://www.gsmarena.com/xiaomi_18-15118.php",
+   "at": "2026-12-07",
+   "ok": false,
+   "reason": "Model code [18] with variants set() already covered in: شاومي 18 ينطلق رسمياً 10 ديسمبر بمواصفات ثورية وبطارية ضخمة"
   }
  ]
 }
