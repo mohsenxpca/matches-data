@@ -1,23 +1,6 @@
 {
  "done": [
   {
-   "title": "Samsung may not rename One UI to Galaxy OS anytime soon",
-   "url": "https://www.sammobile.com/news/samsung-not-rename-one-ui-10-galaxy-os/",
-   "at": "2026-11-30",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (646 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)",
-    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
-   ]
-  },
-  {
-   "title": "Google Pixel 11 vs. Pixel 10 - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOT3R5b2FFSEJqVmtCSVdnNk52ZGwtUVhOck0yZXZOSHFQZlpRZFpVSE9jb19HQXlNdG83TzBjaE9ISDVfb04tNzBGX2NIZUVINHFCNlowOE9ldHBqNFNSelAzTTRxcTFKTUxvdFhJdGo0MjJZT2xjV0lVTXF6ODNDemdaUnRaLXpkRDE2bDQ5clU2dzhl?oc=5",
-   "at": "2026-11-30",
-   "ok": false,
-   "reason": "Phone 'pixel 11' already covered in: مراجعة Pixel 11 2026: مواصفات وسعر بيكسل 11"
-  },
-  {
    "title": "Deal: Save big on the Google Pixel 11 Pro Fold during Black Friday at Amazon UK - GSMArena.com news - GSMArena.com",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRzZsZFY2LVc4cHFfZ0pLVWlOWmtFS3NiWFB5RmpaUmR1djRwS3llbHQ2Ym11UDhXTUFraHpPQ1dQSkt0RDE2Z3ktQ0kwNXloNERsbkkteFFvNnVZUG10Rm1LZDdRdGhWS1JlWUlSN1B3Y19hSkk2aUlweDM0bUstNTNIeXlUbV94WXpRXzZNQ3QzVFBCdEM3aTV3UGJQM1ZTS1VSeWpVUWtUWEZVSWpDQU5Gd3l1a0EtRHfSAbYBQVVfeXFMUFJaeEZoeE5kVk10U2lRU1ZtbjBLYmgwNVBMMFU5cUhMYnhSWkE3d3dDdUkzeUV3dHlwQjlvaFJRQ3RncTYzR0NFYkpiYXZDVmtKN3UtcGttd0h2UkVLUDN3MzMzZnFESlBfbmcyQ0gwbVI5ZjR0RzFTbTFXZmpDMlp2TzMwQmRlWF9Gai1HYmQ4LS15cmRWdFJfY1EzSW1fYWFJRGliWENsUWpHbGthTG5DVVV3V0E?oc=5",
    "at": "2026-11-30",
@@ -3209,6 +3192,23 @@
     "العنوان قصير جداً أو غير مكتمل",
     "طول المقال قصير (0 كلمة، والمطلوب 900+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
     "المقال يجب أن يحتوي على عناوين فرعية <h2>"
+   ]
+  },
+  {
+   "title": "vivo S70 vs vivo iQOO 16s",
+   "url": "https://www.gsmarena.com/vivo_s70_5g-15119.php||https://www.gsmarena.com/vivo_iqoo_16s_5g-15115.php",
+   "at": "2026-12-07",
+   "ok": false,
+   "reason": "Phone '16s' already covered in: مراجعة vivo iQOO 16s: تحليل شامل للمواصفات، السعر، والتقييم النهائي"
+  },
+  {
+   "title": "itel A300+",
+   "url": "https://www.gsmarena.com/itel_a300+-15008.php",
+   "at": "2026-12-07",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (789 كلمة، والمطلوب 900+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "العنوان مكرر أو قريب جداً من مقال منشور: مراجعة شاملة لهاتف vivo Y11s: المواصفات، السعر، المميزات والعيوب"
    ]
   }
  ]
