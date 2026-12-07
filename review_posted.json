@@ -1,31 +1,6 @@
 {
  "done": [
   {
-   "title": "ثورة 240Hz في الهواتف: 4 شركات صينية تختبر طفرة الشاشات القادمة",
-   "cand_title": "240Hz Smartphone Display: 4 Chinese Makers Test - shattered.io",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWHVsaTc0bE1aLU9sbVFoNUdtVXhURkZ6NnU4elNCRk1ieTU3UGUyTzEzVFJMZXBITXI3cUN2MkZwbjlhVGR1Q2l6RXpHZnVLOFJpdDRzMHNVZkxyd1FCSmdyY3FrdmxuWkR6T25ZVTJxeGwtbXRIMkowNU9LQmpYRzVHYndNN1VtMElRbWZKbUgxMllhaFpHa2cyZ0lPb0VO?oc=5",
-   "raw_photo": "https://shattered.io/wp-content/uploads/2026/11/240hz-smartphone-displays-four-chinese-makers-csot-tianma-boe-visionox-nov-29-img13.webp",
-   "post_url": "https://www.review-mobile.com/2026/11/240hz-smartphones-display-chinese-tech.html",
-   "at": "2026-11-30T06:32:30+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "اخرى"
-  },
-  {
-   "title": "The iPhone Air 2 won't bring the upgrades everyone is hoping for - Reader comments - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9DeUN4MTRjQWZ6QUF1dWRvS1dnelA5b2swVXkxclBHQzZ4bnVTWV9CMGdxeFlJRkpEU2NkZFUwUk5XYnNHd0tPSDhoYkphSWVkZDZN?oc=5",
-   "at": "2026-11-30",
-   "ok": false,
-   "reason": "Phone 'air 2' already covered in: موعد إطلاق iPhone 18 و iPhone Air 2: تسريبات تكشف خطة أبل الجديدة"
-  },
-  {
-   "title": "Google Pixel 11 vs. Pixel 10",
-   "url": "https://www.gsmarena.com/pixel_11_vs_pixel_10_battery_camera_price_compared-news-75373.php",
-   "at": "2026-11-30",
-   "ok": false,
-   "reason": "Phone 'pixel 11' already covered in: مراجعة Pixel 11 2026: مواصفات وسعر بيكسل 11"
-  },
-  {
    "title": "Samsung Galaxy A57 - Full phone specifications - GSMArena.com",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE92SkprNjhrdGFQaVJybXZpel9iVXlJUWo5cmRYUFc0OERWQWlvMEpLa25BeXRyblNHYURtV0FGRGxyV090RjF3S2tlNV9EZ0FFZDVWQ2VEeFFVSmNoZ1F5bnBvVng?oc=5",
    "at": "2026-11-30",
@@ -3210,6 +3185,31 @@
    "reason": [
     "طول المقال قصير (710 كلمة، والمطلوب 900+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
+  },
+  {
+   "title": "Xiaomi 18 vs vivo S70",
+   "url": "https://www.gsmarena.com/xiaomi_18_5g-15118.php||https://www.gsmarena.com/vivo_s70_5g-15119.php",
+   "at": "2026-12-07",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (760 كلمة، والمطلوب 900+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "vivo S70 vs vivo V80 FE",
+   "url": "https://www.gsmarena.com/vivo_s70_5g-15119.php||https://www.gsmarena.com/vivo_v80_fe_5g-15061.php",
+   "at": "2026-12-07",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (588 كلمة، والمطلوب 900+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "vivo S70",
+   "url": "https://www.gsmarena.com/vivo_s70_5g-15119.php",
+   "at": "2026-12-07",
+   "ok": false,
+   "reason": "Model code [s70] with variants set() already covered in: مراجعة هاتف vivo S70: المواصفات الكاملة والتحليل الشامل للكاميرات"
   }
  ]
 }
