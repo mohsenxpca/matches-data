@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Samsung ends free foldable screen protector replacements starting December 1, also raises the cost",
-   "url": "https://www.gizmochina.com/2026/11/30/samsung-ends-free-foldable-screen-protector-replacements-starting-december-1-also-raises-the-cost/",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['protector', 'ends', 'free', 'replacements']"
-  },
-  {
    "title": "Deals: here are the top smartphone offers from Amazon's Cyber Monday",
    "url": "https://www.gsmarena.com/deals_here_are_the_top_smartphone_offers_from_amazons_cyber_monday-news-75700.php",
    "at": "2026-12-01",
@@ -3219,6 +3212,16 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (437 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Samsung Galaxy A58 renders show the Key Island is gone",
+   "url": "https://www.gizmochina.com/2026/12/08/samsung-galaxy-a58-renders-show-the-key-island-is-gone/",
+   "at": "2026-12-08",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (533 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
    ]
   }
  ]
