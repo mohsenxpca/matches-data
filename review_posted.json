@@ -1,20 +1,6 @@
 {
  "done": [
   {
-   "title": "Deals: here are the top smartphone offers from Amazon's Cyber Monday",
-   "url": "https://www.gsmarena.com/deals_here_are_the_top_smartphone_offers_from_amazons_cyber_monday-news-75700.php",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['monday', 'deals', 'cyber']"
-  },
-  {
-   "title": "Deals: Amazon's Black Friday deals are ending, but you still have time to pick up a new phone",
-   "url": "https://www.gsmarena.com/deals_amazons_black_friday_deals_are_ending_but_you_still_have_time_to_pick_up_a_new_phone-news-75699.php",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['friday', 'black', 'amazon']"
-  },
-  {
    "title": "Deals: Black Friday Week is ending, here's your last shot at Amazon's best smartphone deals",
    "url": "https://www.gsmarena.com/deals_black_friday_week_is_ending_heres_your_last_shot_at_amazons_best_smartphone_deals-news-75697.php",
    "at": "2026-12-01",
@@ -3222,6 +3208,24 @@
    "reason": [
     "طول المقال قصير (533 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
     "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
+   ]
+  },
+  {
+   "title": "iQOO 16 and iQOO 16s get an official January 7 launch date",
+   "url": "https://www.gizmochina.com/2026/12/08/iqoo-16-16s-january-7-launch-teaser/",
+   "at": "2026-12-08",
+   "ok": false,
+   "reason": "Phone '16s' already covered in: مراجعة vivo iQOO 16s: تحليل شامل للمواصفات، السعر، والتقييم النهائي"
+  },
+  {
+   "title": "Vivo X500s tipped with Dimensity 9600 Pro and 8,000mAh-class battery",
+   "url": "https://www.gizmochina.com/2026/12/08/vivo-x500s-leak-dimensity-9600-pro-8000mah-battery/",
+   "at": "2026-12-08",
+   "ok": false,
+   "reason": [
+    "العنوان قصير جداً أو غير مكتمل",
+    "طول المقال قصير (0 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "المقال يجب أن يحتوي على عناوين فرعية <h2>"
    ]
   }
  ]
