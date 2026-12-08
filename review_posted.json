@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Realme 17 Ultra Specs and Design Surface in New Leak - hi-Tech.ua",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTXBVZFo4M09Ob3JyamNPc0ZLT1VwZzRoUkl2dkZESWI0a3lzaWZVWE9XQTdDSlN3RUFzWGZ3c09zbE9OaWxCQzhWNGt4T2l6bVM5N25pUEFxZm9fWlIyalo5S3ZBYzBYNV9pRHdPT0NuaXJuTXpweU1fNEFRbFlMZ0l3?oc=5",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
    "title": "OnePlus Turbo 6Xs smartphone gets a 7,000 mAh battery and 144 Hz display - mobidevices.com",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9GaW1oS055VThRekhwM3dBN3dpdFF1NG9NT1hrV0pfNVBMOTIwT1FmeVFoSi0wZldQa2s4Z1hxMXZCX2hJMTNRdk5FRFhDUjdNSUdDdVpNTQ?oc=5",
    "at": "2026-12-01",
@@ -3231,6 +3224,15 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (502 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "The first OnePlus phone with a 10,000mAh battery could arrive as soon as this month",
+   "url": "https://www.androidauthority.com/oneplus-turbo-7-10000-mah-battery-3743898/",
+   "at": "2026-12-08",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (528 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
