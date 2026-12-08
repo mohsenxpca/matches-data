@@ -1,17 +1,6 @@
 {
  "done": [
   {
-   "title": "هاتف TCL الجديد لـ 5G: المتانة الخارقة وأبرز المواصفات",
-   "cand_title": "هاتف جديد من TCL لشبكات الجيل الخامس.. ما مواصفاته ومميزاته؟",
-   "url": "https://www.masrawy.com/news/tech-reports/details/2026/12/1/3087192/%D9%87%D8%A7%D8%AA%D9%81-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%85%D9%86-tcl-%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%8A%D9%84-%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3-%D9%85%D8%A7-%D9%85%D9%88%D8%A7%D8%B5%D9%81%D8%A7%D8%AA%D9%87-%D9%88%D9%85%D9%85%D9%8A%D8%B2%D8%A7%D8%AA%D9%87-",
-   "raw_photo": "https://media.gemini.media/img/large/2026/12/1/2026_12_1_3_25_30_204.webp",
-   "post_url": "https://www.review-mobile.com/2026/12/tcl-new-5g-phone-specs-features.html",
-   "at": "2026-12-01T03:36:29+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "اخرى"
-  },
-  {
    "title": "Lenovo Yoga Slim 7x with Snapdragon X2 Plus and OLED display drops to $696",
    "url": "https://www.gizmochina.com/2026/12/01/lenovo-yoga-slim-7x-with-snapdragon-x2-plus-and-oled-display-drops-to-696/",
    "at": "2026-12-01",
@@ -3239,6 +3228,13 @@
    "at": "2026-12-09",
    "ok": false,
    "reason": "Recent story overlap on key terms ['2027', 'most', 'production']: سامسونج تراهن على Galaxy Z Fold 9 كأكثر هواتفها القابلة للطي مبيعاً"
+  },
+  {
+   "title": "Realme 17 Ultra officially teased as brand announces new slogan - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1COHJKVWNfWWlwaDVQWEdXNnNjSU1IUDVxZVZCMmtQcV84Z1NrWEpUNjE0b0VhbnhkYl9qek4xczFNOHFzVGxfQ0RKSUxqYXlHV25FWjk5V083bTNza3dtT3ZZSlQxVE1vcWN5MFhGWHBMeUpER2pZUXQ5bS3SAXhBVV95cUxQbU5OWTZpZ09hQ0VtM3YwMnk4OUVNNGhncDhaNVBHckRseUpxVWdXMWhPNVVNRFZTM1JoSXBOeGJjby1mSmxFMUZ3b0tyQmptbzNKTVJlUTZnU2liQnlPWlNCSkR0VGVBMmt5a2NzSmM5VksyS1V2TUs?oc=5",
+   "at": "2026-12-09",
+   "ok": false,
+   "reason": "out_of_phone_scope"
   }
  ]
 }
