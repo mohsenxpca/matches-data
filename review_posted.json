@@ -1,27 +1,6 @@
 {
  "done": [
   {
-   "title": "Honor X90 Pro Max specifications and launch timeline leak - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbFFkUV81X19TTVo2SzltYmt2OE52X3ZSREt0N0U3V2treEQ0RGRmZUFfQWJTdHpEX3hobGdDdlJsb25SRndsUlEwOG5OM21IMnNLZXd4VlNzZEVCOHoxR001bTdSdFhYM0Nsb1U0dnZSVTgtMnpSbXB5eVVRYnBqU2hYNTUxVVlwZ2xVck9oTlRlR0Y3aVNxR0VkYTBuQQ?oc=5",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (381 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)",
-    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
-   ]
-  },
-  {
-   "title": "مواصفات Apple iPhone Air الكاملة وأبرز مزاياه التقنية",
-   "cand_title": "Apple iPhone Air - Full phone specifications - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XRTZhbzlTQ05vYkVxQ2tmWDkxX0xueVUwRzBsWFNZNTVfYW5lbWZCUktlbEt0QkthN1o2NFRKcFVrb0htdlA5Q2hxcVl2VDNNVUdKY21uVnlURDN1dlBSdjFkQWE?oc=5",
-   "raw_photo": "https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-air-1.jpg",
-   "post_url": "https://www.review-mobile.com/2026/12/apple-iphone-air-full-specifications.html",
-   "at": "2026-12-01T00:36:45+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "أبل"
-  },
-  {
    "title": "iPhone 18 and iPhone 18e may share more of their build than expected",
    "url": "https://www.gsmarena.com/iphone_18_and_iphone_18e_may_share_more_of_their_build_than_expected-news-75706.php",
    "at": "2026-12-01",
@@ -3237,6 +3216,20 @@
    "at": "2026-12-08",
    "ok": false,
    "reason": "Recent story overlap on key terms ['flex', 'motorola', 'razr']: مراجعة Motorola Razr Flex 27: المواصفات الكاملة والسعر والتقييم الشامل"
+  },
+  {
+   "title": "vivo iQOO 16s vs vivo S70",
+   "url": "https://www.gsmarena.com/vivo_iqoo_16s_5g-15115.php||https://www.gsmarena.com/vivo_s70_5g-15119.php",
+   "at": "2026-12-08",
+   "ok": false,
+   "reason": "Phone '16s' already covered in: مراجعة vivo iQOO 16s: تحليل شامل للمواصفات، السعر، والتقييم النهائي"
+  },
+  {
+   "title": "itel A300+ vs Motorola Edge 70 Neo",
+   "url": "https://www.gsmarena.com/itel_a300+-15008.php||https://www.gsmarena.com/motorola_edge_70_neo_5g-15040.php",
+   "at": "2026-12-08",
+   "ok": false,
+   "reason": "Phone 'edge 70 neo' already covered in: سعر ومواصفات Motorola Edge 70 Neo رسميًا.. كشف التفاصيل الكاملة"
   }
  ]
 }
