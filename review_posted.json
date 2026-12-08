@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Samsung launches a more affordable Galaxy Book 6 variant",
-   "url": "https://www.sammobile.com/news/samsung-launches-more-affordable-galaxy-book-6-variant/",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
    "title": "Motorola’s Razr Ultra 2025 is half price at a record-low $649.99",
    "url": "https://www.androidauthority.com/motorola-razr-ultra-2025-deal-cyber-monday-3741428/",
    "at": "2026-12-01",
@@ -3237,6 +3230,17 @@
    "at": "2026-12-08",
    "ok": false,
    "reason": "Recent story overlap on key terms ['color', 'debut', 'december', 'option']: شاومي 18 ينطلق رسمياً 10 ديسمبر بمواصفات ثورية وبطارية ضخمة"
+  },
+  {
+   "title": "Samsung Galaxy A58 renders leak - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aM2llRC15QTdDSm5tTTlhM1YzT3NNSUhZdUVSeHVobWNUYnBOX1dSdzAyQzFhOUZuNFp2V215NGwzbTZxZjRJY0dUVU5tNklDNnJ2WWNYandTSXRBMktISmtKaGg0cGN2TmhhNEZSVGFkQ2J2R0w1eUllSdIBd0FVX3lxTFBCN084SEtQbDBVR0FVTTZEYTliQTR3WFFXQ2ljaFBjdlJ2S3haV1ppcGh5cTJVcVg2Y1AzM0V3M2Ridi1jd3pMT2Y5VHdJMFNlNDktTXc5WlI0UDdUOVpnSGx5VnlaLTBrZmdjOXdlNWtrNS1tcHhJ?oc=5",
+   "at": "2026-12-08",
+   "ok": false,
+   "reason": [
+    "العنوان قصير جداً أو غير مكتمل",
+    "طول المقال قصير (0 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "المقال يجب أن يحتوي على عناوين فرعية <h2>"
+   ]
   }
  ]
 }
