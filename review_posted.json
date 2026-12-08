@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "Honor X90 Pro Max specifications and launch timeline leak",
-   "url": "https://www.gsmarena.com/honor_x90_pro_max_specifications_and_launch_timeline_leak-news-75692.php",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (653 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
    "title": "New Galaxy A35 update brings November 2026 security patch",
    "url": "https://www.sammobile.com/news/new-galaxy-a35-update-brings-november-2026-security-patch/",
    "at": "2026-12-01",
@@ -3228,6 +3219,17 @@
   {
    "title": "Samsung Galaxy A58 renders leak",
    "url": "https://www.gsmarena.com/samsung_galaxy_a58_renders_leak-news-75808.php",
+   "at": "2026-12-08",
+   "ok": false,
+   "reason": [
+    "العنوان قصير جداً أو غير مكتمل",
+    "طول المقال قصير (0 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "المقال يجب أن يحتوي على عناوين فرعية <h2>"
+   ]
+  },
+  {
+   "title": "ما مواصفات ومميزات هاتف موتورولا الجديد؟",
+   "url": "https://www.masrawy.com/news/tech-reports/details/2026/12/8/3090749/%D9%85%D8%A7-%D9%85%D9%88%D8%A7%D8%B5%D9%81%D8%A7%D8%AA-%D9%88%D9%85%D9%85%D9%8A%D8%B2%D8%A7%D8%AA-%D9%87%D8%A7%D8%AA%D9%81-%D9%85%D9%88%D8%AA%D9%88%D8%B1%D9%88%D9%84%D8%A7-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF-",
    "at": "2026-12-08",
    "ok": false,
    "reason": [
