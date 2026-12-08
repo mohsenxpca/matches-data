@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Deals: Black Friday Week is ending, here's your last shot at Amazon's best smartphone deals",
-   "url": "https://www.gsmarena.com/deals_black_friday_week_is_ending_heres_your_last_shot_at_amazons_best_smartphone_deals-news-75697.php",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['friday', 'black', 'amazon']"
-  },
-  {
    "title": "Samsung drops free Galaxy Z screen protector replacements in US",
    "url": "https://www.gsmarena.com/samsung_drops_free_galaxy_z_screen_protector_replacements_in_us-news-75693.php",
    "at": "2026-12-01",
@@ -3220,6 +3213,17 @@
   {
    "title": "Vivo X500s tipped with Dimensity 9600 Pro and 8,000mAh-class battery",
    "url": "https://www.gizmochina.com/2026/12/08/vivo-x500s-leak-dimensity-9600-pro-8000mah-battery/",
+   "at": "2026-12-08",
+   "ok": false,
+   "reason": [
+    "العنوان قصير جداً أو غير مكتمل",
+    "طول المقال قصير (0 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "المقال يجب أن يحتوي على عناوين فرعية <h2>"
+   ]
+  },
+  {
+   "title": "Vivo S70 Flagship Edition tipped with Snapdragon 8s Gen 4 and 8,000mAh battery ahead of December 14 launch",
+   "url": "https://www.gizmochina.com/2026/12/08/vivo-s70-flagship-edition-leak-8000mah-battery-ultrasonic-fingerprint/",
    "at": "2026-12-08",
    "ok": false,
    "reason": [
