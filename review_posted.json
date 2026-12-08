@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Samsung drops free Galaxy Z screen protector replacements in US",
-   "url": "https://www.gsmarena.com/samsung_drops_free_galaxy_z_screen_protector_replacements_in_us-news-75693.php",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['protector', 'replacements', 'free', 'galaxy']"
-  },
-  {
    "title": "Honor X90 Pro Max specifications and launch timeline leak",
    "url": "https://www.gsmarena.com/honor_x90_pro_max_specifications_and_launch_timeline_leak-news-75692.php",
    "at": "2026-12-01",
@@ -3224,6 +3217,17 @@
   {
    "title": "Vivo S70 Flagship Edition tipped with Snapdragon 8s Gen 4 and 8,000mAh battery ahead of December 14 launch",
    "url": "https://www.gizmochina.com/2026/12/08/vivo-s70-flagship-edition-leak-8000mah-battery-ultrasonic-fingerprint/",
+   "at": "2026-12-08",
+   "ok": false,
+   "reason": [
+    "العنوان قصير جداً أو غير مكتمل",
+    "طول المقال قصير (0 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "المقال يجب أن يحتوي على عناوين فرعية <h2>"
+   ]
+  },
+  {
+   "title": "Samsung Galaxy A58 renders leak",
+   "url": "https://www.gsmarena.com/samsung_galaxy_a58_renders_leak-news-75808.php",
    "at": "2026-12-08",
    "ok": false,
    "reason": [
