@@ -1,16 +1,6 @@
 {
  "done": [
   {
-   "u": "https://www.youm7.com/story/2026/11/8/%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%8A%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%B9%D9%86-%D8%B6%D9%85-%D9%85%D8%AF%D8%B1%D8%A8-%D8%A3%D8%AC%D9%86%D8%A8%D9%8A-%D9%84%D9%84%D8%AC%D9%87%D8%A7%D8%B2-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%88%D9%86-%D9%84%D9%80-%D9%85%D8%B9%D8%AA%D9%85%D8%AF/7608900",
-   "t": "الزمالك يتراجع عن ضم مدرب أجنبي للجهاز المعاون لـ معتمد جمال",
-   "at": "2026-11-09",
-   "ok": false,
-   "reason": [
-    "الـ body 386 كلمة بس، لازم 530 على الأقل",
-    "الموضوع منشور مسبقاً (تطابق في الكيانات ({'معتمد', 'جمال'}) مع تشابه نصي مع: حسام حسن ومعتمد جمال ضمن قائمة الأفضل في أفريقيا 2026)"
-   ]
-  },
-  {
    "u": "https://www.elbalad.news/7173481",
    "t": "والد مودي شلاطة: ابني أهلاوي ولا مانع من ارتداء قميص الزمالك",
    "at": "2026-11-09",
@@ -3407,6 +3397,16 @@
     "الـ slug لازم 3-7 كلمات إنجليزي صغير بشرطات",
     "الوصف لازم 140-160 حرف"
    ]
+  },
+  {
+   "u": "https://news.google.com/rss/articles/CBMivgRBVV95cUxOdkw0eHNZNVZmMGpUV01JTVJkV2tjRXQ0UEVhQVpWN0J6RG15SXpYWVZSWElfTFU2OEp4MXVucHI5eXhoN3dZd3VsSnc1MldmTU9vM3FlcW1qaTZBU3JiTnBjZi1HMWp2cy1XQkZXb1ZrbkFmSUVETWdtcU0xVzV4U0pFRmdOWDVYT1V3UFRnTWRzcFBmRmZvWDFySi1fNUJqdTlBdHR3OTdXelJzTXc3NkZvMDhDRWo1T3Y0cHFMS2EwM0hxM3pFYkF6eVV4YTBrNElDTy1jaGdXUEk1aXY0b1JtdVJIeWVmaXVfMHNGNEQ0S3k1WkM2TmFpT054MzNLcndJQ0NaOTBTQVRyeGFVYjN3U1dsRTZGMkdtWlFCSHNZZFZKQVlvcFFnYkZQZS1UMjZaT21wSnBUeVdBd2kzb05fbW42ZEdZdUpzOEt2NHlPcnJFVEFRQXZPMWc3ejNQVXNhZE5FdjJrbTlZX01LcmZ6cFlKekltNU54MEVxTUhTVHc1RlFQanFZS0JVUDYwNmhiSHd0d21uMkItYm1jbG5ZMFpSWVBjOHJhbFFtMU1MUWhST1FCb1h2TnNXa0k4Nk04LTlldWhqSTZmWnZQbnJaLTgwczlOQzlHUmc2RkhQcU1fYmFxQXBRRkx0Qkg0U19GeHVSM3E1N3d5U25hYlA1YkxSQTItYmM3OTJ6Umt2aExjR05FMGdtcHpEczlmOEFIWk5MWU5NUFhrQzNxbzVVSUl4eEVueFJMNklB0gGPBUFVX3lxTE9PMVFhVXd1aXdweGY5VFY5XzUwMkkyanRqcFBSZEFnVzU1YW1FcEdhaXVuN2VQYWNIcV9hUVpHd0ZUNXVMaHR6Y05KcF9sS0hyS0NXUzBHd0hkM1hiZ2xKQktPdjhYQ2lDd250RnlUZlVMWlBPOWEyZnhuNFViZ0RmLVVTZ1NhblFHY1QyMFhRUlMxbjJ2MWZsYlJseU1kRzUzT0R2SFZ0MXAyenFoS0dhRU5iTTE1eXVEN3g3NjIxVnBRZlNlaFN1Q1hsYjdULVZEY0pkV1RJZ0NqNUt1RVE4RlhIVnFGdnVvY3VyYi05STRRZE02YnNtWGwwVGlKNzlDbTJzT183SHotOTF3NHowQy1EV0VJd1luenpKa0k3U19vWVpUZk9rVzNmMEJsYko3U21YX0xwN3VhdW1tTGV1ak9razFuRndjd0FDNXMtU0NVcjlBcjc1TlU4dVl4d0NkTFktdDI2ZmtLWkxsY0Q1LXpBNTRSMzdSYzZZeDNRbFFtUG5mWEVqUEFMR3V4YUhqRGhaYV9yU1BYRlh2WFd2VlBTM2Nhdml3LWQ3Rmdyck1RaFZkRHlVdjlqSWpiTFl3Rk5BR1dueFJKTWdUa2lOZ20xZmt5M3hNRDdwMnZpNy1jZjRnTzVvdk9LbURhQllzXzFwczhSR09aQ0NHV05IMURkTjJCRk1GVnNSOGNQSlMzYkhqZC1iQ3RxVS1UOXFqd0g0aVBUX1FRVTlPUlZzeWp2cnd5ekljS0VPZzZJRVgxV2wzSFYxbU53NDhqMktUWE41VXpiRHQ5dW1JZnJnRi15Z2ZDVlBhNWVrTnM2N0trTVc3dkY5ejl0V3hUZ2VMbkJ0OEtzbTB3TXVZenM?oc=5",
+   "t": "اختبار البرمجة على QUREO.. ماذا يحدث إذا تعطل الإنترنت أو المنصة لطلاب أولى ثانوي؟ - Masrawy",
+   "title": "امتحانات الصف الأول الثانوي: لا قلق من الأعطال التقنية",
+   "url": "https://www.egyptaway.com/2026/12/first-secondary-exams-technical.html",
+   "photo": "https://images.pexels.com/photos/2881229/pexels-photo-2881229.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
+   "at": "2026-12-08T08:47:59.132754+02:00",
+   "ok": true,
+   "type": "public_query"
   }
  ]
 }
