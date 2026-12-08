@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "Motorola’s Razr Ultra 2025 is half price at a record-low $649.99",
-   "url": "https://www.androidauthority.com/motorola-razr-ultra-2025-deal-cyber-monday-3741428/",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (505 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
    "title": "ميزة خطيرة بهواتف سامسونج تحذرك للنسخ الاحتياطي عند البلل",
    "cand_title": "Samsung Galaxy phones could start warning you to back up data when they get wet",
    "url": "https://www.androidauthority.com/samsung-water-backups-3741370/",
@@ -3240,6 +3231,15 @@
     "العنوان قصير جداً أو غير مكتمل",
     "طول المقال قصير (0 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
     "المقال يجب أن يحتوي على عناوين فرعية <h2>"
+   ]
+  },
+  {
+   "title": "Google officially ends software support for the Pixel 6 and Pixel 6 Pro",
+   "url": "https://www.androidauthority.com/google-pixel-6-pro-end-of-software-support-3743885/",
+   "at": "2026-12-08",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (378 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
