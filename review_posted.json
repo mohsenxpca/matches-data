@@ -1,20 +1,6 @@
 {
  "done": [
   {
-   "title": "Be extra careful with your foldable: Samsung is quietly killing its free screen protector replacement program - Android Central",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOa2pnMFBWVWkzdXczM000VmFlMG1zUUY1Mm1uaDhjUVY2SnVhZmZKUmhaQXFwc2RRQ1c2UFhqZWNVcG11dHJBT0NtRElWZmgzRm1WQWVweWJfbFI3aXZLN1Vab21LakdRNmE5MkFWNXE1Z2l5bEF4WkNDR2kwUkRtSzRPNF9HSUduRVVSOE5OSUo1d2tRV3FEMXFFbFVyNVY5Z0F4M0Z5SDd1VlBKc09CeERYbUc5dTMza3JubS1WUURTSFZlR2p4b1FLbkk3RzB4TTdwbUFYQllyQlBWM1YtM281MHlmYUV0RDBsNURjUzJzRUlUMlJZRnI4bzU1bmhu?oc=5",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['protector', 'foldable', 'free']"
-  },
-  {
-   "title": "OnePlus smartphone leaks with 9,000mAh battery and 120Hz display - Notebookcheck",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV3AxU29MOFNjNnBFS0NmOXhfTUFXU0JMalBtR0ZoMTlqQkNRUE9rMmhCX3J0QUtadjJaLVNtcHl2S1lFMFY2UU1ONldPNDZyNkkyTUxvajc5ZHNMOW05OTUtTk5IaWZoWkVUc01DZXFpTUZHUjRwWmpGdFVoc096Wk5XT256TEM1SXRFMVV4NUlsV2YxYUUxZnRDLUllc1pwdGQ3cU9iMnhuVTI1Mnc?oc=5",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
    "title": "Save $170 on the 256GB Samsung Galaxy A57 for Cyber Monday - Android Authority",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWDBDcF9XMDY5UzBiS2RNdVVaYkxDMnhMM1dMdkZvczVxYjZqR1AxcXJaZTNfdjhzS3NfUzV4M01mMWNrN3JNcUF0QjRKekU4d2NLbUhNRlhTWFBnMUFqR1B6aEE5SUNzZmVYMmd1eXpuR3hHQXVydjBEQ3ZyUGRNQXh0UlQ?oc=5",
    "at": "2026-12-01",
@@ -3234,6 +3220,22 @@
    "at": "2026-12-08",
    "ok": false,
    "reason": "Model code [16s] with variants set() already covered in: مراجعة vivo iQOO 16s: تحليل شامل للمواصفات، السعر، والتقييم النهائي"
+  },
+  {
+   "title": "iQOO 16s launches with Snapdragon 8s Gen 4 and a 7,650mAh battery, iQOO 16 tags along",
+   "url": "https://www.gizmochina.com/2026/12/08/iqoo-16s-launches-iqoo-16-malaysia-snapdragon-8s-gen-4/",
+   "at": "2026-12-08",
+   "ok": false,
+   "reason": "Phone '16s' already covered in: مراجعة vivo iQOO 16s: تحليل شامل للمواصفات، السعر، والتقييم النهائي"
+  },
+  {
+   "title": "Vote for our Reader’s Choice Award for the best phone of 2026! (Semi-Final Round)",
+   "url": "https://www.androidauthority.com/best-phone-2026-readers-choice-voting-3742678/",
+   "at": "2026-12-08",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (428 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
   }
  ]
 }
