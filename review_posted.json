@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "New Galaxy A35 update brings November 2026 security patch",
-   "url": "https://www.sammobile.com/news/new-galaxy-a35-update-brings-november-2026-security-patch/",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
    "title": "Samsung launches a more affordable Galaxy Book 6 variant",
    "url": "https://www.sammobile.com/news/samsung-launches-more-affordable-galaxy-book-6-variant/",
    "at": "2026-12-01",
@@ -3237,6 +3230,13 @@
     "طول المقال قصير (0 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
     "المقال يجب أن يحتوي على عناوين فرعية <h2>"
    ]
+  },
+  {
+   "title": "Xiaomi 18 to debut on December 10, new color option revealed - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY1gwNlAtVE5Fd3BiMkdWMEpoVkxpZVZXUUhvbmlfelpNSmJRUHhlM3kwSHJ4eGlKQjlMTXVRWjV1TlhxYmc3Y2x3SHlZSzktbDJNMUJPZHR3Zm9NTVduMnBjSENUSTljVnk2Q3BDUkRVeFNZMnEyS3hQUkR0SWJXajNPN1lTWHJIbXhUUnNHNFlMLVAxUWpVZUJRLWgwd9IBnAFBVV95cUxQZnltNnJueFpTWUlrWG9TMGwxZml3Q1FyMkU5ZWdQVXN0TmZrMkVySFNUakNsaUk0QVVtbWRCUnRFaUxBbE8wN3JXTXExeXFuZ2ZMR21zZkVzeEpuN1VTdmNOdDFYanlNLVp2czh1UHdIdDhYeW11QXg3c19KNUZMSFNuN0k1XzlLRVZFRHVTbmVpemM4RWtqMkZ6R1o?oc=5",
+   "at": "2026-12-08",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['color', 'debut', 'december', 'option']: شاومي 18 ينطلق رسمياً 10 ديسمبر بمواصفات ثورية وبطارية ضخمة"
   }
  ]
 }
