@@ -1,24 +1,6 @@
 {
  "done": [
   {
-   "title": "ميزة خطيرة بهواتف سامسونج تحذرك للنسخ الاحتياطي عند البلل",
-   "cand_title": "Samsung Galaxy phones could start warning you to back up data when they get wet",
-   "url": "https://www.androidauthority.com/samsung-water-backups-3741370/",
-   "raw_photo": "https://www.androidauthority.com/wp-content/uploads/2026/04/Galaxy-S26-Ultra-rock-background-scaled.jpeg",
-   "post_url": "https://www.review-mobile.com/2026/12/samsung-galaxy-wet-backup-warning.html",
-   "at": "2026-12-01T00:07:47+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "سامسونج"
-  },
-  {
-   "title": "Qualcomm to reportedly drop LPDDR6 support in next Snapdragon flagship - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ2dCWXdFcDlaR0ZpWTczY0pRY3VJdlB1ZnJjcUxEc2FHdzE1TWhzbXNVaVR3VTI5VEpmbExKVVhkMmEzbWF3bmp5Ym1pV1FLdHVIQmEtWTRKRk1lSk9XNGwtVXI2WDZQaHJzdEp2YnlSZTNVRVZ1QXA4YU40cl93dE8wX3EzQUxaVS1ZX1pNN2lGUHhfbnhQdkd2QWgtblA0R2JVZW5vRFVwb2J0WWpN?oc=5",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['support', 'drop', 'lpddr6', 'snapdragon']"
-  },
-  {
    "title": "Honor X90 Pro Max specifications and launch timeline leak - GSMArena.com",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbFFkUV81X19TTVo2SzltYmt2OE52X3ZSREt0N0U3V2treEQ0RGRmZUFfQWJTdHpEX3hobGdDdlJsb25SRndsUlEwOG5OM21IMnNLZXd4VlNzZEVCOHoxR001bTdSdFhYM0Nsb1U0dnZSVTgtMnpSbXB5eVVRYnBqU2hYNTUxVVlwZ2xVck9oTlRlR0Y3aVNxR0VkYTBuQQ?oc=5",
    "at": "2026-12-01",
@@ -3241,6 +3223,20 @@
    "reason": [
     "طول المقال قصير (378 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
+  },
+  {
+   "title": "vivo iQOO 16s vs Xiaomi 18",
+   "url": "https://www.gsmarena.com/vivo_iqoo_16s_5g-15115.php||https://www.gsmarena.com/xiaomi_18_5g-15118.php",
+   "at": "2026-12-08",
+   "ok": false,
+   "reason": "Phone '16s' already covered in: مراجعة vivo iQOO 16s: تحليل شامل للمواصفات، السعر، والتقييم النهائي"
+  },
+  {
+   "title": "vivo S70 vs Motorola Razr Flex 27",
+   "url": "https://www.gsmarena.com/vivo_s70_5g-15119.php||https://www.gsmarena.com/motorola_razr_flex_5g-14975.php",
+   "at": "2026-12-08",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['flex', 'motorola', 'razr']: مراجعة Motorola Razr Flex 27: المواصفات الكاملة والسعر والتقييم الشامل"
   }
  ]
 }
