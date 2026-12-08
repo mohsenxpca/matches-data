@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "OnePlus Turbo 6Xs smartphone gets a 7,000 mAh battery and 144 Hz display - mobidevices.com",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9GaW1oS055VThRekhwM3dBN3dpdFF1NG9NT1hrV0pfNVBMOTIwT1FmeVFoSi0wZldQa2s4Z1hxMXZCX2hJMTNRdk5FRFhDUjdNSUdDdVpNTQ?oc=5",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Phone '6xs' already covered in: OnePlus Turbo 6Xs: بطارية عملاقة وشاشة 144 هرتز بسعر مفاجئ"
-  },
-  {
    "title": "Be extra careful with your foldable: Samsung is quietly killing its free screen protector replacement program - Android Central",
    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOa2pnMFBWVWkzdXczM000VmFlMG1zUUY1Mm1uaDhjUVY2SnVhZmZKUmhaQXFwc2RRQ1c2UFhqZWNVcG11dHJBT0NtRElWZmgzRm1WQWVweWJfbFI3aXZLN1Vab21LakdRNmE5MkFWNXE1Z2l5bEF4WkNDR2kwUkRtSzRPNF9HSUduRVVSOE5OSUo1d2tRV3FEMXFFbFVyNVY5Z0F4M0Z5SDd1VlBKc09CeERYbUc5dTMza3JubS1WUURTSFZlR2p4b1FLbkk3RzB4TTdwbUFYQllyQlBWM1YtM281MHlmYUV0RDBsNURjUzJzRUlUMlJZRnI4bzU1bmhu?oc=5",
    "at": "2026-12-01",
@@ -3234,6 +3227,13 @@
    "reason": [
     "طول المقال قصير (528 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
+  },
+  {
+   "title": "iQOO 16s is official with a 7,650mAh battery, coming to India next month alongside the iQOO 16",
+   "url": "https://www.gsmarena.com/iqoo_16s_is_official_with_a_7650mah_battery_coming_to_india_next_month_alongside_the_iqoo_16-news-75810.php",
+   "at": "2026-12-08",
+   "ok": false,
+   "reason": "Model code [16s] with variants set() already covered in: مراجعة vivo iQOO 16s: تحليل شامل للمواصفات، السعر، والتقييم النهائي"
   }
  ]
 }
