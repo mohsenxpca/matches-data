@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Honor Magic8 Pro",
-   "url": "https://www.gsmarena.com/honor_magic8_pro-14231.php",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Model code [magic8] with variants {'pro'} found in review: مراجعة HONOR Magic8 Pro: تليفوتو 200 ميجابكسل وبطارية 7100 مللي أمبير وSnapdragon 8 Elite Gen 5"
-  },
-  {
    "title": "Phone scammers pose as police to rob elderly - eKathimerini.com",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZlFEV3BONXFqWnRzTjF0a1ZRYm91YndTckhEZnlFczBXTEs2d0NTLW5VMHgyRGo1dUpBYVRaSjk5aER1SU1Zd1lXX1d0Y2JlQXJuaHp4Z29LT0M2dHQtTnU3YkV6dTFHVGF5X05xZnVyQmtmX1RVZ05KRnhBcm9FbklOUml6cTd0bHFuSFVsSTQ?oc=5",
    "at": "2026-12-01",
@@ -3240,6 +3233,13 @@
    "ok": true,
    "kind": "news",
    "brand": "سامسونج"
+  },
+  {
+   "title": "vivo S70",
+   "url": "https://www.gsmarena.com/vivo_s70-15119.php",
+   "at": "2026-12-08",
+   "ok": false,
+   "reason": "Model code [s70] with variants set() already covered in: مراجعة هاتف vivo S70: المواصفات الكاملة والتحليل الشامل للكاميرات"
   }
  ]
 }
