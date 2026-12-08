@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "iPhone 18 and iPhone 18e may share more of their build than expected",
-   "url": "https://www.gsmarena.com/iphone_18_and_iphone_18e_may_share_more_of_their_build_than_expected-news-75706.php",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Phone 'iphone 18' already covered in: موعد إطلاق iPhone 18 و iPhone Air 2: تسريبات تكشف خطة أبل الجديدة"
-  },
-  {
    "title": "Realme 17 Ultra Specs and Design Surface in New Leak - hi-Tech.ua",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTXBVZFo4M09Ob3JyamNPc0ZLT1VwZzRoUkl2dkZESWI0a3lzaWZVWE9XQTdDSlN3RUFzWGZ3c09zbE9OaWxCQzhWNGt4T2l6bVM5N25pUEFxZm9fWlIyalo5S3ZBYzBYNV9pRHdPT0NuaXJuTXpweU1fNEFRbFlMZ0l3?oc=5",
    "at": "2026-12-01",
@@ -3230,6 +3223,15 @@
    "at": "2026-12-08",
    "ok": false,
    "reason": "Phone 'edge 70 neo' already covered in: سعر ومواصفات Motorola Edge 70 Neo رسميًا.. كشف التفاصيل الكاملة"
+  },
+  {
+   "title": "Realme 17 Ultra officially teased as brand announces new slogan",
+   "url": "https://www.gsmarena.com/realme_17_ultra_new_brand_slogan-news-75809.php",
+   "at": "2026-12-08",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (502 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
   }
  ]
 }
