@@ -1074,37 +1074,41 @@ def pick_random_schedule_time_12_to_21():
     return chosen
 
 
-def generate_dynamic_topic(existing_titles):
-    """Generates a brand-new, non-duplicate evergreen topic within the 7 allowed categories when static bank is finished."""
+def generate_dynamic_topic(existing_titles, state_done_ids=None):
+    """Generates a brand-new, non-duplicate evergreen topic within the allowed categories when static bank is finished."""
+    state_done_ids = state_done_ids or set()
     sample_titles = "\n".join(f"- {t}" for t in existing_titles[:150])
-    prompt = f"""أنت مخطط محتوى لموقع «ايجبتاوى». اقترح موضوعاً خدمياً جديداً واحداً فقط يبحث عنه المصريون يومياً في جوجل، ضمن أحد الأقسام السبعة التالية:
-1. أكواد ورصيد وتحويل فودافون كاش واتصالات وأورنج وWE
-2. أرقام خدمة العملاء (أمازون، فوري، اتصالات كاش، البنوك)
-3. شحن الألعاب في مصر (ببجي، فري فاير، فالورانت، كلاش، دومينو كافيه) بفودافون كاش وفوري والفيزا
-4. كلمات سر وأسرار ألعاب (GTA وغيرها)، وتحميل ألعاب كمبيوتر وموبايل من المتاجر الرسمية
-5. «أقرب ... من موقعي» (سوبر ماركت، مطعم، صيدلية، ATM)
-6. طرق ربح حقيقية من النت، مع التحذير من النصب
-7. شروحات (جيميل، واتساب، أسماء جروبات)
-
-بشرط ألا يكون مكرراً مع أي عنوان من العناوين المنشورة حالياً على الموقع:
+    extra_ban = ""
+    for _attempt in range(3):
+        prompt = f"""أنت مخطط محتوى لموقع «ايجبتاوى». اقترح موضوعاً عملياً جديداً واحداً فقط يبحث عنه المصريون يومياً في جوجل، في قسم «شروحات» أو «منوعات» (ابتعد تماماً عن فودافون كاش والحد الأقصى للتحويل والسحب لأنها منشورة بالفعل)، ضمن المجالات التالية:
+1. شروحات تطبيقات وخدمات رقمية (واتساب، جيميل، خرائط جوجل، جوجل درايف، أمان الحسابات، حماية الهاتف، تنظيم الملفات)
+2. أرقام خدمة العملاء والطرق الرسمية للتواصل مع الشركات (أمازون، نون، فوري، إنستاباي، شركات الشحن، شركات الإنترنت)
+3. شروحات وأدلة استخدام خدمات حكومية/رقمية يومية (مصر الرقمية، الاستعلامات، الفواتير، المواصلات)
+4. نصائح وأدلة عملية لحل مشاكل الموبايل والكمبيوتر والإنترنت المنزلي
+5. أدلة «أقرب ... من موقعي» واستخدام خرائط جوجل بذكاء في السفر والمشاوير
+6. نصائح شراء ذكية ومقارنات عامة (لابتوب، سماعات، شواحن، راوترات، أجهزة منزلية ذكية)
+{extra_ban}
+بشرط ألا يكون مكرراً أو مشابهاً لأي عنوان من العناوين المنشورة حالياً على الموقع:
 {sample_titles}
 
+ممنوع نهائياً السياسة أو الحروب أو الفن والغناء أو المراهنات أو التطبيقات المهكرة.
 التزم بالحقائق الرسمية فقط (ولو هناك رقم غير مؤكد اذكر «راجع الموقع الرسمي»).
 أرجع JSON صالح فقط بالشكل التالي:
 {{
   "id": "unique-english-id-2026",
   "title_hint": "عنوان الموضوع بالعربي 2026",
   "slug": "english-slug-4-to-6-words-2026",
-  "category": ["شروحات", "خدمات"],
-  "pool": "telecom",
-  "tool": "ussd_all_networks",
+  "category": ["شروحات", "منوعات"],
+  "pool": "tutorials",
+  "tool": "default",
   "keywords": ["كلمة 1", "كلمة 2"],
   "source_name": "اسم الجهة أو الموقع الرسمي",
   "source_url": "https://www.google.com",
   "facts": "ملخص الحقائق الرسمية المؤكدة فقط مع التنبيه على مراجعة الموقع الرسمي لأي تحديثات"
 }}"""
-    res = f.gemini(prompt)
-    if isinstance(res, dict) and res.get("title_hint") and res.get("facts"):
+        res = f.gemini(prompt)
+        if not (isinstance(res, dict) and res.get("title_hint") and res.get("facts")):
+            continue
         res.setdefault("id", f"dyn-guide-{int(time.time())}")
         res.setdefault("slug", f"egyptaway-guide-{int(time.time())}")
         res.setdefault("category", ["شروحات"])
@@ -1113,6 +1117,18 @@ def generate_dynamic_topic(existing_titles):
         res.setdefault("keywords", [res["title_hint"]])
         res.setdefault("source_name", "الموقع الرسمي للخدمة")
         res.setdefault("source_url", "https://www.tra.gov.eg")
+        # Hard guard against repeats (e.g. repeated Vodafone Cash transfer limit articles)
+        t_hint = str(res["title_hint"])
+        if "فودافون كاش" in t_hint and any(k in t_hint for k in ("الحد الأقصى", "تحويل", "سحب", "رصيد")):
+            extra_ban += f"\n- تم رفض الاقتراح '{t_hint}' لأنه مكرر مع فودافون كاش؛ اختر موضوعاً مختلفاً تماماً."
+            continue
+        if topic_already_covered(res, existing_titles, state_done_ids):
+            extra_ban += f"\n- تم رفض '{t_hint}' لتكراره؛ اقترح موضوعاً مختلفاً تماماً."
+            continue
+        is_dup, reason = f.is_semantic_duplicate(t_hint, existing_titles)
+        if is_dup:
+            extra_ban += f"\n- تم رفض '{t_hint}' ({reason})؛ اقترح موضوعاً مختلفاً تماماً."
+            continue
         return res
     return None
 
@@ -1139,6 +1155,18 @@ def main():
         return
 
     tok = None if is_dry else f.token()
+    if not is_dry and tok:
+        st = f.get_ea_today_status(tok)
+        if st["ok"]:
+            if st["total"] >= f.GLOBAL_EA_DAY_CAP:
+                print(f"Global daily cap reached ({st['total']}/{f.GLOBAL_EA_DAY_CAP}). Exiting early.")
+                return
+            if st["bucket_counts"].get("variety", 0) >= f.GLOBAL_EA_BUCKET_CAP:
+                print(f"Variety/Guides bucket already published today ({st['bucket_counts'].get('variety', 0)}/{f.GLOBAL_EA_BUCKET_CAP}). Exiting early.")
+                return
+            if st["gap_min"] is not None and st["gap_min"] < f.GLOBAL_EA_MIN_GAP_MIN:
+                print(f"Calm spacing active ({st['gap_min']:.0f}m < {f.GLOBAL_EA_MIN_GAP_MIN}m). Exiting early.")
+                return
     print("Fetching existing site posts to prevent duplication...")
     site_posts = f.site_posts(tok)
     existing_titles = [p["t"] for p in site_posts]
@@ -1156,7 +1184,7 @@ def main():
 
     if not selected_topic:
         print("All curated topics in bank have been covered! Generating a new non-duplicate topic via Gemini...")
-        selected_topic = generate_dynamic_topic(existing_titles)
+        selected_topic = generate_dynamic_topic(existing_titles, state_done_ids)
         if not selected_topic:
             print("Could not generate a new non-duplicate topic today; exiting without repeating.")
             return

@@ -121,15 +121,104 @@ _FRESH = {}  # access tokens last ~1 hour; long runs (slow Gemini) get a new one
 
 
 _IN_GATEKEEPER = False
-GLOBAL_EA_DAY_CAP = int(os.environ.get("EA_GLOBAL_DAY_CAP", "5"))
-GLOBAL_EA_MIN_GAP_MIN = int(os.environ.get("EA_GLOBAL_MIN_GAP_MIN", "180"))  # 3 hours minimum between ANY 2 Egyptaway posts
+GLOBAL_EA_DAY_CAP = int(os.environ.get("EA_GLOBAL_DAY_CAP", "8"))
+GLOBAL_EA_MIN_GAP_MIN = int(os.environ.get("EA_GLOBAL_MIN_GAP_MIN", "135"))  # 2h15m min gap (~3h avg across 24h for 8 posts)
+GLOBAL_EA_BUCKET_CAP = int(os.environ.get("EA_BUCKET_DAY_CAP", "1"))  # Strict 1 post/day per core bucket
+
+# 8 Core Egyptaway Buckets (Mohsen 2026-12-08: calm pace, max 8/day, at least 1/day per core bucket)
+EA_BUCKETS = {
+    "sports":   {"ar": "رياضة",          "primary": ["رياضة", "أخبار الكورة"]},
+    "services": {"ar": "خدمات",          "primary": ["خدمات"]},
+    "economy":  {"ar": "اقتصاد",         "primary": ["اقتصاد"]},
+    "phones":   {"ar": "هواتف",          "primary": ["هواتف"]},
+    "tech":     {"ar": "تقنية وتطبيقات", "primary": ["تقنية", "تطبيقات"]},
+    "games":    {"ar": "ألعاب",          "primary": ["ألعاب"]},
+    "money":    {"ar": "الربح",          "primary": ["الربح"]},
+    "variety":  {"ar": "منوعات وشروحات", "primary": ["شروحات", "منوعات"]},
+}
+
+_MENU_ONLY_LABELS = {"اندرويد", "أندرويد", "الذكاء الاصطناعى", "أخبار الكورة", "تحميل ألعاب"}
+_LABEL_TO_BUCKET = {
+    "رياضة": "sports", "أخبار الكورة": "sports", "مواعيد المباريات": "sports", "نتائج المباريات": "sports",
+    "خدمات": "services", "أخبار": "services", "وظائف": "services", "أسعار البنزين": "services", "إسكان": "services",
+    "اقتصاد": "economy",
+    "هواتف": "phones",
+    "تقنية": "tech", "تطبيقات": "tech", "الذكاء الاصطناعى": "tech", "اندرويد": "tech", "أندرويد": "tech",
+    "ألعاب": "games", "شحن الألعاب": "games", "تحميل ألعاب": "games",
+    "الربح": "money",
+    "منوعات": "variety", "شروحات": "variety",
+}
+
+
+def labels_to_bucket(labels):
+    """Map an Egyptaway post's Blogger labels to one of the 8 core buckets (primary section checked first)."""
+    if not labels:
+        return "variety"
+    if isinstance(labels, str):
+        labels = [labels]
+    for lb in labels:
+        s = str(lb or "").strip()
+        if s in _LABEL_TO_BUCKET and s not in _MENU_ONLY_LABELS:
+            return _LABEL_TO_BUCKET[s]
+    for lb in labels:
+        s = str(lb or "").strip()
+        if s in _LABEL_TO_BUCKET:
+            return _LABEL_TO_BUCKET[s]
+    return "variety"
+
+
+def get_ea_today_status(tok):
+    """Fetch today's Egyptaway live+scheduled posts and compute per-bucket counts, missing buckets, and gap."""
+    now = datetime.datetime.now(CAIRO)
+    today = now.date().isoformat()
+    bucket_counts = {k: 0 for k in EA_BUCKETS}
+    today_posts = []
+    latest_dt = None
+    items = []
+    r = requests.get(
+        f"https://www.googleapis.com/blogger/v3/blogs/{BLOG}/posts",
+        params={"status": ["live", "scheduled"], "maxResults": 250, "fetchBodies": "false"},
+        headers={"Authorization": "Bearer " + _FRESH.get(tok, tok)},
+        timeout=30,
+    )
+    if r.status_code == 200:
+        items = r.json().get("items", [])
+        for it in items:
+            pub = it.get("published")
+            if not pub:
+                continue
+            try:
+                dt_pub = datetime.datetime.fromisoformat(pub.replace("Z", "+00:00")).astimezone(CAIRO)
+            except Exception:
+                continue
+            if dt_pub.date().isoformat() == today:
+                today_posts.append(it)
+                bk = labels_to_bucket(it.get("labels", []))
+                bucket_counts[bk] = bucket_counts.get(bk, 0) + 1
+            if latest_dt is None or dt_pub > latest_dt:
+                latest_dt = dt_pub
+    gap_min = abs((now - latest_dt).total_seconds()) / 60.0 if latest_dt is not None else None
+    missing_buckets = [k for k in EA_BUCKETS if bucket_counts.get(k, 0) < GLOBAL_EA_BUCKET_CAP]
+    return {
+        "ok": r.status_code == 200,
+        "today": today,
+        "now": now,
+        "total": len(today_posts),
+        "today_posts": today_posts,
+        "bucket_counts": bucket_counts,
+        "missing_buckets": missing_buckets,
+        "latest_dt": latest_dt,
+        "gap_min": gap_min,
+        "items": items,
+    }
 
 
 def _egyptaway_gatekeeper(tok, body):
-    """Global site-wide gatekeeper protecting Egyptaway (blog 8325646053257070334) from:
-    1. Over-publishing (>5 posts/day across ALL automated scripts combined).
-    2. Burst publishing (<3 hours between any two posts, even if Cloudflare triggers multiple workflows at midnight).
-    3. Topic cannibalization (semantic duplicates against the last 300 live posts + broken '2025' titles/slugs).
+    """Global fair-share gatekeeper protecting Egyptaway (blog 8325646053257070334) from:
+    1. Over-publishing (>8 posts/day across ALL automated scripts combined).
+    2. Category monopoly (>1 post/day in any single core bucket so all 8 categories publish daily).
+    3. Burst publishing (<135 minutes between any two posts, ensuring calm ~3h average pacing across 24h).
+    4. Topic cannibalization (semantic duplicates against the last 250 live posts + broken '2025' titles/slugs).
     Exits cleanly with code 0 when blocked so GitHub Actions does not spam failure emails.
     """
     global _IN_GATEKEEPER
@@ -137,38 +226,21 @@ def _egyptaway_gatekeeper(tok, body):
         return
     _IN_GATEKEEPER = True
     try:
-        now = datetime.datetime.now(CAIRO)
-        today = now.date().isoformat()
-        r = requests.get(
-            f"https://www.googleapis.com/blogger/v3/blogs/{BLOG}/posts",
-            params={"status": ["live", "scheduled"], "maxResults": 250, "fetchBodies": "false"},
-            headers={"Authorization": "Bearer " + _FRESH.get(tok, tok)},
-            timeout=30,
-        )
-        if r.status_code == 200:
-            items = r.json().get("items", [])
-            today_posts = []
-            latest_dt = None
-            for it in items:
-                pub = it.get("published")
-                if not pub:
-                    continue
-                try:
-                    dt_pub = datetime.datetime.fromisoformat(pub.replace("Z", "+00:00")).astimezone(CAIRO)
-                except Exception:
-                    continue
-                if dt_pub.date().isoformat() == today:
-                    today_posts.append(it)
-                if latest_dt is None or dt_pub > latest_dt:
-                    latest_dt = dt_pub
-            if len(today_posts) >= GLOBAL_EA_DAY_CAP:
-                print(f"🛑 [Global Gatekeeper] Egyptaway reached global daily cap ({len(today_posts)}/{GLOBAL_EA_DAY_CAP} posts today). Exiting cleanly.")
+        st = get_ea_today_status(tok)
+        if st["ok"]:
+            if st["total"] >= GLOBAL_EA_DAY_CAP:
+                print(f"🛑 [Global Gatekeeper] Egyptaway reached global daily cap ({st['total']}/{GLOBAL_EA_DAY_CAP} posts today). Exiting cleanly.")
                 sys.exit(0)
-            if latest_dt is not None:
-                gap_min = abs((now - latest_dt).total_seconds()) / 60.0
-                if gap_min < GLOBAL_EA_MIN_GAP_MIN:
-                    print(f"🛑 [Global Gatekeeper] Minimum {GLOBAL_EA_MIN_GAP_MIN}m spacing active (last post {gap_min:.0f}m ago at {latest_dt:%H:%M}). Exiting cleanly.")
-                    sys.exit(0)
+            if st["gap_min"] is not None and st["gap_min"] < GLOBAL_EA_MIN_GAP_MIN:
+                print(f"🛑 [Global Gatekeeper] Minimum {GLOBAL_EA_MIN_GAP_MIN}m calm spacing active (last post {st['gap_min']:.0f}m ago at {st['latest_dt']:%H:%M}). Exiting cleanly.")
+                sys.exit(0)
+
+            cand_bucket = labels_to_bucket(body.get("labels", []))
+            bk_count = st["bucket_counts"].get(cand_bucket, 0)
+            if bk_count >= GLOBAL_EA_BUCKET_CAP:
+                missing_ar = ", ".join(EA_BUCKETS[k]["ar"] for k in st["missing_buckets"])
+                print(f"🛑 [Global Gatekeeper] Bucket '{cand_bucket}' ({EA_BUCKETS[cand_bucket]['ar']}) already published today ({bk_count}/{GLOBAL_EA_BUCKET_CAP}). Protecting slots for uncovered categories: [{missing_ar}]. Exiting cleanly.")
+                sys.exit(0)
 
             # Extract candidate title & slug for duplicate/quality check
             raw_title = (body.get("title") or "").strip()
@@ -189,8 +261,8 @@ def _egyptaway_gatekeeper(tok, body):
                 print(f"🛑 [Global Gatekeeper] Blocked stale 2025 title: '{check_title}'. Exiting cleanly.")
                 sys.exit(0)
 
-            # Check semantic duplicate against recent 300 live posts
-            existing_titles = [it.get("title", "") for it in items if it.get("title")]
+            # Check semantic duplicate against recent 250 live posts
+            existing_titles = [it.get("title", "") for it in st["items"] if it.get("title")]
             if check_title and existing_titles:
                 is_dup, reason = is_semantic_duplicate(check_title, existing_titles)
                 if is_dup:

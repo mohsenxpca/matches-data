@@ -1,0 +1,65 @@
+name: توازن تصنيفات ايجبتاوى اليومي (8 تصنيفات × مقال يومياً بهدوء)
+
+on:
+  schedule:
+    # كل ساعتين على مدار الـ 24 ساعة بفاصل هادئ يحكمه الحارس العام (135 دقيقة min، 8 مقالات/يوم max، 1 لكل تصنيف)
+    - cron: "35 */2 * * *"
+  workflow_dispatch:
+    inputs:
+      bucket:
+        description: "تصنيف معين اختيارياً (اتركه فارغاً للاختيار التلقائي: money, tech, economy, variety, games, phones, services, sports)"
+        required: false
+        default: ""
+      dry_run:
+        description: "تجربة بدون نشر (1 = تجربة، 0 = نشر مباشر)"
+        required: false
+        default: "0"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: egyptaway-category-balance
+  cancel-in-progress: false
+
+jobs:
+  balance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install requests beautifulsoup4 lxml pillow numpy arabic-reshaper python-bidi
+
+      - name: Run 8-Bucket Category Balance Engine
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          BLOGGER_CLIENT_ID: ${{ secrets.BLOGGER_CLIENT_ID }}
+          BLOGGER_CLIENT_SECRET: ${{ secrets.BLOGGER_CLIENT_SECRET }}
+          BLOGGER_REFRESH_TOKEN: ${{ secrets.BLOGGER_REFRESH_TOKEN }}
+          BUCKET: ${{ github.event.inputs.bucket || '' }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || '0' }}
+        run: python -u category_balance.py
+
+      - name: Commit state and generated images
+        if: always()
+        run: |
+          git config user.name "matches-bot"
+          git config user.email "matches-bot@users.noreply.github.com"
+          git add category_balance_state.json img/ img_hashes_cache.json 2>/dev/null || true
+          if git diff --cached --quiet; then echo "No changes to commit"; exit 0; fi
+          git commit -m "category balance $(date -u +'%Y-%m-%d_%H:%M')"
+          pushed=0
+          for i in 1 2 3 4 5; do
+            git fetch origin main && git rebase --autostash -X theirs origin/main || { git rebase --abort 2>/dev/null || true; sleep 3; continue; }
+            if git push origin main; then pushed=1; break; fi
+            sleep 3
+          done
+          if [ "$pushed" -ne 1 ]; then echo "ERROR: git push failed after 5 attempts"; exit 1; fi

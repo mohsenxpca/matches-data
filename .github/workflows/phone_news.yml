@@ -15,8 +15,8 @@ on:
         description: "تجربة بدون نشر (1 = تجربة، 0 = نشر مباشر)"
         required: false
         default: "0"
-  # schedule:
-  #   - cron: "20 8,16 * * *"  # disabled on Egyptaway: phone news & reviews belong on Review Mobile (review.yml)
+  schedule:
+    - cron: "20 8,16 * * *"  # calm 1/day phones news on Egyptaway (strictly capped by fair-share gatekeeper + Review dedup)
   push:
     branches:
       - main
@@ -42,6 +42,8 @@ jobs:
       - run: pip install requests beautifulsoup4 lxml pillow numpy arabic-reshaper python-bidi
       - run: python -u phone_news.py
         env:
+          ALLOW_PHONE_NEWS: "1"
+          PHONE_NEWS_DAY_CAP: "1"
           COUNT: ${{ github.event.inputs.count || '1' }}
           BRAND: ${{ github.event.inputs.brand || '' }}
           DRY_RUN: ${{ github.event.inputs.dry_run || '0' }}

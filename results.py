@@ -73,6 +73,18 @@ def main():
         print("no finished big match to cover")
         return
     tok = f.token()  # the public feed is blocked for GitHub runners, so even a dry run reads posts via the API
+    if not dry:
+        st = f.get_ea_today_status(tok)
+        if st["ok"]:
+            if st["total"] >= f.GLOBAL_EA_DAY_CAP:
+                print(f"Global daily cap reached ({st['total']}/{f.GLOBAL_EA_DAY_CAP}). Exiting before Gemini.")
+                return
+            if st["bucket_counts"].get("sports", 0) >= f.GLOBAL_EA_BUCKET_CAP:
+                print(f"Sports bucket already published today ({st['bucket_counts'].get('sports', 0)}/{f.GLOBAL_EA_BUCKET_CAP}). Skipping early to save quota.")
+                return
+            if st["gap_min"] is not None and st["gap_min"] < f.GLOBAL_EA_MIN_GAP_MIN:
+                print(f"Calm spacing active ({st['gap_min']:.0f}m < {f.GLOBAL_EA_MIN_GAP_MIN}m). Skipping early.")
+                return
     existing = [p["t"] for p in f.site_posts(tok)]
     taken = []
     if not dry:

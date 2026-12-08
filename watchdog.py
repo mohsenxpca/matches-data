@@ -24,9 +24,9 @@ SITES = {
         "domain": "www.egyptaway.com",
         "blog_id": "8325646053257070334",
         "feed": "https://www.egyptaway.com/feeds/posts/default?max-results=3",
-        "day_max_gap_min": 90,     # حد أقصى 90 دقيقة بالنهار
-        "night_max_gap_min": 150,  # حد أقصى 150 دقيقة بالليل
-        "recovery_workflows": ["egypt_trends.yml", "phone_news.yml", "service_news.yml"]
+        "day_max_gap_min": 210,    # وتيرة هادئة (8 مقالات/يوم، فاصل ~3 ساعات — التنبيه بعد 3.5 ساعات)
+        "night_max_gap_min": 270,  # حد أقصى 4.5 ساعات بالليل
+        "recovery_workflows": ["category_balance.yml"]
     },
     "review": {
         "name": "رفيو موبايل",
