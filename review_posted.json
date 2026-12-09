@@ -1,33 +1,6 @@
 {
  "done": [
   {
-   "title": "Samsung drops free Galaxy Z screen protector replacements in US - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWnN6NUJCbUg3cE55aEZqdWcwbUd1ZGkzVDVuUWEyeWJINUIwRnNwMk5JalJYQWs1UEdiVXdUMkdWU2JMeGVNcG5VUEpFTGJPbGNjdzJuaHhONUkyYy1SdmNaMDlLTV9Ud0gwNzRQdzRJTDBtbHRqQnZsd0xlT21GS2RjbDFWd2x3Q0VZTnEzS2g2akxqb2xVQ1RHdDdyRTZVVUlZTzN3?oc=5",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (647 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "Google Pixel 11 Deal: $699 for 256GB, $200 Off - shattered.io",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPc1p5TWtneFN6eHJobGNxTFVicWtHWlBVdFJFVzhySDgzeUV6RmVVRkVNNDhCSmhveEZOMEVKSGlNdWk4VV9wWWtMYWJSTVBiV21OVGdHNExRMnkza2NMQko3aWI2QmFreHFLY2dlT2JDd0tsRm1kU1R5NUEwZmRoZzhhYnhIay1sazVoSVF3?oc=5",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (531 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "Samsung Galaxy Book 6 launches with Intel Core 3, Core 5 chips and 25-hour battery",
-   "url": "https://www.gizmochina.com/2026/12/01/samsung-galaxy-book-6-14-inch-intel-core-series-3-launch/",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (632 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
    "title": "تسريب صور حية لهاتف موتورولا القابل للطي الجديد",
    "cand_title": "Real-life images of the Motorola Razr Flex have leaked",
    "url": "https://www.gsmarena.com/reallife_images_of_the_motorola_razr_flex_have_leaked-news-75711.php",
@@ -3255,6 +3228,33 @@
    "at": "2026-12-09",
    "ok": false,
    "reason": "Model code [y32] with variants set() already covered in: مراجعة vivo Y32 2026: بطارية 8000 مللي أمبير والمواصفات والسعر"
+  },
+  {
+   "title": "itel A300X vs Xiaomi 18",
+   "url": "https://www.gsmarena.com/itel_a300x-15121.php||https://www.gsmarena.com/xiaomi_18_5g-15118.php",
+   "at": "2026-12-09",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (607 كلمة، والمطلوب 900+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Huawei Mate X8 vs vivo S70",
+   "url": "https://www.gsmarena.com/huawei_mate_x8_5g-15022.php||https://www.gsmarena.com/vivo_s70_5g-15119.php",
+   "at": "2026-12-09",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (629 كلمة، والمطلوب 900+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Huawei Mate X8",
+   "url": "https://www.gsmarena.com/huawei_mate_x8_5g-15022.php",
+   "at": "2026-12-09",
+   "ok": false,
+   "reason": [
+    "الموضوع مكرر مع مقال حديث منشور (القابلة, الهواتف, للطي؟): موتورولا رازر فليكس القادم: هل يغير قواعد الهواتف القابلة للطي؟"
+   ]
   }
  ]
 }
