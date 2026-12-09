@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Samsung Galaxy Fit4 certification reveals its battery capacity - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcW9SUFJtVlh5MVZGaWo2bEkxSFRMdzB5QVhtWmJHN1RZdzNWcVIwc0o5cnlVN2Rpc2JwR0M4a3E2ZWxWZ3VGakE0b1UwdVItY3FheVlBTjktOWIyeEN5dnhmMHM4NVU5WDB3SHBFeHQwaVZuZDZuRGZteDMzbkQ4Y0VjWDRWZUlNOWhjbXV6bklCSGp5M3lCYzNTWjVqQS1yVVZpNtIBoAFBVV95cUxPa2xoRlhGUXR2aDRzMG50OEFTeTN3Rk5FbEI3LVU1Yjh5ZHYwMHFaNHNvVzQxM0tXNy02VnhoM3ZHLVJZRzNVNDI2SVlZRlRNbk1BTnRtOGY5Ukpod3BBTEk5TzBYZXVwVk85aWpfTHFnak9hQmFJZHNSeFMwSElIWDNxdW9OMVF2TGtUSWlBdUxfQk9jUExySm5NVmRwSy1p?oc=5",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['reveals', 'fit4', 'capacity', 'galaxy']"
-  },
-  {
    "title": "Honor is bringing back the variable aperture with Magic V7 before the Magic10",
    "url": "https://www.gsmarena.com/honor_is_bringing_back_the_variable_aperture_to_upcoming_magic_v7_before_the_magic10_series-news-75694.php",
    "at": "2026-12-01",
@@ -3253,6 +3246,13 @@
    "reason": [
     "طول المقال قصير (885 كلمة، والمطلوب 900+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
+  },
+  {
+   "title": "Motorola Razr Flex 27 vs Motorola Edge 70 Neo",
+   "url": "https://www.gsmarena.com/motorola_razr_flex_5g-14975.php||https://www.gsmarena.com/motorola_edge_70_neo_5g-15040.php",
+   "at": "2026-12-09",
+   "ok": false,
+   "reason": "Phone 'flex 27' already covered in: مراجعة Motorola Razr Flex 27: المواصفات الكاملة والسعر والتقييم الشامل"
   }
  ]
 }
