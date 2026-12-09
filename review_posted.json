@@ -1,20 +1,6 @@
 {
  "done": [
   {
-   "title": "Lenovo Yoga Slim 7x with Snapdragon X2 Plus and OLED display drops to $696",
-   "url": "https://www.gizmochina.com/2026/12/01/lenovo-yoga-slim-7x-with-snapdragon-x2-plus-and-oled-display-drops-to-696/",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
-   "title": "GrapheneOS Delays Google Pixel 11 Support Over Missing Hardware Security Protection - GBHackers News",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE53SWFBUmYyQ2xscXY4czN1QnROU2VoZ0Q3TENBSGFsbm8wbmwtRDdHY2xwZzI1eEZUSXNqRmlkcllRNzBwREtFX3VaYWRfVUdIR0lxckd3X0Q5NkFYVEJ3cGFBQnRibXYtX0pYMWdRV3JBUQ?oc=5",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Phone 'pixel 11' already covered in: مراجعة Pixel 11 2026: مواصفات وسعر بيكسل 11"
-  },
-  {
    "title": "Samsung Galaxy A18 5G certification reveals its charging speed",
    "url": "https://www.gsmarena.com/samsung_galaxy_a18_5g_certification_reveals_its_charging_speed-news-75704.php",
    "at": "2026-12-01",
@@ -3235,6 +3221,24 @@
    "at": "2026-12-09",
    "ok": false,
    "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "هاتف جديد من TCL لشبكات الجيل الخامس.. ما مواصفاته ومميزاته؟",
+   "url": "https://www.masrawy.com/news/tech-reports/details/2026/12/1/3087192/%D9%87%D8%A7%D8%AA%D9%81-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%85%D9%86-tcl-%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%8A%D9%84-%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3-%D9%85%D8%A7-%D9%85%D9%88%D8%A7%D8%B5%D9%81%D8%A7%D8%AA%D9%87-%D9%88%D9%85%D9%85%D9%8A%D8%B2%D8%A7%D8%AA%D9%87-",
+   "at": "2026-12-09",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (488 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Moto G Power 2027 emerges in listing - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbGpDaExhZmYtc2tHWS1LMUc1ZDdDNzdaUGh3VzNEQkhJMXFWMlI2WFMzcnVNNFF3b2FjWFJ1Ni01eEVyS2hNNHV3TXk5WDYtSXFlbWpreVp2OUpJV2g3LUlIb2twQk5aeTlUZDRTbklPVGhUYjd1anBXTDVxVWNKWENTY9IBf0FVX3lxTE5OenNRMDZNMXBKaXVveWNFTkp6OTBwc3FhcUxiZVp3bHQxMTFfVkNUV1kyYUJ3T3h3bng5VzhpcFdtdWtnX0U1bDlIUnBOcllVU2RzZWI0T2libklfdENvTDU0OHRpOGw1MkljT2FOdV90anhBb2xaT3ZTY2FfUWM?oc=5",
+   "at": "2026-12-09",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (468 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
   }
  ]
 }
