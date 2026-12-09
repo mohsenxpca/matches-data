@@ -1,138 +1,6 @@
 {
  "done": [
   {
-   "title": "تسريب صور حية لهاتف موتورولا القابل للطي الجديد",
-   "cand_title": "Real-life images of the Motorola Razr Flex have leaked",
-   "url": "https://www.gsmarena.com/reallife_images_of_the_motorola_razr_flex_have_leaked-news-75711.php",
-   "raw_photo": "https://fdn.gsmarena.com/imgroot/news/26/11/motorola-razr-flex-live-images/-952x498w6/gsmarena_000.jpg",
-   "post_url": "https://www.review-mobile.com/2026/12/motorola-razr-flex-leaked-images.html",
-   "at": "2026-12-01T09:28:00+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "موتورولا"
-  },
-  {
-   "title": "Motorola Edge 70 Neo vs Huawei Pura X Max",
-   "url": "https://www.gsmarena.com/motorola_edge_70_neo_5g-15040.php||https://www.gsmarena.com/huawei_pura_x_max_5g-14607.php",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Phone 'edge 70 neo' already covered in: سعر ومواصفات Motorola Edge 70 Neo رسميًا.. كشف التفاصيل الكاملة"
-  },
-  {
-   "title": "Motorola Edge 70 Neo vs Huawei Mate X8",
-   "url": "https://www.gsmarena.com/motorola_edge_70_neo_5g-15040.php||https://www.gsmarena.com/huawei_mate_x8_5g-15022.php",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['motorola', 'edge', 'mate']"
-  },
-  {
-   "title": "Motorola Razr Flex vs Samsung Galaxy Z Fold8: Is Motorola Worth Waiting For?",
-   "url": "https://www.gizmochina.com/2026/12/01/motorola-razr-flex-vs-samsung-galaxy-z-fold8/",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['razr', 'motorola', 'flex']"
-  },
-  {
-   "title": "Huawei schedules a global launch event for the Pura X Max",
-   "url": "https://www.gsmarena.com/huawei_schedules_a_global_launch_event_for_the_pura_x_max-news-75709.php",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (544 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "Huawei Pura X Max",
-   "url": "https://www.gsmarena.com/huawei_pura_x_max_5g-14607.php",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Non-digit model ['huawei', 'pura'] found in review: مراجعة Huawei Pura X View 2026: شاشة عريضة وكاميرا 200 ميجا والسعر"
-  },
-  {
-   "title": "Huawei Pura X Max vs Huawei Mate 90 Air",
-   "url": "https://www.gsmarena.com/huawei_pura_x_max_5g-14607.php||https://www.gsmarena.com/huawei_mate_90_air_5g-15099.php",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Phone 'mate 90 air' already covered in: مراجعة Huawei Mate 90 Air: هل يقدم ثورة تقنية في عالم الهواتف"
-  },
-  {
-   "title": "Samsung Galaxy A38 vs Xiaomi Redmi K100 Ultra",
-   "url": "https://www.gsmarena.com/samsung_galaxy_a38_5g-15095.php||https://www.gsmarena.com/xiaomi_redmi_k100_ultra_5g-15106.php",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Phone 'a38' already covered in: مراجعة Samsung Galaxy A38: المواصفات الكاملة والسعر والعيوب"
-  },
-  {
-   "title": "Motorola Razr Flex vs. Samsung Galaxy Z Fold8: Specs, Cameras, Battery & Price Compared - Nokiamob",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOS083OHdvdFZvRGZzdUEtSk1PZHNyZTJRUXk2dFZFOG1ETmNHc2xESGNrbjJfNmVBcXBOdGJ0VDd4LUZfVmdMMVJZQzdKbVJMU1hjRHZwZ1hHNmdhNU51dnhlZlpqSjhsMXJOMC1kQU5GdWV1bVhfRkVZSlBHNnBwdEZwRmt3ZURQclgzSWRrU2l4cG9kQVlabXRucExkUmFzY0hwckl6TXBueUxxS3JRV2wwZWtYamFTWnV5ZmdhQWVWcFFaa1E?oc=5",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['flex', 'motorola', 'razr']"
-  },
-  {
-   "title": "Real-life images of the Motorola Razr Flex have leaked - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcTlMZldvNzNaZ08tQ1NWNmtNZ2s0RFNidHQySmhLTWd5MGs1OUJ0OGNKd1drWnB0S1BDVEx6RUJHdlpSWkF2RnBjRFZ3dmdFbjlSSWpmQVhVM2tVTXQ1dlB1b3cxd0lnNDVjZWRucm9uYTJmQTY5ZXhYMzFPS0Y1dGFVUUpKdFFrZlQ0TjVISHJrOGI4MlgxadIBlAFBVV95cUxOUTQ2Umo1SjZfZkJ4T1NCTWV3Uklpdjh2VEtqZ0RjUnB5amRZSHVHNno5cWVjQ1FPcF9odFFneGhKdnE1VWxoZWI3c1hsVU1lRmMyT2R0VFdhNzRub05QQldDT1BZU0lsMTlNVXhGNWhUZGdTSDIyR2tIN09rUTNiYW83cWZjR25xak5QcVU5RnBwYmFG?oc=5",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['life', 'flex', 'images', 'motorola']"
-  },
-  {
-   "title": "Samsung Galaxy A18 5G certification reveals its charging speed - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObUszdkNSZC16ZEQxNVJNd2RPZ0VMdlRNbmFHSm5UcVFISWNjVXQxWXU4Yk1iZkdneml4QmtzRl9zeU1vTldrNE55VXZLRFB0d0tSNVZrT3BBbng4TVVqQjAzNnVKeG04UlhVNFNJZHgwTWFCdllVLS1rNkFwbEtuMU1VQlpZTWdIXzBjeE9uT1owcHBvSEdfdU5GRnRZd3VBQmZ3ZNIBoAFBVV95cUxOci1HQXQyamoyME5iMU9fUjhHbktqM2ZjRFN1ZFNiNExuMkFjWU5oOXpQaDhfSXM2amJoV0kzcDI1Q29CZ0lsNldRTk5WRkNWS0IyeDQ4UDZldmQ2MW5uVmtodWdRRG9yVWRoRFNNMUNXUnJEMzJQNlFKb3JwdlpqakxEZGg4WC1rUk5fSGUzZG9lSHZkdEtIQjNMbVp3OHI1?oc=5",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['galaxy', 'reveals', 'certification']"
-  },
-  {
-   "title": "Kyocera Echo Was the First Dual-Screen Smartphone to Let People Multitask on a Single Phone in 2011 - TechEBlog -",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa2g3OEZYdDlKc3dwZmM0X1lfQ1d2TWZQMEk2WldJYkNOTDNyaHZXU3NaOTBycnJrZnlrejQ4NzloZEZvSjdLbTRkZzh4Y2ZWUGVrNmFxNUx5dWRlcllNTlF2c0hKd04zOHJWaTcwemo1eENPbkEzajZpOXkzTVBick84N0lNMmdzQjRFbzlVUm9BZw?oc=5",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (602 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "Qualcomm's 2027 flagship chip may drop the faster phone memory this year's chip just added - Techish Kenya",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLWZoM1QydkF6NUJ1U1ZkRkF5eWprTWRXRWpFTG9vSUdKRVdmdFM1YXFLT1ktVnFycW5vdzB6ei1Wcml1cjZDdWtOTF9vR0hMM1dkd2FKaEV3SEU5cWxaaGVNeE5mb2R3c2xmY0luVU9DakVzLTBmdVhCT1RfbkplRlJWMVI?oc=5",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (613 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)",
-    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
-   ]
-  },
-  {
-   "title": "LG launches app to manage e-paper signage from phone - IT Brief Asia",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQREROU1FOMVZFZTBiOTZ3M0psNGdiYnZBRS04cUFPbDB6eElidjdQcGpNQlY2RWJsc09wcXViMUtHMEdrb0plekRGcFlFT182RU4zLVFjdkZSaEpuX2o3eFJLaVl5X0pPTFBESlYzdWljNkZuNVBUc1A2cUhFb2pQb2tTWkNqdw?oc=5",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
-   "title": "ItemStage Restoration Software Puts Contents Pack-Out Chain of Custody in a Native iPhone and Android App - Local 3 News",
-   "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOWnZkZ0tOdW12aGN5SWFNRmxMMTJTVW9YOUtBRVNKaXdTWkRQUllCNHktcnNZTVhFd1p2WW9PQ3F6ZHA1UUtrelBkZ0RRNzFxNElNZTJ0amV0aFNfdUllNnJMcFl6dUpna0ExWEZXU2wyUl9NNXFaTTZ6aC1SQ1VoNjd0UGx0dFFuaXNxaEh4RG5jOTJoZjg4R1I5S2ZaNUFBc2FlN3JTVGtBa09WOFg2QXo4TmpndmI4dXRHRWdUWndwVzN0QUNiSEQxVEgwbG5GWlJuTzRVWjRhZ3pNSWM1a2gtUFNIVHVLOHhkRG1FU2JVbXQxbVVkN3ZJRFVhS0tpYTY2WmpTMVlGdXduM1JEN0ZRSU5qWUQwTklGYkNiZl9BVlpLUXNSWA?oc=5",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
-   "title": "Huawei Mate 100 and Kirin 9060 Pro: H2 2027, Unconfirmed - shattered.io",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZW5UM0d4eWJpS3NmX3RNWk9fV3ZLVnlxWTNhR3Nhb3JRdUdGVGFaZ1g0LUJiekFwbUpCbzhPYzkzRG5TaGtocFV4QmxCWjVUdUVmX1lvSWttLVZaQXdOb2dzbXBYZ3YxNDN4TUw4NDRPcGRYZ0lUdDZZY1NuUEZUUGhWbkNuVGFkczRTcXRB?oc=5",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (670 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "Pulsz App: How to Download on iPhone & Android (2026) - Washington City Paper",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLQjhTSURWNWdfNE0wWFFSTGI1aXJWM2RocjZGZ1JlS0NXTEZmdFd6VFZMTkhPUjdDUGFFSEhtRmJNZFFFTTVGODJDemxGMWd2ZnI4VFNER2VRNVcxaVF2M3hGSGVVWURM?oc=5",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
    "title": "Motorola Razr Flex: what the first photos reveal now - KarloBag.eu",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN3FCSlhNdk93dEI1QnZ1ZXNuRkVCV1dUUHlJbjlnT1ROTER1bVdmY0wwdkNJQ21TbU5uZUxEZDc2NHAzRC1oSldnSzFoVlNpcHNNSDc3SHJhcTdTY1lYX3Q1RzU4N1NIZnZTR2YtZTRtTUxjWmJfZ3ZQUmM4aHNnR0dWUGdtLS1wUVZSWkhlLVB0NnpBb29IdFJBREFPYzNDY3ZDYU16anQ0Z3lHUktOMlVKSTlkbHhVakF2VkxR?oc=5",
    "at": "2026-12-01",
@@ -3254,6 +3122,157 @@
    "ok": false,
    "reason": [
     "الموضوع مكرر مع مقال حديث منشور (القابلة, الهواتف, للطي؟): موتورولا رازر فليكس القادم: هل يغير قواعد الهواتف القابلة للطي؟"
+   ]
+  },
+  {
+   "title": "Caviar unveils its most expensive Samsung smartphone yet, priced at a staggering $81,000",
+   "url": "https://www.gizmochina.com/2026/12/09/caviar-most-expensive-samsung-galaxy-smartphones-unveiled-specs-price/",
+   "at": "2026-12-10",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (576 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Galaxy S26 Defence Edition is Samsung’s new military-focused smartphone",
+   "url": "https://www.gizmochina.com/2026/12/09/galaxy-s26-defence-edition-samsung-military-smartphone/",
+   "at": "2026-12-10",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (498 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "iPhone Air 3 might not exist",
+   "url": "https://www.gsmarena.com/iphone_air_3_might_not_exist-news-75833.php",
+   "at": "2026-12-10",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (288 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Here's your first look at the upcoming Infinix Note 70 Pro",
+   "url": "https://www.gsmarena.com/heres_your_first_look_at_the_upcoming_infinix_note_70_pro-news-75837.php",
+   "at": "2026-12-10",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (526 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Samsung Galaxy S26 Defence Edition announced for armed forces",
+   "url": "https://www.gsmarena.com/samsung_galaxy_s26_defence_edition_features_price_sale_date-news-75830.php",
+   "at": "2026-12-10",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (495 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "vivo V80 FE's India launch date announced",
+   "url": "https://www.gsmarena.com/vivo_v80_fe_india_launch_date-news-75825.php",
+   "at": "2026-12-10",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (499 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "OnePlus Turbo 7's battery capacity may be a record-breaker for the brand",
+   "url": "https://www.gsmarena.com/oneplus_turbo_7s_battery_capacity_may_be_a_recordbreaker_for_the_brand-news-75822.php",
+   "at": "2026-12-10",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (556 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "العنوان مكرر أو قريب جداً من مقال منشور: أوبو تطور هاتفاً ببطارية عملاقة بسعة 12,000 مللي أمبير"
+   ]
+  },
+  {
+   "title": "Xiaomi 18 has its SoC and battery capacity confirmed, live images are out",
+   "url": "https://www.gsmarena.com/xiaomi_18_has_its_soc_and_battery_capacity_confirmed_live_images_are_out-news-75821.php",
+   "at": "2026-12-10",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (391 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "GrapheneOS releases experimental builds for all four Pixel 11 models",
+   "url": "https://www.androidauthority.com/grapheneos-experimental-builds-pixel-11-3744837/",
+   "at": "2026-12-10",
+   "ok": false,
+   "reason": "Phone 'pixel 11' already covered in: أفضل أغطية حماية لهواتف Pixel 11: تجربة عملية مع خيارات Bellroy"
+  },
+  {
+   "title": "Samsung’s new P7 Wanderer SSD sticks to your phone like a MagSafe wallet",
+   "url": "https://www.androidauthority.com/samsung-p7-wanderer-ssd-3744746/",
+   "at": "2026-12-10",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (452 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Samsung Galaxy S26 Defence Edition announced for armed forces - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNk11Z1d1TGlyVmhCVnM0TllZd1NmTUdXS3hVZU1PdWUzcXY0d3Y4WkJKX1JabUR2NHRDZ28wLUN5bEE5dU9yMEFUMm1ON3dTMjIyazRQUGNoYUJGR3lOQUE2cV9rLWxXaGk5R3p6YTZXeFR1NHFKbmZqbEptOW52U3dFeWpJRVdlM2thR2YtZVhVajBfQl9OOVNfRWViZk9F0gGcAUFVX3lxTFB1S0pIMzI5UnZHY3A3MkRiTlRCbEZwNjRpOXV5ZThjS1BRc2NMWk9Pb210N0lHakYxcDJNRXVuR3FNMGRLYTZtRDk3SllSSk55eWwxNi13Q1ZDb2w2ZWppVmNIRHBseGlJRERiZlRsTThic3BHV2FYcnlSOWw0WHJYUzhUVGdPQ3o5a2xieWVNa2kwQjNyN1hTTXBXbg?oc=5",
+   "at": "2026-12-10",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (452 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "iPhone Air 3 might not exist - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9HOFFSWVcxN1RMZkc4c3BxWDVrWnM4aFdFQ2QzcUFRTGltWXFjb0VXS3JpcTI5cTgzOS1LSWdadXlIck1xMTl0NEhNT2taUHZqQ1Fjeno0by1OQmltbmVNRlA4ZnZiN0NLd015ZVVBZTduSzE4Z2400gFzQVVfeXFMT0RoVG5JLVU2STJjRVhxYmhINVVyVk5uYVdvc2Z1Um5MQ3lZdy1xbmhvTy1SUWhicUkwQi1GcVFEdXZOQW90bTVwSTVuZHRyMWVkMF9hOXRwMnZmckRuYURhRmFnZ21iNDNNRVZNZUpRVmt6QQ?oc=5",
+   "at": "2026-12-10",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (361 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Xiaomi 18 has its SoC and battery capacity confirmed, live images are out - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOVk1eGx5RXRDWnBuOFVzNEFrR2xpdkdwdHpCa2Mwam1IQVNUOGdZWFlYdW80OG5SMUROMlN2NWdjU1JmR2pCSHMwdGRTVmw1SWxjalJxZFNZNXRjMThJR3VqYVRyNHVUM1dWekVfNDVFOFpkR3h5c291ejcydXBNS3FNQWwtNUNObk1NbndNOTVpaWZUZlZEanJVZTNlcGlnbVJDSXNpWkJhRlVNZEE0eXZ30gGuAUFVX3lxTE1zWWc0d3dfd3gwck9ERW9mWDRPNHFfRHJiZXlZWktORDVjQ1hNS0FidV9pX2pUMDlvSWszMTVCV3ROZWhyUEoxLWZvM2VuSWdvX3NuWFZISU5WenRsVmdtZzM0NGd0d3ZHOUpQcW9hRGRGMjU3MmY2b1N1TDVKNnlWd3FnUjJ4S09xVlA2MHBWZjg1NGRXY2l4ZU9ZYngyeFpBQXdjcmJxWndLY0pNQQ?oc=5",
+   "at": "2026-12-10",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (428 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "OnePlus Turbo 7's battery capacity may be a record-breaker for the brand - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTUZYdVRuUC1lSmViR2V3YUI2OFk2a3ZEVHRIakVpTjl2eW5hRzFycjNtQUExaWE0TXN0MUhnN01BcXpYa0tsMS1BUW5JcTdhN1dRTzZXOFYxbjhBYllDbW1wajhfRmdTcGptZGFMaXI4TTVnRy1iZk93Z2VYRkZVdmRaaGotbzlYWnBmdDRYMmxKVEZNQVNhbndkUzlsRTdUczloeXloblVycV9hckFJ0gGrAUFVX3lxTFBIQXhxMG1HdXF2d2JHYjNKZS03RmJKX2xRYmhfNnJHcEtvbHBOOUhSZ0R5ZUowNjhIcGEwLWtxcXFHY3ZRTzRBTkVsQk1iYTRPTEtyTmpNbE1WdWhsWFAtQTdodU8yanFwcjdfTlg1a3ZBXzAzVHRmMERKVmk5cmdxbEh0enRSdGVHOU5WNG94OVVDLXdORmNPTFVINlFiTU1BVGFSU1JrT1pkOA?oc=5",
+   "at": "2026-12-10",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (519 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "العنوان مكرر أو قريب جداً من مقال منشور: أوبو تطور هاتفاً ببطارية عملاقة بسعة 12,000 مللي أمبير"
+   ]
+  },
+  {
+   "title": "Apple releases beautiful new wallpaper for iPhone and Mac, download here - 9to5Mac",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNVNWN0pWZHBsNEVFelZEd3hUd0NWV1BDZks5TUtiNmhqWUhFbnpJc3JfZjY1Q1dMSk42QWlpRHBIYmc2dFVrdUdxcEwzQlloNmpDZXRXbUNublJiWTZFWjFVVTQxd3VwbDVMb2dtbmxGdEJ4WkpfWVk5WEVEUm1xMGlJWk5xQkVxREplLXY4OGEyU2NPQmsyMGZQdXhXWGRtaVk5UzZn?oc=5",
+   "at": "2026-12-10",
+   "ok": false,
+   "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "Google wants your feedback on Android Scam Detection in Messages, Phone app - 9to5Google",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9IWkxTYkZmQUZOWHVBWWZ5QUpWYmpJM2lwQzJGLUZRTVRUZ1AwNVM3UmpwTW13T1BrSTJDejMxb1Y5YXNFdzlZc3VCclRCOXBPOGc0amNWb01mRkdEUTBiTjRyWF9iY3lMaWk5QVJKNllrNV9x?oc=5",
+   "at": "2026-12-10",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (639 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Nothing Phone (3) is the latest Android phone to get AirDrop support - 9to5Google",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRllwVTBmVmVfV2RRbW4zR2ZhXzJ0NWt2ZkdNbWcyX3FFa21VelBTMWJwcFlESy1ueHlac1JzT3NLMTFtQWEzd0RrQXJNaXV5bm1vSzZNZklqWUt2TkJxYUVKRWdvdUQ4VmE0WG5YaGc3anR5X1JrNUx6OHZ6ZVJGaDRQSQ?oc=5",
+   "at": "2026-12-10",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (449 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
