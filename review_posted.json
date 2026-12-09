@@ -1,27 +1,6 @@
 {
  "done": [
   {
-   "title": "Honor is bringing back the variable aperture with Magic V7 before the Magic10",
-   "url": "https://www.gsmarena.com/honor_is_bringing_back_the_variable_aperture_to_upcoming_magic_v7_before_the_magic10_series-news-75694.php",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Phone 'v7' already covered in: هاتف Honor Magic V7 القادم: تغيير جذري في فلسفة الهواتف القابلة للطي"
-  },
-  {
-   "title": "Huawei Mate X8",
-   "url": "https://www.gsmarena.com/huawei_mate_x8_5g-15022.php",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Model code [x8] with variants set() found in review: مراجعة POCO X8 Pro Max 2026: بطارية 8500 وشاشة 6.83 بوصة"
-  },
-  {
-   "title": "Vivo X500s’ 50MP+50MP+64MP camera details and teleconverter support tipped",
-   "url": "https://www.gizmochina.com/2026/12/01/vivo-x500s-camera-setup-leak/",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Phone 'x500s' already covered in: تفاصيل vivo X500s المسربة: هل يغير قواعد أداء الهواتف الرائدة؟"
-  },
-  {
    "title": "Samsung drops free Galaxy Z screen protector replacements in US - GSMArena.com",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWnN6NUJCbUg3cE55aEZqdWcwbUd1ZGkzVDVuUWEyeWJINUIwRnNwMk5JalJYQWs1UEdiVXdUMkdWU2JMeGVNcG5VUEpFTGJPbGNjdzJuaHhONUkyYy1SdmNaMDlLTV9Ud0gwNzRQdzRJTDBtbHRqQnZsd0xlT21GS2RjbDFWd2x3Q0VZTnEzS2g2akxqb2xVQ1RHdDdyRTZVVUlZTzN3?oc=5",
    "at": "2026-12-01",
@@ -3253,6 +3232,29 @@
    "at": "2026-12-09",
    "ok": false,
    "reason": "Phone 'flex 27' already covered in: مراجعة Motorola Razr Flex 27: المواصفات الكاملة والسعر والتقييم الشامل"
+  },
+  {
+   "title": "vivo Y32 vs itel A300X",
+   "url": "https://www.gsmarena.com/vivo_y32_5g-15122.php||https://www.gsmarena.com/itel_a300x-15121.php",
+   "at": "2026-12-09",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (595 كلمة، والمطلوب 900+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "vivo Y32 vs vivo iQOO 16s",
+   "url": "https://www.gsmarena.com/vivo_y32_5g-15122.php||https://www.gsmarena.com/vivo_iqoo_16s_5g-15115.php",
+   "at": "2026-12-09",
+   "ok": false,
+   "reason": "Phone '16s' already covered in: مراجعة vivo iQOO 16s: تحليل شامل للمواصفات، السعر، والتقييم النهائي"
+  },
+  {
+   "title": "vivo Y32",
+   "url": "https://www.gsmarena.com/vivo_y32_5g-15122.php",
+   "at": "2026-12-09",
+   "ok": false,
+   "reason": "Model code [y32] with variants set() already covered in: مراجعة vivo Y32 2026: بطارية 8000 مللي أمبير والمواصفات والسعر"
   }
  ]
 }
