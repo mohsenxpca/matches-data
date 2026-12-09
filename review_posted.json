@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Huawei Mate 90 Air vs Samsung Galaxy A38",
-   "url": "https://www.gsmarena.com/huawei_mate_90_air_5g-15099.php||https://www.gsmarena.com/samsung_galaxy_a38_5g-15095.php",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Phone 'a38' already covered in: مراجعة Samsung Galaxy A38: المواصفات الكاملة والسعر والعيوب"
-  },
-  {
    "title": "Galaxy Fit 4 has a bigger battery than the Galaxy Fit 3",
    "url": "https://www.sammobile.com/news/galaxy-fit-4-bigger-battery-than-galaxy-fit-3/",
    "at": "2026-12-01",
@@ -3251,6 +3244,13 @@
    "ok": true,
    "kind": "news",
    "brand": "موتورولا"
+  },
+  {
+   "title": "Samsung Galaxy S26 FE Review: The Flagship Feel, Minus the Flagship Flex",
+   "url": "https://www.gizmochina.com/2026/12/09/samsung-galaxy-s26-fe-review/",
+   "at": "2026-12-09",
+   "ok": false,
+   "reason": "Model code [s26] with variants {'fe'} already covered in: مراجعة Samsung Galaxy S26 FE: بديل أرخص لـ S26 2026"
   }
  ]
 }
