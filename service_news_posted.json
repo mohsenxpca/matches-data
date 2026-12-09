@@ -1,16 +1,6 @@
 {
   "done": [
     {
-      "title": "إعلان قائمة المستفيدين بمشروع الإسكان الاجتماعي TNG Viet Bac",
-      "orig": "أعلنت شركة TNG Land عن قائمة تضم 186 عميلاً مؤهلاً للتسجيل في المرحلة الأولى من مشروع الإسكان الاجتماعي TNG Viet Bac.",
-      "url": "https://www.vietnam.vn/ar/tng-land-cong-bo-danh-sach-186-khach-hang-du-dieu-kien-dang-ky-mua-nha-o-xa-hoi-tng-viet-bac-dot-1",
-      "post_url": "https://www.egyptaway.com/2026/11/tng-viet-bac-social-housing.html",
-      "topic": "coordination",
-      "has_real_photo": false,
-      "at": "2026-11-17T01:11:15.189371+02:00",
-      "ok": true
-    },
-    {
       "title": "الإسكان تعلن آليات سداد الطرح الثالث لـ «بيتك في مصر»",
       "url": "https://ekhbary24.com/article/57437",
       "at": "2026-11-17T01:11:15.189371+02:00",
@@ -2870,6 +2860,16 @@
       "ok": false,
       "err": [
         "طول المقال قصير جداً (420 كلمة، المطلوب 450+)"
+      ]
+    },
+    {
+      "title": "البحرين.. شروط ورسوم إصدار وتمديد تأشيرة زيارة الأقارب للمقيمين لمدة شهر قابلة للتجديد",
+      "url": "https://www.akhbrna.ae/services/albhryn-shrwt-wrswm-isdar-wtmdyd/",
+      "at": "2026-12-09T16:36:14.280623+02:00",
+      "ok": false,
+      "err": [
+        "العنوان مكرر أو قريب جداً من مقال منشور: شروط ورسوم تحويل تأشيرة الزيارة لإقامة ع",
+        "طول المقال قصير جداً (297 كلمة، المطلوب 450+)"
       ]
     }
   ]
