@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Top 5 Best Cloud Phone Services for Gaming: A Comparison of Android Emulator Platforms - EIN News",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOM3RhZDNPb09WVnFtR2MtRlAxMmNEeU1sazgyUjJBb0xDRUkzYlNaSjB1UkdxUWpCTTNlSzJEQ0JRTlB4S3ZVUm92eUQ2bkpCNUo2eXhsLWViZng2ZndZNWNId3JjaDA3S0t3VVlJd2hIdWZTb2VRMm42N1ZLc2RVcnI0MWZOZ0pvLUx6UUR6eHdadDdVaXQzQlh4UFJXS1BGaFpjQWhRUlNqMXdLMlJvZUd5RnZqMUxRVXZ0Q1lDdmFMeV8xY1E?oc=5",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['platforms', 'services', 'comparison', 'emulator']"
-  },
-  {
    "title": "Huawei Mate 90 Air vs Samsung Galaxy A38",
    "url": "https://www.gsmarena.com/huawei_mate_90_air_5g-15099.php||https://www.gsmarena.com/samsung_galaxy_a38_5g-15095.php",
    "at": "2026-12-01",
@@ -3247,6 +3240,17 @@
    "reason": [
     "طول المقال قصير (532 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
+  },
+  {
+   "title": "نظرة أولى على هاتف Moto G Power 2027 وتصميم الكاميرا الجديد",
+   "cand_title": "Here’s a good look at the Moto G Power 2027 and its updated camera island",
+   "url": "https://www.androidauthority.com/motorola-moto-g-power-2027-certification-3744277/",
+   "raw_photo": "https://www.androidauthority.com/wp-content/uploads/2026/06/Moto-G-Power-2026-blue-scaled.jpg",
+   "post_url": "https://www.review-mobile.com/2026/12/moto-g-power-2027-camera-design.html",
+   "at": "2026-12-09T08:03:31+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "موتورولا"
   }
  ]
 }
