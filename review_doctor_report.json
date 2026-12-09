@@ -1,21 +1,45 @@
 {
-  "timestamp": "2026-12-08 15:29:24",
+  "timestamp": "2026-12-09 17:54:58",
   "dry_run": false,
-  "scanned": 621,
-  "repaired": 0,
+  "scanned": 623,
+  "repaired": 2,
   "fixes": {
     "broken_links": 0,
     "boilerplate_stripped": 0,
-    "widgets_cleaned": 0,
+    "widgets_cleaned": 1,
     "sources_named": 0,
     "captions_cleaned": 0,
     "titles_fixed": 0,
     "disclaimers": 0,
     "internal_links": 0,
     "alt_tags": 0,
-    "labels": 0
+    "labels": 1
   },
-  "thin_posts_count": 0,
-  "thin_posts": [],
-  "details": []
+  "thin_posts_count": 1,
+  "thin_posts": [
+    {
+      "id": "5171331465538133218",
+      "title": "افضل موبايل بطارية وكاميرا 2026 في مصر",
+      "url": "https://www.review-mobile.com/2026/12/2026_0138110330.html",
+      "words": 469
+    }
+  ],
+  "details": [
+    {
+      "id": "967089510202613002",
+      "title": "نظرة أولى على هاتف Moto G Power 2027 وتصميم الكاميرا الجديد",
+      "url": "https://www.review-mobile.com/2026/12/moto-g-power-2027-camera-design.html",
+      "fixes": [
+        "Removed misplaced phone price/CTA/poll widgets from news post"
+      ]
+    },
+    {
+      "id": "5171331465538133218",
+      "title": "افضل موبايل بطارية وكاميرا 2026 في مصر",
+      "url": "https://www.review-mobile.com/2026/12/2026_0138110330.html",
+      "fixes": [
+        "Standardized news label ['اخرى'] -> ['أخبار هواتف']"
+      ]
+    }
+  ]
 }
