@@ -1,16 +1,6 @@
 {
  "done": [
   {
-   "u": "https://www.youm7.com/story/2026/11/9/لماذا-ترتفع-حرارة-الهاتف-المحمول-ومتى-تصبح-خطيرة/7610290",
-   "t": "لماذا ترتفع حرارة الهاتف المحمول؟.. ومتى تصبح خطيرة؟",
-   "title": "لماذا ترتفع حرارة الهاتف المحمول؟.. ومتى تصبح خطيرة؟",
-   "url": "https://www.egyptaway.com/2026/11/why-phone-temperature-rises-and-danger.html",
-   "photo": "https://images.pexels.com/photos/404280/pexels-photo-404280.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200&amp;h=675&amp;fit=crop",
-   "at": "2026-11-09T09:16:43.976565+02:00",
-   "ok": true,
-   "type": "publisher_rss"
-  },
-  {
    "u": "https://www.youm7.com/story/2026/11/9/%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%B6%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%89-%D9%8A%D8%AD%D8%AF%D8%AF-%D9%85%D9%86-%D9%84%D9%87%D9%85-%D8%AD%D9%82-%D8%B5%D8%B1%D9%81-%D8%A7%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D9%86%D9%82%D8%AF%D9%89/7609653",
    "t": "قانون الضمان الاجتماعى يحدد من لهم حق صرف الدعم النقدى تكافل وشروط استمراره",
    "title": "شروط استمرار دعم تكافل وكرامة وفق قانون 2025 الجديد",
@@ -3406,6 +3396,15 @@
     "كلمة رسميًا مش موجودة في المصدر، احذفها",
     "الـ body 424 كلمة بس، لازم 530 على الأقل",
     "الموضوع منشور مسبقاً (تطابق في الكيانات ({'اسعار', 'وقود'}) مع تشابه نصي مع: أسعار الوقود في مصر اليوم: تعرف على تكلفة التموين حتى نهاية ديسمبر)"
+   ]
+  },
+  {
+   "u": "https://news.google.com/rss/articles/CBMirwRBVV95cUxPZUNES2tvcjlUU3ExenMtTjlRaFRKTXJsb0VfQnladHFxUnBDMDlYY1ZRcm9YRk1yWGowcTlER1g3MjNOU2ZzUmRVeG1fQUxZcV9wNmtkbGVNYnllTVNWSzFhMTdBYkdXdUpaLW5JSWU5WldvOTY2Q3NYWlZzUEdyTmhOLXZjaEYwVlNCblhvMnN5bVZieVVpV2R4ekdxSkRKVEVsQTZkR1lpMEFjTG1NaUpaa0E2Qy1HTUt1WlNaVldKeFp1UWF6cnlIbGFvS18yVTBaMTVlR0JFVW5pcG80c3hLWnFzeHk0WHNrZHI3d1VadV9PNVctTXdVaDZDdVNlTWUzaWFXSW5CdXhvOFJJVHpWYnZOUDVZTFlYTnFKaEpCWlA0R3lqR2diaUhScVpicUpIczZDbktWdGxjdTVSU2JIUXNxdWUyd2dpZ1BQU3FEd2duYU02ZzZvY2VmaURzSzBBRV9IS0ljTWFUU2lrcWw3VDU1ODRzMi11LS00ZTJ3Q0ptRHNTYUF4SzBOYjh2RkNvQm9xTGRtMnJwRWcyTExuNWhmemhKbjh3SmRMTENEaUhxS3pZOWdzVmpDUlhqYzRNaFpCejNHZ3JwV2U0WHFaM2d6ekpHdXp0T2tSMUhtTWZ6dEFKYmdvYUdjQXViMVVkU1htWlNDcnFNQkl5eGIxZDdMTktmV3RqQXNtNTN6c2hxMFVVdi1hbUVtVTZ3UFNvUFVQTEJjSURGMEFF?oc=5",
+   "t": "وزير التموين: استمرار ثبات أسعار السلع التموينية واستمرار صرفها دون تغيير - اليوم السابع",
+   "at": "2026-12-10",
+   "ok": false,
+   "reason": [
+    "الـ body 430 كلمة بس، لازم 530 على الأقل"
    ]
   }
  ]
