@@ -33,7 +33,7 @@ jobs:
         env:
           DRY_RUN: ${{ github.event.inputs.dry_run || '0' }}
           TOPIC: ${{ github.event.inputs.topic || '' }}
-          EGYPT_TRENDS_DAY_CAP: '1'
+          EGYPT_TRENDS_DAY_CAP: '2'
           COUNT: '1'
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           BLOGGER_CLIENT_ID: ${{ secrets.BLOGGER_CLIENT_ID }}

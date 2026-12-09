@@ -23,26 +23,40 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install requests beautifulsoup4 lxml pillow arabic-reshaper python-bidi
+      - run: pip install requests beautifulsoup4 lxml pillow numpy arabic-reshaper python-bidi
       - run: python -u service_news.py
         env:
-          SERVICE_NEWS_DAY_CAP: '1'
+          SERVICE_NEWS_DAY_CAP: '2'
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           BLOGGER_CLIENT_ID: ${{ secrets.BLOGGER_CLIENT_ID }}
           BLOGGER_CLIENT_SECRET: ${{ secrets.BLOGGER_CLIENT_SECRET }}
           BLOGGER_REFRESH_TOKEN: ${{ secrets.BLOGGER_REFRESH_TOKEN }}
+      - name: Run 8-Bucket Category Balance Engine (30m Cloudflare heartbeat)
+        if: always()
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          BLOGGER_CLIENT_ID: ${{ secrets.BLOGGER_CLIENT_ID }}
+          BLOGGER_CLIENT_SECRET: ${{ secrets.BLOGGER_CLIENT_SECRET }}
+          BLOGGER_REFRESH_TOKEN: ${{ secrets.BLOGGER_REFRESH_TOKEN }}
+        run: python -u category_balance.py
       - name: Commit state
         if: always()
         run: |
           git config user.name "service-news-bot"
           git config user.email "service-news-bot@users.noreply.github.com"
-          git add service_news_posted.json img/ img_hashes_cache.json 2>/dev/null || true
+          git add service_news_posted.json category_balance_state.json img/ img_hashes_cache.json 2>/dev/null || true
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
-          git commit -m "service news check $(TZ=Africa/Cairo date +%F_%H:%M)"
+          git commit -m "service news & category balance $(TZ=Africa/Cairo date +%F_%H:%M)"
+          pushed=0
           for i in 1 2 3 4 5; do
-            git pull --rebase --autostash origin main && git push origin main && break || sleep 3
+            git fetch origin main && git rebase --autostash -X theirs origin/main || { git rebase --abort 2>/dev/null || true; sleep 3; continue; }
+            if git push origin main; then pushed=1; break; fi
+            sleep 3
           done
+          if [ "$pushed" -ne 1 ]; then echo "ERROR: git push failed"; exit 1; fi
 # trigger live

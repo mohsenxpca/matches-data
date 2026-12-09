@@ -43,7 +43,7 @@ jobs:
       - run: python -u phone_news.py
         env:
           ALLOW_PHONE_NEWS: "1"
-          PHONE_NEWS_DAY_CAP: "1"
+          PHONE_NEWS_DAY_CAP: "2"
           COUNT: ${{ github.event.inputs.count || '1' }}
           BRAND: ${{ github.event.inputs.brand || '' }}
           DRY_RUN: ${{ github.event.inputs.dry_run || '0' }}

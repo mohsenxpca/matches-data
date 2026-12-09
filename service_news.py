@@ -366,6 +366,18 @@ def main():
     except Exception as e:
         print(f"Error obtaining Blogger access token: {e}")
         return
+    if not dry and tok:
+        st = f.get_ea_today_status(tok)
+        if st["ok"]:
+            if st["total"] >= f.GLOBAL_EA_DAY_CAP:
+                print(f"Global daily cap reached ({st['total']}/{f.GLOBAL_EA_DAY_CAP}). Exiting early.")
+                return
+            if st["gap_min"] is not None and st["gap_min"] < f.GLOBAL_EA_MIN_GAP_MIN:
+                print(f"Calm spacing active ({st['gap_min']:.0f}m < {f.GLOBAL_EA_MIN_GAP_MIN}m). Exiting early.")
+                return
+            if st["bucket_counts"].get("services", 0) >= f.GLOBAL_EA_BUCKET_CAP and st["bucket_counts"].get("economy", 0) >= f.GLOBAL_EA_BUCKET_CAP:
+                print("Both services & economy buckets already published today. Skipping service_news early.")
+                return
     existing_posts = [p["t"] for p in f.site_posts(tok)] if not dry else []
     all_known_titles = existing_posts + done_titles
 
