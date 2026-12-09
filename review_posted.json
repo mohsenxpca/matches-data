@@ -1,29 +1,6 @@
 {
  "done": [
   {
-   "title": "Galaxy Fit 4 has a bigger battery than the Galaxy Fit 3",
-   "url": "https://www.sammobile.com/news/galaxy-fit-4-bigger-battery-than-galaxy-fit-3/",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Phone 'fit 4' already covered in: مراجعة Galaxy Fit 4: تسريبات التطبيق تكشف المواصفات الكاملة والسعر والمتوقع"
-  },
-  {
-   "title": "Deals: here are the top smartphone offers from Amazon's Cyber Monday - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZUM2dUJERDVuSkZEVmhaOWhRbkFzQ3diRy1MQ3A2RHBrUFJLNTQ3MlRMR19CbTJnckRXQXdmTmh3MnBkSTNYeEhsSWtUREpVZmlxQmh3SGE4VzY4VDBoR2dNRUVrRjg4bERsUFBIR3JkMTkzUE1heWxwZHh1Nlp0dmNGTjhHRGsxUzByOUwwNTFBbVVOV3lpRmV4OVFFUTk5STlsVTFjdmZzUdIBpgFBVV95cUxNbnNuRk1RaE4tZ0R6TzRTS1gwUW1pamJPRzRucGtrdTRSdjIyQkJDdmpwVC1qTmdVRE13VFFzcXAyaHNvaHFvQkNESXJHSEV1SkFwd1dOTWJZQkhpc25XUFo4S013ZzA1M09oOWt2eUZya1JiblNqa25aTzZRcHR5eFZHNEpyc19RU2IyLVRDbl9NZUcwcGVXcjUtazRhTW51bEZ5TnlR?oc=5",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (561 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "New leak reveals Galaxy A18 5G’s charging speed",
-   "url": "https://www.sammobile.com/news/galaxy-a18-5g-battery-charging-speed-certification/",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['charging', 'reveals', 'speed', 'galaxy']"
-  },
-  {
    "title": "Samsung Galaxy Fit4 certification reveals its battery capacity - GSMArena.com news - GSMArena.com",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcW9SUFJtVlh5MVZGaWo2bEkxSFRMdzB5QVhtWmJHN1RZdzNWcVIwc0o5cnlVN2Rpc2JwR0M4a3E2ZWxWZ3VGakE0b1UwdVItY3FheVlBTjktOWIyeEN5dnhmMHM4NVU5WDB3SHBFeHQwaVZuZDZuRGZteDMzbkQ4Y0VjWDRWZUlNOWhjbXV6bklCSGp5M3lCYzNTWjVqQS1yVVZpNtIBoAFBVV95cUxPa2xoRlhGUXR2aDRzMG50OEFTeTN3Rk5FbEI3LVU1Yjh5ZHYwMHFaNHNvVzQxM0tXNy02VnhoM3ZHLVJZRzNVNDI2SVlZRlRNbk1BTnRtOGY5Ukpod3BBTEk5TzBYZXVwVk85aWpfTHFnak9hQmFJZHNSeFMwSElIWDNxdW9OMVF2TGtUSWlBdUxfQk9jUExySm5NVmRwSy1p?oc=5",
    "at": "2026-12-01",
@@ -3251,6 +3228,31 @@
    "at": "2026-12-09",
    "ok": false,
    "reason": "Model code [s26] with variants {'fe'} already covered in: مراجعة Samsung Galaxy S26 FE: بديل أرخص لـ S26 2026"
+  },
+  {
+   "title": "vivo iQOO 16s vs itel A300X",
+   "url": "https://www.gsmarena.com/vivo_iqoo_16s_5g-15115.php||https://www.gsmarena.com/itel_a300x-15121.php",
+   "at": "2026-12-09",
+   "ok": false,
+   "reason": "Phone '16s' already covered in: مراجعة vivo iQOO 16s: تحليل شامل للمواصفات، السعر، والتقييم النهائي"
+  },
+  {
+   "title": "itel A300X vs vivo S70",
+   "url": "https://www.gsmarena.com/itel_a300x-15121.php||https://www.gsmarena.com/vivo_s70_5g-15119.php",
+   "at": "2026-12-09",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (575 كلمة، والمطلوب 900+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "itel A300X",
+   "url": "https://www.gsmarena.com/itel_a300x-15121.php",
+   "at": "2026-12-09",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (885 كلمة، والمطلوب 900+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
   }
  ]
 }
