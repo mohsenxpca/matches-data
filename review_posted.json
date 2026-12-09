@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Samsung Galaxy A18 5G certification reveals its charging speed",
-   "url": "https://www.gsmarena.com/samsung_galaxy_a18_5g_certification_reveals_its_charging_speed-news-75704.php",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['reveals', 'certification', 'galaxy']"
-  },
-  {
    "title": "Apple going all in with the iPhone 20 Pro will be far from enough to beat the competition - PhoneArena",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOemNrS3dEbHZXQ1FLN2VhSWdsSFVHUkVkMHdudThqUDBlSU9jVVhlb1dyX2pVRWhGbnBsT1lzUWVHNTNfdW1SanJZaFV0THcycWUxc193MzA1dmg5NlRiUmlIT2JUcHpQRUZCNTR0Wk41bFEwUk5Hb0xlemkyUHZEWmdPV3VNa0VfdVBnelJhSzJkdjYxOVFxVVJKcXBfVWE0UzA1T2c2MnVBTVJscjVScFU2RlcxQi1PcUZtS19wdTFIN2ZXdllXWmtB?oc=5",
    "at": "2026-12-01",
@@ -3238,6 +3231,15 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (468 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Xiaomi 18 hands-on photos show the Crushed Ice Purple model ahead of launch",
+   "url": "https://www.gizmochina.com/2026/12/09/xiaomi-18-hands-on-photos-show-the-crushed-ice-purple-model-ahead-of-launch/",
+   "at": "2026-12-09",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (261 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
