@@ -198,15 +198,8 @@ def main():
         except Exception as ex:
             print("Telegram step error:", ex)
 
-    try:
-        import fb_phones
-        if not dry:
-            json.dump(state, open("notify_sent.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-        fb_phones.run_auto(dry=dry, force=force, max_per_run=1)
-        if not dry:
-            state = json.load(open("notify_sent.json", encoding="utf-8"))
-    except Exception as ex:
-        print("Facebook step error:", ex)
+    # Facebook auto-posting stopped per Mohsen's request (2026-12-09)
+    print("Facebook step skipped (stopped by user).")
 
     try:
         push(posts, state, now, f.secret("ONESIGNAL_API_KEY"), dry, force)

@@ -43,7 +43,8 @@ DAILY_CAP = 3                # Safe human-like limit: max 3 posts/day
 DAILY_LINK_CAP = 1           # Max 1 link-in-comment post/day (rest 100% native no-link)
 DAILY_STORIES_CAP = 2        # Max 2 Stories/day, never same article as a post
 STORY_MIN_GAP_MINUTES = 360  # 6 hours between Stories
-FB_PAUSE_UNTIL = "2026-12-09T00:00:00+02:00"  # 48-hour cool-down to reset Facebook Reach/Recommendations
+FB_AUTO_ENABLED = False       # Stopped per Mohsen's request (2026-12-09) — Meta App was in Development Mode
+FB_PAUSE_UNTIL = "2099-01-01T00:00:00+02:00"  # Hard stop until Mohsen explicitly re-enables
 
 PHONE_LABELS = {
     "هواتف", "أخبار هواتف", "اخبار هواتف", "موبايلات", "اسعار الموبايلات", "أسعار الموبايلات",
