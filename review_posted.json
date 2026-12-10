@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Do you recognise them? Police CCTV appeal following phone theft in Norton - The Scarborough News",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOakVFbXY4SlhaUTd5aFVqMlMtY2RIRG01UHVTR2JlOWNYYTNTZjhsM2g3QVFQS0JPV2xoak02VTVOOGdnUXBtdnByRXVULXNfR293bWVMS2pOT3FiM3Nab1FVcDFGRjE0clVZYU81eThFbGRtVDBqUWxPMWJxNzNhcnl6LXBpYnRQbThQdFR6VW9mVWp5NUpNSg?oc=5",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
    "title": "Xiaomi 18 Pro is coming to India, but not this year",
    "url": "https://www.gsmarena.com/xiaomi_18_pro_india_launch_2027-news-75713.php",
    "at": "2026-12-01",
@@ -3276,6 +3269,15 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (394 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Nothing Phone (3) gets AirDrop support through Quick Share",
+   "url": "https://www.gsmarena.com/nothing_phone_3_gets_airdrop_support_through_quick_share-news-75840.php",
+   "at": "2026-12-10",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (499 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
