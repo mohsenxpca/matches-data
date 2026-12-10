@@ -1,24 +1,6 @@
 {
  "done": [
   {
-   "title": "Xiaomi's Fourth Price Hike of the Year: 18 Fold Up 1,000 Yuan as Memory Cost Pressure Passes Through to Consumers - BigGo Finance",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WQlpxNzdmXzhrYUgtaHRjUEZpSEM1emZPOG91N3VweDFTcUMxVTJtWnJIZFUzMVRiS0tjbVhfamFNV1FxNjRjZmI0all6VHRiZWp3SkYwejgtNWFQNGU1eUp2VFJxdXJUMUpOQWlVTlBNUEJ6NXc?oc=5",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (687 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "iPhone Users Report Google Authenticator Crashes After Latest 5.2.2 Update - Tech Times",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVTRVdXJ4SG5FVDNBSVhCWTBSbHZqZVZZT004a0Izb3pGXzJ1LVRxWk5HYzJURHp1R2lwdjBQc1pKdVA1T1ltZG5WX0JPVkNTRFhvaFM3UFMtSWd1WGpCbDR0S1lxUU52OEhiMUFQZ0piTlRaRnFvdVFuTjhPYXB5VU5zOXd0d0diMkQxRTc2UTN4RHZITk9uX3loaUREQnhBenVxV3RxcU5Mc0ZZd2lEaDlwNkNselYxYWluU09pYlFrS1NfQXc?oc=5",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (633 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
    "title": "We’re giving away four Galaxy Z Fold 8 phones: Here’s how to enter! [Winners are known!]",
    "url": "https://www.sammobile.com/news/giveaway-four-galaxy-z-fold-8-phones-how-to-enter/",
    "at": "2026-12-01",
@@ -3293,6 +3275,24 @@
    "ok": true,
    "kind": "compare",
    "brand": "فيفو"
+  },
+  {
+   "title": "Huawei Pura X Max",
+   "url": "https://www.gsmarena.com/huawei_pura_x_max_5g-14607.php",
+   "at": "2026-12-10",
+   "ok": false,
+   "reason": "Non-digit model ['huawei', 'pura'] already covered in: مقارنة HMD Rise ضد Huawei Pura X Max 2026: تحليل شامل وحاسم"
+  },
+  {
+   "title": "مقارنة Xiaomi 18 ضد Huawei Pura X Max: أيهما أفضل للشراء؟",
+   "cand_title": "Xiaomi 18 vs Huawei Pura X Max",
+   "url": "https://www.gsmarena.com/xiaomi_18_5g-15118.php||https://www.gsmarena.com/huawei_pura_x_max_5g-14607.php",
+   "raw_photo": "https://fdn2.gsmarena.com/vv/pics/xiaomi/xiaomi-18-11.jpg",
+   "post_url": "https://www.review-mobile.com/2026/12/xiaomi-18-vs-huawei-pura-x.html",
+   "at": "2026-12-10T11:07:47+02:00",
+   "ok": true,
+   "kind": "compare",
+   "brand": "شاومي"
   }
  ]
 }
