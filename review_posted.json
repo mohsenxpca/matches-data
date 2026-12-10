@@ -1,269 +1,6 @@
 {
  "done": [
   {
-   "title": "We’re giving away four Galaxy Z Fold 8 phones: Here’s how to enter! [Winners are known!]",
-   "url": "https://www.sammobile.com/news/giveaway-four-galaxy-z-fold-8-phones-how-to-enter/",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Phone 'fold 8' already covered in: سامسونج Galaxy Z Fold 8 بإصدار GTA VI: فخامة استثنائية بسعر فلكي"
-  },
-  {
-   "title": "The big ARMSX3 interview: From non-Snapdragon support to ARMSX4 and beyond",
-   "url": "https://www.androidauthority.com/armsx3-interview-ps3-emulator-android-3727315/",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (592 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "PSA: Google Authenticator update is crashing, locking iPhone users out of their accounts",
-   "url": "https://www.androidauthority.com/google-authenticator-app-crashing-3741541/",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['authenticator', 'users', 'iphone']"
-  },
-  {
-   "title": "Huawei Global Innovative Product Launch Set for December 10, Featuring Eight New Products Across All Scenarios - PR Newswire",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZ0drUUx6RVQ0SmNfQWNuRmdtVThEc1VrcjFuaUw5bmNwSVlpVERwaUVtNmxqTkpfbGxfWkt3T25UX0ZpWi1zX18wejRvWXlaNjR6X1FDUHdwSWdsV0p1M1pVdmtTMTl5bERKNHlIbFZKeWo4VS1MV3hEX19lY1M1dWp6bXhrT09OSWExdXJKTGhzdC1pckU2ZkI3ejd5cU94aE5xQ1RZMXZSQll5T1A2T19NZFBjaXpsNFFkcktyeWVZQ0FfMUFtSmlnaUY4SjdWVXNMN0wtNUY1NVA2eXVOMG1vMWktbDIzNV93Y2VhX0tPcks4TTFzdg?oc=5",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (625 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "Google Authenticator Crashing on iPhone? Update to 5.2.3 Now - Gadget Hacks",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMlU0bFpUVkIyVXJDeTF4akV4VGtZY2t2cFNiZlAxb3B0ZS1sSWpGalI2YTZCTi1MN3hVeHdIcWRnaTJNYm5OdG9STDlNbUtPdTlab1FjUDB2WlRvbC1pdGZIRGxCbFpOcGV6NHBXdi1QOVBHVWRWS3h0YU1SZFkwNHYwNi1Od1lzSGJIb0hNbjl4cllXSnExSQ?oc=5",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['crashing', 'iphone', 'authenticator']"
-  },
-  {
-   "title": "PSA: Google Authenticator update is crashing, locking iPhone users out of their accounts - Android Authority",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOGViOWdzdEpBSjdJbk9vOThRNV94SXdhR2ZFRENCQS1LMk5FVmdITUVtT05BWEQ3Y3NYYTM5T2J2c3dIdFkyTzJQSGFEZkVLNHFRc09GNktmMTlEU2ZXSVhOS0k0Tm9NLVYxT3RjUk1KNHRMOEVzN2lmSUNWa3hsSQ?oc=5",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['authenticator', 'users', 'iphone']"
-  },
-  {
-   "title": "Motorola Razr Flex 27: Leaked Specs and Buyer Takeaways - TechRepublic",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNS0h1RlFrYkptOTd3WmlFOHBpUlRJVk51aEU3TE9NbDZLallvVmxoRDduTEJKZ0hpZjV1MEhjNmRSU1dRZmVlU2w5YXFDaC1SeEZTc0o4dTE5RjlyOWZ5dktORjZBeUpvY0hvYzJLU3N3dWhOQml3V2xLUGJ4Q3JCNmdxckR0cnM?oc=5",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['motorola', 'flex', 'razr']"
-  },
-  {
-   "title": "Huawei Global Innovative Product Launch Set for December 10, Featuring Eight New Products Across All Scenarios - The Malaysian Reserve",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTEU2d2c5RUNXQ3ZfUFVlaDAtUWxWNjA2NjV4M3dZN2o0aGhRa2pQQ25jekRUT2UxaWpBem5Rd0h0WktHdXRka2ZiMWprUUN4WWNVckV3dUxvVHVxOVJ1UHBybHRkejFPWVNvdWxodl9JQ2pHdTZJUmxxQ0VlOHFmWkNsaUlBNU4tUFpMZWtBUGlfOVJyS2R5RXlVc3M4aUtTRUxGdnpSWkVJaHRLZ3RaR2R5UHYxdFJRRE04OFc2LU9YZk1CLWVnRjlyRGtHaXY3T0lEcGlFQi1xVm44RFBxQmRyaUZkZWhi?oc=5",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['across', 'scenarios', 'innovative', 'products']"
-  },
-  {
-   "title": "Galaxy A18 5G: 25W Charging, Expected Specs and Launch Date - Techloy",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9LS0R2RkJmQVRDMXg4Z3RvalFMZnpTUWRFZDl6UVRNdVVzNTVSN0lMVjhWaVNTZGVmenZhQ2JyR2lGOGNQbUU1LVI5YTNsTEdxUDlPVWxnX2RQN25FaXNNWi13WmZLaU5td1NvVW4zbVFSQQ?oc=5",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Phone 'a18' already covered in: مراجعة Samsung Galaxy A18 4G: معالج Exynos 1610 وشاشة AMOLED و6 تحديثات أندرويد"
-  },
-  {
-   "title": "Xiaomi 18 Pro Max",
-   "url": "https://www.gsmarena.com/xiaomi_18_pro_max_5g-14958.php",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Model code [18] with variants {'pro', 'max'} found in review: مراجعة iPhone 18 Pro Max 2026: أداء أقوى وتصميم مألوف"
-  },
-  {
-   "title": "Xiaomi 18 Pro",
-   "url": "https://www.gsmarena.com/xiaomi_18_pro_5g-14959.php",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Model code [18] with variants {'pro'} found in review: مراجعة iPhone 18 Pro 2026: الحجم المدمج ومعالج A20 Pro والسعر"
-  },
-  {
-   "title": "Xiaomi Poco X8s",
-   "url": "https://www.gsmarena.com/xiaomi_poco_x8s_5g-15038.php",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Model code [x8s] with variants set() found in review: مراجعة Xiaomi Poco X8s: هل يغير قواعد الفئة المتوسطة في 2026؟"
-  },
-  {
-   "title": "Xiaomi 18 Pro",
-   "url": "https://www.gsmarena.com/xiaomi_18_pro-14959.php",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Model code [18] with variants {'pro'} found in review: مراجعة iPhone 18 Pro 2026: الحجم المدمج ومعالج A20 Pro والسعر"
-  },
-  {
-   "title": "Leak reveals the camera specs of the vivo X500s - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMFdvNnRYckE2S3F5UkJ3QXdjR0hDNC1Vcm9qcGw0SHdyREJaWGl4NFh5QnFUM3ZUamoyOFdrQ1poNUlHNTZ5Rm5iLWllSGtGc3VwcW1RbEJhc0xxRi1XbzZpcXFZY2RVZ1NadU1MRm9uMjRRczVTMFpZYnNJVmFuVWdPVlo5WDBWWXd6dGtKMmvSAYwBQVVfeXFMTlZkWE1hYXg5X2xPX2NXRWgtbXc4d1VXaXJrY2NpbmZMTHBmOTFhZjVLakhHTk1EMVZuakJSUWF0QnZiUnI3enNUNVRlZnVYMU1ORHRyRjJReUdzaEFNUE80Sm0wUFdjVFVjYlRraENJVGswNG84X3haSFZWMENtLVBPT203WnIybTAzQmY?oc=5",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Phone 'x500s' already covered in: تفاصيل vivo X500s المسربة: هل يغير قواعد أداء الهواتف الرائدة؟"
-  },
-  {
-   "title": "Oppo Reno 17: Price, release date and full specs - TechCabal",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0tTWloam9FT1NhQ1dndnNNM3pVejFvb254VHc1WFh1MzN2aWc5NnlFQ2JnM21NMUg1U29SQl9FSEtqdE5td3NZTmt5UlN2NTBPWC02Y3VQLUl0c3lsRDlvZFVUR01kQ09icVA1TjBRMjJKR0lZM2tLMGVrUkVWQQ?oc=5",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Phone 'reno 17' already covered in: مواصفات Oppo Reno 17: وحش البطارية بكاميرا 200 ميجابكسل"
-  },
-  {
-   "title": "Rebel Telecom launches child-safe Rebel Phone for families - ChannelLife UK",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORUxIVWsyb3Zfdmh4TXQwSXpvVE00QmthOExXdEI3YmhLLUltcjAwaWpZX2JUOVYxOXNjNjBaaVAzdzY5blRuaWlyUUthbkFGLXczRlY4eER5RGR4MTgxUjRNVVBubjJqUVE0NVFiVmhuTDNHXzV4cXhzS1VsVUNmSXoyZEFZUEZFSUcxRi1nLWhnNDA0?oc=5",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
-   "title": "Xiaomi Redmi Note 17",
-   "url": "https://www.gsmarena.com/xiaomi_redmi_note_17-14846.php",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Model code [17] with variants set() found in review: مراجعة شاملة لهاتف Xiaomi 17 Ultra: وحش التصوير بمعالج خارق"
-  },
-  {
-   "title": "هاتف تكنو كامون سليم 4G: السعر والمواصفات الكاملة",
-   "cand_title": "TECNO Camon Slim 4G: Price, release date and full specs - TechCabal",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9rd2Z2ZzNORnV6YjE3eTVtdVROWmprTkE2eU9pMWZLbnRMVkQ2bGkxakVHRy04VEx1ZmQwUUg5Uzd2QkhMZzNONGh6TWh1WUoxU0hvLXFOamZwcjFWcGh0QWtOX1NQTW1XUlRyYVU2d0JFT2ctQ0xqMWFsQnU?oc=5",
-   "raw_photo": "https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/12/TECNO-Camon-Slim-4G.webp",
-   "post_url": "https://www.review-mobile.com/2026/12/tecno-camon-slim-4g-specs-price.html",
-   "at": "2026-12-01T16:26:35+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "تيكنو"
-  },
-  {
-   "title": "iQOO 16s' key specs and price segment revealed, will launch in India alongside the iQOO 16",
-   "url": "https://www.gsmarena.com/iqoo_16s_key_specs_price_segment-news-75717.php",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": [
-    "العنوان مكرر أو قريب جداً من مقال منشور: مراجعة هاتف vivo S70: المواصفات الكاملة والتحليل الشامل للكاميرات"
-   ]
-  },
-  {
-   "title": "كيف تعثر على هاتفك الأندرويد المفقود عبر Google Find Hub؟",
-   "cand_title": "How to find your Android phone with Google Find Hub - NeoTeo",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWjlGRXhxaEFaSk4zQU85bUtPTVhhbHBhbFlVVURhdmhCZ2Jqa1JORUo5MlR0aXM3bjRuZTduUnVVSjVqMWFMYVp3ekx1aFh3enlWcEhBcktOUTdLeWRuWW12LTdseTZWWmtLZXFfaUdfSk5rYXFISFN1YlUyRWgwQTVqTQ?oc=5",
-   "raw_photo": "https://www.nitroindex.com/opengraph/www.neoteo.com/og.png?url=https%3A%2F%2Fwww.neoteo.com%2Fen%2Fhow-to-find-your-android-phone-with-google-find-hub",
-   "post_url": "https://www.review-mobile.com/2026/12/how-to-find-android-phone-google.html",
-   "at": "2026-12-01T16:57:46+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "اخرى"
-  },
-  {
-   "title": "Motorola’s Edge 70 Neo puts a 7,000mAh battery behind a 144Hz curved AMOLED - The Gadgeteer",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVnBCVnRsTDNiSF9vTHZTVkprZ0Z6a3pJV09kZjBPdE0wd2Ixb0N5T3pSZTNBU19RT1hpN19IdFZxeXFYbG9nWEZ4bTZBaUJCT1h4dldFanlGdTBQdjN1WXJUV3FKOHA5WmN3WDZTbWNzcWo4U1hINXlqTlpuNy04c3BwTXR1RFAzWEVGb2hQYnhQUk13NFhqQ1JqcFdJTjhoR0VfUWRRdE9pNnN1c0hsQw?oc=5",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Phone 'edge 70 neo' already covered in: سعر ومواصفات Motorola Edge 70 Neo رسميًا.. كشف التفاصيل الكاملة"
-  },
-  {
-   "title": "iPhone 18e Could Finally Feature Dynamic Island, New Leak Suggests - The Mac Observer",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWGlUSzJyRnQ0S0trSDZzN0p5X0pjeFFtSkJneWI5QUlaRnJ3eGdhWFRtRXg0S3hhNGZtSWxIV2p0a3VHV2FxVlpzdEY0SDlyaVI3Smw4czhpVF9aZTFLbzVCcklsbFFubzJFMGROZGlxdmI5UWNVc2lLcWdOcndyTHRZQWt4QnJtallUMUdBd1M2d1B5SENiaG8yVFJaZ0pY?oc=5",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Phone '18e' already covered in: تسريبات iPhone 18e: المواصفات والأسعار وموعد الإطلاق"
-  },
-  {
-   "title": "5 Best Android cloud phone providers of 2026 - Technology Org",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcGVMUG9iejFOX1Jvc1M1d2xKb0g3dGlrbWZKWE1iMXVpYlBvQWVQQTFXbmE1eldNYWZsNnhpYW4xeWkteVppQXBfcWRKRURjNFZFekNEUHNudmdPaERqbVFqdW94b1lYTnh0SmQ1UGtEOGZLNlJBSmZESHlZLWpfUUdXdmlkN0dHVkJj?oc=5",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Phone '5' already covered in: 5 نصائح ذهبية لشراء هاتف أندرويد في الجمعة السوداء"
-  },
-  {
-   "title": "Goodbye, Notch! iPhone 18e Leak Reveals Dynamic Island - Ubergizmo",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BdFh6dmYtQnkyVlRNVVROTkpoOUFLN3VWakJXRTNMVEdGR0lmaW9yQ3BkWU1PT2I3QmdvUWk0Nk1xVlpDMEJWSkx1VzZXVDZuaDFSRE1teHdKOHVPTDlF?oc=5",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['dynamic', 'iphone', 'island']"
-  },
-  {
-   "title": "HMD Rise",
-   "url": "https://www.gsmarena.com/hmd_rise-15113.php",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (605 كلمة، والمطلوب 850+ كلمة للتوافق مع معايير أدسنس)",
-    "العنوان مكرر أو قريب جداً من مقال منشور: مراجعة هاتف vivo S70: المواصفات الكاملة والتحليل الشامل للكاميرات"
-   ]
-  },
-  {
-   "title": "HMD Rise vs Motorola Edge 70 Neo",
-   "url": "https://www.gsmarena.com/hmd_rise-15113.php||https://www.gsmarena.com/motorola_edge_70_neo_5g-15040.php",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Phone 'edge 70 neo' already covered in: سعر ومواصفات Motorola Edge 70 Neo رسميًا.. كشف التفاصيل الكاملة"
-  },
-  {
-   "title": "Huawei Pura X Max vs Huawei Mate X8",
-   "url": "https://www.gsmarena.com/huawei_pura_x_max_5g-14607.php||https://www.gsmarena.com/huawei_mate_x8_5g-15022.php",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Phone 'x8' already covered in: مراجعة POCO X8 2026: بطارية حتى 9000 ومقاومة IP69K وشاشة AMOLED والسعر"
-  },
-  {
-   "title": "مقارنة HMD Rise ضد Huawei Pura X Max 2026: تحليل شامل وحاسم",
-   "cand_title": "HMD Rise vs Huawei Pura X Max",
-   "url": "https://www.gsmarena.com/hmd_rise-15113.php||https://www.gsmarena.com/huawei_pura_x_max_5g-14607.php",
-   "raw_photo": "https://fdn2.gsmarena.com/vv/pics/hmd/hmd-rise-4g-1.jpg",
-   "post_url": "https://www.review-mobile.com/2026/12/compare-hmd-rise-vs-huawei-pura.html",
-   "at": "2026-12-01T18:26:56+02:00",
-   "ok": true,
-   "kind": "compare",
-   "brand": "هواوي"
-  },
-  {
-   "title": "Caviar launches a 3D configurator for custom iPhone 18 Pro models starting at $5,410",
-   "url": "https://www.gizmochina.com/2026/12/01/caviar-3d-configurator-for-custom-iphone-18-pro-launched/",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Phone 'iphone 18 pro' already covered in: مراجعة iPhone 18 Pro 2026: الحجم المدمج ومعالج A20 Pro والسعر"
-  },
-  {
-   "title": "A new Redmi Note 17 may be on the way",
-   "url": "https://www.gsmarena.com/a_new_redmi_note_17_may_be_on_the_way-news-75720.php",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Phone 'note 17' already covered in: Redmi Note 17 5G: شاشة ضخمة وبطارية تكفي يومين"
-  },
-  {
-   "title": "Huawei Global Innovative Product Launch Set for December 10, Featuring Eight New Products Across All Scenarios - PR Newswire",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQWHMzRUFhalpCVDc2S0hmY0dpYjM3NVVWc0RaOS0yRko1OHpsVGwtdGlUUkt2QnVrbDkwMzNsYWdKcDU5TVJzWWg0bWF5V3JGNzVwd1k0TVpGREFhVzNEVmtBc3UzQ3VBNlhxM3BCZ2VTc0UweTVRZ0FlZFZORDNlTUFPekVaUkQ5VnBQalRYb3JpeHlXT0ZHaVMzVHpmbHQwbE0zTkFVWHZ0NEZCZWo5RnZ3S1B1QnhQZW0tNUZLRXRYcEVYVUV4Undob3ZMUWMyNzZwbWFpbnY3TWRyV2JyWm5mQW40Vm10NWQwZENWaGdkblMwZ01DWQ?oc=5",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['product', 'december', 'products', 'featuring']"
-  },
-  {
-   "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread - The Hacker News",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5GbHdwMUctcnFBTlVHbGlKLWZnVmV2dGF1bGM0cHRmcVVDLXZzWW5qUlBpMVNaTVUweTJWZkp2MEFRSDh5eUdZa2t2MGlvb01TZXVjRC1xVW1SZ21OR2dVUnpkaTRZSnBvenhJNzIwTjdIdWNvaXN1WGh5clQ?oc=5",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (583 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "New Android Malware Can Livestream the Screen From a Victim's Phone - PCMag UK",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZzZvRjVkeFFYbmo3aWZwQlhtSEMtQ21Ec0VaODVndDZ1bnkwcEI3YzVMZ2RpY2NVUDZjRElIN3U3RjhhZTV4Mm8td2xlcnBNbjRTRW52dTZkUGlQdVJfdndmbWlpQTdIRkRkVUQ2ZFRZWEs3akoxbjhUUi1Ma0g1clNOdVJRXzBVOURvMWFvU1BvT0RqZ0hjSzZnLTZSTDVCeUZadFlB?oc=5",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
-   "title": "iPhone 18e dummy unit shows updated front design",
-   "url": "https://www.gsmarena.com/iphone_18e_dummy_unit_shows_updated_front_design-news-75714.php",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (630 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
    "title": "iPhone 18e leak changes everything we know about Apple’s next budget phone - Macworld",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV2NvYWkyYklBYnlXbW9NbnZtNDl1RXpwclgxR1VaYm9NbEhXZloxNTFpMnRuUEptWHVYQWZlSkRob3JiRzZSemtPNlJQNmVkdmthLVlMZGJna210MHZxSTlYeHVrejhKQkxsQjAyNjVFcG9xd3ZmcWhPSVJ5SGtENFZRSWJLWFB1UVJmcVJRNUFET2tGYzloOXNPTFJPM1BFcExFTHlOMlc1TDljYlYwV00tTU9qc1h1OG5n?oc=5",
    "at": "2026-12-01",
@@ -3293,6 +3030,280 @@
    "ok": true,
    "kind": "compare",
    "brand": "شاومي"
+  },
+  {
+   "title": "Xiaomi 18 goes official with 7,250 mAh battery, same chip and cameras as the 18 Pro",
+   "url": "https://www.gsmarena.com/xiaomi_18_goes_official_with_7250_mah_battery_same_chip_and_cameras_as_the_18_pro-news-75858.php",
+   "at": "2026-12-11",
+   "ok": false,
+   "reason": "Model code [7] with variants {'pro'} already covered in: مراجعة RugOne Xsnap 7 Pro: وحش المتانة الجديد بنظام أندرويد 16"
+  },
+  {
+   "title": "Huawei Pura X Max review",
+   "url": "https://www.gsmarena.com/huawei_pura_x_max-review-3016.php",
+   "at": "2026-12-11",
+   "ok": false,
+   "reason": "Non-digit model ['huawei', 'pura'] already covered in: مقارنة HMD Rise ضد Huawei Pura X Max 2026: تحليل شامل وحاسم"
+  },
+  {
+   "title": "Huawei Pura X Max review - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNcUNSclR4c0tEQms4MTJ6NzdTWUJ1dm9NVDU4NDRiTnhsTGh2QWYxMUg1Z1V6dFMwVHhhLUxnRnp2UlFIc3hvaV83QVdpWXp5TTNaUzNqOHM1WnpfWTY1cGJ0WHZJS0ZneWc?oc=5",
+   "at": "2026-12-11",
+   "ok": false,
+   "reason": "Non-digit model ['huawei', 'pura'] already covered in: مقارنة HMD Rise ضد Huawei Pura X Max 2026: تحليل شامل وحاسم"
+  },
+  {
+   "title": "Xiaomi 18 goes official with 7,250 mAh battery, same chip and cameras as the 18 Pro - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPekEyUDFEU2dCb0lCb3AtektpTDV3OTJVbmdUUkxJSW1rMlo2SlBZWHNiUlJyeVVpQnJYdndWb0l1dS1mQzM4akR1M2k5VnRCdERtRTBwdWRJRnRHMDJQaUFTTG5QRzJfejJrTXUtZHAtX3B2OXVzYkx0MUZUN2cxNXB5alR4MXdGZzFKQ2NXMDlyMjZtcHJYV2lDU3V2LVItRWZkLS1vRFZHaFZkVmJvNDJtOTBMMURQeWNhamVn0gG6AUFVX3lxTE1FY2RTRS1SdVpWaTNkaWxiaXdHZV9SMFR5R3VJM3NzUkUtTFhQLVN1VjVOS0VzU1dRWUFfMDljUWJZSnhvRXNvZGtiVlVtWHNaSVA5LXNSS2xqak5IYkY1TXFoRlp4Vlp2NWV2MlAxYUFZR056M09fdXVRUHgzM0NESlJiWkxpR3FTRllEcTctUUVKdU9xbzN2Y293S01YNExlNU1uM2xpbXJtdUZCaXl1WEljOEk5dHZwdw?oc=5",
+   "at": "2026-12-11",
+   "ok": false,
+   "reason": "Model code [7] with variants {'pro'} already covered in: مراجعة RugOne Xsnap 7 Pro: وحش المتانة الجديد بنظام أندرويد 16"
+  },
+  {
+   "title": "Oscal Flow 2",
+   "url": "https://www.gsmarena.com/oscal_flow_2-15123.php",
+   "at": "2026-12-11",
+   "ok": false,
+   "reason": "Model code [2] with variants set() already covered in: شاهد الهاتف المنسي: كيف كان سيبدو Pixel 2 XL من تصنيع HTC؟"
+  },
+  {
+   "title": "itel A300X vs vivo Y32",
+   "url": "https://www.gsmarena.com/itel_a300x-15121.php||https://www.gsmarena.com/vivo_y32_5g-15122.php",
+   "at": "2026-12-11",
+   "ok": false,
+   "reason": "Phone 'y32' already covered in: مقارنة شاملة وحاسمة: Huawei Pura X Max ضد vivo Y32"
+  },
+  {
+   "title": "vivo iQOO 16s vs Oscal Flow 2",
+   "url": "https://www.gsmarena.com/vivo_iqoo_16s_5g-15115.php||https://www.gsmarena.com/oscal_flow_2-15123.php",
+   "at": "2026-12-11",
+   "ok": false,
+   "reason": "Phone '16s' already covered in: مراجعة vivo iQOO 16s: تحليل شامل للمواصفات، السعر، والتقييم النهائي"
+  },
+  {
+   "title": "Apple’s new iPhone feature can block most apps if you miss an installment payment",
+   "url": "https://www.gizmochina.com/2026/12/10/apples-new-iphone-feature-can-block-most-apps-if-you-miss-an-installment-payment/",
+   "at": "2026-12-11",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (421 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Honor X10 Note’s new images show off a dedicated case featuring a built-in kickstand",
+   "url": "https://www.gizmochina.com/2026/12/10/honor-x10-notes-new-images-show-off-a-dedicated-case-featuring-a-built-in-kickstand/",
+   "at": "2026-12-11",
+   "ok": false,
+   "reason": "Phone 'x10' already covered in: فرصة ذهبية: خصم 200 جنيه إسترليني على Oppo Find X10 بمناسبة الجمعة"
+  },
+  {
+   "title": "Xiaomi 18 is the company’s year-end flagship, and it doesn’t disappoint",
+   "url": "https://www.gizmochina.com/2026/12/10/xiaomi-18-launch-price-specifications-dual-200mp-cameras/",
+   "at": "2026-12-11",
+   "ok": false,
+   "reason": "Phone 'xiaomi 18' already covered in: مقارنة Xiaomi 18 ضد Huawei Pura X Max: أيهما أفضل للشراء؟"
+  },
+  {
+   "title": "Huawei MatePad Air Z and a book-shaped Wi-Fi 7 router head global",
+   "url": "https://www.gizmochina.com/2026/12/10/huawei-matepad-air-z-wifi-mesh-x2-pro-global/",
+   "at": "2026-12-11",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (533 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Huawei Pura X Max goes global: The wide foldable finally leaves China",
+   "url": "https://www.gizmochina.com/2026/12/10/huawei-pura-x-max-global-launch/",
+   "at": "2026-12-11",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (475 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Mophie Juice Pack Extreme launches, adds 3,800mAh battery, kickstand to iPhone 18 Pro",
+   "url": "https://www.gizmochina.com/2026/12/10/mophie-juice-pack-extreme-iphone-18-pro-battery-case/",
+   "at": "2026-12-11",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (594 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "OnePlus Turbo 7 Pro gets a new Wind God Armor cooling system",
+   "url": "https://www.gizmochina.com/2026/12/10/oneplus-turbo-7-pro-gets-a-new-wind-god-armor-cooling-system/",
+   "at": "2026-12-11",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (433 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "iPhone 20 Pro and Pro Max each rumored to come in two versions",
+   "url": "https://www.gsmarena.com/iphone_20_pro_and_pro_max_each_rumored_to_come_in_two_versions-news-75850.php",
+   "at": "2026-12-11",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (580 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Huawei Pura X Max wide foldable makes its global debut",
+   "url": "https://www.gsmarena.com/the_wide_huawei_pura_x_max_foldable_has_finally_made_its_global_debut-news-75829.php",
+   "at": "2026-12-11",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (453 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "More Xiaomi 18 live images leak ahead of its imminent unveiling",
+   "url": "https://www.gsmarena.com/more_xiaomi_18_live_images_leak_ahead_of_its_imminent_unveiling-news-75849.php",
+   "at": "2026-12-11",
+   "ok": false,
+   "reason": "Phone 'xiaomi 18' already covered in: مقارنة Xiaomi 18 ضد Huawei Pura X Max: أيهما أفضل للشراء؟"
+  },
+  {
+   "title": "Oppo Pocket key specs revealed",
+   "url": "https://www.gsmarena.com/oppo_pocket_key_specs_revealed_-news-75848.php",
+   "at": "2026-12-11",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (521 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Xiaomi 18 Pro's India launch date announced",
+   "url": "https://www.gsmarena.com/xiaomi_18_pro_india_launch_date-news-75845.php",
+   "at": "2026-12-11",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (414 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Xiaomi 18 could get a smaller battery outside China",
+   "url": "https://www.gsmarena.com/xiaomi_18_could_get_a_smaller_battery_outside_china-news-75843.php",
+   "at": "2026-12-11",
+   "ok": false,
+   "reason": "Phone 'xiaomi 18' already covered in: مقارنة Xiaomi 18 ضد Huawei Pura X Max: أيهما أفضل للشراء؟"
+  },
+  {
+   "title": "Forgot speed dial still exists? Here’s how to set it up on your Samsung Galaxy phone",
+   "url": "https://www.sammobile.com/news/how-to-set-up-speed-dial-samsung-galaxy-phone/",
+   "at": "2026-12-11",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (545 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Apple’s bezel-less iPhone 20 Pro should send Samsung straight back to the drawing board",
+   "url": "https://www.sammobile.com/news/apple-iphone-20-pro-wake-up-call-for-samsung/",
+   "at": "2026-12-11",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (483 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Galaxy Fit 4 leak reveals three color options, hints at imminent launch",
+   "url": "https://www.sammobile.com/news/galaxy-fit-4-leak-reveals-three-color-options-hints-imminent-launch/",
+   "at": "2026-12-11",
+   "ok": false,
+   "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "Samsung launches P7 Wanderer SSD with built-in magnets that its phones lack",
+   "url": "https://www.sammobile.com/news/samsung-portable-p7-wanderer-ssd-launched-built-in-magnets-phones-lack/",
+   "at": "2026-12-11",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (454 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Huawei Pura X Max wide foldable makes its global debut - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSDZlZjdLNEU4WDRTdG1PUnpnVzI1dGFmUDkyMzdpaUZHbUhFdVItTi1oY0labGltV2FUUjZZTUE3OWw3dVRKcC12S0poX0VITFBqT2lia01yYW9BZHJJdFViZmszbl9ZZXdxR3dzRDNwNG5SaEtJajhtSENTY3N5WUV6dTg0MzlqYnBJdENHS1pRbUJzVVMxM3FWZS0tMW0tTUxDRzF5LVNXZ3BkbUHSAaoBQVVfeXFMTXZ3bkI0MzRQTF96OWNqZ25LSmRTWHhaSDY1bFUtRWpoUFZFZ2JydWhxYXJqdzBEdVRKYjVOWFRnVWFnNzYwNDNuVEpIdE5vRjdhb29oaUpzeWpwT25nSDBsWE5pcFhuVkJXOXc4NnNNdXpWUWtaMTNNWlp0NTRiNFQ3MzB3QUIxWFlxNVVVWGhSeGJySDlkTEtPdEttNXZBX3RRTV90U2ZyZ1E?oc=5",
+   "at": "2026-12-11",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (474 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Oppo Pocket key specs revealed - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE05a0xCMzM2dkhEd1FsR1hETGNpMWZ2b1h3Z3Qyb2dZY2Jsd2tDV1JNM243eXEzYkp3LUtoakFqTE44ZGpXdjlsQkp4ZEhkUkVkeWc3SHVaTkIzUS0tQ0FhYjl3VDc0bHZ4NmlncGo3enlRZ3UxSDBvMVFiSdIBd0FVX3lxTFBYQnlfUllMc25ucUY1WGJ0WXRyemxibWRCWWp1Tm5zVk5lUFktcE5FMFdJVmFBWTBqQ0syRDVISkJmWGtTazY5TGQydm1yRnhHWHNDb25lMjRPSk9kejJfSUg5bGEzWWFCaTRQMnpzbDlrazJZWVVF?oc=5",
+   "at": "2026-12-11",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (392 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "More Xiaomi 18 live images leak ahead of its imminent unveiling - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTDJyN3NaNkRULU5XbFI4U3NtMmFqM1JYQWZwR1gwUHdjbnFLQTNELUxvbEpoMjN4X2RFbVBIcXNadzdJWS1hRU4wTHFubm9SUWlOMVNhQlM5N1NaYlFNeHUxZllDU0IzQjdlTTFad3ZjS1FKRUtTWl9IQUswWTJIRFRCVzNTekJRY2pSVnpNeFJ0aWRJdlY1VVpLakdCNXNSLWtJRzFn0gGiAUFVX3lxTE9nMndwSlZhc1ZUVTQtWjNacHNacHNDS290cXhVeEF4YmdUOFZEZ1ZUTVpRMzVtb0xvY3dRalduUHJSck9JRTk2SUs5T3FjV3Q5dExkOGkzdDdobUt4UmltTUdFd2RGajFIY0JfUHZmUUNvUDBxdW5XNEFxc0szQ0ZIVTFEbXZHclFUODUtOUhrRnUxTFA1X25lVGk5TmdWUUN4UQ?oc=5",
+   "at": "2026-12-11",
+   "ok": false,
+   "reason": "Phone 'xiaomi 18' already covered in: مقارنة Xiaomi 18 ضد Huawei Pura X Max: أيهما أفضل للشراء؟"
+  },
+  {
+   "title": "Xiaomi 18 could get a smaller battery outside China - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTmxrc0FoNW83aDRKNmswWENKTmtTYW9nUHdnYVBGTXpOYloyRnpVOFFRUENsLW9fS3hhTThsUklITk9iNC0wQVV1bm53ZGV2OGJBbm04WFZieTdfdUN0dENBZ3N0eUFWSE1TTE8xTW13SUNfV3JiOHpmeXUxcGZtazdqYnp0NVo0YnctcW5zb2U1T3JNUkHSAZIBQVVfeXFMTV9uUWlMTUdQTU1Rb1BPSlFoeHBGX1R4eGRpdHhuRnZ6c1JhZ1Z6LWhlRzlUbl9fTldxREY0R09DaFFFdlM5Rlk4SHlnRkU2T3lqU0hHWWY1akZ6UHdpbE5TR0tudXpqZml3MXo1TS1ud0NSLUJmWGVmand4dUpVTXZSYnM4UWFIRUhfUXVIRzQ3R3c?oc=5",
+   "at": "2026-12-11",
+   "ok": false,
+   "reason": "Phone 'xiaomi 18' already covered in: مقارنة Xiaomi 18 ضد Huawei Pura X Max: أيهما أفضل للشراء؟"
+  },
+  {
+   "title": "New ‘iPhone 20’ leak raises a very big question about Apple’s lineup - 9to5Mac",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNHpaS2FmMk1GZURWUmVCRERpSkFoUm9zUVBmbW1jRjRnc1otakw1Q282bWc5bmxoUkx6bUFIdThabjg4ZjJJSjFZRUd0bDF2VkdlVDhDQk0waTBndjhBMnZlUTBobG8wY2V5UklSeFBpNk1WZTdlRHJPT1FJYXpXR2thbngtTXdnWlZWSlVuamFYNG85R0dVQm5WTVdWQQ?oc=5",
+   "at": "2026-12-11",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (469 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Supply chain report claims there will be four iPhone Pro models next year - 9to5Mac",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMUVqNktWRzk1U3ZicHg3VmNjTXhTcEhtRVl4T1hWd19BYkVwZ3dpMTY0UXRqNks4ODRwTU9aZDVNaE1xNnVwSjRlLTh0ZmEyMEZPTnE0UTVZR0FkUUoxOTdZcHVQZU0td29vdFlPNUlNaFFiV1o5S3UyekZCRG1tcWxVR0tYYm5HaVZNVHl2akk3OWNMMkU4Q1l4a1paa282UlBwaHVBTHI?oc=5",
+   "at": "2026-12-11",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (592 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "OpenAI is testing a ChatGPT feature for people who avoid phone calls - 9to5Mac",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMlA3eExySnRPSFJrWWxLbGVOcU5oOXE5Tm5zNHM5Wk1ZZDNMQkVxWFBveUlZZFU0Rnk1c1FMUnJyOHNLa2haOUNJX0o5MDhHbDRyT1U2aE1NWms2QmE3WFhBR1JSQnlZODhseGsyd1FKSnloMEpoaXA2R19aRHFvVFdlaUtkOERtbjg2VGVlU2NfcTV1VjNDSV80OHh5T1N6NWc?oc=5",
+   "at": "2026-12-11",
+   "ok": false,
+   "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "T-Mobile lets you upgrade to a new iPhone early – with some catches - 9to5Mac",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaDc1R29rNXVDOWJJV0xVVjdQNXY3d0g0enRSa295WEN1SkFFVnBOVWFFaGZuMURaQXIyYklFMktDWi1VcDM3a0xHVzhBWU1GTklVNGo4SVE1dnB2RjRRSU91SWR5dkozSVJFNzZnMXZqdWZQRkFUQ0JyTWM1Zm1UMmtfTWRLeDh0X2dFbE42em1YcEk3NzU3ZnJRYjNoQQ?oc=5",
+   "at": "2026-12-11",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (481 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Galaxy Z Fold 9 getting a bigger battery in a thinner design, report - 9to5Google",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONzd2Z0lfWXFVd1A4TnotTXMwLWlSY2tpYi1qektkMUFQcHhXLW9QdjJEUzBQcEo0RE5FQmYxQ05OR1JPdlMzUTVQbW1zNnhMbHh1NWRHNVJlMng5dzhVVUEzOUNWb0l2QVZ4WFlsLUxkTXBmVUpQeEhxbGk5T19qM284OUJKODJYUWhiWGNUWllCV2F6QUNLR1lBNWFDMWNkSWVHcQ?oc=5",
+   "at": "2026-12-11",
+   "ok": false,
+   "reason": "Phone 'fold 9' already covered in: سامسونج تراهن على Galaxy Z Fold 9 كأكثر هواتفها القابلة للطي مبيعاً"
+  },
+  {
+   "title": "Here are five Messages features I’ve been loving lately on iPhone - 9to5Mac",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tTEVSWkRIN2lXUjhiUGZBVE9NRUpBQjc4WHJLZlZkOXdzbTkwZDQ5ZmxqSnhxVHpDOWg3ODFJTURnUkE0Q1hzNzFyXzlVUjN0ckdHRFFYVG9fWk5IZFZVNU1uTDA2UWhSZm1sVkZB?oc=5",
+   "at": "2026-12-11",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (327 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
   }
  ]
 }
