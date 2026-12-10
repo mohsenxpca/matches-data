@@ -873,6 +873,21 @@ def main():
         desc = f"{art['title']} — دليل عملي شامل ومحدث لعام 2026 على ايجبتاوى يشمل الخطوات والنصائح والأدوات التفاعلية."
     art["desc"] = desc[:158]
 
+    # Pre-check the FINAL Gemini title against the gatekeeper's dedup shield BEFORE generating/pushing images,
+    # so a rejected title never loops forever re-pushing the same image every 30 minutes (bug 2026-12-10).
+    is_dup, reason = f.is_semantic_duplicate(art["title"], existing_titles)
+    if is_dup:
+        print(f"  Final title flagged as duplicate ({reason[:90]}); falling back to curated title_hint.")
+        art["title"] = str(topic["title_hint"]).strip()[:70]
+        is_dup, reason = f.is_semantic_duplicate(art["title"], existing_titles)
+        if is_dup:
+            print(f"  Curated title also duplicate ({reason[:90]}). Marking topic done and exiting cleanly.")
+            if not dry:
+                state.setdefault("done", []).append({"id": topic["id"], "bucket": target_bucket, "title": art["title"],
+                                                     "date": now_cairo.date().isoformat(), "ok": True, "skipped": "duplicate"})
+                save_state(state)
+            return
+
     photos = pick_bucket_photos(target_bucket, art["title"], art["slug"], dry=dry)
     internal_links = pick_internal_links(target_bucket, site_posts)
     full_html = assemble_html(art, target_bucket, photos, internal_links)
