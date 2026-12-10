@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Huawei schedules a global launch event for the Pura X Max - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVWE2Mkh1dTdtc19MQmJHYUFLRXk0QWFpazJQcEE4bDlvX3lrNk9wTGNKNmJZWlg0d2FNWlg0R084ZldRUUtMaDFNOHo5R3ROaFR4aEdVdEpvR0hUNWIycXVlckVjbHB0R2U3VzdIeTJqWWFMN196MDN6OEhreldBZFV1VUNhN2c5YTR5LUZaa3NZZHJaR3V2UHR1WUNzQQ?oc=5",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['schedules', 'pura', 'event']"
-  },
-  {
    "title": "Your Android smartphone can mute the sound with a single gesture: how to enable this hidden feature - www.unian.info",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcFlSZmlmWGpBTHE0SDlZRDV2SnFKMW9qT01kWjZkT3RVS3NPN2tmVnR6MWo0WGhFVFhuRDBGZnNydGhzUmUydmJXU2c4a3RWUG5FMDdCallpdUd1aGYwdjhCT0FVTDI5aF93Zl9BZDd1dHUtV1Bqa0RIWGVuYUZoQUdkRXJpVWdCdzZmODAwenl0cTJWbl9taldjQlI?oc=5",
    "at": "2026-12-01",
@@ -3285,6 +3278,17 @@
     "طول المقال قصير (580 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
     "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
    ]
+  },
+  {
+   "title": "هاتف شاومي 18 النسخة العالمية يأتي ببطارية أصغر من الصينية",
+   "cand_title": "Xiaomi 18 global version has a smaller battery, and we’re not surprised",
+   "url": "https://www.gizmochina.com/2026/12/10/xiaomi-18-global-version-has-a-smaller-battery-and-were-not-surprised/",
+   "raw_photo": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-18-Curshed-Purple-Back.jpg",
+   "post_url": "https://www.review-mobile.com/2026/12/xiaomi-18-global-smaller-battery.html",
+   "at": "2026-12-10T04:58:24+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "شاومي"
   }
  ]
 }
