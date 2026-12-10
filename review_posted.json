@@ -1,22 +1,6 @@
 {
  "done": [
   {
-   "title": "Your Android smartphone can mute the sound with a single gesture: how to enable this hidden feature - www.unian.info",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcFlSZmlmWGpBTHE0SDlZRDV2SnFKMW9qT01kWjZkT3RVS3NPN2tmVnR6MWo0WGhFVFhuRDBGZnNydGhzUmUydmJXU2c4a3RWUG5FMDdCallpdUd1aGYwdjhCT0FVTDI5aF93Zl9BZDd1dHUtV1Bqa0RIWGVuYUZoQUdkRXJpVWdCdzZmODAwenl0cTJWbl9taldjQlI?oc=5",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (493 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "Leak reveals the camera specs of the vivo X500s",
-   "url": "https://www.gsmarena.com/leak_reveals_the_camera_specs_of_the_vivo_x500s-news-75715.php",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": "Phone 'x500s' already covered in: تفاصيل vivo X500s المسربة: هل يغير قواعد أداء الهواتف الرائدة؟"
-  },
-  {
    "title": "Xiaomi's Fourth Price Hike of the Year: 18 Fold Up 1,000 Yuan as Memory Cost Pressure Passes Through to Consumers - BigGo Finance",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WQlpxNzdmXzhrYUgtaHRjUEZpSEM1emZPOG91N3VweDFTcUMxVTJtWnJIZFUzMVRiS0tjbVhfamFNV1FxNjRjZmI0all6VHRiZWp3SkYwejgtNWFQNGU1eUp2VFJxdXJUMUpOQWlVTlBNUEJ6NXc?oc=5",
    "at": "2026-12-01",
@@ -3289,6 +3273,26 @@
    "ok": true,
    "kind": "news",
    "brand": "شاومي"
+  },
+  {
+   "title": "Xiaomi 18 vs itel A300X",
+   "url": "https://www.gsmarena.com/xiaomi_18_5g-15118.php||https://www.gsmarena.com/itel_a300x-15121.php",
+   "at": "2026-12-10",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (674 كلمة، والمطلوب 900+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "مقارنة شاملة وحاسمة: Huawei Pura X Max ضد vivo Y32",
+   "cand_title": "Huawei Pura X Max vs vivo Y32",
+   "url": "https://www.gsmarena.com/huawei_pura_x_max_5g-14607.php||https://www.gsmarena.com/vivo_y32_5g-15122.php",
+   "raw_photo": "https://fdn2.gsmarena.com/vv/pics/huawei/huawei-pura-x-max-1.jpg",
+   "post_url": "https://www.review-mobile.com/2026/12/huawei-pura-x-max-vs-vivo.html",
+   "at": "2026-12-10T10:37:12+02:00",
+   "ok": true,
+   "kind": "compare",
+   "brand": "فيفو"
   }
  ]
 }
