@@ -1,46 +1,6 @@
 {
  "done": [
   {
-   "u": "https://www.yallakora.com/can-qualifiers/3028/news/572568/%D9%8A%D9%84%D8%A7-%D9%83%D9%88%D8%B1%D8%A9-%D9%8A%D9%83%D8%B4%D9%81-%D8%B3%D8%A8%D8%A8-%D8%A7%D8%B3%D8%AA%D8%A8%D8%B9%D8%A7%D8%AF-%D8%A8%D8%A7%D8%B3%D9%85-%D8%B9%D9%84%D9%8A-%D9%85%D9%86-%D8%A7%D9%84%D8%AC%D9%87%D8%A7%D8%B2-%D8%A7%D9%84%D9%81%D9%86%D9%8A-%D9%84%D9%85%D9%86%D8%AA%D8%AE%D8%A8-%D9%85%D8%B5%D8%B1",
-   "t": "يلا كورة يكشف سبب استبعاد باسم علي من الجهاز الفني لمنتخب مصر",
-   "at": "2026-11-10",
-   "ok": false,
-   "reason": [
-    "كلمة رسميًا مش موجودة في المصدر، احذفها",
-    "الوصف لازم 140-160 حرف"
-   ]
-  },
-  {
-   "u": "https://www.youm7.com/story/2026/11/7/%D9%87%D8%B7%D9%88%D9%84-%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%BA%D8%B2%D9%8A%D8%B1%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9-%D9%81%D9%8A%D8%AF%D9%8A%D9%88/7609794",
-   "t": "هطول أمطار غزيرة على المدينة المنورة.. فيديو",
-   "at": "2026-11-10",
-   "ok": false,
-   "reason": [
-    "الـ body 384 كلمة بس، لازم 530 على الأقل",
-    "الموضوع منشور مسبقاً (تطابق في 3 كيانات جوهرية ({'تحذيرات', 'رسميه', 'تضرب'}) مع: عاصفة رعدية تضرب عدة مناطق وتحذيرات رسمية)"
-   ]
-  },
-  {
-   "u": "https://www.elbalad.news/7174609",
-   "t": "سامسونج تسعد عشاقها.. تحديث شامل لساعات جالاكسي Watch 8 بمزايا مذهلة",
-   "at": "2026-11-10",
-   "ok": false,
-   "reason": [
-    "الـ body 353 كلمة بس، لازم 530 على الأقل",
-    "الموضوع منشور مسبقاً (تطابق في الكيانات ({'تحديث', 'سامسونج'}) مع تشابه نصي مع: مفاجأة من سامسونج.. الخوادم تستقبل أولى نسخة من تحديث One UI 9.5)"
-   ]
-  },
-  {
-   "u": "https://www.youm7.com/story/2026/11/10/ذكاء-اصطناعي-على-البوتجاز-NYT-Cooking-يعيد-ابتكار-الوصفات-وفق/7611721",
-   "t": "ذكاء اصطناعي على البوتجاز.. NYT Cooking يعيد ابتكار الوصفات وفق احتياجاتك",
-   "title": "ذكاء اصطناعي على البوتجاز.. ابتكار وصفات حسب احتياجاتك",
-   "url": "https://www.egyptaway.com/2026/11/ai-cooking-nyt-recipes.html",
-   "photo": "https://images.pexels.com/photos/788946/pexels-photo-788946.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200&amp;h=675&amp;fit=crop",
-   "at": "2026-11-10T05:07:39.609254+02:00",
-   "ok": true,
-   "type": "publisher_rss"
-  },
-  {
    "u": "https://www.elbalad.news/7174728",
    "t": "أخبار أسوان.. حملات تموينية وبيطرية وإحكام السيطرة على تداول المواد البترولية",
    "title": "أخبار أسوان اليوم: حملات تموينية ومشروعات طرق جديدة",
@@ -3408,6 +3368,43 @@
    "at": "2026-12-12T00:01:55.871420+02:00",
    "ok": true,
    "type": "publisher_rss"
+  },
+  {
+   "u": "https://www.youm7.com/story/2026/12/12/الدولار-السبت-54-38-جنيه-أعلى-سعر-للبيع-وأبو-ظبى/7651506",
+   "t": "الدولار السبت.. 54.38 جنيه أعلى سعر للبيع وأبو ظبى الإسلامي فى الصدارة",
+   "at": "2026-12-12",
+   "ok": false,
+   "reason": [
+    "الـ body 425 كلمة بس، لازم 530 على الأقل"
+   ]
+  },
+  {
+   "u": "https://www.masrawy.com/sports/sports_news/details/2026/12/11/3092609/%D8%A7%D8%B3%D8%AA%D8%AD%D9%82-%D8%A7%D9%84%D9%85%D8%AD%D9%84%D8%A9-%D8%B1%D9%83%D9%84%D8%A9-%D8%AC%D8%B2%D8%A7%D8%A1-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%B9%D8%B5%D8%A7%D9%85-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%81%D8%AA%D8%A7%D8%AD-%D9%8A%D8%AC%D9%8A%D8%A8",
+   "t": "استحق المحلة ركلة جزاء أمام الأهلي؟ عصام عبد الفتاح يجيب",
+   "at": "2026-12-12",
+   "ok": false,
+   "reason": [
+    "كلمة رسميًا مش موجودة في المصدر، احذفها"
+   ]
+  },
+  {
+   "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNd3RkbjdKNDlDWmV6QnM3OGtud1RFWTI0ZmMtTXpvU0NaNTZtWUhtTThrZ01rZ285NXJHTkJwcW00WWNQX1NaTmkxbFdKa1JEZFY1cmVpN2ZxTFNOalRwSUVLcFZqTlFOOXBrSzZMZG9SaVp0ZkRCNUVVeTJqSlRaWkM3OGVmWEtwODlvZ0dpeHdRWE9tWG9RVTVOUjhZYVVtT3QtWkdBTW1BLUNaYXVDS2tFaElHbnZRc2NUOWpEYkNwdzdYNWJlbzNqVTA?oc=5",
+   "t": "آسيا تتأثر بموجات حر متطرفة وأمطار متطرفة وذوبان الأنهار الجليدية وارتفاع حرارة المحيطات إلى مستويات قياسية في عام 2025 - World Meteorological Organization WMO",
+   "at": "2026-12-12",
+   "ok": false,
+   "reason": [
+    "العنوان لازم أقل من 70 حرف"
+   ]
+  },
+  {
+   "u": "https://news.google.com/rss/articles/CBMipgRBVV95cUxOVTdUOS1vUlJPTTUyV2hhQXFQRFZIdWx2SEZfX1AycC0wN0hlR3Q1akhvSEhSVTlfcDY0SDBReHBpOVlUaVgzdV9tYVEwWlVtV01YTXhOMUoxTmJ3aG5SWnNKUTNFXzE3eklmbGZYVk8wQ2dqbGVLUHJjLVcyZldXY2ZPNmJWY1BnOFpmLWFlbmJhV1VudW5vZVVfUTJOcDM0V1dQMWZhdVE5LVNtNU9UdHRUQVB4U0ZXZWFrMlFFTmpEaWswcWNMSnc5OWJwSHEtS1YwUzBJT3MyTDRwZGJsY1V0eTZiNWVIa0Z0NXhxZmpCdGI1Y29mbWE0NXRKNGJWUUNpZ3k4b0ZKblhGRTRwdlRqZkFwdFJpRWNRc2E5RlN0LTNsOG56Q1dKczhwNm41eWNEVDZGcTV6QUZVNkc0VGVic3k2aGw2Sm1hbElCbDZ1LVc4WnFvRzF5WlpCb1k4bnJCU0JfR25jdlpEcnh3UlcwTFZabHV3TGM0SVFlTTF5UDVTdm4yZkczbE1oZ1RNY0NWeWRydkk2SmV3YXE5VXVCdmJaaHZkWURRaW9RSkg5WjZmam1qN0VaUVdvX1NNUFJiTTA5RldIeFNFR0c3NlN3N2l5NUpOdy1LYUNnRHVhREtlc1VUeEZwbGcyYjZzS1NDTGVzRVcxZ3BBSnM4akxwYjVZVFl2TXNSTmVxWm55STVmSUZCamRKV1d5V01LNFpTNDFR0gGgBEFVX3lxTE82UHgyQkMtb2dQelJuNF9CTE5WTi1JMFFJdUtVMFF3TjdieTJFaTlGLW93OVNDVFNzSFJwOHUwUkZNNWZTZWZBam56ajVXVFk3LUJVNDZSWjRzMlVTcmwwQ2V4R29PZTdka1VWR3VjYkYwYlpWQkUwV19RdnhaSUhTQzZVZ1l4cFYtOEVRa1I0blp5Z0x3NHJXNWZRcnJveThfUlZNaW9ESkVJNm1xMG14bVI0QnBUT1RiMVNkV09DcVBHcU9mYmtpUEtXanpSSTVaMjlCMU9Kc1F4QldFTlYwQnU1UnFwOVI0bGt1ajdGR2ZSTXJCQl9MOUVjNHlkNkxIcW14LU4zby1ENGx3RkM3WkxYOGsyLVpUMFRRZDY3bWNmNWZVWHJ1dEhxM1c0bzgyM0wtVVdRTnVpYnVXaUw0Ylh5ODR5SDhmalFoTU1zRElEdm10dEJwRko5TEFOQzVKZURnTjlHYUVrSVRWY09ITUo2SGFwcThMUHpGYmtSZzA1eW8tWC1iOFpfbGd5M19PMzlKX1dzal9EajRMaVpIdlRlZXh0UHlpeHl6Q2pwX2Z1VURNRWozS1FpQi10cXNHUjBpX3dONG9WeWoteTAtbVJ1SFFfZDlMY1VpX0xEN0Y3UHhwRUhETTNRYnkxdjI2WV9pbHlHVndpWkFwQlg4d0o5WW1tU01CbnRnd3o3WWVuTnNwNE0xQ2Y0QmFnT18?oc=5",
+   "t": "أجواء شتوية بامتياز وتجدد الأمطار على القاهرة الكبرى وشمال الصعيد وبحري - اليوم السابع",
+   "at": "2026-12-12",
+   "ok": false,
+   "reason": [
+    "الـ body 464 كلمة بس، لازم 530 على الأقل",
+    "الموضوع منشور مسبقاً (تطابق في 3 كيانات جوهرية ({'حراره', 'امطار', 'انخفاض'}) مع: استقرار مؤقت وتحذير من أمطار رعدية وانخفاض حاد للحرارة)"
+   ]
   }
  ]
 }
