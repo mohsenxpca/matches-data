@@ -1,24 +1,6 @@
 {
  "done": [
   {
-   "title": "Google expands Gboard’s sign language interpreter to new Pixel, Samsung, and Motorola phones",
-   "url": "https://www.androidauthority.com/gboard-sign-to-text-expand-3741829/",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (533 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "Here’s 7 Fun New Android Features Coming to Your Phone - Droid Life",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU3YzNlJwZnNBSjZmX0Z1UWJiRlplMXo5QVBPcGtQa0JNNXRtZGl3MGdPQzNSbk9RM1hWb1RZb09WYlZrOVBMTHNlSkpUT2xFeVN0THVpUTBTRDJhTmlYbkNRdHVyb3QyQnZpeGc4aHJkNDVfZTJXLWs0SHFjSWY0cjBLdnhTLXdhNVdhRWM0aw?oc=5",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (555 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
    "title": "These Samsung Galaxy Phones Will Get Software Support Until 2033 - Engadget",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQjJfY2d0MjZoYU5zd1NhU05OOVRka2NsWklwM3haZENXamhiTjFiczJuclRQMWhIRG1MTzVkY3JnMTdQYkJMdU9MNzI0V0MzNFpiWE9wSEJ4LWFpbWp1X2J0NGN3MnZPT1FNVUUzczgxQVBTanIyQkQ5Z2JMMmstMVczbkY0cUxsWkFZ?oc=5",
    "at": "2026-12-01",
@@ -3300,6 +3282,24 @@
    "reason": [
     "طول المقال قصير (406 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
+  },
+  {
+   "title": "Google prepares 24-hour warning for users of a Pixel 11 photo feature - PhoneArena",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQjh6V2F4bEpvMnduT29PdE9FdUJfQ1pTM0dtRG1pYlMtU3FibXFJLVRuZEJkS3p0TlRkOEhteVJUb3Bvb2N4eTA4aDJWMEt3SlV0bnpJLUtwZzg5RE1va0ZXd0dMN3Yxb3liVURqZmZaNVFJOExjU1NVVXlScTFxNERYNFhVLUFqYng1ZUlzYUFxWUQ2cjFfVXgxREN5eExuM0E?oc=5",
+   "at": "2026-12-11",
+   "ok": false,
+   "reason": "Phone 'pixel 11' already covered in: أفضل أغطية حماية لهواتف Pixel 11: تجربة عملية مع خيارات Bellroy"
+  },
+  {
+   "title": "شاومي أول شركة تتبنى معالج كوالكوم Firewheel للذكاء الاصطناعي",
+   "cand_title": "Exclusive: Xiaomi lines up the first phone with Qualcomm's HBM-class AI chip - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOHFSU2FRWUlJWV9qaEo1ZURtMkxPSUJ2Y0d2UDFpYkxfMnVxRUFlbVM3bFJiZzk2dFZ3S2o0UkI4aDc5UU9NN2RJVkJHZEJ2NGlFY1lkb205bTgzRUlTUU52ODVuR01rNFdzd09fU19ZRWtHZS1DRGtnejgxeF96S0tEUlpVVmNJdGhnbERqVWtRdUx0UHlZeGZBNVlpWFpPSDBiUTVZMVBaQ1dtb3JjdTlRcHZqWFpLbTNCYw?oc=5",
+   "raw_photo": "https://www.notebookcheck.net/fileadmin/Notebooks/Xiaomi/18_Pro_Max/aPic_Xiaomi_18_Pro_Max-4089.jpg",
+   "post_url": "https://www.review-mobile.com/2026/12/xiaomi-first-qualcomm-firewheel-ai-chip.html",
+   "at": "2026-12-11T03:18:02+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "شاومي"
   }
  ]
 }
