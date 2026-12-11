@@ -1,186 +1,6 @@
 {
  "done": [
   {
-   "title": "سامسونج تدرس هاتفاً قابلاً للطي بشاشة قابلة للتمدد",
-   "cand_title": "Samsung weighs rollable phone as durability and cost challenges persist - Chosunbiz",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE56MDFwVkRycjlobDk5Slp2UE5FVFBfMkFJTm9ncDM4MWE3TjlDY1BxZXY4eVpRcmZXakpKaG9wdm55T2EyeHoxMXo2aWJMTXd0SXNzc0JMTHlWZ1pTQWpEN1kxZVRiWDdHSmowaUU4X1NyS190Mm9WcTl30gGOAUFVX3lxTE94VFlDZWtCZVJDZGtoZnBsT25NSnZhVlRZVUdkQTc3SFloVDFnVlcyZmVfREJ4Yk0zOWNzakUtTGNQVEc0SlRhcUpGbENjX1hjUFB2dlYwbkktWWxfZEJHbzU0cDc5UjlZOHFaSkxtQkZOcGItdXJvUFNWTjJQRGFsYTFmeE9RaTJwU0ZQaGc?oc=5",
-   "raw_photo": "https://biz.chosun.com/resizer/v2/DS3ACK6B7JGHDF7IJ6RIFIQ6KE.png?auth=769ea55889312bc2189354d2d328e8abdcb715d347ba8c90e33ee144a42f8094&width=1200&height=630&smart=true",
-   "post_url": "https://www.review-mobile.com/2026/12/samsung-weighs-rollable-phone.html",
-   "at": "2026-12-01T23:26:32+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "سامسونج"
-  },
-  {
-   "title": "Samsung’s upcoming Galaxy Fit 4 is getting a battery upgrade",
-   "url": "https://www.androidauthority.com/galaxy-fit-4-battery-capacity-3741946/",
-   "at": "2026-12-02",
-   "ok": false,
-   "reason": "Phone 'fit 4' already covered in: مراجعة Galaxy Fit 4: تسريبات التطبيق تكشف المواصفات الكاملة والسعر والمتوقع"
-  },
-  {
-   "title": "iPhone 18e dummy unit shows updated front design - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdlpLM0UtQ2ZjWTUwX1VZRkluQS1pRHZCSVpDWXRQbXVwZVhpcXlpLVoyMUZWb1NmMWc0TElsaEZQZnZ6ZUxXbkNkWlF4MG13MDl6RFliOU0yQjZuY2xQTUhVdlhiV3lCeUV0UkRLdmEwUTNadERSUDZvWkJkNGcwOWNMRjJvVVB1a3dNbDZTdWptUdIBjgFBVV95cUxQNzdzS3BTTEhRYzRWMG9ra3l6WnRWMEpHUE5KUE5xMzFhOEZqQmhjcDVLSEo0VGh2T2l2RkU3dHc5OUlWNGJDb1pqNlp2N3huOUVVMDF4YzlPOFdpUURtUHM2QzU4T0dVRjZfLWZZOVBwT1NBYUdTTVllVHhMczZNaHFqZy1KUWdQTWhoOWlB?oc=5",
-   "at": "2026-12-02",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['updated', 'iphone', 'unit', 'shows']"
-  },
-  {
-   "title": "Samsung’s upcoming Galaxy Fit 4 is getting a battery upgrade - Android Authority",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE93dHM2UWgyVTNoMDZvaG1QOVdrLWthckI5alBRRWNzNFl0U1NLYUpZeGV1YnZQQS0xMDdxWW5kUnFUczZ2N1RKWEZISUtDelJULVE1enItSWNoN3pIU08tX3FETXRzdHNEbHR5WVQ5c3RSY1RWT0Q4d3MzWQ?oc=5",
-   "at": "2026-12-02",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['upcoming', 'upgrade', 'getting', 'galaxy']"
-  },
-  {
-   "title": "Android's December Drop rolls out—this is everything for your phone - Yahoo Tech",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTUlRd3RXMWI1NTNDWHBnaFdxaFNJNVAwZHRwUk93M05tMGh3NVdHOUlhd2cySHlCSjRtLXlXOXB0cXVrYXlqNGVZYTBYdFhyNUQyM2lMUlh5YWRDc0Q0cUoxS05feExQSVdZYnVudVlqbElfTXplTlVBcGI4cEMxeVBQbkpLWGk4SU1RVEVLbmh6Q3NZdlQ2Vg?oc=5",
-   "at": "2026-12-02",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (516 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "Samsung Galaxy S26",
-   "url": "https://www.gsmarena.com/samsung_galaxy_s26-14456.php",
-   "at": "2026-12-02",
-   "ok": false,
-   "reason": "Model code [s26] with variants set() found in review: مراجعة Samsung Galaxy S26 FE: بديل أرخص لـ S26 2026"
-  },
-  {
-   "title": "iPhone 18 and iPhone 18e RAM details surface in new leak",
-   "url": "https://www.gsmarena.com/iphone_18_and_iphone_18e_ram_details_surface_in_new_leak-news-75722.php",
-   "at": "2026-12-02",
-   "ok": false,
-   "reason": "Phone 'iphone 18' already covered in: موعد إطلاق iPhone 18 و iPhone Air 2: تسريبات تكشف خطة أبل الجديدة"
-  },
-  {
-   "title": "iQOO 16s' key specs and price segment revealed, will launch in India alongside the iQOO 16 - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB4SWxCQzRNWUhaTFp2ejV5STNWUVBjS1pyVHFvZEJ4NklXN1k3aVZoNHh2NU5EdEstUW1SSi0zTlJxR21NdVgzX2NrbEsyTF9jaHk3VXdfNkthZk95c053VXVJSTdPc1hhR2NnNUxLUzl0U18zam11U08wR0jSAXhBVV95cUxNNVlFbk0wdVZzUmpRVkd0WmE4SXA4Vy1JMEJfMTFDalpzd2lwbS00ZTFhazZZN0hmaDFIeURtSjVLWTRyZzlSMzJHdFpMcXBiNEFBZ195LWtUcjJpMFRoc2F6azh1SFU5eGVETzlaXzE0UUNRU0RzemE?oc=5",
-   "at": "2026-12-02",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (838 كلمة، والمطلوب 850+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "هاتف آبل القابل للطي بسعر 2000 دولار.. هل تضحي بالمميزات؟",
-   "cand_title": "iPhone Ultra 2026: Would you pay $2,000 for a phone with iPhone Air specs? - آي-فون إسلام",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUk85blFUUGFFX0pYb1RJbmNUZUFUbTBfRzJvR2RuWHo0bnRzakF2VjBJZElsS2NBOUQtemVHYXBjcGpxRmZCXzNYNldRSTlwdDViT2w1aGdsSmU3SFdnRkxRckNHMUxTRUtLTmpZcng3aGFCaHNRTlRYc0hRdnRDdjRvQjZiejdLZWVsc1VRMDc3ZDRsdFdUQnBSdjYwQ1NtMzVlOVE3emxyUzQwUkJJVUNyNXpTbFFkRHNaUnlB?oc=5",
-   "raw_photo": "https://iphoneislam.com/wp-content/uploads/2026/04/foldable-iphone-2023-feature-iridescent-1.jpg",
-   "post_url": "https://www.review-mobile.com/2026/12/iphone-ultra-2026-foldable-features.html",
-   "at": "2026-12-02T02:27:11+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "أبل"
-  },
-  {
-   "title": "iPhone 18 and iPhone 18e RAM details surface in new leak - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWTlKbU80OUhnY3RhNEpxdXFpd3dfOVZCcm03UndsRWg0VzRHZC1kcXN1OHA0bjZCOE1KaXMwLWE2Qnp6VDNOY2RhQWVRSkZ6SGRZNHBQTm4xVDBhV0ZyeXVJWkUxU3ZLMXFtSm5HQ20tdUQzVmwzZjkyUXN5UXpNN1liS2VfcE51ZnpVWi13ZG5Ndkd3THVIZHBYTDHSAZgBQVVfeXFMUEp3dVB1S3MyR3UxeXVvX3Rnb3l5cGQ3NGhxU1Zna0ZTeEpLbDNnMVprU21ZQ0txRmhtSENoSjF2cVZLME5pS1BOUk1XRE9CbWlIZjMyMGc5NjFUQUxDd1cwSzdYVGhnU093WDZpMlBKX0lubmxReVpkOHRwbERsMlB3TGFTZ2pIR3E1LVhXQmZ5aU5iWlczWTA?oc=5",
-   "at": "2026-12-02",
-   "ok": false,
-   "reason": "Phone 'iphone 18' already covered in: موعد إطلاق iPhone 18 و iPhone Air 2: تسريبات تكشف خطة أبل الجديدة"
-  },
-  {
-   "title": "Honor Power3 will take the battery capacity game to the next level",
-   "url": "https://www.gsmarena.com/honor_power3_will_take_the_battery_capacity_game_to_the_next_level-news-75721.php",
-   "at": "2026-12-02",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (580 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "School Board discusses cell phone policy update, plan to hire new director of data and tech - Piedmont Exedra",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNREVlNFRWR3A5YUhVQThxNWV0VDhiRmVmV2gyV2JWVGZ0djRkZ0x3eE5RUnNja1ViY3FFeEVEdU1DYU9Mb1oyU0hoREZ0enRXd1ZHdEhDOEtuVnprQlBFN3g3QzV6NEFDanJkLTN5aGxHeXVWcEc3dlBhRnZRQzdvdW5iQWR0NXNWbG5TU0RHX0M0RUpBaEdtX2FQckRzbDk4cWR6eS04OUh5dTBzYllWSlREVWpwMmtaQktWaHdmb0I0UTA?oc=5",
-   "at": "2026-12-02",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
-   "title": "Honor phone with 13,000mAh battery and 7-inch OLED screen leaks",
-   "url": "https://www.gizmochina.com/2026/12/02/honor-phone-with-13000mah-battery-and-7-inch-oled-screen-leaks/",
-   "at": "2026-12-02",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (661 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "I turned off these Play Store settings; my phone feels quieter already - Android Police",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdGpiTXBJUWZFRll4Tkt0N2NGRTVVbzM3dWJYYTFDVlJBQWplRmNjcnVINlpBdEcyYk5pZlJ0ZTU0cF84d1JSUVJVMWhJbExYczB5WVVFOE9KODVYUTdMV1NXdWVVTGdwRjl1N1VybWdXZHZac1p1TGdGcFBsMHM0dnBnZjNLR3NDZXphMXRKdlgyY3RyM0JoNmdORmdBQQ?oc=5",
-   "at": "2026-12-02",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (643 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "Top 10 fastest Android phones in November 2026: Honor Win 2 leads AnTuTu ranking",
-   "url": "https://www.gizmochina.com/2026/12/02/top-10-fastest-android-phones-in-november-2026-honor-win-2-leads-antutu-ranking/",
-   "at": "2026-12-02",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (686 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "iQOO 100W Charging Beats Motorola Razr Flex 60W - shattered.io",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVENCRFB4dmlmQUxMdXZhWWs0X1FKZnF3TXJ1YUxCa21rekNhb0o1LUNvbUcwVkwxbUFGdnlfZTItMVdvVXhDSC1jWFpJbUF2YmgzUXRXVk9zVTg4bU0ySlRIQ3RjalpRanQ4RHBoSDBOeTM2TVRzMG5QSTREOTRncU5vU00?oc=5",
-   "at": "2026-12-02",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (695 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "New Android Malware Can Livestream the Screen From a Victim's Phone - PCMag Middle East",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU3pZbEp4R1FtRTFJcC1vLUhrRFh0VzhiODcxOXpib2ppR2Naa0ZuMF9NYzROdUlQVUoydjBVU1hKS0VqVzlMWWtEeWdEb2RhQ3lfcXJzQmgxYmFGWDRIRXJ4VTJ1YTZpNW9BNndGRmIxZmZrT2gtZXpIUEVsYUw4Y1R6X1hoTFJ3ZGZVay1iTW5BSXhwWXJ0eFRheXRzMVRGb2NadlZn?oc=5",
-   "at": "2026-12-02",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['malware', 'victim', 'pcmag', 'livestream']"
-  },
-  {
-   "title": "New Android Malware Can Livestream the Screen From a Victim's Phone - PCMag Middle East",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYmV5clJKaVR1SXFqa2ZCc21xa1BKWEswSjkwNW1qQTlxZmpNMzNMOVNXYUdiOXhwNV85WW5zUk1TaGNhbm1pVTg3YWlFcDUzQklwa0t0Tnd6aHN3dkxnX190RUtKUGhkWklkMWU4TUdlM0g4ZmlNV1MyR3VqYmVGQVFTZk15Nm5Yd1MyYWZiZnBSOFljVzBpV1pIc0ViX3c1bXJUeEFpaw?oc=5",
-   "at": "2026-12-02",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['malware', 'victim', 'livestream', 'pcmag']"
-  },
-  {
-   "title": "Xiaomi 18 Pro is coming to India, but not this year - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xVnZtOGRaMW50U1dUY013elFha0JBbDdMVDN5ZUV1UG1YU0ZxY2pOd1lfNE5yREVRRWlPT09MbW1xVUlycW1xUHJtNk5qa0ZLUTZISDI2eXFqMElscGhNbmFQZk9GLU1LMGMwd1poZHc3RTExUzdxSi12UdIBd0FVX3lxTE9kZ2VBbTFqS2QxeFJneFpWc3FfZ1FiTk41S1pHdUlfS3VZODJoVXVQdk9LaW5lX2dZVTMzeGt2NjEyeWkxYVNyY2tNMlRaWmRsZ3B2dUFXUk5yU25BVEhua3p2OUpBR29vem45WEJyaVhEYkR5VXJJ?oc=5",
-   "at": "2026-12-02",
-   "ok": false,
-   "reason": "Phone 'xiaomi 18 pro' already covered in: مراجعة Xiaomi 18 Pro 2026: المواصفات والسعر"
-  },
-  {
-   "title": "Apple iPhone 17 Pro: Price, Pros & Cons, and Is It Worth It? - Android Authority",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBvVnhFZzhwdFFyV3lTNFhhOGZwbTliVG5OOTg1VzBqTTRjWVE5S1h4ZTFUYXl2V2djdGRPUHRFZm9IbUNyVFRNMExqblhMVzZOa2N0MlhoTUZnZlF3VFY2THZ4TFRHZlhTV3ZWa1hR?oc=5",
-   "at": "2026-12-02",
-   "ok": false,
-   "reason": "Phone 'iphone 17 pro' already covered in: مراجعة iPhone 17 Pro: اختبار الأداء والكاميرا 48MP والسعر"
-  },
-  {
-   "title": "ميزة جديدة في هواتف سامسونج قد تنقذ بياناتك من التلف بسبب الماء",
-   "cand_title": "Samsung may soon show a warning you really shouldn't dismiss on your Galaxy phone - Android Police",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbUg2X0d0WFl1dkVYMUtXQzRIMXd1elRDaFlpUnpWRWtna3lCUllHYnFFQTAyeF85WVFNSUFrX3VFdzgtaXdJZWJ4YzYyMVpUOGJJSmx2ZkloMFhwVXYtRDQzdjF4THczUHZ2bVlSYzlSdW9zbE5jVmsxTW9zMFAxVmw5VzNhb2RzVUpYaXMxa1JVaE5qWkRLS1JfWFVCZw?oc=5",
-   "raw_photo": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/08/galaxy-s26-fe-screen.JPG?w=1600&h=900&fit=crop",
-   "post_url": "https://www.review-mobile.com/2026/12/samsung-risk-alert-water-damage-feature.html",
-   "at": "2026-12-02T07:51:53+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "سامسونج"
-  },
-  {
-   "title": "Global Oppo Reno 17’s chipset, RAM get revealed via Geekbench listing",
-   "url": "https://www.gizmochina.com/2026/12/02/oppo-reno-17-cph2975-geekbench/",
-   "at": "2026-12-02",
-   "ok": false,
-   "reason": "Phone 'reno 17' already covered in: مواصفات Oppo Reno 17: وحش البطارية بكاميرا 200 ميجابكسل"
-  },
-  {
    "title": "HONOR Robot Phone price in UAE: AED 8,199 early listing vs China prices - Tbreak UAE",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yZ3NRS1A2RnZaV2xRSVBXVVVZT3ZlcEVOU2lwaHhTUzh5NGh3MTVlOGlCVmdBMHlYYXYzU1h2MXBpMHZFVHk1WjI4VFZRVEg5STJrSE1pb205dW1Dc1BR?oc=5",
    "at": "2026-12-02",
@@ -3300,6 +3120,196 @@
    "reason": [
     "العنوان طويل (71 حرفاً، والحد الأقصى 70 حرفاً): اختصره كجملة عربية كاملة ومفيدة بدون قطع"
    ]
+  },
+  {
+   "title": "Apple’s iPhone 21 Pro could get its own version of Samsung’s Privacy Display",
+   "url": "https://www.gizmochina.com/2026/12/11/apples-iphone-21-pro-could-get-its-own-version-of-samsungs-privacy-display/",
+   "at": "2026-12-12",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (353 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Vivo S70 chipset, battery size confirmed ahead of December 14 launch",
+   "url": "https://www.gizmochina.com/2026/12/11/vivo-s70-confirmed-with-snapdragon-8s-gen-4-and-a-massive-8000mah-battery/",
+   "at": "2026-12-12",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (444 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Realme 17 Ultra could cost more than Galaxy S26 in India",
+   "url": "https://www.gizmochina.com/2026/12/11/realme-17-ultra-could-cost-more-than-galaxy-s26-in-india/",
+   "at": "2026-12-12",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (575 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "These Motorola phones are reportedly getting costlier by Rs 3000",
+   "url": "https://www.gizmochina.com/2026/12/11/these-motorola-phones-are-reportedly-getting-costlier-by-rs-3000/",
+   "at": "2026-12-12",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (415 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "OnePlus Turbo 7 design revealed, Turbo 7 Pro chipset confirmed",
+   "url": "https://www.gsmarena.com/oneplus_turbo_7_design_revealed_turbo_7_pro_chipset_confirmed-news-75874.php",
+   "at": "2026-12-12",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (482 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "New leak fills in the camera specs of the Huawei Pura 100 Pro and Pro Max",
+   "url": "https://www.gsmarena.com/new_leak_fills_in_the_camera_specs_of_the_huawei_pura_100_pro_and_pro_max-news-75876.php",
+   "at": "2026-12-12",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (481 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Prices and chipsets for the entire Realme 17 series leak",
+   "url": "https://www.gsmarena.com/prices_and_chipsets_for_the_entire_realme_17_series_leak-news-75867.php",
+   "at": "2026-12-12",
+   "ok": false,
+   "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "Huawei MatePad Air Z goes global",
+   "url": "https://www.gsmarena.com/huawei_matepad_air_z_goes_global-news-75871.php",
+   "at": "2026-12-12",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (339 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Xiaomi to be the first to use Qualcomm's Firewheel AI coprocessor",
+   "url": "https://www.gsmarena.com/xiaomi_to_be_the_first_to_use_qualcomms_firewheel_ai_coprocessor-news-75864.php",
+   "at": "2026-12-12",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['firewheel', 'qualcomm']: شاومي أول شركة تتبنى معالج كوالكوم Firewheel للذكاء الاصطناعي"
+  },
+  {
+   "title": "Huawei teases the global launch of the Mate X8",
+   "url": "https://www.gsmarena.com/huawei_teases_the_global_launch_of_the_mate_x8-news-75862.php",
+   "at": "2026-12-12",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (643 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Huawei FreeBuds 7 go global alongside new colors for FreeClip 2 and FreeClip 2S",
+   "url": "https://www.gsmarena.com/huawei_freebuds_7_go_global_alongside_new_colors_for_freeclip_2_and_freeclip_2s-news-75839.php",
+   "at": "2026-12-12",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (470 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Qualcomm’s dedicated AI chip could debut in a Xiaomi phone destined for global markets",
+   "url": "https://www.androidauthority.com/xiaomi-qualcomm-dedicated-ai-chip-3745813/",
+   "at": "2026-12-12",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['chip', 'qualcomm']: شاومي أول شركة تتبنى معالج كوالكوم Firewheel للذكاء الاصطناعي"
+  },
+  {
+   "title": "Running iOS on your Android phone is now as simple as sideloading an APK",
+   "url": "https://www.androidauthority.com/idroid-run-ios-on-android-3745743/",
+   "at": "2026-12-12",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (365 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
+   ]
+  },
+  {
+   "title": "Nothing Phone 3 512GB is back to $599 with $200 off",
+   "url": "https://www.androidauthority.com/nothing-phone-3-512gb-deal-3745707/",
+   "at": "2026-12-12",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (502 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Xiaomi to be the first to use Qualcomm's Firewheel AI coprocessor - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORkU1SnpaUlVtenJQMUlOYWFjX3dsSkpQQlFMd0V0aUhKQnlkaGk0c0NZYnRuaDNZWVYyNFRoRUxYNGM0bFcweXNHcHUzRDVoMlA0NkFHb2o0eFhXRE45b3hmWElQeGZrZW13Ynk5VzdfT1VubmlvVktJai1lM1FacElhUjZ3MVpGU2hWNFFUVWJGZ1dlNlZSV1MwZlJfVjZYeHhYYWZ6WdIBowFBVV95cUxQYnRKdDJTYnBCWUd6c3FuZWJyQWVaMlA1eEVmV2hhM0xUcWVLeVNhV3YyU3RibkNqc201QzY2VE1PdnhJcDdKaVFpaEdBV1c0MzNTb201bGNza1hPNEthRThsZnJ1Nk5vWTI4Z2FMTmlRMUc3dFYzWUtsc29EYndhWFI0dXE4dTJILUJtV05tOTc5VWZKT0l3UzB6c0k2UGJaUUZn?oc=5",
+   "at": "2026-12-12",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['firewheel', 'qualcomm']: شاومي أول شركة تتبنى معالج كوالكوم Firewheel للذكاء الاصطناعي"
+  },
+  {
+   "title": "Huawei MatePad Air Z goes global - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB4VFJVRFk1SWZGWlVweThKZ0ZNSFpmWW93NF9MUDFPRTcyV0FCRElYeTl5TThBcGlteFpWNGowNkduMlJVWFEydTNvSTMwb2ZRdkdLS2xReV9rVV9abXlXUmlneXc1NzBrMW9RbV9XcFhNTXc0cER3TDBSNG7SAXhBVV95cUxOYmQ2MGtTdG1CWG9NNEJ1ZVdXZllkX0FtdWYtVjh5YzR6aGxocS00cXBDWjR5eWxDaDdRZnlDS3kzcGxQamRmNnlYTTFZeVA5ZlQzMVRjRU1Sc28zdG90dUx5cmZwYlZNdFFDVFNJUmVnM2gxbjFqRHk?oc=5",
+   "at": "2026-12-12",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (295 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "New leak fills in the camera specs of the Huawei Pura 100 Pro and Pro Max - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUXptZ3FIZlBteWlaeGxMUUgtYlA0S0dfaWRZbVFwWExCckhoYkhBR0MxOGZIUEJyOUFYSGVzRHRSdHRmZTNiUWlldkwwcERTS3pvZ0dkQXRPNXdYMDBUSUlGYXhpYlhRX0lmSnpZOTRrd0JlaFFRa04tYm8xOExyQmNScXp2VE1mZFZmZVR6YjdHOUFXaE9va0dRdWFjazB1Qm95dWluaHhEdG1EeUZtOUYwb9IBrwFBVV95cUxPaWtabWVUZUFUdW5aNmJJRk1kNEVIczhUUDIxbktFdTU0Z0k1LTRBc1FMY1UyN19qcDBnTF8zN0pETTBjbFhVakRYMHp1eVZDMGFZaDRUeFRHeUt2UDdSS3Q4UUFURE5GbVMxOE9hQXNZcnVzSFZhdFhfQzNjNl8ybU5DUUN1QWJNVzRIUFlfX0ZXS0RJU0hER041c0FRbWdad3ZGNTdxbmF3YzhjTWFv?oc=5",
+   "at": "2026-12-12",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (543 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Huawei teases the global launch of the Mate X8 - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdEJnNjdHUDY3bDJWYkdhM01iRUFweExocTJOUjBnMU5JdEZVSHZUYU9IYkR5S2tTc0ZHQTZPYlJWQ3R0VlhnekU0cE0yZTItczdUNFFZRERfOXZ6OEU5M3lxYXFabktpMlM0STUzbFVSYmRZZDJ5MVQ1eUlJdEJPMmxzbDBvaXQwWV84SnhvUdIBiwFBVV95cUxNbUxxeDB3WDZURGM4NVJPUk1ZOG1LNk56dk5kVVBLOThqMVlDSWxLYVNlWDFTUEpQS0xxSDJTYzdFT0JpU0ppbkh6cHlYSHAxN3hCZm9Rbk4yLW5TSnNtOWxjS1R1WTFoTEZkOW14dEhqTnU0UjlYbXdiYUgxYlJ1cXkxWkZkN3NYSC1R?oc=5",
+   "at": "2026-12-12",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (460 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Apple’s new iPhone lineup next year is huge, here’s what’s coming - 9to5Mac",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcWlUY1lsVC1OU3d1TXF2WnZyQUpXV1JHZ1U1aGQwR0hNaTEtU1FOOVN6OVZ3bjQ4QmlpZjFJVnEzRFhCZS04cVhCNlhJM011QUV5cFZhb3BMOTZZaF9tOXRnbzZJQm5EQ0lqMkoyWEU3NEp3dFhzbnFjN0EzSVQyaDlpRDdjR0s5TXU0Tk5qT3FyLXRIZm8yTg?oc=5",
+   "at": "2026-12-12",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (607 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
+   ]
+  },
+  {
+   "title": "Next year’s iPhone Pro models will have two unique designs, per leak - 9to5Mac",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONGczUjNaT1dURHpYWnFSa3lFZEU2VzVlRHd2S0tZal9ScHdGXzd0bHZDc09JLWNyYWxac001TUYweWZES3c5cEp2OXYySXo2Um9vZFZxMi1sdWZTMGkydHFWRExPZFliNTdWalkzQmp2Tnh0RS1QMDd6LVRUZjB6Rnp4SkFoQ29ZSm5lVm5KR0M5dFNwcDVDbkJhM3hKOWs?oc=5",
+   "at": "2026-12-12",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (462 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Apple Wallet: Five of my favorite features for iPhone - 9to5Mac",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcHNmUFpnZlNPY1ZBZUo0NmNjRi1iYzBkTmtjLUJzZ3NjVWFIb2Y5S1NLb0g3Rzlib2QxcmxMUlViajFFd21Ib1c1RUFzQ3lrYnB4TmhISko5aml5YWJVZ1VENmF3TEpreTNpcFhXeUc3bTZUMDB3bkZaRGRITlFYVWhySUg4XzNx?oc=5",
+   "at": "2026-12-12",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (449 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Galaxy Z Fold 9 design tells me Samsung has found a cheat code for foldables - PhoneArena",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNlRuVkQ4UEt2ZzZ3RTFuTk1VU0g2Yno5N1VSRnIxSFR6OXRhUU10VTIxSHRNQ0M0S0Q4RWw2MHUzajNsVEhBdkxVeUVmVlZaVDJjV2pkV3g2emFieUViOXFITmp3TEtkcEhtVzEzWGh3SHpJS3hMWTg4WjZ3TEhlbS1MdWZNT2d1eDM0NHlwVDI1NlVHbjZCUS1YOHVNb1lDOHVzT0pGZWVobzg3RUJSNzd4YnE2VW5p?oc=5",
+   "at": "2026-12-12",
+   "ok": false,
+   "reason": "Phone 'fold 9' already covered in: سامسونج تراهن على Galaxy Z Fold 9 كأكثر هواتفها القابلة للطي مبيعاً"
   }
  ]
 }
