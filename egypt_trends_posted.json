@@ -1,16 +1,6 @@
 {
  "done": [
   {
-   "u": "https://www.elbalad.news/7174728",
-   "t": "أخبار أسوان.. حملات تموينية وبيطرية وإحكام السيطرة على تداول المواد البترولية",
-   "title": "أخبار أسوان اليوم: حملات تموينية ومشروعات طرق جديدة",
-   "url": "https://www.egyptaway.com/2026/11/aswan-news-tamween-roads.html",
-   "photo": "https://images.pexels.com/photos/264636/pexels-photo-264636.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200&amp;h=675&amp;fit=crop",
-   "at": "2026-11-10T05:27:26.009252+02:00",
-   "ok": true,
-   "type": "publisher_rss"
-  },
-  {
    "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRmZGQThkcUJzT2lkT1pQMDFsT2prbzAycWhhZ2pmNUpMZ2NUSENicVZzd3diT3dhZlJXeFN3blllZmQ2RHhZa3FLRlVmUTBzRWlQdDFrNmQ5aGxCTzNFcU5heVVIYlc4dVRnRUNNcFdlNXNGRWdBSTB4d292SHhOdGZRMm9HZkQ2VVE?oc=5",
    "t": "كيف تعمل شاشة اللمس في ماك بوك برو الجديد؟ تفاصيل تقنية PROLED وتجربة الاستخدام - آي-فون إسلام",
    "title": "تفاصيل إطلاق ماك بوك برو بشاشة لمسية جديدة",
@@ -3404,6 +3394,15 @@
    "reason": [
     "الـ body 464 كلمة بس، لازم 530 على الأقل",
     "الموضوع منشور مسبقاً (تطابق في 3 كيانات جوهرية ({'حراره', 'امطار', 'انخفاض'}) مع: استقرار مؤقت وتحذير من أمطار رعدية وانخفاض حاد للحرارة)"
+   ]
+  },
+  {
+   "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DYzlnazNNQ1c0bkppQ0NlOWtnU3JabDB2cEpxbXhFeDk5UGg5NDFPVGFFaDRheHJFanFRSGpwOTBYa1VIaHM2Vk9IUGFKMG4taHh3RVRJVEtIUGxmWmNZ?oc=5",
+   "t": "قيمة مالية على الكارت الذكي واستبدال السلع.. ما الذي يتغير في منظومة التموين؟ - المصري اليوم",
+   "at": "2026-12-12",
+   "ok": false,
+   "reason": [
+    "الـ body 424 كلمة بس، لازم 530 على الأقل"
    ]
   }
  ]
