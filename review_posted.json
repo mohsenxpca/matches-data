@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "These Samsung Galaxy Phones Will Get Software Support Until 2033 - Engadget",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQjJfY2d0MjZoYU5zd1NhU05OOVRka2NsWklwM3haZENXamhiTjFiczJuclRQMWhIRG1MTzVkY3JnMTdQYkJMdU9MNzI0V0MzNFpiWE9wSEJ4LWFpbWp1X2J0NGN3MnZPT1FNVUUzczgxQVBTanIyQkQ5Z2JMMmstMVczbkY0cUxsWkFZ?oc=5",
-   "at": "2026-12-01",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (674 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
    "title": "سامسونج تدرس هاتفاً قابلاً للطي بشاشة قابلة للتمدد",
    "cand_title": "Samsung weighs rollable phone as durability and cost challenges persist - Chosunbiz",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE56MDFwVkRycjlobDk5Slp2UE5FVFBfMkFJTm9ncDM4MWE3TjlDY1BxZXY4eVpRcmZXakpKaG9wdm55T2EyeHoxMXo2aWJMTXd0SXNzc0JMTHlWZ1pTQWpEN1kxZVRiWDdHSmowaUU4X1NyS190Mm9WcTl30gGOAUFVX3lxTE94VFlDZWtCZVJDZGtoZnBsT25NSnZhVlRZVUdkQTc3SFloVDFnVlcyZmVfREJ4Yk0zOWNzakUtTGNQVEc0SlRhcUpGbENjX1hjUFB2dlYwbkktWWxfZEJHbzU0cDc5UjlZOHFaSkxtQkZOcGItdXJvUFNWTjJQRGFsYTFmeE9RaTJwU0ZQaGc?oc=5",
@@ -3300,6 +3291,15 @@
    "ok": true,
    "kind": "news",
    "brand": "شاومي"
+  },
+  {
+   "title": "The Best Square Foldable Is Back! HUAWEI Mate X8 Quick Review",
+   "url": "https://www.gizmochina.com/2026/12/11/the-best-square-foldable-is-back-huawei-mate-x8-quick-review/",
+   "at": "2026-12-11",
+   "ok": false,
+   "reason": [
+    "العنوان طويل (71 حرفاً، والحد الأقصى 70 حرفاً): اختصره كجملة عربية كاملة ومفيدة بدون قطع"
+   ]
   }
  ]
 }
