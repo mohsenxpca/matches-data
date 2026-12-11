@@ -1,24 +1,6 @@
 {
  "done": [
   {
-   "u": "https://www.elbalad.news/7174716",
-   "t": "عبادة يتصدر الترشيحات.. الأهلي يقرر تجميد المفاوضات مع 3 مدافعين",
-   "at": "2026-11-10",
-   "ok": false,
-   "reason": [
-    "كلمة رسميًا مش موجودة في المصدر، احذفها"
-   ]
-  },
-  {
-   "u": "https://www.elbalad.news/7174601",
-   "t": "وداعا للفوضى.. تحديث جديد من جوجل يجعل رسائلك أكثر تنظيما",
-   "at": "2026-11-10",
-   "ok": false,
-   "reason": [
-    "الـ body 431 كلمة بس، لازم 530 على الأقل"
-   ]
-  },
-  {
    "u": "https://www.yallakora.com/can-qualifiers/3028/news/572568/%D9%8A%D9%84%D8%A7-%D9%83%D9%88%D8%B1%D8%A9-%D9%8A%D9%83%D8%B4%D9%81-%D8%B3%D8%A8%D8%A8-%D8%A7%D8%B3%D8%AA%D8%A8%D8%B9%D8%A7%D8%AF-%D8%A8%D8%A7%D8%B3%D9%85-%D8%B9%D9%84%D9%8A-%D9%85%D9%86-%D8%A7%D9%84%D8%AC%D9%87%D8%A7%D8%B2-%D8%A7%D9%84%D9%81%D9%86%D9%8A-%D9%84%D9%85%D9%86%D8%AA%D8%AE%D8%A8-%D9%85%D8%B5%D8%B1",
    "t": "يلا كورة يكشف سبب استبعاد باسم علي من الجهاز الفني لمنتخب مصر",
    "at": "2026-11-10",
@@ -3405,6 +3387,25 @@
    "url": "https://www.egyptaway.com/2026/12/petroleum-ministry-production-plan.html",
    "photo": "https://wsrv.nl/?url=https%3A//media.elbalad.news/2026/12/large/835101665063620261208100932932.jpg&w=1200&output=webp&q=80",
    "at": "2026-12-11T04:30:43.239067+02:00",
+   "ok": true,
+   "type": "publisher_rss"
+  },
+  {
+   "u": "https://www.masrawy.com/news/news_economy/details/2026/12/11/3092544/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D9%8A%D9%86%D8%AE%D9%81%D8%B6-%D8%A8%D8%AD%D9%84%D9%88%D9%84-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A6%D9%8A%D8%A9",
+   "t": "سعر الذهب اليوم في مصر ينخفض بحلول التعاملات المسائية",
+   "at": "2026-12-12",
+   "ok": false,
+   "reason": [
+    "الـ body 443 كلمة بس، لازم 530 على الأقل"
+   ]
+  },
+  {
+   "u": "https://www.masrawy.com/news/news_economy/details/2026/12/11/3092521/%D9%83%D9%8A%D9%81-%D8%AA%D8%AD%D8%B1%D9%83%D8%AA-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%85%D8%AD%D9%84%D9%8A%D8%A7-%D9%88%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A7-%D8%AE%D9%84%D8%A7%D9%84-%D8%A3%D8%B3%D8%A8%D9%88%D8%B9-",
+   "t": "كيف تحركت أسعار الذهب محليا وعالميا خلال أسبوع؟",
+   "title": "كيف تحركت أسعار الذهب محليا وعالميا خلال أسبوع؟",
+   "url": "https://www.egyptaway.com/2026/12/gold-prices-local-global-week.html",
+   "photo": "https://wsrv.nl/?url=https%3A//media.gemini.media/img/large/2026/8/2/2026_8_2_13_15_55_788.webp&w=1200&output=webp&q=80",
+   "at": "2026-12-12T00:01:55.871420+02:00",
    "ok": true,
    "type": "publisher_rss"
   }
