@@ -1,45 +1,6 @@
 {
  "done": [
   {
-   "u": "https://www.masrawy.com/news/news_economy/details/2026/11/9/3076162/-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%84%D8%BA%D8%B0%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B2%D9%8A%D9%88%D8%AA-%D8%AA%D9%82%D9%81%D8%B2-15-%D8%AE%D9%84%D8%A7%D9%84-%D8%B4%D9%87%D8%B1-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1",
-   "t": "\"المواد الغذائية\": أسعار الزيوت تقفز 15% خلال شهر بسبب زيادة الخامات والدولار",
-   "at": "2026-11-10",
-   "ok": false,
-   "reason": [
-    "الـ body 380 كلمة بس، لازم 530 على الأقل",
-    "الموضوع منشور مسبقاً (تطابق في الكيانات ({'اسعار', 'دولار'}) مع تشابه نصي مع: تراجع أسعار النفط عالمياً والكويتي يسجل 95.45 دولار)"
-   ]
-  },
-  {
-   "u": "https://www.arageek.com/tech/anthropic-%D8%AA%D8%B7%D9%84%D9%82-claude-fable-5-2-%D9%88mythos-5-2-%D9%85%D8%B3%D8%A7%D8%A6%D9%84-%D8%B9%D9%86-%D8%A7%D9%84%D8%AB%D9%82%D9%88%D8%A8-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D8%A1-%D9%88",
-   "t": "Anthropic تطلق Claude Fable 5.2 وMythos 5.2: مسائل عن الثقوب السوداء ونظام تشغيل من الصفر",
-   "at": "2026-11-10",
-   "ok": false,
-   "reason": [
-    "الـ body 476 كلمة بس، لازم 530 على الأقل"
-   ]
-  },
-  {
-   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdldQTVJhWG5iaDU0RS1nOUQ1eFFGeVcyRjVtekdOdE1Fa0hjelN3blhyNGJTZ3FIUmJSZ050dWExckpDek55enFpR1EtU0thZmhiTkJhMUgzd2w0M2dZWWtfU2VMY0tIeUI5RExlTmVVTmFqU0dvNXFIeFM3ZURDZUViV2JGeDQ?oc=5",
-   "t": "عقارب تقفز إلى الوراء: خلل غريب في ساعة آبل مع التوقيت الصيفي وكيفية حله - آي-فون إسلام",
-   "title": "خلل غريب في ساعة آبل مع بدء التوقيت الشتوي",
-   "url": "https://www.egyptaway.com/2026/11/apple-watch-winter-time-bug.html",
-   "photo": "https://images.pexels.com/photos/280264/pexels-photo-280264.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200&amp;h=675&amp;fit=crop",
-   "at": "2026-11-10T00:27:26.573865+02:00",
-   "ok": true,
-   "type": "public_query"
-  },
-  {
-   "u": "https://www.elbalad.news/7174680",
-   "t": "فرصة ذهبية للصيادلة.. وزارة العمل تعلن عن 10 وظائف برواتب تصل إلى 30 ألف جنيه شهريًا",
-   "at": "2026-11-10",
-   "ok": false,
-   "reason": [
-    "الأرقام دي مش موجودة في المصدر، احذفها: 10000، 30000",
-    "الـ body 372 كلمة بس، لازم 530 على الأقل"
-   ]
-  },
-  {
    "u": "https://www.masrawy.com/sports/sports_news/details/2026/11/10/3076381/%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1-%D8%AA%D9%83%D8%B4%D9%81-%D8%AD%D9%82%D9%8A%D9%82%D8%A9-%D8%A7%D9%87%D8%AA%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D9%88%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%D9%8A-%D8%A8%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%82%D8%AF-%D9%85%D8%B9-%D8%B3%D9%81%D9%8A%D8%A7%D9%86-%D8%A8%D9%86-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9",
    "t": "تقارير تكشف حقيقة اهتمام الوداد المغربي بالتعاقد مع سفيان بن جديدة",
    "at": "2026-11-10",
@@ -3407,6 +3368,44 @@
    "at": "2026-12-10T10:27:03.368264+02:00",
    "ok": true,
    "type": "publisher_rss"
+  },
+  {
+   "u": "https://www.masrawy.com/news/news_economy/details/2026/12/10/3092139/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%86-%D8%A8%D9%85%D9%88%D9%82%D8%B9-%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-10-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026",
+   "t": "سعر الذهب المعلن بموقع البورصة المصرية 10 ديسمبر 2026",
+   "at": "2026-12-11",
+   "ok": false,
+   "reason": [
+    "الـ body 474 كلمة بس، لازم 530 على الأقل",
+    "الموضوع منشور مسبقاً (نسبة تطابق مرتفعة مع مقال منشور: سعر الدولار اليوم الأربعاء 2-12-2026 في البنوك المصرية)"
+   ]
+  },
+  {
+   "u": "https://www.youm7.com/story/2026/12/11/سعر-الحديد-اليوم-الجمعة-11-ديسمبر-2026-تطورات-الأسعار/7650847",
+   "t": "سعر الحديد اليوم الجمعة 11 ديسمبر 2026 تطورات الأسعار",
+   "at": "2026-12-11",
+   "ok": false,
+   "reason": [
+    "الموضوع منشور مسبقاً (نسبة تطابق مرتفعة مع مقال منشور: سعر الدولار اليوم الأربعاء 2-12-2026 في البنوك المصرية)"
+   ]
+  },
+  {
+   "u": "https://www.masrawy.com/sports/sports_news/details/2026/12/11/3092308/%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D8%AE%D8%B3%D8%A7%D8%B1%D8%A9-%D9%85%D9%86-%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2-%D8%A8%D8%AA%D8%B1%D9%88%D8%AC%D9%8A%D8%AA-%D9%8A%D9%88%D8%AC%D9%87-%D8%A7%D9%84%D8%B4%D9%83%D8%B1-%D9%84%D8%B3%D9%8A%D8%AF-%D8%B9%D9%8A%D8%AF-%D9%88%D9%8A%D9%81%D8%A7%D8%B6%D9%84-%D8%A8%D9%8A%D9%86-3-%D9%85%D8%AF%D8%B1%D8%A8%D9%8A%D9%86",
+   "t": "بعد الخسارة من بيراميدز.. بتروجيت يوجه الشكر لسيد عيد ويفاضل بين 3 مدربين",
+   "at": "2026-12-11",
+   "ok": false,
+   "reason": [
+    "الأرقام دي مش موجودة في المصدر، احذفها: 10"
+   ]
+  },
+  {
+   "u": "https://news.google.com/rss/articles/CBMimwVBVV95cUxQQVdXSWhXUmlGbGtNSmtZLVE5MGtzRFlRenRFcmZBcDQxVzFjVi1LbmNWelA4QjhidHEyaEM2T2xobXhUemJ4dnhPVjRlVE10X29mYllGblZHYlBmbW9WeUljZXlNd180SzhXcUFtMTlwVk0wcmlaaVRsMENqdC1VZloweDhEbnJlNE5kWGJoU19lcFhYZ1I3WGx2al9Cb0dDQWItTEpVaFdUeEs5UXJDSjlMUUFnN09hQjd2QVJDRnozNTQtOG9adVV2TXBNOGxIc1N2aEtJNDZhc3JxZV9mT0o3aXo2eUxHM2I0WktreG85R19Qa0k2c05mNzNQOWo5ajk4Z0kydEtBU2QyODdaa1ptRTBuTS0yR2VzREl1Z3RvTERjbXVNSll2QzdjMUxCVzBvZmJjYm1zRTlia3ljeTJicV9tLWNTV3NZb0Z3WHNON1hoRXB6bHBFMHVXWGtSeC15S2wyZDg4VG1iUnFQdzR2VmVFTUxpM2NLMFdqaElvQ3Ywa0VZV2tITGZJX0lNQk81SF9BbHVhX0NremF1SmFsVkgyOUNHcEpwYzFNTDlLWVVFZUJnRHh2OEtaUnVSV09vUWJTNXJ4bHllYVBpVjF5QVJHNTVLWnpsZXdYSExKOERmM0FoZFNBdGFjRjZCaXd6SDRVNVo0M2hVcE4yYW1KS2p6VTlzRFR4Rk5sbFVObzFBTFpJNWgtYkFyYV9FaDFrTFlxXzhNUC1zRzZXbUNpUGd0aWZVc0lGVGxHMnB2LUczTUdNTGFjbEZGMEVLckpzZXRiTzl0dUVVWlg1WGk1Y0txaE9ncFBsdnVLM3Y2VUl1bEdGNzRGeU1ITUtkY3JGTjRLYUJCMDZkOGt6YVFKM3R3UEZDZk1R0gGgBUFVX3lxTE5FTTRSWkFIZndabFk0NHBzZHpOM1VpSXlpaW1aV1ZoTzN0NzFVZ0pzZ3FpbFY1MXlxYTNJU2xqbWxiYlpBV2h4a3BNZ3FJX3M5TUEyVng1MUlqb0o5MzRtY1phZ0tCRGlQYkgyNUpkQU16ZFBSd3RKU2RqS09uLWxvT3dlUzRfbWNfWmcwTE8zZ3F1UmRoN3ZGVDNGangwdUJsdElyMUNzdFRqb0NjcW9TR0VCcmhLd1E3WnJoOGNTSkFKdVJiREttSlFxcklfbVVzM0hWMTBEZU1XelpGWk1EWXpFV1lsQTh6VDdMLTg5NFpCQU1tUVRtRm8yODlvUnRMV3NMZW5ET2hMNWoyWkNENGRCdGUxU0w4bE9vLWVzRHV2NlA5elZuQy1xVUlkYkNIU1RZTFZtOGRWdWlhZUZneE5OUTV1cFVXZ09EN0VPVFNJbWJZcnEzNTVnMnVBYXFXMFVIdjhiVkZKR25VNm11ZjRuWjRqMHBVWnV1cjJ0MmRzZG5paEhkRkRvTHlGdTVWRUo0UElXOGJNZGplelJ3TmYyVjFBYS1GSFNySTZJMTlXbElyWWhJMTFEbUNfRW54VnhqNElmSmdLTGd2SVhfc2NMYnhXNVJMOWg3MXlRNUtvSXppUWlfdXFRZDdhRm5RMmdLMU41XzctQjFOem01eW1QcTlxSWFHeS1wRlN0RlJDMDFSUW9zWkhNa1Z2XzRNZDlwNEFsd2lwazZCM3QxUFhkc3EyQ0V1Nk5USkhTcW5XMEM1bE03dFpfUUp2LWpZaUl4SXpscGlUMHF1SHBxeU5DZTFIZ2NjNXkwMXJETVNzY29yQ3J2NGkyRzh2NWtZUE5DUHpzU0o0aVFEbng4S1BsaHMxZUEyQjV2cWJCRQ?oc=5",
+   "t": "محافظة القاهرة تعلن تعريفة المواصلات الجديدة بعد زيادة أسعار البنزين والسولار - Masrawy",
+   "title": "محافظة القاهرة تعلن تعديل تعريفة الركوب الجديدة",
+   "url": "https://www.egyptaway.com/2026/12/cairo-transport-fare-increase.html",
+   "photo": "https://wsrv.nl/?url=https%3A//media.gemini.media/img/large/2026/12/10/2026_12_10_1_9_40_503.webp&w=1200&output=webp&q=80",
+   "at": "2026-12-11T02:14:39.717846+02:00",
+   "ok": true,
+   "type": "nation"
   }
  ]
 }
