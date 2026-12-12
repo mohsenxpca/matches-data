@@ -1,24 +1,6 @@
 {
  "done": [
   {
-   "title": "تشغيل لعبة No Man's Sky على أندرويد.. التفاصيل الكاملة",
-   "cand_title": "Someone just brought the iPhone version of No Man’s Sky to Android",
-   "url": "https://www.androidauthority.com/no-mans-sky-unofficial-android-port-ios-3742070/",
-   "raw_photo": "https://www.androidauthority.com/wp-content/uploads/2026/12/No-Mans-Sky-unofficial-Android-port-on-handheld-scaled-1-scaled.jpg",
-   "post_url": "https://www.review-mobile.com/2026/12/no-mans-sky-unofficial-android-port.html",
-   "at": "2026-12-02T11:51:35+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "أبل"
-  },
-  {
-   "title": "Samsung Galaxy Fit4 to be lighter than the Fit3, feature a bigger screen - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE55S1V0dmlyc0JLcDNpR1o2ZkpRM21XRWdBSXg0cGtQTHJXbDh6ZGdxUmgtWEpQamh5ZFFNSXJsdEFHM0poRWRpU0ZxY2RxWVk1R1Rnbl93bm1TSXlmaF9sNjFKM05ITVF2eWpyUEZPUFFlLWpvM3VUY3pDd9IBd0FVX3lxTFAyTFRPV25VLTM5ZEVpaWdsZlpQMlhfTW9xN3pUOEZ6MmpkME9lSmoyUWxhdmpjemktenZDZ0p4MWxNSV9ndFhqU0VfX3RDaVgzR0E1aDZIdWxqTEt2TGJWc3BNbUh0NVI5WlJRXzJTWnpqcXE2OHJR?oc=5",
-   "at": "2026-12-02",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['lighter', 'fit3', 'fit4', 'galaxy']"
-  },
-  {
    "title": "OPPO Find X10 launching in Nepal: Find features, specs - NepaliTelecom",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2c2ItR2NjVFRWMEJYc3J3LVlXM1B5VVgwSDlNSjdya2hRZzQxT203RmJkYWFBZmJUU0pZX0VVTDVxOUotNmp1ckplY28wMVNsWW0tMUhmQ2RfMTRvOW5vSDktNl85aGdFNUE?oc=5",
    "at": "2026-12-02",
@@ -3311,6 +3293,24 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (665 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Vivo S70 Flagship Edition full specs leak ahead of this week’s launch",
+   "url": "https://www.gizmochina.com/2026/12/12/vivo-s70-flagship-edition-full-specs-leak-ahead-of-this-weeks-launch/",
+   "at": "2026-12-12",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (621 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Samsung will produce 26 million fewer smartphones in 2027: Here’s why",
+   "url": "https://www.gizmochina.com/2026/12/12/samsung-will-produce-26-million-fewer-smartphones-in-2027/",
+   "at": "2026-12-12",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (565 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
