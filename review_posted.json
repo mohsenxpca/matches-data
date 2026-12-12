@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "OPPO Find X10 launching in Nepal: Find features, specs - NepaliTelecom",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2c2ItR2NjVFRWMEJYc3J3LVlXM1B5VVgwSDlNSjdya2hRZzQxT203RmJkYWFBZmJUU0pZX0VVTDVxOUotNmp1ckplY28wMVNsWW0tMUhmQ2RfMTRvOW5vSDktNl85aGdFNUE?oc=5",
-   "at": "2026-12-02",
-   "ok": false,
-   "reason": "Phone 'x10' already covered in: فرصة ذهبية: خصم 200 جنيه إسترليني على Oppo Find X10 بمناسبة الجمعة"
-  },
-  {
    "title": "vivo V80 FE goes official with 50+50MP cameras and 7,000mAh battery",
    "url": "https://www.gsmarena.com/vivo_v80_fe_goes_official_with_5050mp_cameras_and_7000mah_battery-news-75732.php",
    "at": "2026-12-02",
@@ -3311,6 +3304,15 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (565 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Samsung may use Exynos more as Qualcomm and MediaTek chips get pricier",
+   "url": "https://www.gsmarena.com/samsung_may_use_exynos_more_as_qualcomm_and_mediatek_chips_get_pricier-news-75881.php",
+   "at": "2026-12-12",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (547 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
