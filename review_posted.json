@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "vivo V80 FE goes official with 50+50MP cameras and 7,000mAh battery",
-   "url": "https://www.gsmarena.com/vivo_v80_fe_goes_official_with_5050mp_cameras_and_7000mah_battery-news-75732.php",
-   "at": "2026-12-02",
-   "ok": false,
-   "reason": "Model code [v80] with variants {'fe'} found in review: مراجعة شاملة لهاتف vivo V80 FE: مواصفات عملاق الفئة المتوسطة"
-  },
-  {
    "title": "I pushed Qualcomm’s new Snapdragon to its limits with PS2 and PS3 emulation",
    "url": "https://www.androidauthority.com/snapdragon-8-elite-extreme-gen-6-emulator-test-3738262/",
    "at": "2026-12-02",
@@ -3313,6 +3306,15 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (547 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Samsung may use Exynos more as Qualcomm and MediaTek chips get pricier - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWEUzcmN1M2pKUWdRSDhKYnlsUHZfWjVaZjBLa3VJYWpzZ2ZheWtiWGlXLXpELVZFeE9yRkRRS1RreTFsd3BWUlhCeGUwM3VrcDJORUxJa2VLZk4wZHU4QzJ0UTBtUzF3bmJHR0VKU21FWUtEUDJYcng2OXl0Q3RXQ1AtNlRmbHVIZXo3Q3hTVFIzQm04ck1uVWhTZ3Q4bkQ5eFAwbmtnbWxpVUozclRJ0gGrAUFVX3lxTFA1dXUxbENuTWZyU2pQSWx0NVIwMm4wSmZwMWZHZU5ac2VIekhHNTlLdGVSVTBZUmlVWnl0azFXQmZPcHpwdEpTZUh1REM2SHJQdGo1STY1V2xrdGdWd1VXUTRfNjViVUkwX2Y1QS0tSWd1WXE4TmZNSTNlXzFNY0NBZWt6aWI5aWlwSHBKWjc4UzQ4S3hQRTBuX0lnbkJoYllPVXNXNkxCSzR1cw?oc=5",
+   "at": "2026-12-12",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (578 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
