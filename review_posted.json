@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "I pushed Qualcomm’s new Snapdragon to its limits with PS2 and PS3 emulation",
-   "url": "https://www.androidauthority.com/snapdragon-8-elite-extreme-gen-6-emulator-test-3738262/",
-   "at": "2026-12-02",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (676 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
    "title": "iQOO 16s' full specs revealed as pre-orders begin",
    "url": "https://www.gsmarena.com/iqoo_16s_full_specs-news-75734.php",
    "at": "2026-12-02",
@@ -3316,6 +3307,13 @@
    "reason": [
     "طول المقال قصير (578 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
+  },
+  {
+   "title": "Xiaomi begins crowdfunding for its new Mijia suitcase with custom dual-bearing wheels",
+   "url": "https://www.gizmochina.com/2026/12/12/xiaomi-begins-crowdfunding-for-its-new-mijia-suitcase-with-custom-dual-bearing-wheels/",
+   "at": "2026-12-12",
+   "ok": false,
+   "reason": "out_of_phone_scope"
   }
  ]
 }
