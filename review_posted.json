@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "I went beyond Google Play and found these 5 Galaxy Store gems",
-   "url": "https://www.androidauthority.com/best-samsung-galaxy-store-apps-worth-using-3741185/",
-   "at": "2026-12-02",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['play', 'these', 'store']"
-  },
-  {
    "title": "Armenia to Revise Mobile Phone IMEI Registration Rules: New Timeline Announced - ARKA-Telecom",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTzNnb05meXNoU0JiYnY3X1hJLVRhMEtBZkZNZTdTV0tVSE9xcGdBaHdsZlZXWTVsbXc3c085NGYyX1NjSjRwb1h3T1JmUGM3c2lIbllGeDV6OXhVVVNrbzIxOUJRNU53emJLVXVGMzkwbEFQUmQxMXVJT292dEVyNjJ0TWdQLWlOVHpReExEM0c2cXBpMGhkOXc1TGM2R0c5dzE5MmVkMzljRkdIekdDdllEMEJZRWk3?oc=5",
    "at": "2026-12-02",
@@ -3315,6 +3308,15 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (565 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Huawei MatePad Air Z hands-on",
+   "url": "https://www.gsmarena.com/huawei_matepad_air_z_handson-news-75884.php",
+   "at": "2026-12-12",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (641 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
