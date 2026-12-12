@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "I wish I had installed SimpleLogin on my Android phone before giving my email to every store and app - Android Police",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wUnl1MHFNX2hBVm9jRF9HWUxxQlJsRHdRX29EeWFSNkdtVlVvcWc2ajd0cDloMXBhWGdzRXlhVGp4NXJsQWJlcko1ekV0a2lBWkVLazJibHhldmktdjJKRW1INkVxcHNyY05xTQ?oc=5",
-   "at": "2026-12-02",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
    "title": "iPhone 18e design leak: Dummy units hint at a bigger display and Dynamic Island upgrade - Firstpost",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNTJtV2pXYW1DMGlsZ3R3TUVpdDBTUlNLWU5tTnJvbUtwT0tob2FMZDNzRXBZSGgwdFA2dUNjMDhrck9zeUl0eGY1YnRObUlrMUl1VWZUMlZzTXNhVU55d3k3ZDlRYmRJQS1aMTJOcEY1V01LV0dZQTk2UkF4dVJBbFdSNGR4N2dmV2QyMTd3Wk1Td255aGhnWDZ4MVVkaC1xNkNER3IzLTFDUGx0djhENkdqbjh4WHNtODNkVW1GendVR3VpUHo2MlBYZ9IB0AFBVV95cUxQSW9oSU0tZmpZdnhzYWpuY0tEUm9BM01YS19IdnBtN1g5V3p4U2d0cFZkUEVpa3VMR2JoVUQ4VElVM2pQTDdMc00wWE9lZS1yVjJBakl4YkxpbUhrOUd0aWUwVVZ3Vmx1eUQ5SWtBLThaWExPeU80Ui10QVJQRElhTWk5dXBFbTRaSmZoU3ZNT3RVZ3lJWjgydjFkOHRVeXpLemRIVDZ0Z2VpTEg2ckV2Y2tfTVNYQS1sSHRzYU1rWTFnSmY5RzdTZGliSmEwb0l1?oc=5",
    "at": "2026-12-02",
@@ -3320,6 +3313,13 @@
    "reason": [
     "طول المقال قصير (635 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
+  },
+  {
+   "title": "Galaxy Z Fold 9 and Fold 9 Ultra international models surface with first color",
+   "url": "https://www.sammobile.com/news/galaxy-z-fold-9-ultra-international-model-numbers-color/",
+   "at": "2026-12-12",
+   "ok": false,
+   "reason": "Phone 'fold 9' already covered in: سامسونج تراهن على Galaxy Z Fold 9 كأكثر هواتفها القابلة للطي مبيعاً"
   }
  ]
 }
