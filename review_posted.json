@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "iQOO 16s' full specs revealed as pre-orders begin",
-   "url": "https://www.gsmarena.com/iqoo_16s_full_specs-news-75734.php",
-   "at": "2026-12-02",
-   "ok": false,
-   "reason": "Phone '16s' already covered in: تفاصيل تصميم وألوان iQOO 16s.. هاتف ذكي بمواصفات ثورية"
-  },
-  {
    "title": "I went beyond Google Play and found these 5 Galaxy Store gems",
    "url": "https://www.androidauthority.com/best-samsung-galaxy-store-apps-worth-using-3741185/",
    "at": "2026-12-02",
@@ -3314,6 +3307,15 @@
    "at": "2026-12-12",
    "ok": false,
    "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "I tested three of the best flagship phone batteries, and I’d pick the Pixel 11 Pro XL",
+   "url": "https://www.androidauthority.com/iphone-galaxy-pixel-battery-test-3744670/",
+   "at": "2026-12-12",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (565 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
   }
  ]
 }
