@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "vivo V80 FE vs Motorola Edge 70 Neo",
-   "url": "https://www.gsmarena.com/vivo_v80_fe_5g-15061.php||https://www.gsmarena.com/motorola_edge_70_neo_5g-15040.php",
-   "at": "2026-12-02",
-   "ok": false,
-   "reason": "Phone 'edge 70 neo' already covered in: سعر ومواصفات Motorola Edge 70 Neo رسميًا.. كشف التفاصيل الكاملة"
-  },
-  {
    "title": "Survey reveals how readers really want to shoot photos on a smartphone",
    "url": "https://www.androidauthority.com/smartphone-camera-manual-vs-auto-mode-poll-results-3742087/",
    "at": "2026-12-02",
@@ -3308,6 +3301,15 @@
    "at": "2026-12-12",
    "ok": false,
    "reason": "Phone 'fold 9' already covered in: سامسونج تراهن على Galaxy Z Fold 9 كأكثر هواتفها القابلة للطي مبيعاً"
+  },
+  {
+   "title": "vivo S70 Flagship Edition's key specs confirmed ahead of launch",
+   "url": "https://www.gsmarena.com/vivo_s70_flagship_editions_key_specs_confirmed_ahead_of_launch-news-75878.php",
+   "at": "2026-12-12",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (545 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
   }
  ]
 }
