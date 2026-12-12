@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Armenia to Revise Mobile Phone IMEI Registration Rules: New Timeline Announced - ARKA-Telecom",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTzNnb05meXNoU0JiYnY3X1hJLVRhMEtBZkZNZTdTV0tVSE9xcGdBaHdsZlZXWTVsbXc3c085NGYyX1NjSjRwb1h3T1JmUGM3c2lIbllGeDV6OXhVVVNrbzIxOUJRNU53emJLVXVGMzkwbEFQUmQxMXVJT292dEVyNjJ0TWdQLWlOVHpReExEM0c2cXBpMGhkOXc1TGM2R0c5dzE5MmVkMzljRkdIekdDdllEMEJZRWk3?oc=5",
-   "at": "2026-12-02",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
    "title": "I wish I had installed SimpleLogin on my Android phone before giving my email to every store and app - Android Police",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wUnl1MHFNX2hBVm9jRF9HWUxxQlJsRHdRX29EeWFSNkdtVlVvcWc2ajd0cDloMXBhWGdzRXlhVGp4NXJsQWJlcko1ekV0a2lBWkVLazJibHhldmktdjJKRW1INkVxcHNyY05xTQ?oc=5",
    "at": "2026-12-02",
@@ -3317,6 +3310,15 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (641 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Xiaomi 18 Now Available on Giztop With a $100 Discount",
+   "url": "https://www.gizmochina.com/2026/12/12/xiaomi-18-price-availability-giztop/",
+   "at": "2026-12-12",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (635 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
