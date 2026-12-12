@@ -1549,6 +1549,33 @@
       "has_real_img": true,
       "at": "2026-12-09T05:51:03.290686+02:00",
       "ok": true
+    },
+    {
+      "title": "Samsung Galaxy Z Fold9 series to have a thinner design and a bigger battery",
+      "orig_link": "https://www.gsmarena.com/samsung_galaxy_z_fold9_series_bigger_battery_thinner_design_tipped-news-75870.php",
+      "at": "2026-12-12T16:06:17.647768+02:00",
+      "ok": false,
+      "err": [
+        "الـ slug غير صالح (samsung-galaxy-z-fold-9-leaks-battery-thickness): يجب أن يتكون من 3 إلى 7 كلمات إنجليزية صغيرة مفصولة بشرطة"
+      ]
+    },
+    {
+      "title": "Samsung exploring Motor assisted hinge for one-handed opening, precise angle adjustment",
+      "orig_link": "https://www.gizmochina.com/2026/12/11/samsung-exploring-motor-assisted-hinge-for-one-handed-opening-precise-angle-adjustment/",
+      "at": "2026-12-12T16:06:17.647768+02:00",
+      "ok": false,
+      "err": [
+        "طول الخبر قصير (408 كلمة، والمطلوب 420+ كلمة)"
+      ]
+    },
+    {
+      "title": "رسمياً تحسن توفر هاتف آبل القابل للطي iPhone Duo",
+      "orig_link": "https://www.gizmochina.com/2026/12/11/iphone-duo-stock-improves-holidays/",
+      "post_url": "https://www.egyptaway.com/2026/12/apple-foldable-iphone-duo-stock-improves.html",
+      "brand": "Apple",
+      "has_real_img": true,
+      "at": "2026-12-12T16:06:17.647768+02:00",
+      "ok": true
     }
   ]
 }
