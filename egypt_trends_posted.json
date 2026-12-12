@@ -1,16 +1,6 @@
 {
  "done": [
   {
-   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRmZGQThkcUJzT2lkT1pQMDFsT2prbzAycWhhZ2pmNUpMZ2NUSENicVZzd3diT3dhZlJXeFN3blllZmQ2RHhZa3FLRlVmUTBzRWlQdDFrNmQ5aGxCTzNFcU5heVVIYlc4dVRnRUNNcFdlNXNGRWdBSTB4d292SHhOdGZRMm9HZkQ2VVE?oc=5",
-   "t": "كيف تعمل شاشة اللمس في ماك بوك برو الجديد؟ تفاصيل تقنية PROLED وتجربة الاستخدام - آي-فون إسلام",
-   "title": "تفاصيل إطلاق ماك بوك برو بشاشة لمسية جديدة",
-   "url": "https://www.egyptaway.com/2026/11/apple-macbook-pro-touch-screen.html",
-   "photo": "https://images.pexels.com/photos/1092644/pexels-photo-1092644.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200&amp;h=675&amp;fit=crop",
-   "at": "2026-11-10T06:46:33.776843+02:00",
-   "ok": true,
-   "type": "public_query"
-  },
-  {
    "u": "https://www.elbalad.news/7174781",
    "t": "نور الدين بن زكري: اسمي طُرح لتدريب الزمالك ولكن الأمور لم تصل لمفاوضات رسمية",
    "at": "2026-11-10",
@@ -3403,6 +3393,15 @@
    "ok": false,
    "reason": [
     "الـ body 424 كلمة بس، لازم 530 على الأقل"
+   ]
+  },
+  {
+   "u": "https://www.elbalad.news/7214189",
+   "t": "حقيقة تعرض عمرو أنور لأزمة صحية خلال مباراة غزل المحلة",
+   "at": "2026-12-12",
+   "ok": false,
+   "reason": [
+    "الـ body 422 كلمة بس، لازم 530 على الأقل"
    ]
   }
  ]
