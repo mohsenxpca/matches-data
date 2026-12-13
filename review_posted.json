@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "WhatsApp iPhone malware: update iOS after logout - NeoTeo",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9BdVpYZ1B2ekliSloxSm15OURHWXZWYlpIMDNWTmExUURWcXotMzdVWFdza0pmTHdwNDNRUUI2eUt4dUk2aUNQaDlpV1hVZ2xPNXVqZElsdEpWTjd3WGpSQWRuVlNDYzV6MTVsRTRranlaRGJudzVVWUZndw?oc=5",
-   "at": "2026-12-02",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
    "title": "Vivo launches new V series phone with triple 50MP Zeiss cameras and a 7,000mAh battery - Notebookcheck",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPR1ZsYlpHY2lxRVdsQUU5c2ppdDM1LW1rSndaMUlLeGhULTE0VHpMUDJnSHhvOVAxU1VXRDVySUU2N0Fsc3ZfRHZ0eHZVbnloNjNiODBVeDJKUnpjLTVPLXlueHljbGZkSFdCUC1vTW1TS1ZFQWZXbnJTeHZaLW50MHlVRWM0TV9NMGhxX1pCUkFQdDBTRWstY25vTUo4eWFLN0ZPZWJqTHd0SkIzUHM4Y3ZTTWFjOXJzbkhpbDRKRU5qWkdlNzJRaDZCVQ?oc=5",
    "at": "2026-12-03",
@@ -3328,6 +3321,13 @@
    "reason": [
     "طول المقال قصير (634 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
+  },
+  {
+   "title": "vivo iQOO 16s",
+   "url": "https://www.gsmarena.com/vivo_iqoo_16s_5g-15115.php",
+   "at": "2026-12-14",
+   "ok": false,
+   "reason": "Model code [16s] with variants set() already covered in: مراجعة vivo iQOO 16s: تحليل شامل للمواصفات، السعر، والتقييم النهائي"
   }
  ]
 }
