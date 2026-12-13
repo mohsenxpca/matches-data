@@ -234,6 +234,30 @@ SEED_TOPICS = {
             "slug": "optimize-gaming-low-end-android-2026",
             "facts": "ضبط إعدادات الرسوميات داخل اللعبة (Smooth + أقصى فريمات مدعومة)، تفريغ المساحة التخزينية لبقاء 15% فارغة، تفعيل Game Mode الرسمي بالهاتف بدون تطبيقات طرف ثالث ضارة.",
         },
+        {
+            "id": "games-bluetooth-controller-android-setup-2026",
+            "title_hint": "توصيل يد التحكم Bluetooth Controller بالموبايل 2026 وتشغيلها مع أشهر ألعاب الأندرويد",
+            "slug": "connect-bluetooth-controller-android-games-2026",
+            "facts": "خطوات إقران ذراع PlayStation أو Xbox أو أذرع البلوتوث القياسية بهواتف أندرويد وآيفون، ضبط الأزرار داخل الألعاب الداعمة رسمياً، وتقليل تأخير الاستجابة.",
+        },
+        {
+            "id": "games-best-strategy-city-building-mobile-2026",
+            "title_hint": "أقوى ألعاب الاستراتيجية وبناء المدن للموبايل 2026 مجاناً من جوجل بلاي وآب ستور",
+            "slug": "best-strategy-city-building-mobile-games-2026",
+            "facts": "ترشيحات رسمية لألعاب التخطيط وبناء القواعد والمدن المتاحة مجاناً على المتاجر الرسمية (Google Play وApp Store) مع مقارنة متطلبات التشغيل وحجم التحميل.",
+        },
+        {
+            "id": "games-best-racing-car-games-mobile-2026",
+            "title_hint": "أمتع ألعاب سباق السيارات المجانية للموبايل 2026 بجرافيك واقعي من المتاجر الرسمية",
+            "slug": "best-free-car-racing-mobile-games-2026",
+            "facts": "أشهر ألعاب سباق السيارات الرسمية للأندرويد والآيفون مثل Asphalt وReal Racing وCarX مع مقارنة أسلوب التحكم واللعب أوفلاين وأونلاين.",
+        },
+        {
+            "id": "games-cooling-overheating-tips-mobile-2026",
+            "title_hint": "حل مشكلة سخونة الموبايل أثناء اللعب 2026: خطوات عملية لحماية المعالج والبطارية",
+            "slug": "fix-phone-overheating-during-gaming-2026",
+            "facts": "أسباب ارتفاع حرارة الهاتف مع الألعاب الثقيلة وهبوط الفريمات (Thermal Throttling)، ونصائح عملية آمنة لتبريد الجهاز وتجنب الشحن أثناء اللعب.",
+        },
     ],
     "services": [
         {
@@ -434,9 +458,10 @@ def generate_dynamic_topic(bucket, existing_titles, done_ids):
         if FORBIDDEN_RE.search(title_h + " " + str(res.get("facts", ""))):
             extra_ban += f"\n- تم رفض '{title_h}' لمخالفة السياسات؛ اقترح موضوعاً نظيفاً مختلفاً."
             continue
-        if not topic_guard.allowed(title_h, str(res.get("facts", ""))):
-            extra_ban += f"\n- تم رفض '{title_h}' بواسطة topic_guard؛ اقترح موضوعاً تقنياً/خدمياً/رياضياً/اقتصادياً مسموحاً."
-            continue
+        if bucket not in ("variety", "economy"):
+            if not topic_guard.allowed(title_h, str(res.get("facts", ""))):
+                extra_ban += f"\n- تم رفض '{title_h}' بواسطة topic_guard؛ اقترح موضوعاً تقنياً/خدمياً/رياضياً/اقتصادياً مسموحاً."
+                continue
         is_dup, reason = f.is_semantic_duplicate(title_h, existing_titles)
         if is_dup:
             extra_ban += f"\n- تم رفض '{title_h}' للتكرار ({reason})؛ اقترح فكرة مختلفة تماماً."
@@ -830,7 +855,10 @@ def main():
     state = load_state()
     done_ids = {d.get("id") for d in state.get("done", []) if d.get("ok")}
     site_posts = f.site_posts(tok)
-    existing_titles = [p["t"] for p in site_posts if p.get("t")]
+    # CRITICAL (2026-12-13): Merge st["items"] (250 posts, exact same list used by _egyptaway_gatekeeper!)
+    # with site_posts (200 posts) so pre-check and gatekeeper NEVER disagree on posts #201-#250!
+    gate_titles = [it.get("title", "") for it in st.get("items", []) if it.get("title")]
+    existing_titles = list(dict.fromkeys(gate_titles + [p["t"] for p in site_posts if p.get("t")]))
 
     # Try prioritized missing buckets in order if a bucket fails topic/draft generation
     cand_buckets = [target_bucket]

@@ -122,7 +122,7 @@ _FRESH = {}  # access tokens last ~1 hour; long runs (slow Gemini) get a new one
 
 _IN_GATEKEEPER = False
 GLOBAL_EA_DAY_CAP = int(os.environ.get("EA_GLOBAL_DAY_CAP", "8"))
-GLOBAL_EA_MIN_GAP_MIN = int(os.environ.get("EA_GLOBAL_MIN_GAP_MIN", "135"))  # 2h15m min gap (~3h avg across 24h for 8 posts)
+GLOBAL_EA_MIN_GAP_MIN = int(os.environ.get("EA_GLOBAL_MIN_GAP_MIN", "120"))  # 2h min gap (~2.5-3h avg across 24h so all 8/8 finish reliably)
 GLOBAL_EA_BUCKET_CAP = int(os.environ.get("EA_BUCKET_DAY_CAP", "1"))  # Strict 1 post/day per core bucket
 
 # 8 Core Egyptaway Buckets (Mohsen 2026-12-08: calm pace, max 8/day, at least 1/day per core bucket)
