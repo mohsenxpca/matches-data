@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-12 19:38:59",
+  "timestamp": "2026-12-13 19:04:22",
   "dry_run": false,
-  "scanned": 627,
-  "repaired": 0,
+  "scanned": 629,
+  "repaired": 1,
   "fixes": {
     "broken_links": 0,
     "boilerplate_stripped": 0,
@@ -13,16 +13,31 @@
     "disclaimers": 0,
     "internal_links": 0,
     "alt_tags": 0,
-    "labels": 0
+    "labels": 1
   },
-  "thin_posts_count": 1,
+  "thin_posts_count": 2,
   "thin_posts": [
+    {
+      "id": "1748806171203983532",
+      "title": "افضل بطارية موبايل ايفون في مصر 2026",
+      "url": "https://www.review-mobile.com/2026/12/2026_01710310798.html",
+      "words": 449
+    },
     {
       "id": "5171331465538133218",
       "title": "افضل موبايل بطارية وكاميرا 2026 في مصر",
       "url": "https://www.review-mobile.com/2026/12/2026_0138110330.html",
-      "words": 469
+      "words": 482
     }
   ],
-  "details": []
+  "details": [
+    {
+      "id": "1748806171203983532",
+      "title": "افضل بطارية موبايل ايفون في مصر 2026",
+      "url": "https://www.review-mobile.com/2026/12/2026_01710310798.html",
+      "fixes": [
+        "Standardized news label ['أبل'] -> ['أخبار هواتف']"
+      ]
+    }
+  ]
 }
