@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "WhatsApp Warns Some iPhone Users to Update iOS: What to Do if You’re Logged Out - TechRepublic",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWGNrSWpqTmhHbW00a0lIeXNuZXo3T1FubWdCTDcxZldIZ294MzI0N3g5T2ZjdjRIdGlkMnB3S2oxUXhtTnFJM1BuRVRnTkhqSkJqbm10Z0FKRktsMzBkM3J1dFBEZ0JwNzRWeVFlY0JjdkxiYXZjVUszbVV3R2lES2EtS0FwYktEeGlBYnln?oc=5",
-   "at": "2026-12-02",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['iphone', 'whatsapp', 'users']"
-  },
-  {
    "title": "vivo iQOO 16s vs vivo V80 FE",
    "url": "https://www.gsmarena.com/vivo_iqoo_16s_5g-15115.php||https://www.gsmarena.com/vivo_v80_fe_5g-15061.php",
    "at": "2026-12-02",
@@ -3331,6 +3324,17 @@
    "at": "2026-12-13",
    "ok": false,
    "reason": "Phone 'xiaomi 18' already covered in: مقارنة Xiaomi 18 ضد Huawei Pura X Max: أيهما أفضل للشراء؟"
+  },
+  {
+   "title": "تجربة شحن آبل آيفون 18 برو ماكس بقدرة 60 واط وسرعته",
+   "cand_title": "I tested the iPhone 18 Pro Max’s 60W charging, and Google’s Pixel looks embarrassingly slow",
+   "url": "https://www.androidauthority.com/iphone-18-pro-charging-test-3745183/",
+   "raw_photo": "https://www.androidauthority.com/wp-content/uploads/2026/12/iPhone-vs-Galaxy-vs-Pixel-cameras.jpg",
+   "post_url": "https://www.review-mobile.com/2026/12/iphone-18-pro-max-60w-charging.html",
+   "at": "2026-12-13T14:32:27+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "أبل"
   }
  ]
 }
