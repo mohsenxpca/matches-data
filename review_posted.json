@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "vivo iQOO 16s vs vivo V80 FE",
-   "url": "https://www.gsmarena.com/vivo_iqoo_16s_5g-15115.php||https://www.gsmarena.com/vivo_v80_fe_5g-15061.php",
-   "at": "2026-12-02",
-   "ok": false,
-   "reason": "Phone '16s' already covered in: تفاصيل تصميم وألوان iQOO 16s.. هاتف ذكي بمواصفات ثورية"
-  },
-  {
    "title": "vivo iQOO 16s vs HMD Rise",
    "url": "https://www.gsmarena.com/vivo_iqoo_16s_5g-15115.php||https://www.gsmarena.com/hmd_rise-15113.php",
    "at": "2026-12-02",
@@ -3335,6 +3328,13 @@
    "ok": true,
    "kind": "news",
    "brand": "أبل"
+  },
+  {
+   "title": "Xiaomi Redmi Note 17",
+   "url": "https://www.gsmarena.com/xiaomi_redmi_note_17-14846.php",
+   "at": "2026-12-13",
+   "ok": false,
+   "reason": "Model code [17] with variants set() already covered in: تفاصيل رلمي 17 برو.. بطارية عملاقة وتصميم جديد كلياً"
   }
  ]
 }
