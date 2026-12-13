@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Vivo launches new V series phone with triple 50MP Zeiss cameras and a 7,000mAh battery - Notebookcheck",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPR1ZsYlpHY2lxRVdsQUU5c2ppdDM1LW1rSndaMUlLeGhULTE0VHpMUDJnSHhvOVAxU1VXRDVySUU2N0Fsc3ZfRHZ0eHZVbnloNjNiODBVeDJKUnpjLTVPLXlueHljbGZkSFdCUC1vTW1TS1ZFQWZXbnJTeHZaLW50MHlVRWM0TV9NMGhxX1pCUkFQdDBTRWstY25vTUo4eWFLN0ZPZWJqTHd0SkIzUHM4Y3ZTTWFjOXJzbkhpbDRKRU5qWkdlNzJRaDZCVQ?oc=5",
-   "at": "2026-12-03",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['000mah', '50mp', 'cameras']"
-  },
-  {
    "title": "Why did WhatsApp log me out on my iPhone? It wants an iOS update after malware hit older iPhones - Nacionale",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTHR4bl90RzBZR2hRUHU5anVPaEozMWZDcURMQm1JSE5CNWZUaWM0VTN5N21PSnRNMURGU1UzNVJjY0dCLUdvSjFkQmo4S3RwSlZNOFlaN1QtM0dBZ0p6ZFpaMjFHTVlBb2xJMUhzMEdWSnF2RjNjVmZQdGNrYWp5cXpCa2RzUElRQk1SMXhoVTAwLTZpYURCd3pUa0FoZW1kZGRVLVhMRUQ2Zw?oc=5",
    "at": "2026-12-03",
@@ -3328,6 +3321,15 @@
    "at": "2026-12-14",
    "ok": false,
    "reason": "Model code [16s] with variants set() already covered in: مراجعة vivo iQOO 16s: تحليل شامل للمواصفات، السعر، والتقييم النهائي"
+  },
+  {
+   "title": "iPhone 21 Pro and Pro Max could get a Galaxy S26 Ultra-style privacy display",
+   "url": "https://www.gsmarena.com/iphone_21_pro_and_pro_max_could_get_a_galaxy_s26_ultrastyle_privacy_display-news-75888.php",
+   "at": "2026-12-14",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (428 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
   }
  ]
 }
