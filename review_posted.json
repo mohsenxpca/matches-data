@@ -1,16 +1,6 @@
 {
  "done": [
   {
-   "title": "Probe launched into phone found with Limassol murder plot suspect - Philenews",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOd0s4YVhHS2xuT2VkTHlnZmctcXZYNkxxNmpfYmZRbENma1VmQVhtYlJQSnhhSzc0allEalFxSU1CbWNjWE00b0phM0FSVldYX2hYM0pYQkRFbTItc1R4bEM2MHJzbXFxUFRJb1lmeFZGdk1idTliUzFOcmVJVFhMeHh1UFhlSWt0b3JWVEJ1dW85MW5MaDlMNjIwVWloWDA?oc=5",
-   "at": "2026-12-02",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (0 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)",
-    "المقال يجب أن يحتوي على عناوين فرعية <h2>"
-   ]
-  },
-  {
    "title": "The iPhone 18: What We Know About Apple’s Spring Lineup - CNET",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOVlVcjZVVU1yVmV0SllZdjZTOGprVnR0dkpIZDNEX3l3RjA1RTB0bFlDNVV3ek1ITlJWZkd6MHVSUXp4LVpXTjAwWGNWVXpzX1R0em5sd3pZNFZYMXFMdTd4N3JoLTdJVjJDdU1nU1IxRTQ3MjdYYVJOQ2pDQnctekhrdVlPTHEyRmFV?oc=5",
    "at": "2026-12-02",
@@ -3327,6 +3317,15 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (492 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Doogee announces its first wide-screen Android phone for the international market",
+   "url": "https://www.gizmochina.com/2026/12/13/doogee-announces-its-first-wide-screen-android-phone-for-the-international-market/",
+   "at": "2026-12-13",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (693 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
