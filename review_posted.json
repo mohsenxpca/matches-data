@@ -1,79 +1,6 @@
 {
  "done": [
   {
-   "title": "BIS battery listing hints at upcoming Nothing Phone (5) models",
-   "url": "https://www.gsmarena.com/bis_battery_listing_hints_at_upcoming_nothing_phone_5_models-news-75737.php",
-   "at": "2026-12-02",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (562 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "مراجعة vivo iQOO 16s: تحليل شامل للمواصفات، السعر، والتقييم النهائي",
-   "cand_title": "vivo iQOO 16s",
-   "url": "https://www.gsmarena.com/vivo_iqoo_16s_5g-15115.php",
-   "raw_photo": "https://fdn2.gsmarena.com/vv/pics/vivo/vivo-iqoo-16s-1.jpg",
-   "post_url": "https://www.review-mobile.com/2026/12/vivo-iqoo-16s-review-specs.html",
-   "at": "2026-12-02T19:51:54+02:00",
-   "ok": true,
-   "kind": "review",
-   "brand": "فيفو"
-  },
-  {
-   "title": "BIS battery listing hints at upcoming Nothing Phone (5) models - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOU1NYWhhR3kxMk9pLVoyd3BVc0Nid2wtNEk0VHpjc3VhMUZWQzk4Rmp5LU94VG9mS3RTazFvLTRuLTBGTWVOU2ZESVJ6RDlKRnVhUHBPXzFjQUlpek5fSGt3a0hjVkV4aFN0ZU9OdHNvMDZZZC1mMW5xZFBDRmdqc3M1cUs2N3hzeG9HTzB0NncxYVlSVUJMOWZGQjFxS0o4OWfSAZ4BQVVfeXFMT21SZUN4TktkUjIxZDlEZEU4Skx0TTY3enBIbURkOEFXTEpCam50SVVBLVJWUmpDckZYdFhISW5nUjdhaDVPZ1NvNnRjVTU4OVV0V2tTaFNYM2steUluZTV4aGRucEsyTVZOT080ZXJ6bHNkYkNuT1JSQzZZZy1BRjNXNHpQMjVaem92M2podFBLeDI3am5vaWZzTEtvMWc?oc=5",
-   "at": "2026-12-02",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['upcoming', 'models', 'listing', 'nothing']"
-  },
-  {
-   "title": "I gave Gemini and a tiny offline model the same 20 phone commands; the offline one surprised me - Android Police",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdmZwOC1qWlFKajU1amE1N0piUmFnQjh6UnRtVEFzRS1kdWlrY0VfQkJrTERQNmJmTEtTNW1ocjJHOVRBYndnTGpHSkVJSkJDVFdNc0c2ZjNLOWdBeFVtbUwwcVNsRHk4d3N0RVdUSE9aUWY3YnlvODNSbkxYM2wxa3hYWHY4bWpoaTZHY2RJaHBFRG1odnB6WXA3YzBqeFVwNTF1akliUmhJNlJRNlE?oc=5",
-   "at": "2026-12-02",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (627 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "Smartphone AI Targets Missing Photos in UAD 3.6 Appraisals - National Mortgage Professional",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdWI0Y0pYWnFVX3dFdGNndUxZMF9NYUM0LUxBSFRZV0RURzdjanJES0hnUGZNdm9sX1BuNHRqTE56Tjdjd1I1V25BZG5Eei1xZzRRSG5STnJXX2FURncxZHJ5U0xIa2ZvUmdCbV80bWhXc0FGcEZVNV9jUlktQlctNVR4MkNtZFRtbmVRTzBOUGItY1hvQ1dpTGZuUFVUTzllTUE?oc=5",
-   "at": "2026-12-02",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
-   "title": "2026 December Pixel Update Available for Your Pixel Phone - Droid Life",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcC1XOHJybHl3MlRCRFN1Um1NX0o1WXZxRjFfQndTSnlUaU5rYlV4MGtHdW1rbUJpdkI5ckJXVEdUaHUwVHRCNXEzUlRvXzhCRmRSV1hreHpmanpHRDNGMFhhNFBwQzVDUmI0SmE0dlF0R21WQ0VVeG9xUWh2cWlBT2RZWmswQnExQ1kw?oc=5",
-   "at": "2026-12-02",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (467 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)",
-    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
-   ]
-  },
-  {
-   "title": "برمجية خبيثة جديدة تهدد أندرويد بالسيطرة على شاشتك",
-   "cand_title": "Creepy new ‘TZRat’ Android malware can secretly stream your phone’s screen to hackers — what you need to know - Tom's Guide",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPU2RkOXRObnhJQk1DaG5mMzZjWmVxX19melAxQkxsR1YtbDhxb3R5c1JBLXR5TDllbXVLZlFPSUdLQ1pzN2ZRd1laNGs2UU9zVms2TGJ5OEZld2FpbTFoRU9RdzZmYUpXdEgtWWtrQWJfSFNwTkE0T2ZSdU5JNGloZk5FZVN5U1FEdVpXbEhDTUtFek10S0I1SEx2M3dtay15RG9TdmhyV1Y1VDN2cjRyOTVOalU4ckNXbDJMVDV6V0xiR1BHZ21LQVZWRXphemxWcFBIM1J6SkJGNDA0dWFzSFBkSQ?oc=5",
-   "raw_photo": "https://cdn.mos.cms.futurecdn.net/Jzwhquu4gv5ZQF336dDbZE-2000-80.jpg",
-   "post_url": "https://www.review-mobile.com/2026/12/tzrat-android-malware-screen-streaming.html",
-   "at": "2026-12-02T22:51:40+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "اخرى"
-  },
-  {
-   "title": "iQOO 16s specs: a 3x periscope camera and five years of updates on an older Snapdragon chip - Techish Kenya",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSW9rVnJhVGticDBwV2laanRHYVc0ZHRlWU1WLUlWbGw1dlozNVNEX243aC1tdEhhd1ptRUdNRkZpSnJkbGhyUk93RGdnYXpOX3JsMld2LU5qQU5vcHI2bFY2eWc2VjRqcXpJWm5rNzhOR1MwdW4wQk5Kc3dUUHQ2QU1RMFRuR1BTNllZVVJ3eUNBMzc5dWNmSFpsRFVVbmw3UWpOVTlCVi1lSW9QSU9IbG5reElJSFdSS1BwNFMzcFQ?oc=5",
-   "at": "2026-12-02",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (656 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
    "title": "WhatsApp iPhone malware: update iOS after logout - NeoTeo",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9BdVpYZ1B2ekliSloxSm15OURHWXZWYlpIMDNWTmExUURWcXotMzdVWFdza0pmTHdwNDNRUUI2eUt4dUk2aUNQaDlpV1hVZ2xPNXVqZElsdEpWTjd3WGpSQWRuVlNDYzV6MTVsRTRranlaRGJudzVVWUZndw?oc=5",
    "at": "2026-12-02",
@@ -3335,6 +3262,72 @@
    "at": "2026-12-13",
    "ok": false,
    "reason": "Model code [50] with variants set() already covered in: سامسونج تفاجئ الأسواق بكاميرا 50 ميجابكسل لهاتف Galaxy XCover"
+  },
+  {
+   "title": "Galaxy Z Fold 9 could get slimmer and still pack a bigger battery",
+   "url": "https://www.gizmochina.com/2026/12/13/galaxy-z-fold-9-thinner-bigger-battery-international-model-numbers/",
+   "at": "2026-12-14",
+   "ok": false,
+   "reason": "Phone 'fold 9' already covered in: سامسونج تراهن على Galaxy Z Fold 9 كأكثر هواتفها القابلة للطي مبيعاً"
+  },
+  {
+   "title": "Huawei launches EMUI 16 beta program testing",
+   "url": "https://www.gsmarena.com/huawei_launches_emui_16_beta_program_testing-news-75885.php",
+   "at": "2026-12-14",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (465 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Huawei Pura X Max camera samples: A walk through Istanbul",
+   "url": "https://www.gsmarena.com/huawei_pura_x_max_camera_samples_a_walk_through_istanbul-news-75889.php",
+   "at": "2026-12-14",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (481 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Huawei launches EMUI 16 beta program testing - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVGd2MHNjQVprQzFPNDBhNFI3aXZ1NEVybFBKVktEbkhaN0YxN1NOcjU2ZUVrT085LTgxRkRNVnZaeldWMFRFVExYREc5VnVYNTBEUi14b3BiZGk2b2thWDFQal9QZmtzWHNFVDNHSVNGODl2SGdFRmhmY1F1ZVJNV1RZbjl4SzJhNEFobtIBiAFBVV95cUxOSVM5dTJPOG1OWi1hUUdhM3FuUzdXNkdocTJhSnQyeDB4UXdXRWk2QUJhMFVUcmVlSC1NYUpacjZxRXlWeVFKeFJlZi1aU1BLZzFaam5TWnlqMEFsSTQya2RlMlhTTTFaXzZZOHVoYkljSmp0cFE0a005NF93VWlCQ1QyUmNIampT?oc=5",
+   "at": "2026-12-14",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (629 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Weekly poll: What do you think about the Xiaomi 18? Would you rather have it or the Xiaomi 18 Pro? - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQajE4WjcxMWhTYUo2SmNYUXZVVVhsd2xET3NINUdQREhvMjlXbGpobjhBbEFpQm93c2RGNHBXVjZYdTBhdlVTRzQ5THlxWEROU2YwamFpcG93QlVRaGxMM1hfbk5SSEh0VDB6eFJxcVVoTUR1a2xTdGJRSGVfbUw2UFNfNC1kTHRpZ2dFeFZqQk5KX1lXZWJZNGxjdjhVbnhXNGttMm80X3ZTTUdoQkR6eElrMjlNN2g4Mm1qcE5YeDlMRFZMOFV2cmZsaEZSaWFn0gHMAUFVX3lxTE9nZkwya0tCZTlEN0xWalRTV05nNG5qaTJxSlA4SXQzbFZSMW5uQVNqbkJMeGp0UGtqd2s0VHVXd0R4SlJZdDZMR3k5Sno3MEpGYUZSSzl1X3JtYVFkcWU4Mm5MMGUzNXJpOVNhTWg1cVZnWDgtQWtSZGdQWjZMMGZoT0FmU3FDTTVpczNXV2tWbHotZTVfMWxIcGFhRVdjU296aFlwRHRpUU12NEUwZmRLd1h2UFZEZXIyNGpPVWNIY29Sa2hETnV3RUFudA?oc=5",
+   "at": "2026-12-14",
+   "ok": false,
+   "reason": "Phone 'xiaomi 18' already covered in: مقارنة Xiaomi 18 ضد Huawei Pura X Max: أيهما أفضل للشراء؟"
+  },
+  {
+   "title": "Huawei Pura X Max camera samples: A walk through Istanbul - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQnM2V0pULXk1dUhBclNSQ3Q1LXJrMUlIbVVUMV9NSVJKRFRVaERCSmw2SDNJaXFLVFZkQ1dkeGtQUnk3ejd2NDZQbVJSRlc1UkRZTDZqZHZHMjdZNEkwZGU3dmc2UHhEYmIteHdmbTByWWlLbjg3U3duTW9ta012ajhwU0VnYk1Cd1dpWnR1ZlZxdGYyMWNza25sU2XSAZgBQVVfeXFMTjR5M0VMR2pfdGY1MG82UnJ0QTlvbFZXQ2dOYkFUX0x6dkI0SUltTlFreEozeThQTkUwNWc3SUVnY1pKN0ZBR2tVRVFjWTZfRG9UNG9RRmdZVGdKUWNCaXE2ZTlLbV9QWXo4S3Q3OUlvdWxKQmNLaUhWZVltWU5sd3d4aTVMY2VKcnNLUGxHRm41bko3V3RyVHQ?oc=5",
+   "at": "2026-12-14",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (446 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "It looks like Apple is on the right path with the iPhone 20 Pro redesign - PhoneArena",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN1BHekJNUlZELThMem9HaXJBVHpzc0tyNHFlSlB2WVR1UUFYOE1iM2hGRm1rVDU0NDNjM015QkVZcENPbkhhTFBXbTlVcU5Jb0dQSGwyZGlMZWJaMldUTFBvZUs1N3FONUhpX3Q5Z0F2OHdvVm5Na01fRE1pTjFqU0JuX3NhV093cnktQ1owTHA0ZjlqcDFhWUdfZF9nbURCZVFZWm1Cb0dlSlJKa0d0a21QQQ?oc=5",
+   "at": "2026-12-14",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['iphone', 'looks']: تجربة شحن آبل آيفون 18 برو ماكس بقدرة 60 واط وسرعته"
+  },
+  {
+   "title": "Google Pixel 11 Pro: Who should skip this smartphone? - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNczVrbVBidTFoM1YxeC1wclBoUXJ3dU1wa1VlMlNwenZmMXFhVmtERF81cTVZNFdUMG9fZ2VNV2xaSEV1cmZnNlRYaXVBcGJBR1k0Z2dPbGVfME9fNjdJVUdRMXl1NVdrVVlSb3RLcEhCeldGWW9sUWtMS1JDOUZHNmhqM25ZNEZSZ3MtWV9TUC1jYmVjR3M3ck9OWFQ?oc=5",
+   "at": "2026-12-14",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (634 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
   }
  ]
 }
