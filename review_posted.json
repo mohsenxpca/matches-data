@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "iQOO 16s' full specs revealed as pre-orders begin - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBwbnBjMF9fSXRYSTBaMXVXM0U1anY1U3E5UzZjWEY5NTRoY1RKMzNjSDJoQ1ZmX3dIZ3NDVmFTOTNwZUUyZFlpRHJYUjZFNHJfSGpGRTVRWi1RSHE2bi05WmVwSnJXNWhpUmlz0gFnQVVfeXFMUHRwWEVRYjU5RmRtU2FKU3JMclVNZDlxemVzajE0ZHhYUEhBbFdfYmU2NF84bWNhU3VRMkEydTFJdmtkdkFMT1JxX3Zoak9OZUpzd3BQdHVHTkNHQk5xdFdMZFpXOFlIMA?oc=5",
-   "at": "2026-12-02",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['begin', 'revealed', 'iqoo', 'orders']"
-  },
-  {
    "title": "WhatsApp Warns Some iPhone Users to Update iOS: What to Do if You’re Logged Out - TechRepublic",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWGNrSWpqTmhHbW00a0lIeXNuZXo3T1FubWdCTDcxZldIZ294MzI0N3g5T2ZjdjRIdGlkMnB3S2oxUXhtTnFJM1BuRVRnTkhqSkJqbm10Z0FKRktsMzBkM3J1dFBEZ0JwNzRWeVFlY0JjdkxiYXZjVUszbVV3R2lES2EtS0FwYktEeGlBYnln?oc=5",
    "at": "2026-12-02",
@@ -3331,6 +3324,13 @@
    "reason": [
     "طول المقال قصير (577 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
+  },
+  {
+   "title": "Weekly poll: What do you think about the Xiaomi 18? Would you rather have it or the Xiaomi 18 Pro?",
+   "url": "https://www.gsmarena.com/weekly_poll_what_do_you_think_about_the_xiaomi_18_would_you_rather_have_it_or_the_xiaomi_18_pro-news-75856.php",
+   "at": "2026-12-13",
+   "ok": false,
+   "reason": "Phone 'xiaomi 18' already covered in: مقارنة Xiaomi 18 ضد Huawei Pura X Max: أيهما أفضل للشراء؟"
   }
  ]
 }
