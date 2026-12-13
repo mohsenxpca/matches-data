@@ -207,6 +207,17 @@
       ],
       "date": "2026-12-13",
       "ok": true
+    },
+    {
+      "id": "news-digital-outage-check-egypt-apps-2026",
+      "bucket": "news",
+      "title": "أخبار الخدمات الرقمية 2026: كيف تتأكد من عطل واتساب وفيسبوك والإنترنت ",
+      "url": "https://www.egyptaway.com/2026/12/check-whatsapp-facebook-internet-outage.html",
+      "labels": [
+        "أخبار"
+      ],
+      "date": "2026-12-13",
+      "ok": true
     }
   ]
 }
