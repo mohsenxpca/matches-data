@@ -185,6 +185,17 @@
       "date": "2026-12-13",
       "ok": true,
       "skipped": "duplicate"
+    },
+    {
+      "id": "tut-two-factor-auth-google-authenticator-2026",
+      "bucket": "tutorials",
+      "title": "شرح تفعيل Google Authenticator لحماية حساباتك 2026 ونقل الأكواد لهاتف ",
+      "url": "https://www.egyptaway.com/2026/12/setup-google-authenticator-2fa-guide.html",
+      "labels": [
+        "شروحات"
+      ],
+      "date": "2026-12-13",
+      "ok": true
     }
   ]
 }
