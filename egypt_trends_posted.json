@@ -1,16 +1,6 @@
 {
  "done": [
   {
-   "u": "https://www.youm7.com/story/2026/11/10/مليون-دولار-جائزة-ناسا-تطلب-أفكار-الطلاب-لبناء-أول-قاعدة/7613096",
-   "t": "مليون دولار جائزة.. ناسا تطلب أفكار الطلاب لبناء أول قاعدة بشرية على القمر",
-   "title": "مليون دولار جائزة.. ناسا تطلب أفكار الطلاب لبناء قاعدة القمر",
-   "url": "https://www.egyptaway.com/2026/11/nasa-moon-base-student-challenge.html",
-   "photo": "https://images.pexels.com/photos/8370752/pexels-photo-8370752.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200&amp;h=675&amp;fit=crop",
-   "at": "2026-11-10T14:26:33.557402+02:00",
-   "ok": true,
-   "type": "publisher_rss"
-  },
-  {
    "u": "https://www.masrawy.com/news/news_economy/details/2026/11/10/3076600/%D9%87%D9%84-%D8%AA%D8%B2%D9%8A%D8%AF-%D8%A2%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D9%88%D8%B1%D8%AA-%D8%B3%D9%8A%D9%84%D9%8A%D9%86%D8%AC-%D8%B3%D9%8A%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D9%88%D8%AA%D8%AC%D8%B0%D8%A8-%D9%85%D8%B3%D8%AA%D8%AB%D9%85%D8%B1%D9%8A%D9%86-%D8%AC%D8%AF%D8%AF-",
    "t": "هل تزيد آلية \"الشورت سيلينج\" سيولة البورصة وتجذب مستثمرين جدد؟",
    "title": "تفاصيل آلية الشورت سيلينج وأثرها على سيولة البورصة المصرية",
@@ -3399,6 +3389,16 @@
    "reason": [
     "الـ body 439 كلمة بس، لازم 530 على الأقل"
    ]
+  },
+  {
+   "u": "https://www.elbalad.news/7215400",
+   "t": "«ياسر إبراهيم مُشتت» .. شادي محمد يُطالب الأهلي بصفقتين في الدفاع",
+   "title": "شادي محمد: الأهلي يحتاج مدافعين وياسر إبراهيم مشتت",
+   "url": "https://www.egyptaway.com/2026/12/shady-mohamed-ahly-defense-yasser.html",
+   "photo": "https://wsrv.nl/?url=https%3A//media.elbalad.news/2026/10/large/580700621306202610110623282328.jpg&w=1200&output=webp&q=80",
+   "at": "2026-12-13T04:54:06.658737+02:00",
+   "ok": true,
+   "type": "publisher_rss"
   }
  ]
 }
