@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "vivo iQOO 16s vs HMD Rise",
-   "url": "https://www.gsmarena.com/vivo_iqoo_16s_5g-15115.php||https://www.gsmarena.com/hmd_rise-15113.php",
-   "at": "2026-12-02",
-   "ok": false,
-   "reason": "Phone '16s' already covered in: تفاصيل تصميم وألوان iQOO 16s.. هاتف ذكي بمواصفات ثورية"
-  },
-  {
    "title": "BIS battery listing hints at upcoming Nothing Phone (5) models",
    "url": "https://www.gsmarena.com/bis_battery_listing_hints_at_upcoming_nothing_phone_5_models-news-75737.php",
    "at": "2026-12-02",
@@ -3335,6 +3328,13 @@
    "at": "2026-12-13",
    "ok": false,
    "reason": "Model code [17] with variants set() already covered in: تفاصيل رلمي 17 برو.. بطارية عملاقة وتصميم جديد كلياً"
+  },
+  {
+   "title": "Xiaomi 18, iQOO 16s are official, a look at Samsung's Dynamic Island, Week 50 in review",
+   "url": "https://www.gsmarena.com/xiaomi_18_iqoo_16s_are_official_a_look_at_samsungs_dynamic_island_week_50_in_review-news-75886.php",
+   "at": "2026-12-13",
+   "ok": false,
+   "reason": "Model code [50] with variants set() already covered in: سامسونج تفاجئ الأسواق بكاميرا 50 ميجابكسل لهاتف Galaxy XCover"
   }
  ]
 }
