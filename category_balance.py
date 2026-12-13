@@ -37,40 +37,58 @@ import topic_guard
 CAIRO = f.CAIRO
 STATE_FILE = "category_balance_state.json"
 
-# Priority order: underserved buckets first so specialized midday workflows get first chance at their own buckets.
-BUCKET_PRIORITY = ["money", "tech", "economy", "variety", "games", "phones", "services", "sports"]
+# Priority order across ALL 13 official Egyptaway sections (underserved sections first)
+BUCKET_PRIORITY = [
+    "money", "apps", "topup", "tutorials", "news", "jobs", "variety",
+    "tech", "economy", "games", "phones", "services", "sports",
+]
 
 BUCKET_POOLS = {
-    "money":    "money",
-    "economy":  "money",
-    "tech":     "phones",
-    "phones":   "phones",
-    "games":    "gaming",
-    "services": "general",
-    "variety":  "general",
-    "sports":   "football",
+    "money":     "money",
+    "economy":   "money",
+    "tech":      "phones",
+    "apps":      "phones",
+    "phones":    "phones",
+    "games":     "gaming",
+    "topup":     "gaming",
+    "services":  "general",
+    "tutorials": "phones",
+    "news":      "outage_telecom",
+    "jobs":      "general",
+    "variety":   "general",
+    "sports":    "football",
 }
 
 BUCKET_KICKERS = {
-    "money":    "الربح من الإنترنت",
-    "economy":  "اقتصاد وأسواق",
-    "tech":     "تقنية وتطبيقات",
-    "phones":   "عالم الهواتف",
-    "games":    "ألعاب وموبايل",
-    "services": "خدمات يومية",
-    "variety":  "شروحات ومنوعات",
-    "sports":   "رياضة وكورة",
+    "money":     "الربح من الإنترنت",
+    "economy":   "اقتصاد وأسواق",
+    "tech":      "تقنية وذكاء اصطناعي",
+    "apps":      "تطبيقات أندرويد",
+    "phones":    "عالم الهواتف",
+    "games":     "ألعاب وموبايل",
+    "topup":     "شحن الألعاب في مصر",
+    "services":  "خدمات يومية",
+    "tutorials": "شروحات عملية",
+    "news":      "أخبار تقنية وخدمية",
+    "jobs":      "وظائف وتطوير مهني",
+    "variety":   "منوعات ايجبتاوى",
+    "sports":    "رياضة وكورة",
 }
 
 BUCKET_HUB_LINKS = {
-    "money":    ("دليل طرق الربح من الإنترنت في مصر", "https://www.egyptaway.com/p/make-money-online-egypt.html"),
-    "economy":  ("أسعار الذهب اليوم في مصر عيار 21 و24", "https://www.egyptaway.com/p/gold-prices-egypt.html"),
-    "tech":     ("رصد أعطال المواقع والتطبيقات في مصر", "https://www.egyptaway.com/p/is-it-down-egypt.html"),
-    "phones":   ("أسعار الموبايلات اليوم في مصر ومقارنة المواصفات", "https://www.egyptaway.com/p/mobile-prices-egypt.html"),
-    "games":    ("تحميل أشهر الألعاب الرسمية للأندرويد والآيفون", "https://www.egyptaway.com/p/download-games.html"),
-    "services": ("أسعار العملات والدولار اليوم في البنوك المصرية", "https://www.egyptaway.com/p/currency-prices-egypt.html"),
-    "variety":  ("مواقيت الصلاة وحالة الطقس اليوم في مصر", "https://www.egyptaway.com/p/prayer-times-egypt.html"),
-    "sports":   ("جدول مباريات اليوم والقنوات الناقلة والنتائج", "https://www.egyptaway.com/p/matches-today.html"),
+    "money":     ("دليل طرق الربح من الإنترنت في مصر", "https://www.egyptaway.com/p/make-money-online-egypt.html"),
+    "economy":   ("أسعار الذهب اليوم في مصر عيار 21 و24", "https://www.egyptaway.com/p/gold-prices-egypt.html"),
+    "tech":      ("رصد أعطال المواقع والتطبيقات في مصر", "https://www.egyptaway.com/p/is-it-down-egypt.html"),
+    "apps":      ("رصد أعطال واتساب وفيسبوك والتطبيقات في مصر", "https://www.egyptaway.com/p/is-it-down-egypt.html"),
+    "phones":    ("أسعار الموبايلات اليوم في مصر ومقارنة المواصفات", "https://www.egyptaway.com/p/mobile-prices-egypt.html"),
+    "games":     ("تحميل أشهر الألعاب الرسمية للأندرويد والآيفون", "https://www.egyptaway.com/p/download-games.html"),
+    "topup":     ("تحميل وشحن أشهر الألعاب الرسمية للموبايل", "https://www.egyptaway.com/p/download-games.html"),
+    "services":  ("أسعار العملات والدولار اليوم في البنوك المصرية", "https://www.egyptaway.com/p/currency-prices-egypt.html"),
+    "tutorials": ("أداة مقارنة أسعار ومواصفات الموبايلات في مصر", "https://www.egyptaway.com/p/compare-phones.html"),
+    "news":      ("رصد الأعطال اللحظي للشبكات والخدمات في مصر", "https://www.egyptaway.com/p/is-it-down-egypt.html"),
+    "jobs":      ("دليل طرق الربح والعمل الحر في مصر", "https://www.egyptaway.com/p/make-money-online-egypt.html"),
+    "variety":   ("مواقيت الصلاة وحالة الطقس اليوم في مصر", "https://www.egyptaway.com/p/prayer-times-egypt.html"),
+    "sports":    ("جدول مباريات اليوم والقنوات الناقلة والنتائج", "https://www.egyptaway.com/p/matches-today.html"),
 }
 
 # Curated high-search-volume 2026 topic seeds (all 100% policy-safe, zero politics/war/art)
@@ -111,6 +129,24 @@ SEED_TOPICS = {
             "title_hint": "احذر تطبيقات الربح الوهمية في مصر 2026: كيف تفرق بين العمل الحقيقي والنصب؟",
             "slug": "avoid-fake-earning-apps-egypt-2026",
             "facts": "علامات تطبيقات ومواقع النصب (طلب إيداع مسبق لفتح السحب، وعود بأرباح مضاعفة مقابل النقر، التسويق الهرمي)؛ البدائل الحقيقية والآمنة لكسب دخل إضافي من الهاتف.",
+        },
+        {
+            "id": "money-content-writing-seo-arabic-2026",
+            "title_hint": "الربح من كتابة المحتوى العربي والسيو 2026: كيف تبدأ من الصفر وتجذب أول عملائك؟",
+            "slug": "earn-from-arabic-seo-content-writing-2026",
+            "facts": "أساسيات كتابة المقالات المتوافقة مع محركات البحث، بناء نماذج أعمال مجانية في Google Docs، التسعير العادل للمبتدئين، وأهم منصات العمل الحر العربية.",
+        },
+        {
+            "id": "money-social-media-management-egypt-2026",
+            "title_hint": "الربح من إدارة صفحات السوشيال ميديا للشركات والمتاجر 2026: المهارات والأدوات المطلوبة",
+            "slug": "social-media-management-income-egypt-2026",
+            "facts": "تخطيط جدول المنشورات، الرد الاحترافي على الرسائل، تحليل التفاعل، استخدام أدوات مجانية مثل Meta Business Suite وCanva لبناء دخل شهري ثابت.",
+        },
+        {
+            "id": "money-video-editing-shorts-reels-2026",
+            "title_hint": "الربح من مونتاج الفيديوهات القصيرة Reels وShorts 2026 من الموبايل والكمبيوتر",
+            "slug": "earn-from-short-video-editing-2026",
+            "facts": "لماذا يرتفع الطلب على مونتاج الريلز والشورتس، أهم البرامج المجانية والمدفوعة (CapCut وDaVinci Resolve)، وكيفية عرض نماذج أعمال قصيرة تجذب صناع المحتوى.",
         },
     ],
     "tech": [
@@ -322,6 +358,24 @@ SEED_TOPICS = {
             "slug": "clean-phone-speaker-charging-port-2026",
             "facts": "الطرق الآمنة لإزالة الأتربة من منفذ USB-C وسماعة المكالمات، والأدوات التي يجب تجنبها تماماً (مثل الدبابيس المعدنية والكحول المباشر) لتفادي تلف الشريحة الداخلية.",
         },
+        {
+            "id": "var-pomodoro-time-management-study-2026",
+            "title_hint": "تنظيم الوقت والمذاكرة بتقنية بومودورو 2026: كيف تضاعف تركيزك بدون إرهاق؟",
+            "slug": "pomodoro-time-management-study-guide-2026",
+            "facts": "شرح تقنية 25 دقيقة تركيز + 5 دقائق راحة، تقليل تشتت إشعارات الهاتف، وترتيب المهام اليومية حسب الأولوية للطلاب والموظفين.",
+        },
+        {
+            "id": "var-choose-laptop-students-egypt-2026",
+            "title_hint": "اختيار أفضل لابتوب للطلاب والجامعة في مصر 2026: المعالج والرام والشاشة المناسبة لكل تخصص",
+            "slug": "choose-student-laptop-egypt-guide-2026",
+            "facts": "الفرق بين احتياجات طلاب البرمجة والهندسة مقابل الدراسة العامة والكتابة، أهمية SSD ورام 16GB للعمل السلس، وعمر البطارية والوزن للتنقل اليومي.",
+        },
+        {
+            "id": "var-smart-online-shopping-egypt-tips-2026",
+            "title_hint": "التسوق الأونلاين الذكي في مصر 2026: كيف تقارن الأسعار وتتجنب المنتجات المقلدة؟",
+            "slug": "smart-online-shopping-tips-egypt-2026",
+            "facts": "فحص تقييمات البائعين الحقيقية، سياسة الاسترجاع والاستبدال، مقارنة السعر الإجمالي مع الشحن، وحماية بطاقتك البنكية عبر البطاقات الافتراضية.",
+        },
     ],
     "sports": [
         {
@@ -341,6 +395,136 @@ SEED_TOPICS = {
             "title_hint": "أسرار اللياقة البدنية في كرة القدم الحديثة 2026: كيف يجهّز اللاعبون أنفسهم للمباريات الكبرى؟",
             "slug": "modern-football-fitness-training-2026",
             "facts": "دور الاستشفاء العضلي، التغذية الرياضية قبل وبعد المباريات، تقنيات قياس المسافات المقطوعة عبر GPS، وأهمية النوم والتدرج البدني لتقليل الإصابات العضلية.",
+        },
+    ],
+    "apps": [
+        {
+            "id": "apps-telegram-hidden-features-android-2026",
+            "title_hint": "أهم مميزات تطبيق تيليجرام المخفية للأندرويد 2026 لإدارة القنوات وحفظ الملفات السحابي",
+            "slug": "telegram-hidden-features-android-2026",
+            "facts": "استخدام Saved Messages كمخزن سحابي مجاني، مجلدات المحادثات، جدولة الرسائل، وإعدادات الخصوصية لإخفاء رقم الهاتف على أندرويد وآيفون.",
+        },
+        {
+            "id": "apps-google-lens-daily-uses-android-2026",
+            "title_hint": "تطبيق Google Lens على أندرويد 2026: 8 استخدامات ذكية للترجمة الفورية والبحث بالصور",
+            "slug": "google-lens-smart-uses-android-2026",
+            "facts": "نسخ النص من الورق للموبايل، الترجمة الفورية بالصورة، حل المعادلات الدراسية، والتعرف على المنتجات والأسعار عبر كاميرا الهاتف مجاناً.",
+        },
+        {
+            "id": "apps-truecaller-privacy-caller-id-2026",
+            "title_hint": "ضبط تطبيق تروكولر للأندرويد 2026 لحظر المكالمات المزعجة وحماية خصوصية رقمك",
+            "slug": "truecaller-privacy-spam-blocking-2026",
+            "facts": "تفعيل فلتر حظر أرقام التسويق المزعجة، التحكم في ظهور اسمك وحالة الاتصال، والطريقة الرسمية لتعديل أو إزالة الرقم من الدليل.",
+        },
+        {
+            "id": "apps-notion-study-work-organization-2026",
+            "title_hint": "تطبيق Notion للموبايل 2026: كيف تنظم مذاكرتك ومهامك اليومية ومشاريعك في مكان واحد؟",
+            "slug": "notion-mobile-app-productivity-2026",
+            "facts": "إنشاء جداول المهام اليومية، حفظ الملاحظات والروابط، استخدام القوالب المجانية للطلاب والموظفين، والمزامنة الفورية بين الهاتف والكمبيوتر.",
+        },
+    ],
+    "topup": [
+        {
+            "id": "topup-pubg-uc-safe-egypt-vodafone-cash-2026",
+            "title_hint": "شحن شدات ببجي موبايل بالـ ID في مصر 2026: الطرق الرسمية الآمنة وتجنب الحظر والنصب",
+            "slug": "pubg-uc-topup-id-egypt-2026",
+            "facts": "الفرق بين الشحن الرسمي عبر Player ID فقط وبين المواقع المشبوهة التي تطلب كلمة المرور، استخدام فودافون كاش وفوري والبطاقات البنكية، ومراجعة الأسعار الرسمية قبل الدفع.",
+        },
+        {
+            "id": "topup-free-fire-diamonds-id-egypt-2026",
+            "title_hint": "شحن جواهر فري فاير بالـ ID في مصر 2026: خطوات الشحن الآمن وأهم نصائح حماية حسابك",
+            "slug": "free-fire-diamonds-topup-id-egypt-2026",
+            "facts": "كيفية العثور على رقم اللاعب Player ID الصحيح داخل فري فاير، طرق الدفع المحلية في مصر، وتجنب مواقع الجواهر المجانية الوهمية التي تسرق الحسابات.",
+        },
+        {
+            "id": "topup-valorant-wild-rift-riot-egypt-2026",
+            "title_hint": "شحن نقاط فالورانت ووايلد ريفت في مصر 2026: دليل استخدام Riot ID وطرق الدفع المتاحة",
+            "slug": "valorant-wild-rift-topup-egypt-2026",
+            "facts": "شرح كتابة Riot ID مع الـ Tag بشكل صحيح، اختيار السيرفر المناسب لحسابك، وطرق الدفع الآمنة في مصر دون الحاجة لتسليم بيانات تسجيل الدخول.",
+        },
+        {
+            "id": "topup-roblox-robux-gift-cards-egypt-2026",
+            "title_hint": "شحن روبوكس روبلوكس في مصر 2026: خطوات استرداد الأكواد الرسمية وحماية حسابات الأطفال",
+            "slug": "roblox-robux-topup-safe-egypt-2026",
+            "facts": "الطريقة الرسمية لاسترداد بطاقات Roblox عبر الموقع الرسمي roblox.com/redeem، وتفعيل الرقابة الأبوية وحدود الإنفاق لحماية حسابات الصغار.",
+        },
+    ],
+    "tutorials": [
+        {
+            "id": "tut-two-factor-auth-google-authenticator-2026",
+            "title_hint": "شرح تفعيل Google Authenticator لحماية حساباتك 2026 ونقل الأكواد لهاتف جديد بأمان",
+            "slug": "setup-google-authenticator-2fa-guide-2026",
+            "facts": "خطوات ربط تطبيق المصادقة الثنائية بحسابات جوجل وفيسبوك وإنستجرام، تفعيل المزامنة السحابية وحفظ رموز الاسترداد الاحتياطية قبل تغيير الهاتف.",
+        },
+        {
+            "id": "tut-create-strong-passwords-manager-2026",
+            "title_hint": "شرح إدارة كلمات المرور ومفاتيح Passkeys على الموبايل 2026 لحماية حساباتك من الاختراق",
+            "slug": "password-manager-passkeys-mobile-guide-2026",
+            "facts": "استخدام مدير كلمات المرور المدمج في جوجل وآبل، تفعيل مفاتيح المرور Passkeys بالبصمة، وفحص كلمات السر المسربة وتحديثها بسهولة.",
+        },
+        {
+            "id": "tut-cast-phone-screen-smart-tv-2026",
+            "title_hint": "شرح توصيل شاشة الموبايل بالتلفزيون الذكي 2026 (سامسونج وLG وAndroid TV) بدون تقطيع",
+            "slug": "mirror-phone-screen-smart-tv-2026",
+            "facts": "طرق عرض شاشة الهاتف على التلفزيون عبر Chromecast وSmart View وAirPlay، شروط نفس شبكة الواي فاي، وحل مشاكل تأخر الصوت والصورة.",
+        },
+        {
+            "id": "tut-backup-whatsapp-google-drive-2026",
+            "title_hint": "شرح النسخ الاحتياطي لمحادثات واتساب على جوجل درايف 2026 وتقليل حجم النسخة بذكاء",
+            "slug": "whatsapp-google-drive-backup-guide-2026",
+            "facts": "ضبط جدول النسخ الاحتياطي التلقائي، استبعاد الفيديوهات الضخمة لتوفير مساحة Google Drive، وتشفير النسخة الاحتياطية بكلمة مرور آمنة.",
+        },
+    ],
+    "news": [
+        {
+            "id": "news-digital-outage-check-egypt-apps-2026",
+            "title_hint": "أخبار الخدمات الرقمية 2026: كيف تتأكد من عطل واتساب وفيسبوك والإنترنت في مصر خلال ثوانٍ؟",
+            "slug": "check-whatsapp-facebook-internet-outage-egypt-2026",
+            "facts": "متابعة حالة أعطال المنصات والتطبيقات الشهيرة في مصر، التمييز بين العطل العام ومشكلة الراوتر أو الباقة المنزلية، وخطوات الحل السريع لحين عودة الخدمة.",
+        },
+        {
+            "id": "news-wifi7-home-internet-evolution-2026",
+            "title_hint": "تطور شبكات الواي فاي Wi-Fi 7 والإنترنت فائق السرعة في 2026: ماذا يضيف للمستخدم العادي؟",
+            "slug": "wifi-7-home-internet-evolution-2026",
+            "facts": "أبرز الفروق العملية بين Wi-Fi 6 وWi-Fi 6E وWi-Fi 7 من حيث سرعة النقل، تقليل البنج في الألعاب، ودعم عشرات الأجهزة المتصلة في المنزل.",
+        },
+        {
+            "id": "news-esim-adoption-egypt-smartphones-2026",
+            "title_hint": "تطورات شريحة eSIM الرقمية في مصر 2026: أهم الهواتف الداعمة ومميزاتها مقابل الشريحة العادية",
+            "slug": "esim-digital-sim-egypt-phones-2026",
+            "facts": "آلية عمل الشريحة المدمجة eSIM، سهولة تشغيل خطين على الهواتف الحديثة، وحمايتها في حال فقدان الهاتف مقارنة بشريحة SIM التقليدية.",
+        },
+        {
+            "id": "news-cybersecurity-phishing-alerts-egypt-2026",
+            "title_hint": "تنبيه تقني 2026: أحدث أساليب رسائل التصيد الإلكتروني المزيفة وكيف تحمي حساباتك البنكية؟",
+            "slug": "phishing-scam-alerts-protection-egypt-2026",
+            "facts": "التحذير من الروابط المزيفة التي تنتحل صفة البنوك وشركات الشحن، عدم مشاركة رمز OTP مع أي شخص، والتحقق دائماً من عنوان الموقع الرسمي قبل إدخال البيانات.",
+        },
+    ],
+    "jobs": [
+        {
+            "id": "jobs-linkedin-profile-optimization-egypt-2026",
+            "title_hint": "تجهيز حساب لينكدإن احترافي في مصر والخليج 2026 لجذب مسؤولي التوظيف والشركات الكبرى",
+            "slug": "optimize-linkedin-profile-jobs-egypt-2026",
+            "facts": "كتابة العنوان الوظيفي Headline بكلمات مفتاحية مطلوبة، ملخص الخبرات والإنجازات، إضافة المهارات والشهادات، ونصائح التواصل المهني مع مسؤولي الموارد البشرية.",
+        },
+        {
+            "id": "jobs-top-remote-work-skills-egypt-2026",
+            "title_hint": "أكثر المهارات المطلوبة للعمل عن بُعد في مصر والخليج 2026: كيف تبدأ تعلمها مجاناً؟",
+            "slug": "top-remote-work-skills-egypt-2026",
+            "facts": "أبرز مجالات العمل عن بُعد (تحليل البيانات، التسويق الرقمي، خدمة العملاء، التصميم، البرمجة، إدارة المحتوى) ومنصات التعلم المجانية المعتمدة لبناء ملف أعمال قوي.",
+        },
+        {
+            "id": "jobs-interview-questions-answers-guide-2026",
+            "title_hint": "أهم أسئلة مقابلات العمل وإجاباتها الاحترافية 2026 لتجاوز إنترفيو الشركات بنجاح",
+            "slug": "job-interview-questions-answers-guide-2026",
+            "facts": "طريقة الإجابة الذكية على أسئلة (حدثني عن نفسك، نقاط القوة والضعف، الراتب المتوقع)، والتحضير المسبق لملف الشركة والأسئلة التي تطرحها في نهاية المقابلة.",
+        },
+        {
+            "id": "jobs-avoid-fake-job-offers-egypt-2026",
+            "title_hint": "كيف تكتشف إعلانات الوظائف الوهمية في مصر 2026؟ علامات تحذيرية وأهم منصات التوظيف الموثوقة",
+            "slug": "avoid-fake-job-offers-egypt-2026",
+            "facts": "العلامات الواضحة للوظائف الوهمية (طلب رسوم تدريب أو استمارة مسبقاً، إيميلات غير رسمية، رواتب خيالية بدون خبرة)، والبدائل الآمنة عبر المواقع الرسمية للشركات ومنصات التوظيف المعروفة.",
         },
     ],
 }
@@ -458,7 +642,7 @@ def generate_dynamic_topic(bucket, existing_titles, done_ids):
         if FORBIDDEN_RE.search(title_h + " " + str(res.get("facts", ""))):
             extra_ban += f"\n- تم رفض '{title_h}' لمخالفة السياسات؛ اقترح موضوعاً نظيفاً مختلفاً."
             continue
-        if bucket not in ("variety", "economy"):
+        if bucket in ("sports", "phones", "games"):
             if not topic_guard.allowed(title_h, str(res.get("facts", ""))):
                 extra_ban += f"\n- تم رفض '{title_h}' بواسطة topic_guard؛ اقترح موضوعاً تقنياً/خدمياً/رياضياً/اقتصادياً مسموحاً."
                 continue
@@ -613,26 +797,25 @@ def pick_internal_links(bucket, site_posts):
 
 
 def target_labels_for_bucket(bucket, title, html_out, now_cairo):
-    """Return locked primary section label(s) for the bucket + menu labels when relevant."""
+    """Return locked primary section label(s) for each of the 13 official sections + menu labels when relevant."""
     text = re.sub(r"<[^>]+>", " ", html_out or "")[:600]
     head = title + " " + text
-    if bucket == "money":
-        labels = ["الربح"]
-    elif bucket == "economy":
-        labels = ["اقتصاد"]
-    elif bucket == "phones":
-        labels = ["هواتف"]
-    elif bucket == "tech":
-        labels = ["تقنية", "تطبيقات"]
-    elif bucket == "games":
-        labels = ["ألعاب"]
-    elif bucket == "services":
-        labels = ["خدمات"]
-    elif bucket == "sports":
-        labels = ["رياضة", "أخبار الكورة"]
-    else:
-        # Alternate شروحات and منوعات cleanly across days
-        labels = ["شروحات"] if (now_cairo.timetuple().tm_yday % 2 == 0) else ["منوعات"]
+    primary_map = {
+        "money":     ["الربح"],
+        "economy":   ["اقتصاد"],
+        "phones":    ["هواتف"],
+        "tech":      ["تقنية"],
+        "apps":      ["تطبيقات"],
+        "games":     ["ألعاب"],
+        "topup":     ["شحن الألعاب"],
+        "tutorials": ["شروحات"],
+        "services":  ["خدمات"],
+        "news":      ["أخبار"],
+        "jobs":      ["وظائف"],
+        "variety":   ["منوعات"],
+        "sports":    ["رياضة", "أخبار الكورة"],
+    }
+    labels = list(primary_map.get(bucket, ["منوعات"]))
 
     if labeler.ANDROID.search(head) and "اندرويد" not in labels:
         labels.append("اندرويد")
@@ -712,8 +895,8 @@ def generate_article_with_gemini(bucket, topic):
         if m_forb:
             print(f"  [attempt {attempt+1}] Rejected by FORBIDDEN_RE: {m_forb.group(0)}")
             continue
-        # Only invoke external-news topic_guard on dynamic non-variety/non-economy topics (curated seeds are already vetted)
-        if not is_curated and bucket not in ("variety", "economy"):
+        # Only invoke external-news topic_guard on dynamic sports/phones/games topics (curated seeds are already vetted)
+        if not is_curated and bucket in ("sports", "phones", "games"):
             if not topic_guard.allowed(str(res["title"]), body_raw):
                 print(f"  [attempt {attempt+1}] Rejected by topic_guard")
                 continue

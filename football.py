@@ -121,32 +121,42 @@ _FRESH = {}  # access tokens last ~1 hour; long runs (slow Gemini) get a new one
 
 
 _IN_GATEKEEPER = False
-GLOBAL_EA_DAY_CAP = int(os.environ.get("EA_GLOBAL_DAY_CAP", "8"))
-GLOBAL_EA_MIN_GAP_MIN = int(os.environ.get("EA_GLOBAL_MIN_GAP_MIN", "120"))  # 2h min gap (~2.5-3h avg across 24h so all 8/8 finish reliably)
-GLOBAL_EA_BUCKET_CAP = int(os.environ.get("EA_BUCKET_DAY_CAP", "1"))  # Strict 1 post/day per core bucket
+GLOBAL_EA_DAY_CAP = int(os.environ.get("EA_GLOBAL_DAY_CAP", "13"))
+GLOBAL_EA_MIN_GAP_MIN = int(os.environ.get("EA_GLOBAL_MIN_GAP_MIN", "80"))  # ~90-110m real calm spacing across 24h so ALL 13/13 finish daily
+GLOBAL_EA_BUCKET_CAP = int(os.environ.get("EA_BUCKET_DAY_CAP", "1"))  # Strict 1 post/day per section across all 13 official sections
 
-# 8 Core Egyptaway Buckets (Mohsen 2026-12-08: calm pace, max 8/day, at least 1/day per core bucket)
+# All 13 Official Egyptaway Sections (Mohsen 2026-12-13: calm pace, 1 post/day in EVERY section = 13/day)
 EA_BUCKETS = {
-    "sports":   {"ar": "رياضة",          "primary": ["رياضة", "أخبار الكورة"]},
-    "services": {"ar": "خدمات",          "primary": ["خدمات"]},
-    "economy":  {"ar": "اقتصاد",         "primary": ["اقتصاد"]},
-    "phones":   {"ar": "هواتف",          "primary": ["هواتف"]},
-    "tech":     {"ar": "تقنية وتطبيقات", "primary": ["تقنية", "تطبيقات"]},
-    "games":    {"ar": "ألعاب",          "primary": ["ألعاب"]},
-    "money":    {"ar": "الربح",          "primary": ["الربح"]},
-    "variety":  {"ar": "منوعات وشروحات", "primary": ["شروحات", "منوعات"]},
+    "sports":    {"ar": "رياضة",          "primary": ["رياضة", "أخبار الكورة"]},
+    "services":  {"ar": "خدمات",          "primary": ["خدمات"]},
+    "economy":   {"ar": "اقتصاد",         "primary": ["اقتصاد"]},
+    "phones":    {"ar": "هواتف",          "primary": ["هواتف"]},
+    "tech":      {"ar": "تقنية",          "primary": ["تقنية"]},
+    "apps":      {"ar": "تطبيقات",        "primary": ["تطبيقات"]},
+    "games":     {"ar": "ألعاب",          "primary": ["ألعاب"]},
+    "topup":     {"ar": "شحن الألعاب",    "primary": ["شحن الألعاب"]},
+    "tutorials": {"ar": "شروحات",         "primary": ["شروحات"]},
+    "money":     {"ar": "الربح",          "primary": ["الربح"]},
+    "news":      {"ar": "أخبار",          "primary": ["أخبار"]},
+    "jobs":      {"ar": "وظائف",          "primary": ["وظائف"]},
+    "variety":   {"ar": "منوعات",         "primary": ["منوعات"]},
 }
 
 _MENU_ONLY_LABELS = {"اندرويد", "أندرويد", "الذكاء الاصطناعى", "أخبار الكورة", "تحميل ألعاب"}
 _LABEL_TO_BUCKET = {
     "رياضة": "sports", "أخبار الكورة": "sports", "مواعيد المباريات": "sports", "نتائج المباريات": "sports",
-    "خدمات": "services", "أخبار": "services", "وظائف": "services", "أسعار البنزين": "services", "إسكان": "services",
+    "خدمات": "services", "أسعار البنزين": "services", "إسكان": "services",
     "اقتصاد": "economy",
     "هواتف": "phones",
-    "تقنية": "tech", "تطبيقات": "tech", "الذكاء الاصطناعى": "tech", "اندرويد": "tech", "أندرويد": "tech",
-    "ألعاب": "games", "شحن الألعاب": "games", "تحميل ألعاب": "games",
+    "تقنية": "tech", "الذكاء الاصطناعى": "tech",
+    "تطبيقات": "apps", "اندرويد": "apps", "أندرويد": "apps",
+    "ألعاب": "games", "تحميل ألعاب": "games",
+    "شحن الألعاب": "topup",
+    "شروحات": "tutorials",
     "الربح": "money",
-    "منوعات": "variety", "شروحات": "variety",
+    "أخبار": "news",
+    "وظائف": "jobs",
+    "منوعات": "variety",
 }
 
 

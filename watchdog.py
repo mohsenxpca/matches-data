@@ -24,8 +24,8 @@ SITES = {
         "domain": "www.egyptaway.com",
         "blog_id": "8325646053257070334",
         "feed": "https://www.egyptaway.com/feeds/posts/default?max-results=3",
-        "day_max_gap_min": 210,    # وتيرة هادئة (8 مقالات/يوم، فاصل ~3 ساعات — التنبيه بعد 3.5 ساعات)
-        "night_max_gap_min": 270,  # حد أقصى 4.5 ساعات بالليل
+        "day_max_gap_min": 150,    # وتيرة هادئة (13 تصنيف × مقال يومياً، فاصل ~1.5-2 ساعة — التنبيه بعد ساعتين ونص)
+        "night_max_gap_min": 210,  # حد أقصى 3.5 ساعات بالليل
         "recovery_workflows": ["category_balance.yml"]
     },
     "review": {

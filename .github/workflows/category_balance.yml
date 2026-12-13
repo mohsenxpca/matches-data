@@ -1,13 +1,13 @@
-name: توازن تصنيفات ايجبتاوى اليومي (8 تصنيفات × مقال يومياً بهدوء)
+name: توازن كل تصنيفات ايجبتاوى اليومي (13 تصنيف × مقال يومياً بهدوء)
 
 on:
   schedule:
-    # كل ساعتين على مدار الـ 24 ساعة بفاصل هادئ يحكمه الحارس العام (135 دقيقة min، 8 مقالات/يوم max، 1 لكل تصنيف)
+    # كل ساعتين احتياطياً (بجانب النبض كل 30 دقيقة في service_news.yml) — 13 تصنيف × مقال يومياً بفاصل 80 دقيقة min
     - cron: "35 */2 * * *"
   workflow_dispatch:
     inputs:
       bucket:
-        description: "تصنيف معين اختيارياً (اتركه فارغاً للاختيار التلقائي: money, tech, economy, variety, games, phones, services, sports)"
+        description: "تصنيف معين اختيارياً (money, apps, topup, tutorials, news, jobs, variety, tech, economy, games, phones, services, sports)"
         required: false
         default: ""
       dry_run:
