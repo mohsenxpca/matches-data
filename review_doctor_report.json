@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-13 19:04:22",
+  "timestamp": "2026-12-14 20:52:01",
   "dry_run": false,
-  "scanned": 629,
+  "scanned": 631,
   "repaired": 1,
   "fixes": {
-    "broken_links": 0,
+    "broken_links": 1,
     "boilerplate_stripped": 0,
     "widgets_cleaned": 0,
     "sources_named": 0,
@@ -13,7 +13,7 @@
     "disclaimers": 0,
     "internal_links": 0,
     "alt_tags": 0,
-    "labels": 1
+    "labels": 0
   },
   "thin_posts_count": 2,
   "thin_posts": [
@@ -32,11 +32,11 @@
   ],
   "details": [
     {
-      "id": "1748806171203983532",
-      "title": "افضل بطارية موبايل ايفون في مصر 2026",
-      "url": "https://www.review-mobile.com/2026/12/2026_01710310798.html",
+      "id": "750733887646469087",
+      "title": "سامسونج قد تكشف عن أول هاتف قابل للانزلاق باسم Galaxy Z Flex",
+      "url": "https://www.review-mobile.com/2026/12/samsung-galaxy-z-flex-slidable-phone.html",
       "fixes": [
-        "Standardized news label ['أبل'] -> ['أخبار هواتف']"
+        "Fixed broken link: /2026/11/samsung-galaxy-s25-ultra-leaks-specs.html -> /2025/01/samsung-galaxy-s25-ultra-samsung-galaxy.html"
       ]
     }
   ]
