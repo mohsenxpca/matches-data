@@ -1,26 +1,6 @@
 {
  "done": [
   {
-   "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oZnJNeERfV0ZqNEszOEtSX1IwbzgzcEJVRFVHNjNLSXBVSlhpOUd6bWwtUHFYYXlyMkRrMkdTOUhzal8wTnQyeUhtYTBGTHJtTFR4aXdlSmZCRVkxU3ZB?oc=5",
-   "t": "3 أيام متتالية.. الإجازات القادمة في مصر وموعد أول عطلة رسمية - المصري اليوم",
-   "title": "تفاصيل أول إجازة رسمية للموظفين في مصر لعام 2027",
-   "url": "https://www.egyptaway.com/2026/11/first-official-holiday-egypt-2027.html",
-   "photo": "https://images.pexels.com/photos/1029141/pexels-photo-1029141.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200&amp;h=675&amp;fit=crop",
-   "at": "2026-11-11T10:16:47.327399+02:00",
-   "ok": true,
-   "type": "nation"
-  },
-  {
-   "u": "https://www.masrawy.com/sports/sports-arab-international/details/2026/11/11/3076974/%D8%A8%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9-%D9%85%D9%88%D8%B3%D9%85-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D8%B7%D8%B1%D8%AD-%D8%AA%D8%B0%D8%A7%D9%83%D8%B1-%D9%83%D8%A3%D8%B3-%D8%A7%D9%84%D8%B3%D9%88%D8%A8%D8%B1-%D8%A7%D9%84%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A-2027-%D9%81%D9%8A-%D8%A5%D8%B3%D8%B7%D9%86%D8%A8%D9%88%D9%84",
-   "t": "برعاية موسم الرياض.. طرح تذاكر كأس السوبر الإسباني 2027 في إسطنبول",
-   "title": "طرح تذاكر كأس السوبر الإسباني 2027 في إسطنبول برعاية موسم الرياض",
-   "url": "https://www.egyptaway.com/2026/11/spanish-super-cup-2027-tickets-istanbul.html",
-   "photo": "https://images.pexels.com/photos/114296/pexels-photo-114296.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200&amp;h=675&amp;fit=crop",
-   "at": "2026-11-11T10:57:13.983828+02:00",
-   "ok": true,
-   "type": "publisher_rss"
-  },
-  {
    "u": "https://www.youm7.com/story/2026/11/11/Nvidia-تفقد-428-مليار-دولار-في-48-ساعة-ما-أسباب/7614223",
    "t": "Nvidia تفقد 428 مليار دولار في 48 ساعة.. ما أسباب الانهيار ببورصة وول ستريت؟",
    "at": "2026-11-11",
@@ -3394,6 +3374,25 @@
    "reason": [
     "كلمة رسميًا مش موجودة في المصدر، احذفها"
    ]
+  },
+  {
+   "u": "https://www.skynewsarabia.com/technology/1911057-%D8%AA%D8%B9%D8%B7%D9%84-%D8%A5%D9%86%D8%B3%D8%AA%D8%BA%D8%B1%D8%A7%D9%85-%D9%88%D9%81%D9%8A%D8%B3%D8%A8%D9%88%D9%83-%D9%88%D9%88%D8%A7%D8%AA%D8%B3%D8%A7%D8%A8-%D8%A2%D9%84%D8%A7%D9%81-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AE%D8%AF%D9%85%D9%8A%D9%86-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D8%A7",
+   "t": "تعطل إنستغرام وفيسبوك وواتساب لدى آلاف المستخدمين في أميركا",
+   "at": "2026-12-14",
+   "ok": false,
+   "reason": [
+    "الموضوع منشور مسبقاً (تطابق في 3 كيانات جوهرية ({'عطل', 'يسبوك', 'اتساب'}) مع: أخبار الخدمات الرقمية 2026: كيف تتأكد من عطل واتساب وفيسبوك والإنترنت )"
+   ]
+  },
+  {
+   "u": "https://news.google.com/rss/articles/CBMikwRBVV95cUxPRGlnNU9RSFE1WWpHZk10bVNsNndJeWM5QzQ4STNhdXZJc0l6bU8zaEhmaGZHRFlsem15TDRLU1Jzd1FhY05qUnU2NTdzVDI5SnFvX0gtaUZjbFN6aG9DWDhHZk1Bd0ZFWHBNanUwYU5zdTZ2T0ljZzBVellMSW1YNE9kR3o3OGhDSFJ0eVNrT29fanhTbDJIR1hMcm43alg4OU5OVnJjQzhTX1dSYzdLdGhRV0g2YVhGcllvZ0FYMzdUaDQ0LTdPbzRYQ0gtWjdPWFRFODhDOGRmQWJyM3ltY3VjVEtGY1F5QWFfaHdBVWpuOTFqeXpsR1dRNHZrUlo0Tm9raEVMakVhM19reXU0UjZRTzZHb1BXcHNkQXROVFFONWhmeExHTUZDUUVleTJ0VXZITVRydHFRb3JTQmRBdURHWGVxVjR5OWdrSUI4ejRPZmttdnhEMUdTRk02bUp3SDFTbThfMlJsV3NnWjRSOTZwWXhvb2xmM2R5VmIwQlJpdUtMUlRmeWFDSjkyTVVianQ5ZEd2Q3c4bm00ZGxLWjZubHFnZlJ2OUVlaVlrRTJ4RTVRMWxlc0l4T3NTSU9Tb0Y5Y0duS21fQmpucnZGQjRuSDdFVmtQbmlTbF95Sll0ZUlLczdGM0dOU01VU2k2RXNWRV9LbGx1SjFId1JFWS1DSWtraHM4STBia0VqYl9Idm_SAY4EQVVfeXFMTTBsMFFac210YmJ4Skx4QlRycThSdnhERmxKcFBUTVZ2bldMZEhqVWpXQ1pzb09pQ3A1ZGI1aVVFUDl5Y2dnOGZnMUg3WlV0VEpaMlRmcm1fMGVTdlZDRDBjUVJiT0x5VTZxYUlDQmZtNVc5WENSWmp3MDFsdDJGdF93T3FYX2F5bHEwYXlHOUdEQ01oakg3Z1NhUVpEUURfLTlDMWhxWnpyZDdPY215OG5lMFJWeUVXb29hc0dWRG9GcnRXUm1nbDhrTEpaTTZ5czlaa1FYaWxWZjVZVU5RRDl5Tlk0OWxIWEZtR2NSMVpwOW9ta1Awa0t4djNwbEhtSzdJdXlqVGo0SHVyOUd2WG85a3RWZldUdUVoYTcxMk93cXBmSmNIcEJ0VXRfRy13Y1ZUakZTQVlZNHp4SXBibkNEbHBjbWg0VXpzMm1rVnBwSXM3NFFXanFndlprOTNhQ1MwX3JhZFFILVM4dGlETG91dlFQMWV1LXZSdjJ2elYydXgzYTBqcDFKazFmNXdhdDlnWHRTVXpMQ3Y1a3FweXVZT3AzQml5bS1XWHd3dGtUY05fc0hnX0J1VXA1TEFHS19kbWxSUU1sN19uZVM5aWlleWVSR3VicEc3amxGQ1pQLUVPbGdLWXlHTG9vN2tWQm1DTmQ2SURfR2xweFRlQlpDSlFOMzl6UTlybHN6UQ?oc=5",
+   "t": "امتحانات الشهادة الإعدادية 2027.. جهود ضبط اللجان وأسئلة الاختبارات - اليوم السابع",
+   "title": "جدول امتحانات الشهادة الإعدادية 2027: مواعيد موحدة لجميع المحافظات",
+   "url": "https://www.egyptaway.com/2026/12/preparatory-certificate-exams-schedule.html",
+   "photo": "https://wsrv.nl/?url=https%3A//img.youm7.com/xlarge/202606061217511751_23666.jpg&w=1200&output=webp&q=80",
+   "at": "2026-12-14T09:18:29.658711+02:00",
+   "ok": true,
+   "type": "public_query"
   }
  ]
 }
