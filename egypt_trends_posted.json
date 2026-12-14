@@ -1,35 +1,6 @@
 {
  "done": [
   {
-   "u": "https://www.elbalad.news/7176929",
-   "t": "في ذكرى لا تُنسى.. الأهلي بطل أفريقيا للمرة الخامسة في رادس",
-   "at": "2026-11-11",
-   "ok": false,
-   "reason": [
-    "الـ body 428 كلمة بس، لازم 530 على الأقل"
-   ]
-  },
-  {
-   "u": "https://www.elbalad.news/7177055",
-   "t": "خطأ إداري وجار التحقيق| سموحة يكشف تفاصيل  أزمة عقد لاعب الأهلي.. خاص",
-   "title": "أزمة في عقد لاعب سلة الأهلي المعار لسموحة: خطأ إداري قيد التحقيق",
-   "url": "https://www.egyptaway.com/2026/11/smouha-yassin-abdo-contract-crisis.html",
-   "photo": "https://images.pexels.com/photos/274422/pexels-photo-274422.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200&amp;h=675&amp;fit=crop",
-   "at": "2026-11-11T19:03:44.675754+02:00",
-   "ok": true,
-   "type": "publisher_rss"
-  },
-  {
-   "u": "https://www.youm7.com/story/2026/11/11/%D8%A7%D9%84%D9%85%D8%AD%D9%83%D9%85%D8%A9-%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D9%84%D9%8A%D8%A7-%D8%AA%D9%86%D8%B8%D8%B1-%D8%BA%D8%AF%D8%A7-%D8%B7%D8%B9%D9%88%D9%86-%D8%AA%D9%86%D9%81%D9%8A%D8%B0-%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%AE%D9%85%D8%B3/7614782",
-   "t": "المحكمة الإدارية العليا تنظر غدا طعون تنفيذ حكم العلاوات الخمس لأصحاب المعاشات",
-   "title": "المحكمة الإدارية العليا تنظر طعون أصحاب المعاشات غدًا",
-   "url": "https://www.egyptaway.com/2026/11/administrative-court-pensions-lawsuit.html",
-   "photo": "https://images.pexels.com/photos/259027/pexels-photo-259027.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200&amp;h=675&amp;fit=crop",
-   "at": "2026-11-11T20:37:12.833094+02:00",
-   "ok": true,
-   "type": "trends"
-  },
-  {
    "u": "https://www.youm7.com/story/2026/11/11/خبير-اقتصادي-يوضح-معادلة-سعر-الصرف-ولماذا-لا-يمكن-الجزم/7615167",
    "t": "خبير اقتصادي يوضح معادلة سعر الصرف.. ولماذا لا يمكن الجزم برقم محدد لمستقبل الدولار؟",
    "title": "خبير اقتصادي يكشف معادلة سعر الصرف ومستقبل الدولار",
@@ -3392,6 +3363,35 @@
    "at": "2026-12-14T12:52:25.847285+02:00",
    "ok": true,
    "type": "trends"
+  },
+  {
+   "u": "https://www.youm7.com/story/2026/12/14/%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%8A%D9%85%D9%86%D8%AD-%D9%84%D8%A7%D8%B9%D8%A8%D9%8A%D9%87-%D8%B1%D8%A7%D8%AD%D8%A9-%D8%BA%D8%AF%D8%A7-%D9%88%D8%A7%D9%84%D8%B9%D9%88%D8%AF%D8%A9-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1-%D8%A7%D8%B3%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF%D8%A7-%D9%84%D9%8A%D8%A7%D9%86%D8%AC-%D8%A3%D9%81%D8%B1%D9%8A%D9%83%D8%A7%D9%86%D8%B2/7655617",
+   "t": "الزمالك يمنح لاعبيه راحة غدا.. والعودة الأربعاء استعدادا ليانج أفريكانز",
+   "at": "2026-12-15",
+   "ok": false,
+   "reason": [
+    "الأرقام دي مش موجودة في المصدر، احذفها: 11، 24",
+    "الـ body 416 كلمة بس، لازم 530 على الأقل"
+   ]
+  },
+  {
+   "u": "https://www.filgoal.com/articles/544026",
+   "t": "خبر في الجول – الزمالك يحصل على الموافقات الأمنية لحضور 45 ألف مشجع لمباراة يانج أفريكانز",
+   "at": "2026-12-15",
+   "ok": false,
+   "reason": [
+    "الـ body 410 كلمة بس، لازم 530 على الأقل"
+   ]
+  },
+  {
+   "u": "https://news.google.com/rss/articles/CBMi4wRBVV95cUxPQ2kwMkVDVG52b2s4ZVJOY3Ribkg4c2ZoejVPX196Qk5vbFlpRi1rVHZ1d2RFVDJiUHBuZ3Zjc25VZm40ek1FS3FheEMyR3Y0aWlUekgxYWtHSVNCNGM0OWlOTnNaaDVtMkxmV29qT1BGMVpDdWNLeFBEUjVaTk9WUUtvY3pqZ3MzWVNWX2FqR2dQaTZmUm9DUjhaVUhOOEpqOERSXzZBVVVCNDVHdkVvS0YtcU10RXF4b1NQZWY2TmdRSVR3a1J6dHg3UnhqWW94cURvRmhNNG1lMm5CZW5lVEluaDhMMjBlcEM4Q0JUMUl3dmdFcHpOTHp2Ni1KVDdPT01UT3FuRmtkamh4X0tyM01pbnJqOWJwcUhzcXhsV1Y5NGNOZ19sYy1Ud1RGOHJ1a1dlV0pEb3FQTUNSZmZtWGxlMDZTbjVOMTcyV09xV3BxZjRQdElZeFczeFZKeWVSUk03MEZSZDdBWk9qUzFXN1hLNXF4WWdvNk1wY0thTS1uN093eHFrRC14OGpQWTVpamVIeUM3MkZjbWtiSER1ZkJoTVp0SURqR0l2YmdDR3pSdG0tSUtlT2ZqUjBVLUJuNXo5bWVxR1hfMl9nMTYweld3ZC14eUlCUFpmRGJ6andTWnRKMmFKVkpTSUlWMHF5eDR5emZkdEtfRGlISkxmelJEeHNHdlh1Sm5fNERlMm94UTB1a3NHZlAzR3A0MzF1VzVzdWRjQTNJWDlXQ2VVdDV4X1FrbHJBbjhuRi0wWndUTmEtWk91MEpHSkZRaE5HZzd3bHk5bDJ3Y0RfYUlxVEtkd9IBywVBVV95cUxPdE5tZGxTa0lOVU15dkduVDlWbi1HSmRtX2pkYS01S1dJckJYcXZMOVZFVG5ESFh2V2dFM29ldFZjaDl2RE5GeEdiTDNoRDJMcF82R01seVNLa3QxNDMyYi1vbjI3eVlKMGJMdE5DOGdkSzByVzNDMkhHa1RiRGxpWjNUWlE4ZDNnUHU1dmJKUnNQdEVWVVJHWGdad1FMbmI2ZzhlVnJNWjd5NlZYUFk3QllhX09VTER5Uy1JT0NDWjVLUy1obllPOHBJbFRyS09VQ1lpQnpEYl9NS0NwMVRzeFdyOUdZN1pKWkFXcXVNRncxT2c1UWpubVpESER4U0pRZkRLN05IRklZNW5xNmRGOV90OS1FcE5IMFprMS1XbFV6TEU1WGNaYWo4ejVRczNoOHltaDhCLUoxdXdSTk5FWHJxS2pVbTBxVDZld3o3d1EwYVpNVHYtdXpxS013WkpKOXBmN0pmcEVJV3hXenllbmNpVm43ODBESDBQRjItTTVacEtWMWtSY2NxR3k2SHcwSGwzV3M4bXJiSGhWdFpvOVE3RlhZRHQwdzdNMWRCcHlVYkZLMlhzU3pQSVM2aGJ5NG9GeUNJUnB1SFNRZnpSSmVQX2xaQUY5R3F0ejJhM0ZmUE9VNVVWN3RZUzN5YUlLelVEdEdCOHdEUkxIQUwyUi1JOEZTUDY4WE10d2tJUjllTFN4d2RxZW4zNE41S0FhNi1LQ1ppbjFFUHk1ZnhKS1BDY2ZLUjNIbmJPU1ZZWlhwV1FNTmxQTWI3UDFIUXpSZ0xfV2IzN19Bd2VuSFNMNV8zU0g2dWZacVZFanZJaDhYb3BOYzVLOUVobXM4YzI4OWZMR0t2bTRqX2ViWVdQWlV0dk12RVJaeEdMWHhWZzQ3U1hkbk1iOUVtSzNJNkdZdVZKcmZ6bFpMc1pSMHVfejNYeVF0UVJWNjhZ?oc=5",
+   "t": "بروتوكولات تعاون بين التضامن وجهاز مستقبل مصر لدعم \"تكافل وكرامة\" وإنشاء دارين للمسنين - Masrawy",
+   "title": "تفاصيل بروتوكولات التضامن وجهاز مستقبل مصر لتكافل وكرامة",
+   "url": "https://www.egyptaway.com/2026/12/tadamon-mostakbal-masr-protocols.html",
+   "photo": "https://wsrv.nl/?url=https%3A//media.gemini.media/img/large/2026/12/14/2026_12_14_11_45_38_680.webp&w=1200&output=webp&q=80",
+   "at": "2026-12-15T00:14:00.311543+02:00",
+   "ok": true,
+   "type": "public_query"
   }
  ]
 }
