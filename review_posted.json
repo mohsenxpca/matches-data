@@ -1,31 +1,6 @@
 {
  "done": [
   {
-   "title": "هل ستدفع أكثر؟ هواتف 2027 ستكون أغلى بنسبة 30% والسبب مفاجئ",
-   "cand_title": "New report says your next phone could be up to 30% more expensive in 2027",
-   "url": "https://www.androidauthority.com/idc-report-smartphone-pc-shipments-2027-ram-crisis-3742430/",
-   "raw_photo": "https://www.androidauthority.com/wp-content/uploads/2026/12/Flagship-Smartphones-2026.jpg",
-   "post_url": "https://www.review-mobile.com/2026/12/smartphone-prices-hike-2027-crisis.html",
-   "at": "2026-12-03T09:22:55+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "اخرى"
-  },
-  {
-   "title": "Pixel 11 gains the missing security feature that held back GrapheneOS support",
-   "url": "https://www.androidauthority.com/grapheneos-pixel-11-december-update-3742435/",
-   "at": "2026-12-03",
-   "ok": false,
-   "reason": "Phone 'pixel 11' already covered in: مراجعة Pixel 11 2026: مواصفات وسعر بيكسل 11"
-  },
-  {
-   "title": "New report says your next phone could be up to 30% more expensive in 2027 - Android Authority",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOck0xU3YxMjA2UTVlajBlQW9Kb0NRd2Vwc1kyMzI0aWEwYktqallUUlNkNkhrQ3BXYmUyQWkyazBtSUhRaWlRZERNVmQ1aGhCMVgzSmpWYjBWaUdiQXQzWXplNGZFU19UcUJUaGNHZEc5YWdHZ0hMNTRwa28zalBzZ0JqMDNPREtnODhFTm1BWVlpUlB6WnFN?oc=5",
-   "at": "2026-12-03",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['next', 'expensive', 'says', 'could']"
-  },
-  {
    "title": "Xiaomi 18 camera samples, sensor details emerge ahead of launch",
    "url": "https://www.gizmochina.com/2026/12/03/xiaomi-18-camera-samples/",
    "at": "2026-12-03",
@@ -3336,6 +3311,34 @@
    "at": "2026-12-14",
    "ok": false,
    "reason": "Model code [35] with variants {'pro'} already covered in: مراجعة Ulefone Armor 35 Pro: هاتف متين بإضاءة كشاف قوية وكاميرا"
+  },
+  {
+   "title": "vivo S70 Pro vs vivo S70",
+   "url": "https://www.gsmarena.com/vivo_s70_pro_5g-15126.php||https://www.gsmarena.com/vivo_s70_5g-15119.php",
+   "at": "2026-12-14",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (840 كلمة، والمطلوب 900+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "العنوان مكرر أو قريب جداً من مقال منشور: مقارنة Oppo A7 Pro ضد Infinix Smart 20 HD 2026: أيهما أفضل للشراء؟"
+   ]
+  },
+  {
+   "title": "vivo S70 Pro vs Xiaomi 18",
+   "url": "https://www.gsmarena.com/vivo_s70_pro_5g-15126.php||https://www.gsmarena.com/xiaomi_18_5g-15118.php",
+   "at": "2026-12-14",
+   "ok": false,
+   "reason": "Phone 'xiaomi 18' already covered in: مقارنة Xiaomi 18 ضد Huawei Pura X Max: أيهما أفضل للشراء؟"
+  },
+  {
+   "title": "مراجعة vivo S70 Pro: وحش الأداء الجديد بكاميرا استثنائية وسعر منافس",
+   "cand_title": "vivo S70 Pro",
+   "url": "https://www.gsmarena.com/vivo_s70_pro_5g-15126.php",
+   "raw_photo": "https://fdn2.gsmarena.com/vv/pics/vivo/vivo-s70-pro-1.jpg",
+   "post_url": "https://www.review-mobile.com/2026/12/vivo-s70-pro-review-specifications.html",
+   "at": "2026-12-14T17:10:23+02:00",
+   "ok": true,
+   "kind": "review",
+   "brand": "فيفو"
   }
  ]
 }
