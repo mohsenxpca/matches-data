@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Tecno introduces switchable lenses and two more extravagant smartphone camera concepts - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLTNUaDI1dDhmOTQ3WjU3RXcybFJpQm1TMFNfQzhaTTM5akY1aEFoaEw5ZUVpWHRMcEwxWmNGY2FCQ3liZDhRNENEQ0ZJWVZaYVBjYUpnY1BkU25PSV9tNUhGc04teTRpSE9WMXJxcExIaG5vVnhCWlRHa3A4aWJlQXJEajNHVmIyVDVvVUQxdTBFMFU3YXRqQkdPUWtBZTd2alBOWkZ3VWhTbURfMXBlN2dIYkhNel9sNWYzdWpIdWpoUdIBvgFBVV95cUxPdnBqcFNGQjVfQWZMVzZWVnlLcEFkSkFoeHpwdVk4UHhpZktLalRHZmRzM25aMEEzenZtalJGLW9EY1dQM1hsUEgxXzI3blJJN0otWWNvVm1pXzEyaUJWaWpESVhsdm80aU9Ga3VFdEdaTVU2bkZNWEVyVDFJMG45UUdDem9XdjUtU250SHJuN3FhdDZJbjAxSVNRelJDY1hMeGZfbVhsRDhHQ0tKMXpJSndJM2NZVmktNDBONnN3?oc=5",
-   "at": "2026-12-03",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['tecno', 'introduces', 'concepts', 'lenses']"
-  },
-  {
    "title": "vivo V80 FE tipped to launch in India in new Canyon Red color",
    "url": "https://www.gsmarena.com/vivo_v80_fe_tipped_to_launch_in_india_in_new_canyon_red_color-news-75739.php",
    "at": "2026-12-03",
@@ -3333,6 +3326,17 @@
    "reason": [
     "طول المقال قصير (519 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
+  },
+  {
+   "title": "سامسونج قد تكشف عن أول هاتف قابل للانزلاق باسم Galaxy Z Flex",
+   "cand_title": "Samsung may have revealed the name of its first slidable phone",
+   "url": "https://www.sammobile.com/news/samsung-may-reveal-name-first-slidable-phone/",
+   "raw_photo": "https://www.sammobile.com/wp-content/uploads/2023/01/Samsung-Slidable-Flex-Duet-OLED-Screen.jpg",
+   "post_url": "https://www.review-mobile.com/2026/12/samsung-galaxy-z-flex-slidable-phone.html",
+   "at": "2026-12-14T09:43:35+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "سامسونج"
   }
  ]
 }
