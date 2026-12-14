@@ -1,16 +1,6 @@
 {
   "done": [
     {
-      "title": "ودائع البنك الأهلي المصري ترتفع لـ6.07 تريليون جنيه بـيونيو 2026",
-      "orig": "محفظة ودائع عملاء البنك الأهلي المصري ترتفع لـ6.07 تريليون جنيه بنهاية يونيو 2026",
-      "url": "https://www.bankygate.com/202632",
-      "post_url": "https://www.egyptaway.com/2026/11/nbe-deposits-increase-june-2026.html",
-      "topic": "banks",
-      "has_real_photo": false,
-      "at": "2026-11-17T14:26:14.919131+02:00",
-      "ok": true
-    },
-    {
       "title": "بمشروع الإسكان الأخضر.. تنفيذ قرابة 1300 وحدة سكنية و80% نسبة الإنجاز",
       "url": "https://www.aleqaria.com.eg/post/details/358371/%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D8%A7%D9%86-%D8%A7%D9%84%D8%A3%D8%AE%D8%B6%D8%B1-51608",
       "at": "2026-11-17T16:26:04.538846+02:00",
@@ -2868,6 +2858,16 @@
       "err": [
         "طول المقال قصير جداً (442 كلمة، المطلوب 450+)"
       ]
+    },
+    {
+      "title": "التزامات أصحاب العمل تجاه الوافدين وفق المادة 40 بالسعودية",
+      "orig": "السعودية تحدد الرسوم التي يتحملها صاحب العمل عن الوافدين وفق المادة 40 من نظام العمل",
+      "url": "https://www.akhbrna.ae/services/alsawdya-thdd-alrswm-alty-ythmlha/",
+      "post_url": "https://www.egyptaway.com/2026/12/saudi-employer-obligations-expatriate.html",
+      "topic": "gulf_visas",
+      "has_real_photo": false,
+      "at": "2026-12-14T07:46:06.898164+02:00",
+      "ok": true
     }
   ]
 }
