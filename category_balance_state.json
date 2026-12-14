@@ -286,6 +286,14 @@
       ],
       "date": "2026-12-14",
       "ok": true
+    },
+    {
+      "id": "news-esim-adoption-egypt-smartphones-2026",
+      "bucket": "news",
+      "title": "تطورات شريحة eSIM الرقمية في مصر 2026: أهم الهواتف الداعمة ومميزاتها م",
+      "date": "2026-12-14",
+      "ok": true,
+      "skipped": "duplicate"
     }
   ]
 }
