@@ -294,6 +294,18 @@
       "date": "2026-12-14",
       "ok": true,
       "skipped": "duplicate"
+    },
+    {
+      "id": "news-cybersecurity-phishing-alerts-egypt-2026",
+      "bucket": "news",
+      "title": "تنبيه تقني 2026: احمِ حسابك البنكي من أساليب التصيد الإلكتروني",
+      "url": "https://www.egyptaway.com/2026/12/phishing-scam-alerts-protection-egypt.html",
+      "labels": [
+        "أخبار",
+        "الذكاء الاصطناعى"
+      ],
+      "date": "2026-12-14",
+      "ok": true
     }
   ]
 }
