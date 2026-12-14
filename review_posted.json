@@ -1,24 +1,6 @@
 {
  "done": [
   {
-   "title": "[New Overseas Model] Suzuki Indonesia's First Scooter with TFT and Smartphone Connectivity! New \"Burgman Street\" Launched Locally - Webike Japan",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMENxSDBYUHBZR2FHNzg3NWszZ2xzQmNHYlJzZVBZY1VDNk50dmV2cFlRQlZtaDJ0VHppTlJXUXJSSVlqNDZEWXVDOHFKQjBFektMUHdRSXhIczFlb0ZFNzU4RUpEcTNWeldmSmpEVGJVSVRIaFM3cHAtTE1aNXJGT09nUVZsRzlGTXdlSDBBNzlrWlFZM0FkcDNxZDgwM3hYeDVMb3g1QXpiNGgxdXNWdzEtYkRfOU9va3gxWUJzV2w4ZzBiSXZWZEZpUnoza2VLX3VXTEpQd0ZWYXFiZ3U3bHRZaGxqSzA0R29JaGp2aFQ?oc=5",
-   "at": "2026-12-03",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
-   "title": "ثورة في كاميرات الهواتف: تقنية TECNO الجديدة تغير قواعد التصوير",
-   "cand_title": "TECNO’s new camera concept rotates 3 lenses over a single 200MP sensor",
-   "url": "https://www.androidauthority.com/tecno-camera-concepts-future-lens-3741565/",
-   "raw_photo": "https://www.androidauthority.com/wp-content/uploads/2026/03/tecno-modular-concept-phone-mwc-2026-15-scaled.jpg",
-   "post_url": "https://www.review-mobile.com/2026/12/tecno-new-camera-concept-explained.html",
-   "at": "2026-12-03T04:22:00+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "تيكنو"
-  },
-  {
    "title": "Tecno introduces switchable lenses and two more extravagant smartphone camera concepts",
    "url": "https://www.gsmarena.com/tecno_introduces_three_new_mobile_camera_concepts_one_of_which_has_switchable_lenses-news-75740.php",
    "at": "2026-12-03",
@@ -3332,6 +3314,22 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (624 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Xiaomi 18, iQOO 16s are official, a look at Samsung's Dynamic Island, Week 50 in review - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdjdFRkp2bmRnTnE1SzBIcXNxaFRKWHVCdzZrRGhydXRCMWJIS2Y1R0g0V2NlYzNUN0NCQzM0VlRHbGQ0TXFIYXhNR3JQM0dQTGJFNnRybWlINHRVZnZoNTdlQ0RhTGZxSTBVZXNfaTFyWmxkWDhwdkVudkZsV043MmdPTThqQi03dGcwZTVCVEhtODcyODREeFZKeXJnMS1LeS1YY3Y1X0hxSVdod0RiTVNlSDJUY1BKaHRMUGZaY1HSAbwBQVVfeXFMTW1vcWEzYlVzdk42STFHaTNVNzBWUW5ma0k2bEY4RjdILTBTUVRKRzJsUUduZ0xvcWxWUzdFUG9pellEakdaMFpvSHMwcHU2bU9PU1hfNDVVT3ZmMTd5djJ0VldicGh2bzdpZHBLeXZiLVhvWnV0X2lyVkY0d1dpVHVUU3M2a2M4emFhdHZMdlNkVll3RDkzZG1EZGRuY1dYUFllaWRRWDdtRkdSdHFOeDUxMVp3NHV3QzJoTXM?oc=5",
+   "at": "2026-12-14",
+   "ok": false,
+   "reason": "Model code [50] with variants set() already covered in: سامسونج تفاجئ الأسواق بكاميرا 50 ميجابكسل لهاتف Galaxy XCover"
+  },
+  {
+   "title": "OnePlus is launching a new flagship this week; here’s what we know so far",
+   "url": "https://www.gizmochina.com/2026/12/14/oneplus-is-launching-a-new-flagship-this-week-heres-what-we-know-so-far/",
+   "at": "2026-12-14",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (510 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
