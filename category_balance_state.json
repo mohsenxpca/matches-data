@@ -264,6 +264,17 @@
       ],
       "date": "2026-12-14",
       "ok": true
+    },
+    {
+      "id": "tut-create-strong-passwords-manager-2026",
+      "bucket": "tutorials",
+      "title": "دليل إدارة كلمات المرور ومفاتيح Passkeys في 2026",
+      "url": "https://www.egyptaway.com/2026/12/password-manager-passkeys-mobile-guide.html",
+      "labels": [
+        "شروحات"
+      ],
+      "date": "2026-12-14",
+      "ok": true
     }
   ]
 }
