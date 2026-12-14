@@ -1,22 +1,6 @@
 {
  "done": [
   {
-   "title": "vivo V80 FE tipped to launch in India in new Canyon Red color",
-   "url": "https://www.gsmarena.com/vivo_v80_fe_tipped_to_launch_in_india_in_new_canyon_red_color-news-75739.php",
-   "at": "2026-12-03",
-   "ok": false,
-   "reason": "Phone 'v80 fe' already covered in: مراجعة شاملة لهاتف vivo V80 FE: مواصفات عملاق الفئة المتوسطة"
-  },
-  {
-   "title": "THSRC updates app to let one phone scan up to 10 tickets - Taipei Times",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9vUEZ1Z2FYeFhiZDIxU3hYTTZVa1J3cUNhdTNLTTdTR2w0M3l3dEZwa0ExOXdkaFZTM0ZXcUNPendtbUZlS01hZWZ5NUtCS1dzQnVNMGlCLXJtZHM5RW9QM1M2akpEX2Z6UnFMVk9OZnZEUVBMVWNLZ0JB?oc=5",
-   "at": "2026-12-03",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (681 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
    "title": "هل انتهى عصر الهواتف الذكية للأطفال؟ تعرف على شبكة Wowtel الجديدة",
    "cand_title": "Bournemouth entrepreneur develops new mobile phone network for schoolchildren - Bournemouth Echo",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbmJudGZ4dmtYV3NFOHN2QW9qd05GQU1VUWVMVnhPckpJUlhLSFV5NFNSMm1RdXFNQWI1SXBkYmdLbE93WUlIQWxvMGJTWFAtaldBY0lnODdiVUpOblRUSk84S1RodlZwdDcyZDJZeDFCZVl3djh4SkdhSzZVb195ZnYtbHVfSnJtUGE1Wk5GUHhaajZXWmZOcWJFdkJXUQ?oc=5",
@@ -3337,6 +3321,22 @@
    "ok": true,
    "kind": "news",
    "brand": "سامسونج"
+  },
+  {
+   "title": "vivo S70 vs Xiaomi 18",
+   "url": "https://www.gsmarena.com/vivo_s70_5g-15119.php||https://www.gsmarena.com/xiaomi_18_5g-15118.php",
+   "at": "2026-12-14",
+   "ok": false,
+   "reason": "Phone 'xiaomi 18' already covered in: مقارنة Xiaomi 18 ضد Huawei Pura X Max: أيهما أفضل للشراء؟"
+  },
+  {
+   "title": "itel A300X vs Huawei Pura X Max",
+   "url": "https://www.gsmarena.com/itel_a300x-15121.php||https://www.gsmarena.com/huawei_pura_x_max_5g-14607.php",
+   "at": "2026-12-14",
+   "ok": false,
+   "reason": [
+    "الموضوع مكرر مع مقال حديث منشور (huawei, pura, شاملة, وحاسمة): مقارنة شاملة وحاسمة: Huawei Pura X Max ضد vivo Y32"
+   ]
   }
  ]
 }
