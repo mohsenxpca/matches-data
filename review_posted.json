@@ -1,24 +1,6 @@
 {
  "done": [
   {
-   "title": "Home Assistant can silence your phone automatically, even on an iPhone - How-To Geek",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcXVLbnJGbHBkMTh6V1pfNm50Rkt6NkZZTkx1SV9zSFowbV9rNUg0RzkzSnBFYlRXLWZtU0ZGc2RLUkNrR3V5Z2FNbnFudzkyVWotQW9Ib05mbDIyUmFzNmxldnFSdDlRakZIbzU1RlhxcmJvNFF5LUR2WDg4eE5RR3h2UXdFUkZCVmc?oc=5",
-   "at": "2026-12-03",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (436 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "Realme 17 Ultra surfaces on Geekbench with 12GB of RAM and a disappointing choice of chipset",
-   "url": "https://www.gsmarena.com/realme_17_ultra_surfaces_on_geekbench_with_12gb_of_ram_and_a_disappointing_choice_of_chipset-news-75761.php",
-   "at": "2026-12-03",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (577 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
    "title": "Razr Flex 27 leak displays Motorola’s wide foldable from every angle",
    "url": "https://www.androidauthority.com/motorola-razr-flex-green-and-white-renders-3742675/",
    "at": "2026-12-03",
@@ -3372,6 +3354,22 @@
     "طول المقال قصير (443 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
     "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
    ]
+  },
+  {
+   "title": "Huawei Pura X Max sales reportedly pass 1.33 million units",
+   "url": "https://www.gsmarena.com/huawei_pura_x_max_sales_reportedly_pass_133_million_units-news-75907.php",
+   "at": "2026-12-15",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (527 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Update | Samsung: New ultra-premium foldable spotted before release - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSldja2toS05uSkdSNm04ZmY4NEZ6YXRiX1dNTGxnUWpGeXNsZExIMTZqMElMZHl6c2h1c1pReFgwa3kzcnlhQnlGUVN0Vi1seUJNWExIT210aV9JYjVTTkljTnF0cXRmSUhTZHFGMFprc3hmcm5vS3RNNDhuc1E5U1UzZUR5b0U4QXFYRXAyQmdUNU9fQ1ZMMkl4LXBlTjBXU1d2Tg?oc=5",
+   "at": "2026-12-15",
+   "ok": false,
+   "reason": "out_of_phone_scope"
   }
  ]
 }
