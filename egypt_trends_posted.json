@@ -1,16 +1,6 @@
 {
  "done": [
   {
-   "u": "https://www.youm7.com/story/2026/11/11/واتساب-يختبر-ميزة-جديدة-لتسهيل-الوصول-إلى-جهات-الاتصال-على/7614317",
-   "t": "واتساب يختبر ميزة جديدة لتسهيل الوصول إلى جهات الاتصال على أيفون.. تفاصيل",
-   "title": "واتساب يختبر ميزة جديدة لتسهيل الوصول لجهات الاتصال على آيفون",
-   "url": "https://www.egyptaway.com/2026/11/whatsapp-new-contacts-tab-iphone.html",
-   "photo": "https://images.pexels.com/photos/607812/pexels-photo-607812.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200&amp;h=675&amp;fit=crop",
-   "at": "2026-11-11T16:04:51.156181+02:00",
-   "ok": true,
-   "type": "publisher_rss"
-  },
-  {
    "u": "https://www.elbalad.news/7176929",
    "t": "في ذكرى لا تُنسى.. الأهلي بطل أفريقيا للمرة الخامسة في رادس",
    "at": "2026-11-11",
@@ -3392,6 +3382,16 @@
    "reason": [
     "الـ body 408 كلمة بس، لازم 530 على الأقل"
    ]
+  },
+  {
+   "u": "https://www.argaam.com/ar/article/articledetail/id/1960828",
+   "t": "البيتكوين تواصل تراجعها وتهبط دون 47 ألف دولار",
+   "title": "تراجع العملات المشفرة وهبوط البيتكوين بأكثر من 2%",
+   "url": "https://www.egyptaway.com/2026/12/cryptocurrencies-decline-bitcoin-drops.html",
+   "photo": "https://images.pexels.com/photos/4386321/pexels-photo-4386321.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
+   "at": "2026-12-14T12:52:25.847285+02:00",
+   "ok": true,
+   "type": "trends"
   }
  ]
 }
