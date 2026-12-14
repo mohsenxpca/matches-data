@@ -1,16 +1,6 @@
 {
  "done": [
   {
-   "u": "https://www.elbalad.news/7176275",
-   "t": "موقف الأهلي من تجديد عقد أشرف بن شرقي.. وموعد حسم مصيره",
-   "title": "موقف الأهلي من تجديد عقد أشرف بن شرقي وموعد حسم مصيره",
-   "url": "https://www.egyptaway.com/2026/11/al-ahly-bencharki-contract-update.html",
-   "photo": "https://images.pexels.com/photos/518543/pexels-photo-518543.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200&amp;h=675&amp;fit=crop",
-   "at": "2026-11-11T09:40:42.830683+02:00",
-   "ok": true,
-   "type": "publisher_rss"
-  },
-  {
    "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oZnJNeERfV0ZqNEszOEtSX1IwbzgzcEJVRFVHNjNLSXBVSlhpOUd6bWwtUHFYYXlyMkRrMkdTOUhzal8wTnQyeUhtYTBGTHJtTFR4aXdlSmZCRVkxU3ZB?oc=5",
    "t": "3 أيام متتالية.. الإجازات القادمة في مصر وموعد أول عطلة رسمية - المصري اليوم",
    "title": "تفاصيل أول إجازة رسمية للموظفين في مصر لعام 2027",
@@ -3394,6 +3384,15 @@
    "ok": false,
    "reason": [
     "الـ body 413 كلمة بس، لازم 530 على الأقل"
+   ]
+  },
+  {
+   "u": "https://www.yallakora.com/profissional/285/news/577718/%D9%85%D8%B5%D8%AF%D8%B1-%D9%84%D9%8A%D9%84%D8%A7-%D9%83%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D9%86%D8%AD%D8%A7%D8%B3-%D9%85%D9%86%D8%AD-%D8%A7%D9%84%D9%88%D8%AD%D8%AF%D8%A7%D8%AA-%D8%A5%D8%AC%D8%A7%D8%B2%D8%A9-%D9%8A%D9%88%D9%85%D9%8A%D9%86-%D9%88%D9%8A%D9%82%D9%88%D8%AF-%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1",
+   "t": "مصدر ليلا كورة: النحاس منح الوحدات إجازة يومين ويقود المران الثلاثاء",
+   "at": "2026-12-14",
+   "ok": false,
+   "reason": [
+    "كلمة رسميًا مش موجودة في المصدر، احذفها"
    ]
   }
  ]
