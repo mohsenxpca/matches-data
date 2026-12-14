@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "Xiaomi’s new Pro suitcase comes with shock-absorbing wheels, 18,000-pull handle test",
-   "url": "https://www.gizmochina.com/2026/12/03/xiaomi-mijia-travel-suitcase-pro-launch-price-specs/",
-   "at": "2026-12-03",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (680 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
    "title": "Here’s your first look at Xiaomi 18 and its camera hardware",
    "url": "https://www.gizmochina.com/2026/12/03/heres-your-first-look-at-xiaomi-18-and-its-camera-hardware/",
    "at": "2026-12-03",
@@ -3330,6 +3321,15 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (509 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "OnePlus Nord 5 and Nord CE5 are receiving stable ColorOS 17 update ahead of schedule",
+   "url": "https://www.gsmarena.com/oneplus_nord_5_nord_ce5_coloros_17_update-news-75892.php",
+   "at": "2026-12-14",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (501 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
