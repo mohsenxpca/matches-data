@@ -1,26 +1,6 @@
 {
  "done": [
   {
-   "u": "https://www.elbalad.news/7176154",
-   "t": "إصابة مُفاجئة تهدّد «تشواميني» في معسكر فرنسا وتثير قلق ريال مدريد",
-   "title": "إصابة تشواميني تهدد معسكر فرنسا وتثير قلق ريال مدريد",
-   "url": "https://www.egyptaway.com/2026/11/tchouameni-injury-real-madrid-france.html",
-   "photo": "https://images.pexels.com/photos/8370752/pexels-photo-8370752.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200&amp;h=675&amp;fit=crop",
-   "at": "2026-11-11T02:52:12.883322+02:00",
-   "ok": true,
-   "type": "publisher_rss"
-  },
-  {
-   "u": "https://www.elbalad.news/7175915",
-   "t": "مفاجآت \"بيكسل تاج\".. شريحة سرية للعثور على هاتفك وجرابات جلدية أنيقة",
-   "title": "جوجل تطلق بيكسل تاج غداً: شريحة سرية ومزايا ذكية لهاتفك",
-   "url": "https://www.egyptaway.com/2026/11/google-pixel-tag-features-launch.html",
-   "photo": "https://images.pexels.com/photos/1092644/pexels-photo-1092644.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200&amp;h=675&amp;fit=crop",
-   "at": "2026-11-11T07:39:14.165765+02:00",
-   "ok": true,
-   "type": "publisher_rss"
-  },
-  {
    "u": "https://www.elbalad.news/7176275",
    "t": "موقف الأهلي من تجديد عقد أشرف بن شرقي.. وموعد حسم مصيره",
    "title": "موقف الأهلي من تجديد عقد أشرف بن شرقي وموعد حسم مصيره",
@@ -3396,6 +3376,24 @@
    "ok": false,
    "reason": [
     "كلمة رسميًا مش موجودة في المصدر، احذفها"
+   ]
+  },
+  {
+   "u": "https://www.youm7.com/story/2026/12/14/جوجل-تعيد-تصميم-Android-Auto-تجريبيا-خرائط-بملء-الشاشة-وإعدادات/7653755",
+   "t": "جوجل تعيد تصميم Android Auto تجريبيا.. خرائط بملء الشاشة وإعدادات سريعة",
+   "at": "2026-12-14",
+   "ok": false,
+   "reason": [
+    "كلمة رسميًا مش موجودة في المصدر، احذفها"
+   ]
+  },
+  {
+   "u": "https://www.elbalad.news/7216643",
+   "t": "داركو نوفيتش يتوقع منافسة ثلاثية على دوري أبطال أفريقيا.. ويكشف مفاجأة بالكونفدرالية",
+   "at": "2026-12-14",
+   "ok": false,
+   "reason": [
+    "الـ body 413 كلمة بس، لازم 530 على الأقل"
    ]
   }
  ]
