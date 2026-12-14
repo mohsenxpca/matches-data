@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "Tecno introduces switchable lenses and two more extravagant smartphone camera concepts",
-   "url": "https://www.gsmarena.com/tecno_introduces_three_new_mobile_camera_concepts_one_of_which_has_switchable_lenses-news-75740.php",
-   "at": "2026-12-03",
-   "ok": false,
-   "reason": [
-    "العنوان مكرر أو قريب جداً من مقال منشور: ثورة في كاميرات الهواتف: تقنية TECNO الجديدة تغير قواعد التصوير"
-   ]
-  },
-  {
    "title": "Xiaomi’s new Pro suitcase comes with shock-absorbing wheels, 18,000-pull handle test",
    "url": "https://www.gizmochina.com/2026/12/03/xiaomi-mijia-travel-suitcase-pro-launch-price-specs/",
    "at": "2026-12-03",
@@ -3330,6 +3321,15 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (510 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Samsung Galaxy XCover8 and Galaxy A18 5G get FCC certified",
+   "url": "https://www.gsmarena.com/samsung_galaxy_xcover8_and_galaxy_a18_5g_get_fcc_certified-news-75887.php",
+   "at": "2026-12-14",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (509 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
