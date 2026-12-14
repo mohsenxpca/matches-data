@@ -1,45 +1,6 @@
 {
  "done": [
   {
-   "title": "It’s official: Xiaomi 18 launches later this month with two 200MP cameras - Android Authority",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZVkpBaHVfVTduZTBaYlNydHZ6R0N1Zk1ORUkwcjN4UEliam45TWVud2VsMUNZUDNJU2RESGswajNqWHdkeUlWT3FHWGVJNHVuOVZTVW91bEItSHVhbEJUdjBtTFhmZEdFYjhLaUZsN1h0SGlPeHg1M2pjazRDZw?oc=5",
-   "at": "2026-12-03",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['launches', '200mp', 'month', 'cameras']"
-  },
-  {
-   "title": "Google Pixel 11 Pro XL stays $400 off at its Black Friday price",
-   "url": "https://www.androidauthority.com/pixel-11-pro-xl-deal-3742648/",
-   "at": "2026-12-03",
-   "ok": false,
-   "reason": "Phone 'pixel 11 pro' already covered in: مراجعة Google Pixel 11 Pro 2026: نتائج الاختبار والبطارية والسعر"
-  },
-  {
-   "title": "HakiOS - Booting a real iOS on an Android smartphone - Korben",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10aFU3MlNhY1RpRk9CZzNIQ21BZW5NYzNqdVQ4TE9ua2tqQWw3QVEwSEQySzFfY1ZwZWpwZ3dGdmZRYkQ4dlluTXpEU21Dd3hmcm5NN0VIVHhzNDFidzl1NUYxSGIwSTFZMnl3Q2NhMkJsVGlYdWc?oc=5",
-   "at": "2026-12-03",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
-   "title": "أندرويد ضد آيفون 2026: أيهما تشتري بنفس السعر؟",
-   "cand_title": "Android vs iPhone in 2026: what to buy for the same money - Andro-News",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVk9Pc3N6Rk1icFB4SXRrWk9PWnc2M3lWNFFsbldfVzRLeUlhLTBqSEM0REoxV2poZmVRV1lJTjZ3NkM2WXpWSDZpaG4ya2NQaGhlVWpYaG5yWDNWd19XblVheUhOQ2hiSjZUYUVCX1RGbHFXQUFUdG1SQVlvalZMV2hSRlA2QQ?oc=5",
-   "raw_photo": "https://andro-news.com/wp-content/uploads/2026/12/android-vs-iphone.jpg",
-   "post_url": "https://www.review-mobile.com/2026/12/android-vs-iphone-2026-what-to.html",
-   "at": "2026-12-03T17:02:01+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "أبل"
-  },
-  {
-   "title": "4 Phones With Better Cameras Than The Samsung Galaxy S26 Ultra - BGR",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbUVucVl5c2VlTmlLa2NMMGZ3NmFMVWJydEpqTDJ1amhnUjlQajBwT0xJbnlpeXp2X0RNUVZURUliQ1hiZzQ3b2xpNXloTC1ISjJBNnRwZWRkcHZhanZSZHJtdVB1Uk1mRi1iRDdidG1UTnV1YmRqOFFZOHpTdWdTOU5scTdHNnM?oc=5",
-   "at": "2026-12-03",
-   "ok": false,
-   "reason": "Phone 's26 ultra' already covered in: خصم هائل على Samsung Galaxy S26 Ultra قبل الجمعة البيضاء"
-  },
-  {
    "title": "Home Assistant can silence your phone automatically, even on an iPhone - How-To Geek",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcXVLbnJGbHBkMTh6V1pfNm50Rkt6NkZZTkx1SV9zSFowbV9rNUg0RzkzSnBFYlRXLWZtU0ZGc2RLUkNrR3V5Z2FNbnFudzkyVWotQW9Ib05mbDIyUmFzNmxldnFSdDlRakZIbzU1RlhxcmJvNFF5LUR2WDg4eE5RR3h2UXdFUkZCVmc?oc=5",
    "at": "2026-12-03",
@@ -3364,6 +3325,53 @@
    "at": "2026-12-15",
    "ok": false,
    "reason": "Recent story overlap on key terms ['flex', 'galaxy']: سامسونج قد تكشف عن أول هاتف قابل للانزلاق باسم Galaxy Z Flex"
+  },
+  {
+   "title": "Honor Magic9 Lite is coming alongside the Lite+, new certifications reveal - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVEE3ODd5ckdvYjhjcUNWNElubUZJRGM4M1BYTWpiWWx5cUZPSWVJTkdLVVFIWEVzYlM5a2p5bzdVNWp0eURaSk1ZY1c5Q0VTWi0xekJDcVNzcWRtWVBpd3A3ZG9VMlJYUFI0SWtaNkUwVlN1c1RJc0JWUGV3U09KU1V3Rzh2V3RLamNqVnZKX29aVTZkdDRnb1d5SURYcFJHbUlvOEQ0cmQyemQzeVlfVnZB0gGuAUFVX3lxTE1rdlBZQmJmWmN1dF9nSTg3dlhORzd2TWt6cDlhRnQ2RXBzbUV4V2ZOZkpta3FwZy1PeVpLVlNKQ3daV0l5bHoteEt0Rm1acDE4bDkybkRra1I3cS1jV3Z3ajhLcUVjMHEtQnhLMUViaUJYbVJYTU81Vm1pdEIwcDFocFM2VkhjY0JFX2tsV0o3NmRDRmFtVjN6RHhjdkd0V1M3YndTcklWYzFLVVExUQ?oc=5",
+   "at": "2026-12-15",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (446 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Claude can now make custom iPhone Home Screen widgets - 9to5Mac",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBRcXlKbl9RYTFDUExkX2JVOXRINk9ZWUxPSENtOVZFRkRnTzZjSm5aa2JRVURYM1RqZkJYYzlTWWplUGlvTjBHdUU5TDBTd0NVUUM4QkhwY2lqc3phczBuT185QXdwQS1ldTZLbngyelVCc0NBMFNlUWszRnc?oc=5",
+   "at": "2026-12-15",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (461 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "iPhone Handoff now rolling out on Verizon for $10 per month - 9to5Mac",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQVZiV1BLV0JKcmVyMExXemM5bzJFVXVyNlhmbEFmUXNMMUx2WmZMR0lXVXo0ODJtcEFrbnBnQ2F6UDliUzdrVllsTkt3T0FxZzNGUW5uYTNrQl9Ea3JDLURCVFFEM0lJQTVwWnJ0eHYtLS1ESW9kcVZlU0VKVUVvbXc5ZFoxSWdDcm5SWkRFcmdadFVz?oc=5",
+   "at": "2026-12-15",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (416 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "A renewed 512GB Galaxy S26 Ultra is a steal at just $879 - 9to5Google",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLU1fZm56Vm8ydDZQVVRrYjNOVTBjYUtBalZrU09qa0xQbDNfRUVic2lQNFVYbi1rcXNhRGlyd244U29saWdkejREYkZRaXdDS1JTNkt4dnltdVV4MmNSOE5hUHlpdmY1cW10cXBpX0NXVmZadmlwS2hBUkpUOWYzc093OHVyOHR6U3VFSkIxVDdvS1M5?oc=5",
+   "at": "2026-12-15",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (313 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
+   ]
+  },
+  {
+   "title": "The Galaxy S26+ is at its cheapest price for months - 9to5Google",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTU5tRnVjVjZ0b2ctUWhsb2FZa0V2WHplN25ZaEpZb04xSlFOV2VSS1VPZEE0UXRlSGNOWFVqNXVhcDNWMTNqdEVSa3ExNGdKTlRjM09HSE5ON0twZGhKNmVvZ1N3cXJJdFhBaG1wVzdqb3BhdDd2ZnFaR1JjQ0JPaVJKR25YOUdqV1BKWGdB?oc=5",
+   "at": "2026-12-15",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (443 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
+   ]
   }
  ]
 }
