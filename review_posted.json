@@ -1,20 +1,6 @@
 {
  "done": [
   {
-   "title": "Why did WhatsApp log me out on my iPhone? It wants an iOS update after malware hit older iPhones - Nacionale",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTHR4bl90RzBZR2hRUHU5anVPaEozMWZDcURMQm1JSE5CNWZUaWM0VTN5N21PSnRNMURGU1UzNVJjY0dCLUdvSjFkQmo4S3RwSlZNOFlaN1QtM0dBZ0p6ZFpaMjFHTVlBb2xJMUhzMEdWSnF2RjNjVmZQdGNrYWp5cXpCa2RzUElRQk1SMXhoVTAwLTZpYURCd3pUa0FoZW1kZGRVLVhMRUQ2Zw?oc=5",
-   "at": "2026-12-03",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['older', 'iphone', 'whatsapp']"
-  },
-  {
-   "title": "Your Galaxy S26 Ultra may soon warn you to back up before it stops working - PhoneArena",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUTZzQjJSX2lzRl9YY05HMzBHYnFXa2FJQzM0TU9QM1kzUnphSk9PYjBhVVoxVU15NmJhWGxKaHg2aklyQmtTakxDREY3Yk80Z2wzamliOFhaTDRVTlgxU1BTVXFLMDZVcXJlOC1MOEk1RnpoVGxVZmo4QV9LbzBhUTA0MVRnNG5NVTRfY2FfLXlpaDR5UldkT092d25UM0dlMUZjVUJfSlA3eFotQ2xUTkJucWFjUQ?oc=5",
-   "at": "2026-12-03",
-   "ok": false,
-   "reason": "Phone 's26 ultra' already covered in: خصم هائل على Samsung Galaxy S26 Ultra قبل الجمعة البيضاء"
-  },
-  {
    "title": "Will your Galaxy phone get Quick Share’s Tap to Share? Google just dropped a big clue",
    "url": "https://www.sammobile.com/news/google-reveals-galaxy-devices-quick-share-tap-to-share-eligibility/",
    "at": "2026-12-03",
@@ -3329,6 +3315,24 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (428 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "OnePlus Turbo 7 Pro hits 184.27 FPS in a three-hour gaming test",
+   "url": "https://www.gizmochina.com/2026/12/14/oneplus-turbo-7-pro-hits-184-27-fps-in-a-three-hour-gaming-test/",
+   "at": "2026-12-14",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (617 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "iPhone 21 Pro and Pro Max could get a Galaxy S26 Ultra-style privacy display - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZGRPQXkySUFhcXFoMWNJZGk4NUlaVlZ5ZmhVUFJqeExFalN5WENya3puRG15dVY3aVoxaWhJYXA5NENtT1dXUUdNNm1CTG5FcGQ1WWlRSDJJcFRyT0ZmNVV0cmYzaWxyV0dzb1FEU2lTSHlORFhEV3VXa0VUZkphR0kzNTlHRDFfRGNrY3U1RmpwWmtxYlpnUzloZ0xoejZzNVhpQk1mQnljdVA5RmhncU1Ia2FPUdIBsgFBVV95cUxPckotd3ppd081ZkN6SU1JMUwzV2RCOUttaHc3QVFhRkx4dUVUV2VITzhvdlA4cXdKUXV1YTZXOE1qS2plZTA2Tk04QS12aWNjeDI4V2U0T2g3d1d2elNLNUU5MEpUTE9CU3NxaVBvdWdRbjlrRkt0dXFwZ2ppT2ZPaTJKdWtycm1hYkNUV21weFVyUHo5ZlFYRVB6eUhpb1dLaFVqdnEzSzh6U1cwQUU3blJR?oc=5",
+   "at": "2026-12-14",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (453 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
