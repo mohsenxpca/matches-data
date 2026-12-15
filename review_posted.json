@@ -1,45 +1,6 @@
 {
  "done": [
   {
-   "title": "Xiaomi 18 is official and its specs are phenomenal - Tech Advisor",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcHY4S3JOdTBrb0R0RmlDZ0NKelZEQnVmWUNmX3dpLWlZZHZFbzZzZzZxZ0JZMFl2ZVhvV2VvLThzcXMtY0NiaDZiZHM2MWdLU2lDdnEwNlRONVF6TDhrY2dvNnNuMElxTzl2ckwwcDRIRWlOY2tLV2xTR19ENTVGZXlMbkQ?oc=5",
-   "at": "2026-12-03",
-   "ok": false,
-   "reason": "Model code [18] with variants set() found in review: مراجعة Xiaomi 18 Fold 2026: معالج Xring O3 وبطارية 6000 والسعر"
-  },
-  {
-   "title": "Pixel 11 Pro holds its Black Friday low of $749 on Amazon",
-   "url": "https://www.androidauthority.com/pixel-11-pro-deal-2-3742649/",
-   "at": "2026-12-03",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['pixel', 'friday', 'black']"
-  },
-  {
-   "title": "Here's how much more your next Android phone will cost in 2027, and it won't get better in 2028 - 9to5Google",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMmhyRXZqUzh1MTI0a3ZXZ2FHY2dQZUN0Rzk0MFlzQzVMTFFlY2xLTzNsOTJrMEdpNjFuaVA0MWprRXpvWDFKUE81UFJyQ0ViNmNYSTdXSWx4c1k5ZWgyTmp6cmpXcldEclpQRXVVX0ZDaWVUdHFGekw0X2g1OFV5NTNn?oc=5",
-   "at": "2026-12-03",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['2027', 'next', 'your']"
-  },
-  {
-   "title": "It may be your last chance to score $450 off the Samsung Galaxy Z Fold 8 - Android Police",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNM1BZZ3hqN2VaYkw1a3VGQVJFa1laeHg4S3JZeWpqeGRtUXlncEY5Z3g4OUxIekVSdW9zZk5FazAzbTYzcWJZTXItWHNHWWZqQTJOd1RrRnJZZ3NzeDhZb2Y4b2VoZm4zTGNnd0JlVDJlVUw2UThMYk5JRndkQTlLOVJUT011dDFtY2toMzBwekxtQ2RqaVJtV3RfOUdvNkpaSlE?oc=5",
-   "at": "2026-12-03",
-   "ok": false,
-   "reason": "Phone 'fold 8' already covered in: سامسونج Galaxy Z Fold 8 بإصدار GTA VI: فخامة استثنائية بسعر فلكي"
-  },
-  {
-   "title": "فخ خفي في أندرويد.. حصان طروادة TZRat يبث شاشتك للمخترقين",
-   "cand_title": "ESET finds Android trojan TZRat that secretly streams phone screens to attackers - mediasat.info",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOX205clU1blluVUY1Qm80ZkJtYlIteGNlcTl1LTVQRk00dmI0NF9WV0Y2QkpXWlF5M2JFUVdHTFZONE5qSW5NRjY2WnItZEh5TGRFZXpJUFhEcFk2VWJzdi1ncVVaeTBJUEFoRFN2aTgxNjNzRENwWllwUnRmZlpOdHJpR2FLM1Rjalh6NlBtT1ktbng4QWp6YV9QT2NOOGJiRUdEcXU3RDhMV0ZUZzJNekhQQkNzbEw4?oc=5",
-   "raw_photo": "https://mediasat.info/wp-content/uploads/2026/12/malware-tzrat-screen-stream-takeover-android.webp",
-   "post_url": "https://www.review-mobile.com/2026/12/tzrat-android-trojan-screens-streaming.html",
-   "at": "2026-12-03T20:31:58+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "اخرى"
-  },
-  {
    "title": "New Android malware TZRat can steal the data off Android phones like the Galaxy S26 Ultra and others - PhoneArena",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdlVXSVFYRy1qTk9RT2RIVFdwYlVYMWkzSERXX1JSSFh4U3lwYmJHZlc1UXA1QURjanZjNWJ0a0NaZFFzaGhYTXBsMmRZcERoSm96N2dzdXZwTHZxVE5tX0VtVjR0TzlzZHhla0RydVA0RWZuUHZNUEhFalhtZDZubGJxZ2paUEdkSHVwODBQMXFKMVdfT3hORnJwdmJfSVFGazlZTi10Nk5Ud3NvODJraHFZVFdHYzd4TjlRM3pDMHNfU0JCU1dlZ2c0em9BREtJRElwM0Jnbmk?oc=5",
    "at": "2026-12-03",
@@ -3373,6 +3334,56 @@
    "reason": [
     "طول المقال قصير (569 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
+  },
+  {
+   "title": "SamMobile Daily Recap, December 14, 2026: Samsung’s first slidable phone, a Samsung Notes deadline, and more",
+   "url": "https://www.sammobile.com/news/sammobile-daily-recap-december-14-2026/",
+   "at": "2026-12-15",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (638 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "الموضوع مكرر مع مقال حديث منشور (flex, galaxy, سامسونج): سامسونج قد تكشف عن أول هاتف قابل للانزلاق باسم Galaxy Z Flex",
+    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
+   ]
+  },
+  {
+   "title": "Exclusive: Samsung’s RFID-scanning rugged phone will launch as the Galaxy XCover 8 Pro Scan",
+   "url": "https://www.sammobile.com/news/galaxy-xcover-8-pro-scan-official-name-rfid-scanning-phone/",
+   "at": "2026-12-15",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (559 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Samsung releases December 2026 security update for Galaxy Z Fold 8 series",
+   "url": "https://www.sammobile.com/news/samsung-releases-december-2026-security-update-galaxy-z-fold-8/",
+   "at": "2026-12-15",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (616 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "الموضوع مكرر مع مقال حديث منشور (fold, galaxy, سامسونج): سامسونج تراهن على Galaxy Z Fold 9 كأكثر هواتفها القابلة للطي مبيعاً"
+   ]
+  },
+  {
+   "title": "Still using a Samsung Galaxy A04, A04e, or M04? Samsung has officially ended software support",
+   "url": "https://www.sammobile.com/news/samsung-ends-galaxy-a04-a04e-m04-software-support/",
+   "at": "2026-12-15",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (494 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "هواوي Pura X Max يتخطى حاجز 1.33 مليون وحدة مباعة عالمياً",
+   "cand_title": "Huawei Pura X Max sales reportedly pass 1.33 million units - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONWVvcmtYX1hSUVUtaTFmdzZWZm13WW0zSmVVXzJQZFhxdWFxcnM3NEVFYmF0cFhkdWJjLVl4S0R4Z1huWllwc3NHS1lzd1RHMXh4OFl3VHd1M29FMkVpeVFia1dlZ2Q2RXEydlV1OHVaeGVuOXJabE02ZmhjTFplUmZORXpMbUZLS3F0OUJSN3drUnhwU3gxeFVMMWhlQdIBmgFBVV95cUxON0YyM2pMN2htd21fbGw3aGctbVZfcERnRWFHZVlCN2ZnaU93UGh1clVQQTdFQWVmUkoyT1p6RXRDMFBySk8zMGFOcU4yaktrR216SG00aGJqXzROOXB2RjlMYWQyeVU2aTFZVHBqQ0lQRllJY25KRG1BampPeFl6cXlkX3BTM1ozbkJ3YUdYVkp6Y0NUTzNtdXN3?oc=5",
+   "raw_photo": "https://fdn.gsmarena.com/imgroot/news/26/12/huawei-pura-x-max-sales/-952x498w6/gsmarena_000.jpg",
+   "post_url": "https://www.review-mobile.com/2026/12/huawei-pura-x-max-sales-milestone.html",
+   "at": "2026-12-15T05:13:26+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "هواوي"
   }
  ]
 }
