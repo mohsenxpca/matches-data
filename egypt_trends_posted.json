@@ -1,16 +1,6 @@
 {
  "done": [
   {
-   "u": "https://www.elbalad.news/7177775",
-   "t": "خبير تنمية بشرية يحذر من مخاطر التعلق بالهاتف المحمول",
-   "title": "خبير تنمية بشرية يحذر من مخاطر التعلق بالهاتف المحمول",
-   "url": "https://www.egyptaway.com/2026/11/human-development-expert-warns-mobile.html",
-   "photo": "https://images.pexels.com/photos/1092644/pexels-photo-1092644.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200&amp;h=675&amp;fit=crop",
-   "at": "2026-11-12T11:45:37.635654+02:00",
-   "ok": true,
-   "type": "publisher_rss"
-  },
-  {
    "u": "https://www.elbalad.news/7177756",
    "t": "ميزة طال انتظارها.. هواتف Galaxy تستعد لتسجيل مكالمات واتساب وMeet",
    "at": "2026-11-12",
@@ -3389,6 +3379,15 @@
    "ok": false,
    "reason": [
     "الـ body 421 كلمة بس، لازم 530 على الأقل"
+   ]
+  },
+  {
+   "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMMWZsQ0RoaWw1QTgtMERhLXVYc2ZscEU2c0Jpc1RJS2JLVzZ5TTRlVGYyMzd2Mzg4eUtRUTFKNkZTM3VXUlZrbzhfcmJiTlA2cmx2V2FsQ1ZkRTh0cTk0?oc=5",
+   "t": "استعلم الآن بالرقم القومي.. رابط «تكافل وكرامة 2026» وخطوات معرفة حالة المعاش والقبول والإيقاف - المصري اليوم",
+   "at": "2026-12-16",
+   "ok": false,
+   "reason": [
+    "الموضوع منشور مسبقاً (تطابق في الكيانات ({'تكافل', 'رامه'}) مع تشابه نصي مع: تفاصيل بروتوكولات التضامن وجهاز مستقبل مصر لتكافل وكرامة)"
    ]
   }
  ]
