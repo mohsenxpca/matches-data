@@ -384,6 +384,17 @@
       ],
       "date": "2026-12-15",
       "ok": true
+    },
+    {
+      "id": "cb-topup-security-2026-guide",
+      "bucket": "topup",
+      "title": "كيف تتجنب حظر حسابك عند شحن الألعاب؟ دليل الأمان 2026",
+      "url": "https://www.egyptaway.com/2026/12/how-to-avoid-game-account-bans.html",
+      "labels": [
+        "شحن الألعاب"
+      ],
+      "date": "2026-12-15",
+      "ok": true
     }
   ]
 }
