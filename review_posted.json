@@ -1,22 +1,6 @@
 {
  "done": [
   {
-   "title": "Razr Flex 27 leak displays Motorola’s wide foldable from every angle",
-   "url": "https://www.androidauthority.com/motorola-razr-flex-green-and-white-renders-3742675/",
-   "at": "2026-12-03",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (624 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "iPhone 18 and 18e could share the same RAM and A20 chip, narrowing the gap between them",
-   "url": "https://www.gizmochina.com/2026/12/03/iphone-18-and-18e-could-share-the-same-ram-and-a20-chip-narrowing-the-gap-between-them/",
-   "at": "2026-12-03",
-   "ok": false,
-   "reason": "Phone 'iphone 18' already covered in: موعد إطلاق iPhone 18 و iPhone Air 2: تسريبات تكشف خطة أبل الجديدة"
-  },
-  {
    "title": "Which Samsung Galaxy Phone Should You Buy? - WIRED",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iTXFzckd2U2RMdnczdHgwemw2UGR3SnpuUGpWQmtBZnNFM2t4NjRobVhKMldUbzNkOXpTYWZwcy0tbHZXeTlPUWVuVDVKWml0Sk1NbWx4YjN4R0NNdkww?oc=5",
    "at": "2026-12-03",
@@ -3370,6 +3354,25 @@
    "at": "2026-12-15",
    "ok": false,
    "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "This is what Samsung's rollable/slidable display phone will probably be called - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPV0p4SG00Q21haTUtOG1oYTlNSjNCYWNabW5HTkRWd003UkgtRTVQZ1JCMlAtRUNTZGltNUFiQmRzeEJFN0dla2VuN1BzMHNZZDRRdHl1V3R4YU95MVFJdzZndnhUNXAwdnZxTk5vVEZ6RkpXRHp0Rk15b1FTcDgtWXlTV3NwZEhfMHZtREdUYUNQSXM1SWlJUW5EeHFTRS1za1EyMDRpSXdLRTBxT3pDOEFHWWJ4T0p5?oc=5",
+   "at": "2026-12-15",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (535 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Motorola Razr Flex 27 mini foldable gets launch date in official teaser video - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX1RkSVJjSGtxX1hueDZlZEdhWVhpSDJURXdzQkg2MTJwUmlBaUY5eWsycUFyd2lRVEs2X0tWcXZ4RVNPcEYwNTEtOWREOXJWSFhqUkZtY09rbHkwOENIb1pyRTZEdWRoUnZCQzRJYkNHdVNBSnUwMnlBTjA2UXcwTDB6TVVSamVFbTBDSWNqdV96S1FaNnFkRllYOVNMZEJfSXlxMFU2aDloQ2RmU3R5LWJoang4OGdHY0NEUDdQZw?oc=5",
+   "at": "2026-12-15",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (513 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "الموضوع مكرر مع مقال حديث منشور (القابل, للطي, موتورولا): تسريب صور حية لهاتف موتورولا القابل للطي الجديد"
+   ]
   }
  ]
 }
