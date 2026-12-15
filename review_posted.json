@@ -1,32 +1,6 @@
 {
  "done": [
   {
-   "title": "iPhone Users Statistics (2026) – Sales by Year & Country - DemandSage",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rUUQycDZjOTk2TjRkM2tUY3hpakxHbm40RGN3MmVIdnlXTkVpTEhPemVfTzV3Ujc1QXlfYnFKQVVqVThlRXB5ZVo1ZUNCellER1RTV080dFVWTFo1cUg0?oc=5",
-   "at": "2026-12-04",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (611 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)",
-    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
-   ]
-  },
-  {
-   "title": "Alleged OnePlus Turbo 7 appears on Geekbench, reveals its chipset - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQkp0MFBiSG9YNjFNcVpMX1hzX19tanVaa09wOXBYQ0tkX2RRSTZVWGpwZ2F1SEtRX2dpcGV3ZXRaRzdjSXFNVmNiMVl3Z3JVVXN5QVM3RlVVbFZaY0htczBoc1dHanlIOTRqWnFVRWZ4N0JIaThORmpDMllfNVpYUHAybnZiUklQRzczRi11Yklrb2lvYlNQM3RaUFRoV3ZqMHZsLThvTdIBowFBVV95cUxNZ0s3SDlNTEVZUGRMb1NVX2NRYmpDYW5rbng3VGtKa2VkSTBwU2tiMmNBWE1mTXdSZFJXNzlPSEZyMDNJeVdWTjhtX1B4SVBSTjQwaXl2dEI0ZmR2a3VuYm9admlCc2wyUHpzLWkxRVNJMzJONm9YdXhEZE85WHhpY1dDS2JLZ1NRcDJwallEN2NZWVNHUDhRX01BOEU5bk50cHhR?oc=5",
-   "at": "2026-12-04",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['appears', 'oneplus', 'alleged', 'geekbench']"
-  },
-  {
-   "title": "Cambridgeshire MP launches petition for better phone signal - BBC",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83cEEtU1NtV1R3N2syRXZMbHpRY0k0UGlFSnpEUXJtbDBOM2tyeFZiemozU2EyWWdGWnBkSTdJTDBPOWtMZGFMU2V3XzBMZnFyYkJXYlMtMVA2X00?oc=5",
-   "at": "2026-12-04",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (684 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
    "title": "Xiaomi 18 reportedly isn't coming to India",
    "url": "https://www.gsmarena.com/xiaomi_18_reportedly_isnt_coming_to_india-news-75769.php",
    "at": "2026-12-04",
@@ -3392,6 +3366,36 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (530 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Samsung firmware updates, December 15, 2026: Galaxy S26, Galaxy Z Fold 8, and more",
+   "url": "https://www.sammobile.com/news/samsung-firmware-updates-december-15-2026/",
+   "at": "2026-12-16",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (566 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "الموضوع مكرر مع مقال حديث منشور (fold, galaxy, سامسونج): سامسونج تراهن على Galaxy Z Fold 9 كأكثر هواتفها القابلة للطي مبيعاً"
+   ]
+  },
+  {
+   "title": "Galaxy Z Flip 9 cancellation rumors debunked by new leak",
+   "url": "https://www.sammobile.com/news/galaxy-z-flip-9-cancellation-rumors-debunked-by-new-leak/",
+   "at": "2026-12-16",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (511 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "الموضوع مكرر مع مقال حديث منشور (galaxy, سامسونج, للطي): سامسونج تراهن على Galaxy Z Fold 9 كأكثر هواتفها القابلة للطي مبيعاً"
+   ]
+  },
+  {
+   "title": "Is Samsung already canceling plans to launch the Galaxy AI Premium plan?",
+   "url": "https://www.sammobile.com/news/is-samsung-shelving-galaxy-ai-premium-plan/",
+   "at": "2026-12-16",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (358 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
    ]
   }
  ]
