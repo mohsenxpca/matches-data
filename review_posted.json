@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "Apple Faces Costly Problem With Its Most Expensive iPhone - TradingView",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYXpUTzhRTkN2N3BVOEhCRng2YmNoSC1mUDJoZkd0SjJNbGlmZWpXTFE3dlMzMmFSUHhJZzNta1Q0TXE4U3V4ZU1fQWZObDJNSTdIaWtHQmJrWG41SU1RSnpxMTlqdWhTU2tNQ0htZk1JWXBWcmJXdFJTSzgxYnBkSE9ycHZHME5UaW1GdkJsSmFzc0RUdTFuMUU4dmlXTmdNZW9keWhTNmI3b1Z6aDd4ZEttejJYekVG?oc=5",
-   "at": "2026-12-03",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (596 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
    "title": "Xiaomi 18 design, camera specs, and launch timeline revealed",
    "url": "https://www.gsmarena.com/xiaomi_18_design_camera_specs_and_launch_timeline_revealed-news-75759.php",
    "at": "2026-12-03",
@@ -3384,6 +3375,13 @@
    "at": "2026-12-15",
    "ok": false,
    "reason": "Model code [s70] with variants {'pro'} already covered in: مراجعة vivo S70 Pro: وحش الأداء الجديد بكاميرا استثنائية وسعر منافس"
+  },
+  {
+   "title": "Huawei Pura X Max vs vivo iQOO 16s",
+   "url": "https://www.gsmarena.com/huawei_pura_x_max_5g-14607.php||https://www.gsmarena.com/vivo_iqoo_16s_5g-15115.php",
+   "at": "2026-12-15",
+   "ok": false,
+   "reason": "Phone '16s' already covered in: مراجعة vivo iQOO 16s: تحليل شامل للمواصفات، السعر، والتقييم النهائي"
   }
  ]
 }
