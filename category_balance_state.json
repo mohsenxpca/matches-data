@@ -395,6 +395,17 @@
       ],
       "date": "2026-12-15",
       "ok": true
+    },
+    {
+      "id": "cb-news-egypt-electricity-bills-2026",
+      "bucket": "news",
+      "title": "طريقة الاستعلام عن فاتورة الكهرباء يناير 2026 في مصر",
+      "url": "https://www.egyptaway.com/2026/12/electricity-bill-inquiry-egypt-2026.html",
+      "labels": [
+        "أخبار"
+      ],
+      "date": "2026-12-15",
+      "ok": true
     }
   ]
 }
