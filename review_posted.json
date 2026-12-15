@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "New Android malware TZRat can steal the data off Android phones like the Galaxy S26 Ultra and others - PhoneArena",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdlVXSVFYRy1qTk9RT2RIVFdwYlVYMWkzSERXX1JSSFh4U3lwYmJHZlc1UXA1QURjanZjNWJ0a0NaZFFzaGhYTXBsMmRZcERoSm96N2dzdXZwTHZxVE5tX0VtVjR0TzlzZHhla0RydVA0RWZuUHZNUEhFalhtZDZubGJxZ2paUEdkSHVwODBQMXFKMVdfT3hORnJwdmJfSVFGazlZTi10Nk5Ud3NvODJraHFZVFdHYzd4TjlRM3pDMHNfU0JCU1dlZ2c0em9BREtJRElwM0Jnbmk?oc=5",
-   "at": "2026-12-03",
-   "ok": false,
-   "reason": "Phone 's26 ultra' already covered in: خصم هائل على Samsung Galaxy S26 Ultra قبل الجمعة البيضاء"
-  },
-  {
    "title": "Apple Faces Costly Problem With Its Most Expensive iPhone - TradingView",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYXpUTzhRTkN2N3BVOEhCRng2YmNoSC1mUDJoZkd0SjJNbGlmZWpXTFE3dlMzMmFSUHhJZzNta1Q0TXE4U3V4ZU1fQWZObDJNSTdIaWtHQmJrWG41SU1RSnpxMTlqdWhTU2tNQ0htZk1JWXBWcmJXdFJTSzgxYnBkSE9ycHZHME5UaW1GdkJsSmFzc0RUdTFuMUU4dmlXTmdNZW9keWhTNmI3b1Z6aDd4ZEttejJYekVG?oc=5",
    "at": "2026-12-03",
@@ -3384,6 +3377,13 @@
    "ok": true,
    "kind": "news",
    "brand": "هواوي"
+  },
+  {
+   "title": "vivo S70 Pro",
+   "url": "https://www.gsmarena.com/vivo_s70_pro-15126.php",
+   "at": "2026-12-15",
+   "ok": false,
+   "reason": "Model code [s70] with variants {'pro'} already covered in: مراجعة vivo S70 Pro: وحش الأداء الجديد بكاميرا استثنائية وسعر منافس"
   }
  ]
 }
