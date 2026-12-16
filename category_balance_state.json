@@ -483,6 +483,17 @@
       ],
       "date": "2026-12-16",
       "ok": true
+    },
+    {
+      "id": "cb-topup-unique-2026-virtual-cards",
+      "bucket": "topup",
+      "title": "دليلك الشامل لاستخدام البطاقات الافتراضية لشحن الألعاب 2026",
+      "url": "https://www.egyptaway.com/2026/12/using-virtual-cards-for-game-topup.html",
+      "labels": [
+        "شحن الألعاب"
+      ],
+      "date": "2026-12-16",
+      "ok": true
     }
   ]
 }
