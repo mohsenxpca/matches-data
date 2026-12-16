@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "OnePlus’ upcoming phone will have a higher refresh rate than any Samsung or iPhone flagship",
-   "url": "https://www.gizmochina.com/2026/12/04/oneplus-turbo-7-prooneplus-turbo-7-pro-165hz-185hz-refresh-rate-galaxy-iphone-165hz-185hz-refresh-rate-galaxy-iphone/",
-   "at": "2026-12-04",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (593 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
    "title": "هل تقتحم ميتا سوق الهواتف؟ خطة Muse السرية لتغيير قواعد اللعبة",
    "cand_title": "Meta is considering a smartphone as part of its Muse hardware plans",
    "url": "https://www.gsmarena.com/meta_is_considering_a_smartphone_as_part_of_its_muse_hardware_plans-news-75767.php",
@@ -3407,6 +3398,15 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (522 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Redmi Note 18 series to debut next week, will include a Pro Max variant",
+   "url": "https://www.gsmarena.com/redmi_note_18_series_to_debut_next_week_will_include_a_pro_max_variant-news-75925.php",
+   "at": "2026-12-16",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (745 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
