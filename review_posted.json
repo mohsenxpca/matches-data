@@ -1,17 +1,6 @@
 {
  "done": [
   {
-   "title": "شاومي تطلق تتبع الأغراض Xiaomi Tag: أرخص من AirTag ويعمل مع",
-   "cand_title": "Xiaomi's Lost-Item Tag \"Xiaomi Tag\" Priced at ¥2,180, Works With Both iPhone and Android, Less Than Half the Price of Apple's AirTag - BigGo Finance",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XcWFadHI2aTRmX3NzenE5VE1FNVRQNTY2ZVBtVFR4bl9lZjZwMVhfZ3A5SUdhYnFtOVd6RXZWUzA3XzN0UF9mVDNtX2dXSXQxQkI0X053SmpMRmdySXhaQWExOG5YeWhyanBiU0NoeWJMb0lscFE?oc=5",
-   "raw_photo": "https://img.biggo.com/3h79OHY13fXAU5Q7v_BSTdnWuIxMCyE62HamX8Zwk-E/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzk5ZmIzNGIzLTYwMjUtNDU2Zi05ZjhkLWE0NmRjMWUyODEwNl8xNzk2Mzc3Mjc4X2RlZmF1bHQud2VicA.jpg",
-   "post_url": "https://www.review-mobile.com/2026/12/xiaomi-tag-vs-airtag-review.html",
-   "at": "2026-12-04T12:23:02+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "أبل"
-  },
-  {
    "title": "Product showcase: AVO Phone Security checks iPhone settings and flags signs of a scam - Help Net Security",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSGc5NkZCRVFvWEFMTjR1T1Yzb3VQNlprZnlTeHhyMTJ5bTBRam5LUjVhMVZqTEwtUDE5SEtYbkRuX0VEck5XRVEtRFJPTWNIaEJHNm1KNHczQ0lDUEZRS0N5alhNblBqQkVnUDN2Si1VWGdsMGFrY0poMkh6N0hPNjlTZHZkQQ?oc=5",
    "at": "2026-12-04",
@@ -3413,6 +3402,15 @@
    "ok": true,
    "kind": "news",
    "brand": "اخرى"
+  },
+  {
+   "title": "Hotwav A18 Pro Max",
+   "url": "https://www.gsmarena.com/hotwav_a18_pro_max-15130.php",
+   "at": "2026-12-16",
+   "ok": false,
+   "reason": [
+    "العنوان طويل (71 حرفاً، والحد الأقصى 70 حرفاً): اختصره كجملة عربية كاملة ومفيدة بدون قطع"
+   ]
   }
  ]
 }
