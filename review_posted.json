@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "iQOO tells the design story of the iQOO 16s - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93SkdfYUdobkZkVUloQkZlSlV4VnRvdlhfbE91VGRYbU0yYVpuRWZrZVlqWE85TjFmeWpDai0tZjduaG9qQUNvaXFkNjVjeEJUTjhSN1NLcVRwSXpSemlmZEloUWRuNmNwV1hqa1pyaE85TlByckNmTmlnNnVwUdIBekFVX3lxTE1RU2NXQkVQSjZteDNoSno4bHZabGlrcWltT25EUG8zeXItT05GMHNHN2ptZHRFclVBZGVOSFIzXzdkUk8wTHpUQnpoNEtPTGtUYUNpenVFZ0pEcVRPMkJxMElLd1ctLWpNQzBWc2JQcjgxMnRnWjJ4WE1n?oc=5",
-   "at": "2026-12-04",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['design', 'iqoo', 'tells', 'story']"
-  },
-  {
    "title": "Xiaomi 18 reportedly isn't coming to India - GSMArena.com news - GSMArena.com",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLWxFQnBfRzd2cFBIaGc4eUxUYzQ4NDBzZmNOOEJIYUFZRDVYTEc5S3MwVVIzTm4tWFJBeFlfcjA4NTRKQy1reDFwWmt5MlprYUZvSnUxcjhPRUpqWk1FbWJPbk9WTEg2VnZsRGtlenE2aXgyMkwybG5LS0x1dDhDMENfZVd3LUJw0gGEAUFVX3lxTFA5ZjZPRVhYUjUxaHhzZkpuWGxhVEtJNFNNZHVRdzhFdkZ3Zm5RTmlHTTZySjBkQ1JXcXZjOG1Ga0Z5cmpSbndKc0tSYjRmRVBIMkRiWGhZOXJwRURtTjQ5eWpVQk1TeTN2Z2dsUWRqaDVHX05jX0w0M1UwNEZlWDRmaS1XRw?oc=5",
    "at": "2026-12-04",
@@ -3405,6 +3398,16 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (672 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Android fans won’t switch to iPhone, but they’re itching to try iOS",
+   "url": "https://www.androidauthority.com/run-ios-on-android-poll-results-3747056/",
+   "at": "2026-12-16",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (470 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
    ]
   }
  ]
