@@ -739,7 +739,7 @@ def build_interactive_widget(bucket):
 </div>"""
 
 
-def pick_bucket_photos(bucket, title, slug, dry=False):
+def pick_bucket_photos(bucket, title, slug, dry=False, extra_used_ids=None):
     """Picks 3 clean, non-repeating, image_guard-verified photos for the bucket (1 branded lead + 2 lazy body)."""
     pool_name = BUCKET_POOLS.get(bucket, "general")
     pool_urls = list(image_guard.POOLS.get(pool_name, image_guard.POOLS["general"]))
@@ -750,9 +750,23 @@ def pick_bucket_photos(bucket, title, slug, dry=False):
                 if u not in pool_urls:
                     pool_urls.append(u)
 
-    recent_ids = image_guard.get_live_recent_images("egyptaway", count=40)
+    recent_ids = set(image_guard.get_live_recent_images("egyptaway", count=50) or set())
+    if extra_used_ids:
+        recent_ids.update(str(x) for x in extra_used_ids if x)
+
+    # Shuffle in-place (previously shuffled a discarded slice pool_urls[:12]!)
+    random.shuffle(pool_urls)
+
     chosen = []
-    random.shuffle(pool_urls[:12])
+    # Try a fresh topic-matched Bing photo for the lead image first
+    if not dry:
+        try:
+            bing_u = image_guard.fetch_bing_topic_photo(title, topic=pool_name, all_recent_ids=recent_ids)
+            if bing_u and image_guard.is_safe_image(bing_u):
+                chosen.append(bing_u)
+        except Exception:
+            pass
+
     for u in pool_urls:
         if len(chosen) >= 3:
             break
@@ -770,6 +784,7 @@ def pick_bucket_photos(bucket, title, slug, dry=False):
         else:
             break
 
+    used_pids = [image_guard.extract_photo_id(u) for u in chosen if image_guard.extract_photo_id(u)]
     lead_url = chosen[0]
     if not dry:
         kicker = BUCKET_KICKERS.get(bucket, "ايجبتاوى")
@@ -778,7 +793,7 @@ def pick_bucket_photos(bucket, title, slug, dry=False):
         )
         if branded:
             lead_url = branded
-    return [lead_url] + chosen[1:3]
+    return [lead_url] + chosen[1:3], used_pids
 
 
 def pick_internal_links(bucket, site_posts):
@@ -1099,7 +1114,9 @@ def main():
                 save_state(state)
             return
 
-    photos = pick_bucket_photos(target_bucket, art["title"], art["slug"], dry=dry)
+    photos, used_pids = pick_bucket_photos(
+        target_bucket, art["title"], art["slug"], dry=dry, extra_used_ids=state.get("used_img_ids", [])
+    )
     internal_links = pick_internal_links(target_bucket, site_posts)
     full_html = assemble_html(art, target_bucket, photos, internal_links)
     wc = count_words(full_html)
@@ -1152,6 +1169,7 @@ def main():
         "date": now_cairo.date().isoformat(),
         "ok": True,
     })
+    state["used_img_ids"] = (state.get("used_img_ids", []) + used_pids)[-60:]
     state["done"] = state["done"][-400:]
     save_state(state)
 
