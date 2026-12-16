@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-14 20:52:01",
+  "timestamp": "2026-12-16 00:21:36",
   "dry_run": false,
-  "scanned": 631,
+  "scanned": 632,
   "repaired": 1,
   "fixes": {
-    "broken_links": 1,
+    "broken_links": 0,
     "boilerplate_stripped": 0,
-    "widgets_cleaned": 0,
+    "widgets_cleaned": 1,
     "sources_named": 0,
     "captions_cleaned": 0,
     "titles_fixed": 0,
@@ -19,24 +19,24 @@
   "thin_posts": [
     {
       "id": "1748806171203983532",
-      "title": "افضل بطارية موبايل ايفون في مصر 2026",
+      "title": "افضل بطارية موبايل ايفون في مصر 2027",
       "url": "https://www.review-mobile.com/2026/12/2026_01710310798.html",
       "words": 449
     },
     {
       "id": "5171331465538133218",
-      "title": "افضل موبايل بطارية وكاميرا 2026 في مصر",
+      "title": "افضل موبايل بطارية وكاميرا 2027 في مصر",
       "url": "https://www.review-mobile.com/2026/12/2026_0138110330.html",
-      "words": 482
+      "words": 496
     }
   ],
   "details": [
     {
-      "id": "750733887646469087",
-      "title": "سامسونج قد تكشف عن أول هاتف قابل للانزلاق باسم Galaxy Z Flex",
-      "url": "https://www.review-mobile.com/2026/12/samsung-galaxy-z-flex-slidable-phone.html",
+      "id": "5589545222661902454",
+      "title": "هواوي Pura X Max يتخطى حاجز 1.33 مليون وحدة مباعة عالمياً",
+      "url": "https://www.review-mobile.com/2026/12/huawei-pura-x-max-sales-milestone.html",
       "fixes": [
-        "Fixed broken link: /2026/11/samsung-galaxy-s25-ultra-leaks-specs.html -> /2025/01/samsung-galaxy-s25-ultra-samsung-galaxy.html"
+        "Removed misplaced phone price/CTA/poll widgets from news post"
       ]
     }
   ]
