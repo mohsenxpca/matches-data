@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Xiaomi 18 reportedly isn't coming to India - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLWxFQnBfRzd2cFBIaGc4eUxUYzQ4NDBzZmNOOEJIYUFZRDVYTEc5S3MwVVIzTm4tWFJBeFlfcjA4NTRKQy1reDFwWmt5MlprYUZvSnUxcjhPRUpqWk1FbWJPbk9WTEg2VnZsRGtlenE2aXgyMkwybG5LS0x1dDhDMENfZVd3LUJw0gGEAUFVX3lxTFA5ZjZPRVhYUjUxaHhzZkpuWGxhVEtJNFNNZHVRdzhFdkZ3Zm5RTmlHTTZySjBkQ1JXcXZjOG1Ga0Z5cmpSbndKc0tSYjRmRVBIMkRiWGhZOXJwRURtTjQ5eWpVQk1TeTN2Z2dsUWRqaDVHX05jX0w0M1UwNEZlWDRmaS1XRw?oc=5",
-   "at": "2026-12-04",
-   "ok": false,
-   "reason": "Phone 'xiaomi 18' already covered in: حجز مسبق لـ Xiaomi 18 بالصين: المواصفات الكاملة والموعد"
-  },
-  {
    "title": "شاومي تطلق تتبع الأغراض Xiaomi Tag: أرخص من AirTag ويعمل مع",
    "cand_title": "Xiaomi's Lost-Item Tag \"Xiaomi Tag\" Priced at ¥2,180, Works With Both iPhone and Android, Less Than Half the Price of Apple's AirTag - BigGo Finance",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XcWFadHI2aTRmX3NzenE5VE1FNVRQNTY2ZVBtVFR4bl9lZjZwMVhfZ3A5SUdhYnFtOVd6RXZWUzA3XzN0UF9mVDNtX2dXSXQxQkI0X053SmpMRmdySXhaQWExOG5YeWhyanBiU0NoeWJMb0lscFE?oc=5",
@@ -3409,6 +3402,17 @@
     "طول المقال قصير (470 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
     "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
    ]
+  },
+  {
+   "title": "هل يمكن لنموذج GPT-6.3 Astra كشف رمز قفل هاتفك عبر الفيديو؟",
+   "cand_title": "Viral test claims GPT-6.3 Astra can guess your phone’s PIN just by watching you type",
+   "url": "https://www.androidauthority.com/viral-gpt-6-3-astra-type-guess-phone-password-3747103/",
+   "raw_photo": "https://www.androidauthority.com/wp-content/uploads/2026/12/Intelligence-GPT-Astra-phone-password-guess.jpg",
+   "post_url": "https://www.review-mobile.com/2026/12/gpt-6-3-astra-phone-pin.html",
+   "at": "2026-12-16T12:07:15+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "اخرى"
   }
  ]
 }
