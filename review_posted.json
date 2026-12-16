@@ -1,41 +1,6 @@
 {
  "done": [
   {
-   "title": "Xiaomi 17 Ultra",
-   "url": "https://www.gsmarena.com/xiaomi_17_ultra-14380.php",
-   "at": "2026-12-04",
-   "ok": false,
-   "reason": "Model code [17] with variants {'ultra'} found in review: مراجعة شاملة لهاتف Xiaomi 17 Ultra: وحش التصوير بمعالج خارق"
-  },
-  {
-   "title": "iPhone 20 Pro may get a 3D-printed titanium mid-frame",
-   "url": "https://www.gsmarena.com/iphone_20_pro_may_get_a_3dprinted_titanium_midframe-news-75768.php",
-   "at": "2026-12-04",
-   "ok": false,
-   "reason": "Phone 'iphone 20 pro' already covered in: تسريب iPhone 20 Pro: هل نودع الحواف التقليدية في ذكرى أبل العشرين؟"
-  },
-  {
-   "title": "Itel Nano Pro Feature Phone with Card-Sized Metal Body Launched in India - Beebom Gadgets",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbE9QdlhqVkVIckhoTEVYOGxJYXA3Ui1OZTRjYXU4eFZZMVBqQjlrMHFYUTJ2ZE5aeWZ0czNSdFByWkJFTVZBVGpneXhSZ3NZTERSdkx1c3pTbDY5Wko3YXhPVnZxY1JqcjBCaDdXVlNobWFsOHFwZDNzT0xDV0tUMXFWWDZFNVNUWmVUc1lTb240WVhjT0E?oc=5",
-   "at": "2026-12-04",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['metal', 'nano', 'sized', 'card']"
-  },
-  {
-   "title": "FIDO Alliance to develop carrier-backed phone number checks based on proven Android technology - Telecompaper",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMWx2SkZEWjNCdjZ5YnFkMU12OVBkV3pxNHFRUXVveTJ1NG9qMGRDNnNDNVFQeENmUzJlbkhDdTBXUG54ZGVkbkRnQVdMYjdaOWVUZXcyOVNNS3JmUGhHbkRsZ056a1lEd3VURFBhSDJHamZmSkZScHYzWHR3cC01bUl4ZFB3RUM2WlY0bU1EOEMzN2JSNGRwTVE4Q2VTVGhMbG51bEYwMEFtekhoZ25DWHpNa0VjbV94WGI5N295Zy1POG9MWDdJQy1sU2d0US1FM0x3?oc=5",
-   "at": "2026-12-04",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
-   "title": "Xiaomi 18 key details surface ahead of confirmed imminent debut - Notebookcheck",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV04yYldQRWpTdkhJTzRrM2J0NHdSX0dfa0YtR1Y3WkFrRlVVNDJSVnkwWjhTX29wM18yMjNGcEF0dDNpNlRGb0lENHFfTTAweVhnR3h4Tm9RajZSSEZsZVJKNGc5NkRRNFl0ajl6MUppaG9FWFFiaDlVUnZUdk1hZ3B3SzZpUlFfeVF3c2tSSGtLaV9DWmVYOVNERlgyeHZSdEJSeU5wdWNGNmpM?oc=5",
-   "at": "2026-12-04",
-   "ok": false,
-   "reason": "Phone 'xiaomi 18' already covered in: حجز مسبق لـ Xiaomi 18 بالصين: المواصفات الكاملة والموعد"
-  },
-  {
    "title": "vivo S70 series launch date is now official",
    "url": "https://www.gsmarena.com/vivo_s70_series_launch_date_is_now_official-news-75774.php",
    "at": "2026-12-04",
@@ -3420,6 +3385,48 @@
    "at": "2026-12-17",
    "ok": false,
    "reason": "Model code [s26] with variants {'ultra'} already covered in: خصم هائل على Samsung Galaxy S26 Ultra قبل الجمعة البيضاء"
+  },
+  {
+   "title": "Samsung Galaxy A57",
+   "url": "https://www.gsmarena.com/samsung_galaxy_a57-14379.php",
+   "at": "2026-12-17",
+   "ok": false,
+   "reason": "Model code [a57] with variants set() already covered in: مراجعة Samsung Galaxy A57 5G: سُمك 6.9 ملم ومعالج Exynos 1680 وشاشة 1900 شمعة"
+  },
+  {
+   "title": "Samsung Galaxy A17",
+   "url": "https://www.gsmarena.com/samsung_galaxy_a17-14041.php",
+   "at": "2026-12-17",
+   "ok": false,
+   "reason": "Model code [a17] with variants set() already covered in: الفرق بين هاتف سامسونج a16 و a17 2027"
+  },
+  {
+   "title": "OnePlus 15",
+   "url": "https://www.gsmarena.com/oneplus_15-14206.php",
+   "at": "2026-12-17",
+   "ok": false,
+   "reason": [
+    "العنوان طويل (75 حرفاً، والحد الأقصى 70 حرفاً): اختصره كجملة عربية كاملة ومفيدة بدون قطع",
+    "طول المقال قصير (878 كلمة، والمطلوب 900+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "العنوان مكرر أو قريب جداً من مقال منشور: مراجعة هاتف TCL K70: التحليل الشامل للمواصفات، الأسعار، المميزات",
+    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
+   ]
+  },
+  {
+   "title": "Xiaomi 17 Pro Max",
+   "url": "https://www.gsmarena.com/xiaomi_17_pro_max-14181.php",
+   "at": "2026-12-17",
+   "ok": false,
+   "reason": "Model code [17] with variants {'pro', 'max'} already covered in: مراجعة Redmi Note 17 Pro Max 2026: بطارية 10000 وشحن 100 واط والسعر"
+  },
+  {
+   "title": "Microsoft Cross-Device Resume is working on support for finishing PC tasks on your phone",
+   "url": "https://www.androidauthority.com/cross-device-resume-phone-pc-3747415/",
+   "at": "2026-12-17",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (633 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
   }
  ]
 }
