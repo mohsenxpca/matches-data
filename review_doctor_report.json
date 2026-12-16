@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-16 00:21:36",
+  "timestamp": "2026-12-16 15:23:43",
   "dry_run": false,
-  "scanned": 632,
-  "repaired": 1,
+  "scanned": 633,
+  "repaired": 0,
   "fixes": {
     "broken_links": 0,
     "boilerplate_stripped": 0,
-    "widgets_cleaned": 1,
+    "widgets_cleaned": 0,
     "sources_named": 0,
     "captions_cleaned": 0,
     "titles_fixed": 0,
@@ -27,17 +27,8 @@
       "id": "5171331465538133218",
       "title": "افضل موبايل بطارية وكاميرا 2027 في مصر",
       "url": "https://www.review-mobile.com/2026/12/2026_0138110330.html",
-      "words": 496
+      "words": 509
     }
   ],
-  "details": [
-    {
-      "id": "5589545222661902454",
-      "title": "هواوي Pura X Max يتخطى حاجز 1.33 مليون وحدة مباعة عالمياً",
-      "url": "https://www.review-mobile.com/2026/12/huawei-pura-x-max-sales-milestone.html",
-      "fixes": [
-        "Removed misplaced phone price/CTA/poll widgets from news post"
-      ]
-    }
-  ]
+  "details": []
 }
