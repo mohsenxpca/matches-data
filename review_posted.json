@@ -1,20 +1,6 @@
 {
  "done": [
   {
-   "title": "vivo S70 series launch date is now official",
-   "url": "https://www.gsmarena.com/vivo_s70_series_launch_date_is_now_official-news-75774.php",
-   "at": "2026-12-04",
-   "ok": false,
-   "reason": "Phone 's70' already covered in: مراجعة هاتف vivo S70: المواصفات الكاملة والتحليل الشامل للكاميرات"
-  },
-  {
-   "title": "Simsima Launches Its Travel eSIM App on iPhone and Android for Trips to Nearly 200 Countries - Yahoo Finance UK",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOEtlUjJLTm4waEFUQzVneVZXMGdUWHF5NjNvc0dISENyeDJoNXhYaVRXcWZjVnMxRTVjSmhuWmdSRWtoYVVTRnctZG1DTW43VUJSUWZpc25oNGtTeU5vSnc2WFFyM1ZlZ1ZyWXVKNXhUWHpWd0JMdlc5ay1FMHRoaXRESFFnZjhF?oc=5",
-   "at": "2026-12-04",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
    "title": "Xiaomi 18: Leica portraits, first hands-on photos, and benchmark leaks - Notebookcheck",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYVlFMEo3b0FWMVZOLWZ4Y0x4SXBNYmQ2SFZMYklVUzJoV1Jla0U5TElEaXctRHlhTTR1aVhlc19DRjhJVGdLMlphaDhPRlNwOS1NUExRTUFOR0NpOWloVEJwemVuZ2R2QXUxcWtGZDI3V3g2S1dCc01LUjZzQmg2RlVsZ3dOWmp3QnpCUTJ6RmdVM1g5MUZtUVRGaVllVFBQZEZydTY2WW42dl9RR1hld1pB?oc=5",
    "at": "2026-12-04",
@@ -3427,6 +3413,20 @@
    "reason": [
     "طول المقال قصير (633 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
+  },
+  {
+   "title": "Xiaomi 17 Ultra",
+   "url": "https://www.gsmarena.com/xiaomi_17_ultra-14380.php",
+   "at": "2026-12-17",
+   "ok": false,
+   "reason": "Model code [17] with variants {'ultra'} already covered in: مراجعة شاملة لهاتف Xiaomi 17 Ultra: وحش التصوير بمعالج خارق"
+  },
+  {
+   "title": "Honor Magic9 Pro Max Lucky Red launches in China with a photography kit - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ2NIdmI1cEwxR3VzMlZJeTgwckU4Ri16MG93VEJkLWpxTzFOXzJpckJ4TVczR1hiUzNtTEJha2hzTmk5Q1M1R3BOazY3aDE5Y01kRVd0RG9vU3V0U3NEcjgtdUR0YUU4d2h2MmNici1GQ0REYm82ZVlVS2M2eDVuZ2szeUdvNUhqdTZwVnhraXo1aGROUFJxcnhLYVBWZ3lpT3BMTFR4d1JTMW90ZHc4VNIBrAFBVV95cUxNdU1VamplWlVpTUNGdHJNdUlKOU1KRWpNNzQ4S1NOVEl2VTBDVDgwWWhjUUt3MEFOc2ZrN2l4UWNhZmxPRGY5dWtuX1RBMl9vbmgzTWJlQXFFN3pzbndXQnhMYzhQVUNWMzFtUjVwOG4yUzlsX3M3aFpVdmRGQlNSdFhaV0RfZTN0bDdycDBqeUU5eFF0QzZrVTBlM2J6bG8xcFJKTTcxU0RZend3?oc=5",
+   "at": "2026-12-17",
+   "ok": false,
+   "reason": "Phone 'magic9 pro max' already covered in: مراجعة Honor Magic9 Pro Max: وحش الكاميرات بشراكة ARRI وبطارية"
   }
  ]
 }
