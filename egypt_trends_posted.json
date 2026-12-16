@@ -1,16 +1,6 @@
 {
  "done": [
   {
-   "u": "https://www.youm7.com/story/2026/11/13/هل-إغلاق-التطبيقات-المفتوحة-يوفر-البطارية-فعلًا-حقيقة-شائعة-بين/7615438",
-   "t": "هل إغلاق التطبيقات المفتوحة يوفر البطارية فعلًا؟ حقيقة شائعة بين مستخدمى الهواتف",
-   "at": "2026-11-13",
-   "ok": false,
-   "reason": [
-    "الأرقام دي مش موجودة في المصدر، احذفها: 20",
-    "الموضوع منشور مسبقاً (تطابق في الكيانات ({'تطبيقات', 'عبر'}) مع تشابه نصي مع: تحذير عاجل من شعبة الذهب بشأن الشراء عبر التطبيقات الإلكترونية)"
-   ]
-  },
-  {
    "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DNmhMSDZZcUZZeEZRTjVieGlJWW8wampuQ0NTVDhYeVRDcF95OFQyc2JycVdHOThXdE8tUUNKZ3NnN3U1czQ2aVpmM2QwVTBuOVFaRnZGWXNwR19SX2Iw?oc=5",
    "t": "4 بيانات رسمية من وزارة النقل بشأن حادث قطار الإسماعيلية (تفاصيل) - المصري اليوم",
    "title": "تفاصيل حادث قطار الإسماعيلية السويس وقرارات وزير النقل",
@@ -3379,6 +3369,16 @@
    "url": "https://www.egyptaway.com/2026/12/what-happens-to-whatsapp-messages-when.html",
    "photo": "https://wsrv.nl/?url=https%3A//img.youm7.com/xlarge/20261214103106316_181.jpg&w=1200&output=webp&q=80",
    "at": "2026-12-17T00:06:50.938357+02:00",
+   "ok": true,
+   "type": "publisher_rss"
+  },
+  {
+   "u": "https://www.youm7.com/story/2026/12/17/هل-يستطيع-هاتفك-معرفة-أنك-تكذب-تقنيات-تحلل-سلوكك-وطريقة/7657842",
+   "t": "هل يستطيع هاتفك معرفة أنك تكذب؟.. تقنيات تحلل سلوكك وطريقة استخدامك للموبايل",
+   "title": "هل يستطيع هاتفك الذكي معرفة أنك تكذب؟.. تقنيات تحليل السلوك",
+   "url": "https://www.egyptaway.com/2026/12/can-your-phone-detect-lies.html",
+   "photo": "https://wsrv.nl/?url=https%3A//img.youm7.com/xlarge/202607200238323832_181.jpg&w=1200&output=webp&q=80",
+   "at": "2026-12-17T01:28:32.989429+02:00",
    "ok": true,
    "type": "publisher_rss"
   }
