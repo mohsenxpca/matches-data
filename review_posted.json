@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Xiaomi 18 reportedly isn't coming to India",
-   "url": "https://www.gsmarena.com/xiaomi_18_reportedly_isnt_coming_to_india-news-75769.php",
-   "at": "2026-12-04",
-   "ok": false,
-   "reason": "Phone 'xiaomi 18' already covered in: حجز مسبق لـ Xiaomi 18 بالصين: المواصفات الكاملة والموعد"
-  },
-  {
    "title": "iPhone 18 Pro Max vs. Samsung Galaxy S26 Ultra: Battle of the flagships - Mashable",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNLV9SQ3lSOWZVaWNGSjhFZ3Z3QkJtemJSUFJvV0xsUzdkTTRCTC1yNEVIU29NQzhqWTd2a1dZZlJSMUFZalhoTnhNNmpIUDktcHloNldreC1OUjBDVFRIT3Z1WVljMzdWMHdXck9aMlE2TWFuV0duWjBrajlzcy1oLQ?oc=5",
    "at": "2026-12-04",
@@ -3395,6 +3388,16 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (358 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
+   ]
+  },
+  {
+   "title": "Xiaomi 18T is headed to India, certification reveals",
+   "url": "https://www.gsmarena.com/xiaomi_18t_is_headed_to_india_certification_reveals-news-75924.php",
+   "at": "2026-12-16",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (462 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
     "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
    ]
   }
