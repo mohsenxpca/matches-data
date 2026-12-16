@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "iQOO tells the design story of the iQOO 16s",
-   "url": "https://www.gsmarena.com/iqoo_16s_vector_grey_design_story-news-75771.php",
-   "at": "2026-12-04",
-   "ok": false,
-   "reason": "Phone '16s' already covered in: مراجعة vivo iQOO 16s: تحليل شامل للمواصفات، السعر، والتقييم النهائي"
-  },
-  {
    "title": "Phone threat triggers lockdown at Western International High School in Detroit - ClickOnDetroit | WDIV Local 4",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRmNaZ2FkVy1YeFlobHY2eHZpaDBpVjN3dWlWQmVxejIwNTRjdTl0SDgyZXhfbnZBcGNENDhNTFRtSnVQWlFOeURjaS0tZVZScS1SVnlxcUw3RlBtTlZSZlFRcGlFYldzbjJvUU9YZ09XeDRqOVZkSmY5UXRzUXdkdS1WOFUtb1RYZzVfMmpGb0ZzaWkxT0hEVkpSU2FQb2drR2VHTm9ZQXkxLXhBVWQyQ2c2V1dzVWZ1alRGMUo2RHNTNmllaUFIM2hwaGUtWU94Ymo0UnFXZFJWc0F2b2c?oc=5",
    "at": "2026-12-04",
@@ -3403,6 +3396,15 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (401 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Redmi Note 18 series announced, with first Pro Max model in the line",
+   "url": "https://www.gizmochina.com/2026/12/16/redmi-note-18-series-announced-with-first-pro-max-model-in-the-line/",
+   "at": "2026-12-16",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (696 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
