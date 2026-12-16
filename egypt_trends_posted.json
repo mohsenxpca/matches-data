@@ -1,26 +1,6 @@
 {
  "done": [
   {
-   "u": "https://www.youm7.com/story/2026/11/12/الذكاء-الاصطناعى-يهدد-مصداقية-الشهادات-الجامعية-تحذيرات-من-أزمة-في/7615436",
-   "t": "الذكاء الاصطناعى يهدد مصداقية الشهادات الجامعية.. تحذيرات من أزمة في التعليم العالي",
-   "at": "2026-11-12",
-   "ok": false,
-   "reason": [
-    "الـ body 449 كلمة بس، لازم 530 على الأقل",
-    "الموضوع منشور مسبقاً (تطابق في الكيانات ({'اصطناعي', 'ذكاء'}) مع تشابه نصي مع: ذكاء اصطناعي على البوتجاز.. ابتكار وصفات حسب احتياجاتك)"
-   ]
-  },
-  {
-   "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFByWlg2YUlXOEV0ZUoyUXNwdkgyU0FQM2ZWRkZSXzFGU2VfLXd3SHQ3VTJBTUc2bDVDdE5CbkQ4bnFCM3BsWGNmNGhreVROWkt0eXFuOVhyc2JaWTVxeldz?oc=5",
-   "t": "«التعليم» تعلن مواصفات امتحان اللغة العربية للصف الأول الثانوي.. 3 ساعات و36 سؤالًا - المصري اليوم",
-   "at": "2026-11-12",
-   "ok": false,
-   "reason": [
-    "الأرقام دي مش موجودة في المصدر، احذفها: 4",
-    "الـ body 462 كلمة بس، لازم 530 على الأقل"
-   ]
-  },
-  {
    "u": "https://www.masrawy.com/sports/sports_news/details/2026/11/12/3077747/%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9-%D9%85%D9%86-%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D8%AD%D9%83%D8%A7%D9%85-%D8%A8%D8%B4%D8%A3%D9%86-%D8%A7%D9%84%D8%AD%D8%A7%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D8%AF%D9%84%D9%8A%D8%A9-%D8%A8%D9%80-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D9%83%D8%A3%D8%B3-%D9%85%D8%B5%D8%B1",
    "t": "اجتماع من لجنة الحكام بشأن الحالات الجدلية بـ مباريات كأس مصر",
    "title": "اجتماع طارئ للجنة الحكام لمناقشة حالات كأس مصر",
@@ -3383,6 +3363,25 @@
    "ok": false,
    "reason": [
     "الأرقام دي مش موجودة في المصدر، احذفها: 11، 12، 60"
+   ]
+  },
+  {
+   "u": "https://www.masrawy.com/sports/sports_news/details/2026/12/16/3095078/%D9%84%D8%A7%D8%B9%D8%A8-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D9%82-%D9%8A%D8%B9%D8%B1%D8%B6-%D9%87%D8%A7%D8%AA%D9%81%D9%87-%D9%84%D9%84%D8%A8%D9%8A%D8%B9-%D8%B5%D9%88%D8%B1%D8%A9-",
+   "t": "لاعب الأهلي السابق يعرض هاتفه للبيع (صورة)",
+   "at": "2026-12-16",
+   "ok": false,
+   "reason": [
+    "كلمة رسميًا مش موجودة في المصدر، احذفها"
+   ]
+  },
+  {
+   "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wTlRnTEJYbW5hT0FtREpkcjhmZTBSNWo5aWZDRDZhSHhzdTItaWQ5SkhXVEEwcWZqTVdfcXhNQmlfbkFobVRUc2pORENWSjYx0gGnA0FVX3lxTFBEQ0tYNFNpeGk5MVpVZFp2akI2cUFEemY2aXI4ZlE1UEdDbTJQQnlFdTZ0Rllnc2hiaFRrX2pDZ0VJLVkybjZuNFJvRmJGLVdXMUJmOVNCYm1FTGNodWkxUlJCekdSTVhBTC1USHJlZ3N2Mm1NeE9hUDNLMmt4TnU3dTlnOVNkV1llRHRqSnJVUEZIUmctdmpHdENoTFdCWlZlcmU5djgyX1BnTzI5TUxOSUJJRDFSanZLdkNKM043V0txRzNNZG5WZ0JXZXRtTlFxVVo2dWhVREx4OThuOV93MDZ3UmtLcjlFNlRyeTVya0o5eHo5RFZ3VXM0M09sRjF2WG5kLU9tYzMzOGlfc2IyVkhuTXFiWDFiZ0lEV001d3VFM2NCaGhKQlB0U3VlclN3OUVkWXppeE1nU1NOLXdnR1dEOVd0QndxUmVWNklRY1BITFVoRFc4cVhEV1JscXpRMElUUGdJQ3FXU1dKcjFXUGNKUXhGbnJjWE1kdjQyVDd6bUgxUmFZbzJtWE1kSWxTUWdiQVpaaTNrNU01YUhPRjJrM20xMA?oc=5",
+   "t": "الكشف عن شعار وتميمة دورة الألعاب الإفريقية مصر 2027 - FilGoal",
+   "at": "2026-12-16",
+   "ok": false,
+   "reason": [
+    "اكتب الأرقام بالأرقام مش بالحروف (آلاف، مئة)",
+    "الـ body 415 كلمة بس، لازم 530 على الأقل"
    ]
   }
  ]
