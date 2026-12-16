@@ -1,24 +1,6 @@
 {
  "done": [
   {
-   "title": "هل تقتحم ميتا سوق الهواتف؟ خطة Muse السرية لتغيير قواعد اللعبة",
-   "cand_title": "Meta is considering a smartphone as part of its Muse hardware plans",
-   "url": "https://www.gsmarena.com/meta_is_considering_a_smartphone_as_part_of_its_muse_hardware_plans-news-75767.php",
-   "raw_photo": "https://fdn.gsmarena.com/imgroot/news/26/12/meta-smartphone-like-device/-952x498w6/gsmarena_000.jpg",
-   "post_url": "https://www.review-mobile.com/2026/12/meta-muse-smartphone-plans-analysis.html",
-   "at": "2026-12-04T11:22:05+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "اخرى"
-  },
-  {
-   "title": "Motorola Edge 70 Neo vs HMD Rise",
-   "url": "https://www.gsmarena.com/motorola_edge_70_neo_5g-15040.php||https://www.gsmarena.com/hmd_rise-15113.php",
-   "at": "2026-12-04",
-   "ok": false,
-   "reason": "Phone 'edge 70 neo' already covered in: سعر ومواصفات Motorola Edge 70 Neo رسميًا.. كشف التفاصيل الكاملة"
-  },
-  {
    "title": "vivo iQOO 16s vs Motorola Edge 70 Neo",
    "url": "https://www.gsmarena.com/vivo_iqoo_16s_5g-15115.php||https://www.gsmarena.com/motorola_edge_70_neo_5g-15040.php",
    "at": "2026-12-04",
@@ -3407,6 +3389,24 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (745 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Tensor G6 vs Apple A20 Pro: Benchmark score, spec sheet, and more",
+   "url": "https://www.gizmochina.com/2026/12/16/tensor-g6-vs-apple-a20-pro-benchmark-score-spec-sheet-and-more/",
+   "at": "2026-12-16",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (686 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Oppo A7 Ultra again tipped to humongous 12,000mAh battery",
+   "url": "https://www.gizmochina.com/2026/12/16/oppo-a7-ultra-12000mah-battery-glacier-chip-leak/",
+   "at": "2026-12-16",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (512 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
