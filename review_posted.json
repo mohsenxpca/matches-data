@@ -1,41 +1,6 @@
 {
  "done": [
   {
-   "title": "Samsung Galaxy A57",
-   "url": "https://www.gsmarena.com/samsung_galaxy_a57-14379.php",
-   "at": "2026-12-04",
-   "ok": false,
-   "reason": "Model code [a57] with variants set() found in review: مراجعة ZTE nubia A57 2026: موبايل اقتصادي بشاشة 120 هرتز والسعر"
-  },
-  {
-   "title": "Samsung Galaxy A17",
-   "url": "https://www.gsmarena.com/samsung_galaxy_a17-14041.php",
-   "at": "2026-12-04",
-   "ok": false,
-   "reason": "Model code [a17] with variants set() found in review: مراجعة Samsung Galaxy A17 5G: شاشة AMOLED وكاميرا بمثبت بصري و6 تحديثات أندرويد"
-  },
-  {
-   "title": "OnePlus 15",
-   "url": "https://www.gsmarena.com/oneplus_15-14206.php",
-   "at": "2026-12-04",
-   "ok": false,
-   "reason": "Model code [15] with variants set() found in review: مراجعة Huawei nova 15 Max 2026: بطارية 8500 وشاشة 120Hz"
-  },
-  {
-   "title": "Xiaomi 17 Pro Max",
-   "url": "https://www.gsmarena.com/xiaomi_17_pro_max-14181.php",
-   "at": "2026-12-04",
-   "ok": false,
-   "reason": "Model code [17] with variants {'pro', 'max'} found in review: مراجعة Redmi Note 17 Pro Max 2026: بطارية 10000 وشحن 100 واط والسعر"
-  },
-  {
-   "title": "The company behind Genshin Impact just launched a new game, and it's like free Animal Crossing for your phone - Android Central",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdVRjQjZTQzBlZmxvOVJRMFNic2J3Y1RFTEdCOE5UdHVkWFUtZEhPWFVXc01QYTlWT25KYWdfd2ZzQVctNzFid0RLTHR3WkVEWE5yVGpucmZJQUxQSEI2NENOMHJlZ0U3bzdWang5bUdueEdGTG1iM2JGUlptLXQ2OHpFR1FPbGJnbnJjZmZ2TFhnZi1rNmcySVNMc1ozTWxpNGFkSEpDUmRpMHdGdTI3U2lDN2QyWGQtSVIxWklYUDB1cVF0cW9ldXdNRkt5WEM1dThfSkNISDQxUDhzbVE?oc=5",
-   "at": "2026-12-04",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
    "title": "Xiaomi 17 Ultra",
    "url": "https://www.gsmarena.com/xiaomi_17_ultra-14380.php",
    "at": "2026-12-04",
@@ -3420,6 +3385,41 @@
    "at": "2026-12-17",
    "ok": false,
    "reason": "Phone 'fold 9' already covered in: سامسونج تراهن على Galaxy Z Fold 9 كأكثر هواتفها القابلة للطي مبيعاً"
+  },
+  {
+   "title": "Oppo Find X10 Pro Max",
+   "url": "https://www.gsmarena.com/oppo_find_x10_pro_max-14939.php",
+   "at": "2026-12-17",
+   "ok": false,
+   "reason": "Model code [x10] with variants {'pro', 'max'} already covered in: مراجعة OPPO Find X10 Pro Max: أفضل هاتف ذكي بتسعير خاطئ"
+  },
+  {
+   "title": "Apple iPhone 18 Pro Max",
+   "url": "https://www.gsmarena.com/apple_iphone_18_pro_max-14716.php",
+   "at": "2026-12-17",
+   "ok": false,
+   "reason": "Model code [18] with variants {'pro', 'max'} already covered in: مراجعة iPhone 18 Pro Max 2026: أداء أقوى وتصميم مألوف"
+  },
+  {
+   "title": "Oppo Find X10",
+   "url": "https://www.gsmarena.com/oppo_find_x10-14953.php",
+   "at": "2026-12-17",
+   "ok": false,
+   "reason": "Model code [x10] with variants set() already covered in: فرصة ذهبية: خصم 200 جنيه إسترليني على Oppo Find X10 بمناسبة الجمعة"
+  },
+  {
+   "title": "Xiaomi 18 Pro Max",
+   "url": "https://www.gsmarena.com/xiaomi_18_pro_max-14958.php",
+   "at": "2026-12-17",
+   "ok": false,
+   "reason": "Model code [18] with variants {'pro', 'max'} already covered in: Xiaomi 18 Pro Max مراجعة سعر ومواصفات أحدث هواتف شاومي الرائدة"
+  },
+  {
+   "title": "Samsung Galaxy S26 Ultra",
+   "url": "https://www.gsmarena.com/samsung_galaxy_s26_ultra-14320.php",
+   "at": "2026-12-17",
+   "ok": false,
+   "reason": "Model code [s26] with variants {'ultra'} already covered in: خصم هائل على Samsung Galaxy S26 Ultra قبل الجمعة البيضاء"
   }
  ]
 }
