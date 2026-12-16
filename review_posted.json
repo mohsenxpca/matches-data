@@ -1,24 +1,6 @@
 {
  "done": [
   {
-   "title": "vivo iQOO 16s vs Motorola Edge 70 Neo",
-   "url": "https://www.gsmarena.com/vivo_iqoo_16s_5g-15115.php||https://www.gsmarena.com/motorola_edge_70_neo_5g-15040.php",
-   "at": "2026-12-04",
-   "ok": false,
-   "reason": "Phone '16s' already covered in: مراجعة vivo iQOO 16s: تحليل شامل للمواصفات، السعر، والتقييم النهائي"
-  },
-  {
-   "title": "ميزة جديدة في هاتف جوجل: تخصيص بطاقات الاتصال بالذكاء الاصطناعي",
-   "cand_title": "Google Phone could soon let you create personalized Calling Cards with Nano Banana",
-   "url": "https://www.androidauthority.com/google-phone-calling-cards-remix-apk-teardown-3742917/",
-   "raw_photo": "https://www.androidauthority.com/wp-content/uploads/2025/08/google-calling-cards-hero-6-scaled.jpg",
-   "post_url": "https://www.review-mobile.com/2026/12/google-phone-calling-cards-remix-feature.html",
-   "at": "2026-12-04T11:52:45+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "اخرى"
-  },
-  {
    "title": "iQOO tells the design story of the iQOO 16s - GSMArena.com news - GSMArena.com",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93SkdfYUdobkZkVUloQkZlSlV4VnRvdlhfbE91VGRYbU0yYVpuRWZrZVlqWE85TjFmeWpDai0tZjduaG9qQUNvaXFkNjVjeEJUTjhSN1NLcVRwSXpSemlmZEloUWRuNmNwV1hqa1pyaE85TlByckNmTmlnNnVwUdIBekFVX3lxTE1RU2NXQkVQSjZteDNoSno4bHZabGlrcWltT25EUG8zeXItT05GMHNHN2ptZHRFclVBZGVOSFIzXzdkUk8wTHpUQnpoNEtPTGtUYUNpenVFZ0pEcVRPMkJxMElLd1ctLWpNQzBWc2JQcjgxMnRnWjJ4WE1n?oc=5",
    "at": "2026-12-04",
@@ -3407,6 +3389,22 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (512 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Motorola Razr Flex 27 retail listing reveals full specs and official images in two colors",
+   "url": "https://www.gizmochina.com/2026/12/16/motorola-razr-flex-27-retail-listing-full-specs-colors/",
+   "at": "2026-12-16",
+   "ok": false,
+   "reason": "Phone 'flex 27' already covered in: مراجعة Motorola Razr Flex 27: المواصفات الكاملة والسعر والتقييم الشامل"
+  },
+  {
+   "title": "Apple rumored to start mass production of iPhone 18, 18e and Air 2 by the end of March - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNR05CNy1PUXc1MFA0ZzNWa1RuRmlMNUN4MUhxY3lKSU1sMWQ1WkZGWnRUcE5jMEhvUXBPb08zUkI5bVpkOGRmaU5RZGNBMVpNcnRFa0xVa2Fub1BxdWlaX2RGNEw5SkZzM29pckVtaURQOEJNTG5STDJlWjU4U0h0RkhrX2FzUXo0Q2gxOE9QYS1ISFk3NnkxLTZIUG11RzhEMEhHaUVELTlrQnM1TG41X0FUc2k2NmpyMlZPZVpZWUlERmPSAb8BQVVfeXFMUGpwSlhFNzZobVZ4UjI5U1hkM2twN3FpZVZwb3NibG5ZcEdJY3dHUmpYelp1SUNCQ2xiaHl0OXJUVGUweGhMdWJkQzdialdpOFpXYmNISi1FbFZxZk1HczNmYWo5T3JYQ2dtRDZVYTRWOUczd2t2ZjBYd2VWWnhjNVloeWo1TmNDbTB5VXFLR2hlTURkYmlMRWhobTVUUDV1d19TNDkyM0F6YTlfRFRRSzVSRDQ5UFhmOVNGR0dvV0U?oc=5",
+   "at": "2026-12-16",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (672 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
