@@ -1,27 +1,6 @@
 {
  "done": [
   {
-   "u": "https://www.masrawy.com/sports/sports_news/details/2026/11/12/3077725/%D8%B1%D8%AF-%D9%86%D8%A7%D8%B1%D9%8A-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%D9%8A-%D8%A7%D9%84%D9%81%D8%A7%D8%B3%D9%8A-%D8%B9%D9%84%D9%89-%D8%B7%D9%84%D8%A8-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%86%D9%88%D8%B1-%D8%A7%D9%84%D8%AF%D9%8A%D9%86-%D9%84%D9%86-%D9%8A%D8%B1%D8%AD%D9%84-%D9%88%D9%84%D9%88-%D8%A8%D9%85%D9%84%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D9%86%D9%8A%D8%A7-",
-   "t": "رد ناري من المغربي الفاسي على طلب الأهلي: \"نور الدين لن يرحل ولو بمليارات الدنيا\"",
-   "title": "رفض قاطع من المغربي الفاسي لطلب الأهلي بشأن أسامة نور الدين",
-   "url": "https://www.egyptaway.com/2026/11/maghreb-fassi-rejects-ahly-bid.html",
-   "photo": "https://images.pexels.com/photos/518543/pexels-photo-518543.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200&amp;h=675&amp;fit=crop",
-   "at": "2026-11-12T15:28:15.472838+02:00",
-   "ok": true,
-   "type": "publisher_rss"
-  },
-  {
-   "u": "https://www.youm7.com/story/2026/11/12/شركة-بريطانية-تجمع-720-مليون-دولار-لتسريع-تشغيل-AI/7615883",
-   "t": "شركة بريطانية تجمع 720 مليون دولار لتسريع تشغيل AI",
-   "at": "2026-11-12",
-   "ok": false,
-   "reason": [
-    "كلمة رسميًا مش موجودة في المصدر، احذفها",
-    "الـ body 435 كلمة بس، لازم 530 على الأقل",
-    "الموضوع منشور مسبقاً (تطابق في الكيانات ({'مليون', 'دولار'}) مع تشابه نصي مع: مليون دولار جائزة.. ناسا تطلب أفكار الطلاب لبناء قاعدة القمر)"
-   ]
-  },
-  {
    "u": "https://www.youm7.com/story/2026/11/12/الذكاء-الاصطناعى-يهدد-مصداقية-الشهادات-الجامعية-تحذيرات-من-أزمة-في/7615436",
    "t": "الذكاء الاصطناعى يهدد مصداقية الشهادات الجامعية.. تحذيرات من أزمة في التعليم العالي",
    "at": "2026-11-12",
@@ -3386,6 +3365,24 @@
    "reason": [
     "الأرقام دي مش موجودة في المصدر، احذفها: 2023",
     "الـ body 472 كلمة بس، لازم 530 على الأقل"
+   ]
+  },
+  {
+   "u": "https://www.skynewsarabia.com/sport/1911475-%D8%B9%D9%82%D8%A8-%D8%AE%D8%B6%D9%88%D8%B9%D9%87-%D9%84%D8%AC%D8%B1%D8%A7%D8%AD%D8%A9-%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A7-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%8A%D9%83%D8%B4%D9%81-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%AD%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%AE%D8%B7%D9%8A%D8%A8",
+   "t": "عقب خضوعه لجراحة في ألمانيا.. الأهلي يكشف تفاصيل حالة الخطيب",
+   "at": "2026-12-16",
+   "ok": false,
+   "reason": [
+    "كلمة رسميًا مش موجودة في المصدر، احذفها"
+   ]
+  },
+  {
+   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdWc1UnBQMWZlNU43aFNIbW9vd2xQVHVnbkRMZUxxRUdsTlZHcFk0TzNmemRZeE5QMFVzcWJmREx5cVpDVXV5R1RLVlhobDNNYVA5RmczMkEtQklucnBLWmQ4ZWF1ZG9fSklibDlaaXZTckN3QWZIbGFvWlR3eXlhTjRDTDhEVmVjdDF0eFBXd0xSQjUyaE9LOHN1MUdyVVpjX0R1eWhlVnRUeWQ1cTRteFhpNlUwZnpHTnJ6RkItcm5fOG1sTXM4YQ?oc=5",
+   "t": "روما-ريال مدريد: المباراة الأخيرة في دور المجموعات من دوري أبطال أوروبا للسيدات - Real Madrid",
+   "at": "2026-12-16",
+   "ok": false,
+   "reason": [
+    "الأرقام دي مش موجودة في المصدر، احذفها: 11، 12، 60"
    ]
   }
  ]
