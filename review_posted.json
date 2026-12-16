@@ -1,82 +1,6 @@
 {
  "done": [
   {
-   "title": "Product showcase: AVO Phone Security checks iPhone settings and flags signs of a scam - Help Net Security",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSGc5NkZCRVFvWEFMTjR1T1Yzb3VQNlprZnlTeHhyMTJ5bTBRam5LUjVhMVZqTEwtUDE5SEtYbkRuX0VEck5XRVEtRFJPTWNIaEJHNm1KNHczQ0lDUEZRS0N5alhNblBqQkVnUDN2Si1VWGdsMGFrY0poMkh6N0hPNjlTZHZkQQ?oc=5",
-   "at": "2026-12-04",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (583 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "Motorola Edge 70 Neo",
-   "url": "https://www.gsmarena.com/motorola_edge_70_neo_5g-15040.php",
-   "at": "2026-12-04",
-   "ok": false,
-   "reason": "Model code [70] with variants {'neo'} found in review: مراجعة Motorola Edge 70 Neo: المواصفات الكاملة، السعر، والمميزات"
-  },
-  {
-   "title": "Oppo Find X10 Pro Max",
-   "url": "https://www.gsmarena.com/oppo_find_x10_pro_max-14939.php",
-   "at": "2026-12-04",
-   "ok": false,
-   "reason": "Model code [x10] with variants {'max', 'pro'} found in review: مراجعة OPPO Find X10 Pro Max: أفضل هاتف ذكي بتسعير خاطئ"
-  },
-  {
-   "title": "Apple iPhone 18 Pro Max",
-   "url": "https://www.gsmarena.com/apple_iphone_18_pro_max-14716.php",
-   "at": "2026-12-04",
-   "ok": false,
-   "reason": "Model code [18] with variants {'max', 'pro'} found in review: مراجعة iPhone 18 Pro Max 2026: أداء أقوى وتصميم مألوف"
-  },
-  {
-   "title": "Oppo Find X10",
-   "url": "https://www.gsmarena.com/oppo_find_x10-14953.php",
-   "at": "2026-12-04",
-   "ok": false,
-   "reason": "Model code [x10] with variants set() found in review: مراجعة OPPO Find X10 Pro Max: أفضل هاتف ذكي بتسعير خاطئ"
-  },
-  {
-   "title": "Xiaomi 18 Pro Max",
-   "url": "https://www.gsmarena.com/xiaomi_18_pro_max-14958.php",
-   "at": "2026-12-04",
-   "ok": false,
-   "reason": "Model code [18] with variants {'max', 'pro'} found in review: مراجعة iPhone 18 Pro Max 2026: أداء أقوى وتصميم مألوف"
-  },
-  {
-   "title": "itel launches card-sized feature phone Nano Pro with metal frame and Type-C charging",
-   "url": "https://www.gsmarena.com/itel_nano_pro_features_price_sale_date-news-75775.php",
-   "at": "2026-12-04",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (699 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "Pixel 11 Pro XL vs iPhone 18 Pro Max camera shootout: Which is the best pocket camera?",
-   "url": "https://www.androidauthority.com/pixel-11-pro-xl-vs-iphone-18-pro-max-camera-3741698/",
-   "at": "2026-12-04",
-   "ok": false,
-   "reason": "Phone 'pixel 11 pro' already covered in: مراجعة Google Pixel 11 Pro 2026: نتائج الاختبار والبطارية والسعر"
-  },
-  {
-   "title": "GameNative now puts your Snapdragon device’s NPU to good use for upscaling graphics",
-   "url": "https://www.androidauthority.com/gamenative-anticheat-fsr-upscaling-3742912/",
-   "at": "2026-12-04",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (500 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "Samsung Galaxy S26 Ultra",
-   "url": "https://www.gsmarena.com/samsung_galaxy_s26_ultra-14320.php",
-   "at": "2026-12-04",
-   "ok": false,
-   "reason": "Model code [s26] with variants {'ultra'} found in review: مراجعة Samsung Galaxy S26 Ultra: كاميرا 200 ميجابكسل وشاشة الخصوصية وشحن 60 وات"
-  },
-  {
    "title": "Samsung Galaxy A57",
    "url": "https://www.gsmarena.com/samsung_galaxy_a57-14379.php",
    "at": "2026-12-04",
@@ -3411,6 +3335,91 @@
    "reason": [
     "العنوان طويل (71 حرفاً، والحد الأقصى 70 حرفاً): اختصره كجملة عربية كاملة ومفيدة بدون قطع"
    ]
+  },
+  {
+   "title": "New batch of Motorola Razr Flex 27 renders and specs leaves few question marks",
+   "url": "https://www.gsmarena.com/new_batch_of_motorola_razr_flex_27_renders_and_specs_leaves_few_question_marks-news-75936.php",
+   "at": "2026-12-17",
+   "ok": false,
+   "reason": "Phone 'flex 27' already covered in: مراجعة Motorola Razr Flex 27: المواصفات الكاملة والسعر والتقييم الشامل"
+  },
+  {
+   "title": "Honor Magic9 Pro Max Lucky Red launches in China with a photography kit",
+   "url": "https://www.gsmarena.com/honor_magic9_pro_max_lucky_red_launches_in_china_with_a_photography_kit-news-75937.php",
+   "at": "2026-12-17",
+   "ok": false,
+   "reason": "Phone 'magic9 pro max' already covered in: مراجعة Honor Magic9 Pro Max: وحش الكاميرات بشراكة ARRI وبطارية"
+  },
+  {
+   "title": "Motorola shares the first official look at its upcoming wide foldable",
+   "url": "https://www.gsmarena.com/motorola_shares_the_first_official_look_at_its_upcoming_wide_foldable-news-75927.php",
+   "at": "2026-12-17",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (471 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "الموضوع مكرر مع مقال حديث منشور (القابل, للطي, موتورولا): تسريب صور حية لهاتف موتورولا القابل للطي الجديد"
+   ]
+  },
+  {
+   "title": "Link to Windows could soon let you change your PC’s wallpaper from your Android phone",
+   "url": "https://www.androidauthority.com/link-to-windows-pc-wallpaper-android-3747376/",
+   "at": "2026-12-17",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (607 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Gemini is getting an ‘Agent Understander’ app, and the Pixel 9 isn’t on Google’s list",
+   "url": "https://www.androidauthority.com/gemini-agent-understander-app-apk-teardown-3747236/",
+   "at": "2026-12-17",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (506 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
+   ]
+  },
+  {
+   "title": "vivo  تطلق هاتف V80 FE في مصر.. تعرف على مواصفاته",
+   "url": "https://www.masrawy.com/news/tech-reports/details/2026/12/16/3095241/-vivo-%D8%AA%D8%B7%D9%84%D9%82-%D9%87%D8%A7%D8%AA%D9%81-v80-fe-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%AA%D8%B9%D8%B1%D9%81-%D8%B9%D9%84%D9%89-%D9%85%D9%88%D8%A7%D8%B5%D9%81%D8%A7%D8%AA%D9%87",
+   "at": "2026-12-17",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (463 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Motorola shares the first official look at its upcoming wide foldable - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPakFHejEySGo3dUFfd09ENmtTNDBzeG1ibjVOMnY2Z1ZyU2ZTOFpQdjRNR3I4WGJSNjlUYkhLRENGejZDWWRIa1QydU50X3ZGZFk3RzlBeWNVV05Cck9zY2hsTTFGN2tzRGFFbUFfSXJEbERkanl4alUxNUFQR0V5SHR6WktKRnA0Uk1Jd3ZiWUwyT25LaXhrM1d3czl6UWk1QVhCRHhhLW1yQWpwS1HSAaoBQVVfeXFMTUtvMjZYTmVJdF80Q01JajdfTlNBdXo3eEFNUnJwaDQ1X0djTGh5YkRpdDgyZmx1VHBVTjFTVVpEby1vUVBXcXExeU5GNENkRjJBYUZWV0prOWpkckZrVjBWUnl1ZFJYc3B6czZ1dTlyYll4bFdjdFVwVjZzRExVRmpPYklMeThIeWhaNkhQOERXckZZcVZIQWZBOUh4dC0xSGxhdFkzWjRZUHc?oc=5",
+   "at": "2026-12-17",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (444 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "الموضوع مكرر مع مقال حديث منشور (القابل, للطي, موتورولا): تسريب صور حية لهاتف موتورولا القابل للطي الجديد"
+   ]
+  },
+  {
+   "title": "Redmi Note 18 series to debut next week, will include a Pro Max variant - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbHRIaTNYTW1kRkxfLTRla1ZjTWpvSkRzajR4NTh5dVhmM3phQmlteGs4eEdaeVZaVGlnT0QxT1FNaHN3Ul9yVkFhS0hobTdQWnVVNVUzd1ZJX01JRzJ3b25PNkJsLWpySDJOTjJXN3BRczRlWmJNMFdEQ2c5NGl3X3o5Vkl6LUxIY1o2R3VnQThpS0htV0k4U2JOQkczb1NTemJRRFFvV2k3WDlkc0tz?oc=5",
+   "at": "2026-12-17",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (560 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "New batch of Motorola Razr Flex 27 renders and specs leaves few question marks - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTHAxV1ZWZV9iOFhYOGc4N0o1YU0yN3I5Z2FNZE9WX0V5aE80YUNLUllPTWYxM0dBMWUzckw2Vlk0YndTOUdkdUZRTWR0OUdoQ2pEcTVCVVFLN0g3dGRCNC1KSExxVF95ZEJsNUttOS1KUmxJcXRTck1zZUpLMm9zb0lDakt4NS1rOVZhOC1CM3VHX1VCSHk3ZU44M3FaZTVYaVBlOEU0Rzh0NXp3ZzNid21kUGRiRmt5SkHSAbYBQVVfeXFMTmh5a21udEExRTBYaFFlRmRraWNJN1VkbDdJanVVNTVoeGU0T2s5dlNWWmRjaWJlWFJFZUdMMGhBLWFUY01wbnJuSVZ4bkFyU0FVY1Y4MjhWWnlNTlRrZVFjVlREN0x6U3pzbTkzcW02Yk13X2txb2VJZ1RIcnlMWlI5U25TM1MzeTEyQWZCMURQNVRLdGpMYmZxb2NnVVRMUlA4NDh2WFJodnFRbWpIVV9QaWQ2TkE?oc=5",
+   "at": "2026-12-17",
+   "ok": false,
+   "reason": "Phone 'flex 27' already covered in: مراجعة Motorola Razr Flex 27: المواصفات الكاملة والسعر والتقييم الشامل"
+  },
+  {
+   "title": "At least two more foldables are all but confirmed to launch with the Galaxy Z Fold 9 next year - PhoneArena",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVTFOX0lVY3ZtMEExSWpmV2pvWnpYVDNybXpBS0ZCbnE5RkkwZGhfWGpxTGg4dTktbHg0ZzRZVERkOGFoLV9rTm12b29hMTFYT3hmNDlBUHMxSFM2d0owQl9zeTBRQ1VFQ3JOS0NSQ0RyeFBVSDNMTTRPZE9ZUXhBWWQyYnV5MmNCaVdZOHZJWGFMTHBJeHFZZldkUW5fRGN3Z1V0ZVdwd3NmTGt3X2NtdXZjMERqY0N4enlIVW5TaFNYNngyeXJJWnYzSU9KYWto?oc=5",
+   "at": "2026-12-17",
+   "ok": false,
+   "reason": "Phone 'fold 9' already covered in: سامسونج تراهن على Galaxy Z Fold 9 كأكثر هواتفها القابلة للطي مبيعاً"
   }
  ]
 }
