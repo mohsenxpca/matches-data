@@ -574,11 +574,26 @@
       ],
       "date": "2026-12-17",
       "ok": true
+    },
+    {
+      "id": "cb-tutorials-unique-english-id-2026",
+      "bucket": "tutorials",
+      "title": "كيفية تفعيل ميزة المفتاح الرقمي لفتح سيارتك بالهاتف 2026",
+      "url": "https://www.egyptaway.com/2026/12/activate-digital-car-key-mobile-2026.html",
+      "labels": [
+        "شروحات",
+        "اندرويد"
+      ],
+      "date": "2026-12-17",
+      "ok": true
     }
   ],
   "used_img_ids": [
     "534216",
     "4386431",
-    "2582937"
+    "2582937",
+    "356056",
+    "607812",
+    "3184291"
   ]
 }
