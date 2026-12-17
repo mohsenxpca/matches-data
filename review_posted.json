@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Samsung Galaxy A18 5G may debut in 3 familiar colors",
-   "url": "https://www.androidauthority.com/samsung-galaxy-a18-5g-colors-leak-3743063/",
-   "at": "2026-12-04",
-   "ok": false,
-   "reason": "Phone 'a18' already covered in: مراجعة Samsung Galaxy A18 4G: معالج Exynos 1610 وشاشة AMOLED و6 تحديثات أندرويد"
-  },
-  {
    "title": "لماذا يجب إيقاف التحديثات السنوية للهواتف الذكية؟",
    "cand_title": "Yearly phone upgrades don't need to happen; it's time companies stopped pretending they do - Android Police",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUnI1WEdXYXlIVXk2SF9vZ3oyS2U5bFdHblpJTjROaXRNTEE1UjFMcGpNUXRfcnVJTENPOE5BSmp4dUdqVkI2WlhCWlFqTmxaX2FYNzZNM3lPbDgyR05oR3FJVGNBdEYxYV9qR2VEdzF3dmZmTHZzcE1pWEgtQU42ekhkdTJZZG1SZkNyLVh1bFdfYUF0bEFZbEVB?oc=5",
@@ -3435,6 +3428,17 @@
    "reason": [
     "طول المقال قصير (647 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
+  },
+  {
+   "title": "هونر تؤكد رسمياً تطوير هاتف Honor Power3 ببطارية ضخمة",
+   "cand_title": "Honor confirms and teases the Power3",
+   "url": "https://www.gsmarena.com/honor_confirms_and_teases_the_power3-news-75941.php",
+   "raw_photo": "https://fdn.gsmarena.com/imgroot/news/26/12/honor-power3-teaser/-952x498w6/gsmarena_000.jpg",
+   "post_url": "https://www.review-mobile.com/2026/12/honor-confirms-power3-smartphone-details.html",
+   "at": "2026-12-17T09:28:04+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "هونر"
   }
  ]
 }
