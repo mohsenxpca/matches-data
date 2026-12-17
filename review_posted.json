@@ -1,20 +1,6 @@
 {
  "done": [
   {
-   "title": "Xiaomi 18 seemingly shows up on Geekbench confirming its chipset - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTGNuQmg2TUhuNlRZVTc3OGhnRmItMkszRFlqaWlSaE1VVnp0eG9YazNjUkNnYUJweXRoV21nM1RXX01VR3VVUk5ZanVab0VyYTZ3UVJ3V0VLSDFEZHMtOWloN0s3YmJ3UXBzSnJOYWJqd3Y5NkxnQjJENVNTQ2ZISGNMM29yMTNpSkt6WEMtSTlRQ2tvdXhwbFhHM1Jsc2kybzhHQTg2a9IBowFBVV95cUxPMGV4dDJEb0pWUXcweUhmT3VEVlVJdFF2ZzZvb1lBU0NBRk41X3BMQ0xfRDBYc3VaX2ZkVHhlWllXVnhpZ2JIdFk0RmFBV2M2NmdQbDRRQnRrY3VXcWFmNzZNQmxrUHU4YUt5YWVOTzBrUUozN21mSWZfSldzcW1YOUpHRTBCd3BpRlM2ZFZ5TUJaVFZJOGhCc1laMWstZy0xRTgw?oc=5",
-   "at": "2026-12-04",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['seemingly', 'confirming', 'geekbench', 'chipset']"
-  },
-  {
-   "title": "Simsima Launches Its Travel eSIM App on iPhone and Android for Trips to Nearly 200 Countries - TMCnet",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQa0FUWm1lNHU2UjQ1dVJ4bWVxckRFNWtLQjktOVNuZUZDSDZtb210N05PQUhTcFdzd21XbHFYWjFFZWFSNloxV1k0MC1BTzljNGszQ2ozSWw4ZEFlS2tLWFg3enpJRkhxNkRXUTBGMTN4NWJkUGd5ZTRiaXVPYlhLT2lzSS1LMm8yNHhsQVZmaHVEUE1JWFkwX2ZmcGM0VFRRWFcyTHkzaUpPLWpj?oc=5",
-   "at": "2026-12-04",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['esim', 'countries', 'simsima', 'launches']"
-  },
-  {
    "title": "OnePlus’ upcoming sub-flagship spotted running last year’s Snapdragon chip",
    "url": "https://www.gizmochina.com/2026/12/04/oneplus-upcoming-sub-flagship-spotted-running-last-years-snapdragon-chip/",
    "at": "2026-12-04",
@@ -3439,6 +3425,24 @@
    "ok": true,
    "kind": "review",
    "brand": "اخرى"
+  },
+  {
+   "title": "OnePlus Turbo 7 Pro vs vivo S70 Pro",
+   "url": "https://www.gsmarena.com/oneplus_turbo_7_pro_5g-15140.php||https://www.gsmarena.com/vivo_s70_pro_5g-15126.php",
+   "at": "2026-12-17",
+   "ok": false,
+   "reason": "Phone 's70 pro' already covered in: مراجعة vivo S70 Pro: وحش الأداء الجديد بكاميرا استثنائية وسعر منافس"
+  },
+  {
+   "title": "مقارنة OnePlus Turbo 7 Pro ضد vivo S70: معركة عمالقة الأداء والشاشات",
+   "cand_title": "OnePlus Turbo 7 Pro vs vivo S70",
+   "url": "https://www.gsmarena.com/oneplus_turbo_7_pro_5g-15140.php||https://www.gsmarena.com/vivo_s70_5g-15119.php",
+   "raw_photo": "https://fdn2.gsmarena.com/vv/pics/oppo/oppo-turbo7-pro-1.jpg",
+   "post_url": "https://www.review-mobile.com/2026/12/oneplus-turbo-7-pro-vs-vivo.html",
+   "at": "2026-12-17T14:57:17+02:00",
+   "ok": true,
+   "kind": "compare",
+   "brand": "فيفو"
   }
  ]
 }
