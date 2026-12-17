@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "Here's the ColorOS 17 December rollout schedule for Oppo, OnePlus, and Realme",
-   "url": "https://www.gsmarena.com/heres_the_coloros_17_december_rollout_schedule_for_oppo_oneplus_and_realme-news-75777.php",
-   "at": "2026-12-04",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (576 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
    "title": "لماذا رفعت شاومي أسعار هواتفها للمرة الثالثة هذا العام؟",
    "cand_title": "Xiaomi raises device prices for third time this year as memory costs surge - Chosunbiz",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DaFN6YWFvSTVZaEJHX19mY21ua1NUX2E2WDctYml0bHBocnpmelp6ZDhTMnZUU29fTE54dDhRdTBOdTdrckhHclMwLUxQRXpCQVZaZnQ5MmtPdXpOUGw3djNBMmEtclZ0OWVOdGVrQ0JNN280RWwxSzZn0gGOAUFVX3lxTE4xSm9CZFVjdVMweXdlMi1GLUVNQU9GYkw3N2sxQmdHc254V01mNHNUV3puMnMwTENXQlNpa01hMTRPdzZlLWcyaVBQZkdtcGNINlBqZmhwejBjZUhGLWliRUk4bVV3bldDQzh5alpkLTNrejloSHlSY1FPeHhEbnFKbXY1SEh4NXZRc2E4MFE?oc=5",
@@ -3433,6 +3424,16 @@
    "reason": [
     "طول المقال قصير (748 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
     "الموضوع مكرر مع مقال حديث منشور (fold, galaxy, سامسونج): سامسونج تراهن على Galaxy Z Fold 9 كأكثر هواتفها القابلة للطي مبيعاً"
+   ]
+  },
+  {
+   "title": "Vivo X500s design leak reveals flat 2K display and new rear camera layout",
+   "url": "https://www.gizmochina.com/2026/12/17/vivo-x500s-design-leak-reveals-flat-2k-display-and-new-rear-camera-layout/",
+   "at": "2026-12-17",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (618 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
    ]
   }
  ]
