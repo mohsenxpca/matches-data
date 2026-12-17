@@ -1,15 +1,8 @@
 name: تحديث بوابة أخبار ايجبتاوى (news.egyptaway.com)
 
 on:
-  schedule:
-    - cron: "35 * * * *"
+  # schedule disabled (2026-12-17): news.egyptaway.com restored to Blogger (5418993415932482142)
   workflow_dispatch:
-  push:
-    branches:
-      - main
-    paths:
-      - "news_portal.py"
-      - ".github/workflows/news_portal.yml"
 
 permissions:
   contents: write
