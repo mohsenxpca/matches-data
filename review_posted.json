@@ -1,150 +1,6 @@
 {
  "done": [
   {
-   "title": "Commodore launched a mobile service for its retro flip phone. - The Verge",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONXg5enFGWU9zdDZTQ0pwbkp5NFhnMjJDUGhyYTBoN1dqY2kxUl9uNmxtR3FvRVUxYnE0UzRlMnJORXJicWhVNWJ2amYwMkFLZi1aMVpNQkZGMkJnUTRCb0dWa3Nxbzdvc29JVkxUdG1Xd3ZqNVllV1FrdXlrNUkta2dEaWdhTmlqaGZlZ1Y4LXdrb2JRaXVtdFpBODlON2M?oc=5",
-   "at": "2026-12-04",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['flip', 'service', 'commodore']"
-  },
-  {
-   "title": "شاهد الهاتف المنسي: كيف كان سيبدو Pixel 2 XL من تصنيع HTC؟",
-   "cand_title": "Here’s a rare look at the prototype Pixel 2 XL HTC made",
-   "url": "https://www.androidauthority.com/htc-made-pixel-2-xl-prototype-3743084/",
-   "raw_photo": "https://www.androidauthority.com/wp-content/uploads/2017/10/google-pixel-2-and-2-xl-review-aa-2-of-19-e1796406952286.jpg",
-   "post_url": "https://www.review-mobile.com/2026/12/pixel-2-xl-htc-prototype-revealed.html",
-   "at": "2026-12-04T21:07:05+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "بيكسل"
-  },
-  {
-   "title": "Deal: the Galaxy S26 FE is £240 off and Samsung UK is offering £150 cashback",
-   "url": "https://www.gsmarena.com/deal_the_galaxy_s26_fe_is_240_off_and_samsung_uk_is_offering_150_cashback-news-75785.php",
-   "at": "2026-12-05",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (570 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "هل تنافس ميتا هاتف آيفون؟ تصريحات CTO تكشف خطة مستقبلية",
-   "cand_title": "Could Meta Take On the iPhone? Its CTO Says He’d Consider a Phone-Like Device - 24/7 Wall St.",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSjZzYkVqWll6QUpQWjlkOHR4Z2pKRTZDZEtBWEd3RjR3ekhMcFg4QUJ4TDhaa0tBRTBmeEJwTDNnQk9TMVJXTXU0N2xsNnRsaXM5ekhOaUt6V0dfVEVEZ19aLTFlWFltSE1ITGV6aGFwWXRBT19qa0RjeFVxOVF1SkU0Wm1oS0FtTU1FdWVvNWJVSTNCNkMxdGoxOFExTEI3MzZ3Q21uaEt2NENwNjRNYTg1QXRwVmFhUURR?oc=5",
-   "raw_photo": "https://247wallst.com/wp-content/uploads/2026/12/could-meta-take-on-the-iphone-its-cto-says-he-d-co-featured-1796358575540.webp",
-   "post_url": "https://www.review-mobile.com/2026/12/meta-could-launch-phone-device.html",
-   "at": "2026-12-05T00:09:22+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "أبل"
-  },
-  {
-   "title": "Here's why iPhone 18 production keeps getting delayed",
-   "url": "https://www.gsmarena.com/heres_why_iphone_18_production_keeps_getting_delayed-news-75779.php",
-   "at": "2026-12-05",
-   "ok": false,
-   "reason": "Phone 'iphone 18' already covered in: موعد إطلاق iPhone 18 و iPhone Air 2: تسريبات تكشف خطة أبل الجديدة"
-  },
-  {
-   "title": "Is Meta making a phone? Not yet, but its CTO says he would consider a phone-like Muse device - Nacionale",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT0M4X0xlSnNZLU9MUUVZNUxQa3FjY1BuOWZZcWlPY2hTdFIyM1lZUTA0d1dHX3hHZUozSFB3TlRQYlB4TzBZdC0zMm9RY1FhZGh1eWp3aEc1eGd5MGVubEQ0cFV5MHlZQ2lyWkRWdXZrbC1tVHQ5QjBLTnhWdl82S1BMVFdXNzduVkhLT3hFWEpYdm02Y1B2SlpZZWhSTlZSVWEzVEQ2cFg3YjQxbmc?oc=5",
-   "at": "2026-12-05",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['says', 'like', 'meta', 'consider']"
-  },
-  {
-   "title": "Commodore Launches 'Commodore Mobile' Cellular Service as its Callback 8020 Flip Phone Starts to Ship in Select Territories - TradingView",
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQREN3SThUanRxUEgtNXdTUmNkWFFFbVA4ZFJaeTVYWXNSUGRYR1lrSmE2Tl9HWG56c0Qyc2cwaXQ4SVk3MEhrOHo4NFRzaU51Z2VGLUpXdUduNjAtd3IzbUZXMDlLWXRST3Vub09ucmJRZGVQQXpWZ051b3l0eVlrM3lnclpHNDBGUHl0Z21LN2JhRFpOQjNKZGpURzQxQjY1LWNHZFBRaFVLS21sUGFQcjV4dVRmRnluZ2d0SHlQWjFLZVI4ZXluSGk3cC03bnpGbWQzZUtuTXNQNlcycWV1aGh4MWttb2lkelp5eUR3RVZ4S0o4YlhpcVdQSHZ0S2FRS1BEQjllSFlSMXFrUHdV?oc=5",
-   "at": "2026-12-05",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['territories', 'service', 'launches', 'callback']"
-  },
-  {
-   "title": "WhatsApp is urging iPhone users to update iOS amid ongoing security threats - 9to5Mac",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb01JNlcxd3o0WmRPUFRvby1pUUJuOWhhMEhVemQtQmVSak5VcHNBMmJLWFRqZFFYUFF5QkdUOVhrd1NmTjZ2MERORUNXOHh2M1JRYUEtR2VFWEhKN3ZwY2dZOW5sNzV0T2NqQ0d4OEMzRVNMNWZ5VmpEN2FPRGpTN1R6bHFLWVBJTEs5RVNhSWJ2WVhCNC1UQ0w0alJEQjNsZkh5YXBLX05HMXM?oc=5",
-   "at": "2026-12-05",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (628 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "6 Of The Best Budget-Friendly Smartphones You Can Buy In 2026 - SlashGear",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9uYXVqcDBUR2tpd2lxTUZxcnhRQTNmRElEWU9iVXg2cVFtRkZHRzIxYlFYS09JY0p0SGJWWTVGWG5BSmQ0LUoxSXljN0lCNWI0cW5QV1VHTkZWTzB2emRYSlRfYVJwQlVxMV9acXNsN25oNnc?oc=5",
-   "at": "2026-12-05",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (585 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "كيف تحول أي مقال على أندرويد إلى بودكاست؟ 4 طرق مذهلة",
-   "cand_title": "4 ways to listen to web articles like podcasts on your Android phone - How-To Geek",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdVFPZVZ3UHJoWmpXTkhzZnI0T0FuaFNMSFdVTmwzemZqQjNfbnhrY1NDZG1oUmJlVVdZd1hTSVJhdE51YU8xQWU0NXZpamhUM1hHczhIc1N0dmR0Mi10WkZNdWdGVERURXNFaHFCa0VNZDhWX1JMQ0M5UEM0VFd1V2ZKOTU1SUpTRFFjYWt3?oc=5",
-   "raw_photo": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/read-aloud-feature-in-microsoft-edge.jpg?w=1600&h=900&fit=crop",
-   "post_url": "https://www.review-mobile.com/2026/12/listen-to-web-articles-android-tips.html",
-   "at": "2026-12-05T00:40:31+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "اخرى"
-  },
-  {
-   "title": "Deal: the Galaxy S26 FE is £240 off and Samsung UK is offering £150 cashback - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOUxsYk0wVWRicmRqM2NfakpEVUg0a0ZYSHphQTU2bkVxdG1IMFpkZDZNVDRjMTVXS2VucWNVam5HWjN1X3F5WlVSc1ZQTkc5RjVxdTczTWlBNjFCWFlUVEtFZEgxNVAxQ3h1RWItcl95OE43Y2NlZm9YUEpjS2dmT3ZsVV9Bak1VVDZraXA0bU5wVjJaN28yMHBoVll5bDVTcmoxZGtYREc1Q25IblhLb0gtZ9IBrwFBVV95cUxPZXpxa2h6eTZqNjk0ZDIzWEp0TlFEaFY4Wm13VE91SUhjTDBrajE3TGpyOXVvUksyRmFTWmwyOHBBRXAtdkJvVWR3ZWtwN1p4UjJRR1REcUoyTzdsdlc0OE54bVlIM2trMDgxRGNseVhqVXJaSFNKajdZVVktRE5Vd0hvUnl1Si1zdXhPVEU4eVM1cDRITGdQdDNiSDBMRzNZeWt6WElFcnBQRE9SWF9J?oc=5",
-   "at": "2026-12-05",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['offering', 'cashback', 'galaxy', 'deal']"
-  },
-  {
-   "title": "Oppo Find X9 Pro",
-   "url": "https://www.gsmarena.com/oppo_find_x9_pro-14094.php",
-   "at": "2026-12-05",
-   "ok": false,
-   "reason": "Model code [x9] with variants {'pro'} found in review: مراجعة Oppo Find X9 Pro: شاشة LTPO AMOLED 120Hz والسعر والمواصفات"
-  },
-  {
-   "title": "Apple iPhone 17 Pro Max",
-   "url": "https://www.gsmarena.com/apple_iphone_17_pro_max-13964.php",
-   "at": "2026-12-05",
-   "ok": false,
-   "reason": "Model code [17] with variants {'pro', 'max'} found in review: مراجعة Redmi Note 17 Pro Max 2026: بطارية 10000 وشحن 100 واط والسعر"
-  },
-  {
-   "title": "Xiaomi Poco F7",
-   "url": "https://www.gsmarena.com/xiaomi_poco_f7-13951.php",
-   "at": "2026-12-05",
-   "ok": false,
-   "reason": "Model code [f7] with variants set() found in review: مراجعة Xiaomi Poco F7 الشاملة: مواصفات عملاق الأداء والسعر في السوق"
-  },
-  {
-   "title": "vivo S70 series launch date is now official - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWHpxekdEWUpKS3psUDFzMDFhWkdPRjExdF9xVHBhS0JfalhFa19xMDBkVmxvNTI2Mi0xV0pCS05oQWZNcWhZSWQ0XzJ2YW5UVm9pV0dCTUNLTzJHeDgwTmo0cGk1cXJpTzdaclR6dmlIaW9zVzR0QzBsaWZLTW84aGZud3VsMkhkR0dB0gGHAUFVX3lxTFBiejliVkszWkNLZERWVmh4SUFtcEo0UGlqZXZRakZOTVI4QWZVUEhxMEFKNU9nSzlsa0ZyQmJJQWxRVGY1eEk4WU04aE15YWZtbjZfTnh0NFd0X0FlR1I2eXJHV3NaNDAxZ0h5SVRIa0p5MG1GZmtSSmEwV01Fd2c5OVMtd2NGdw?oc=5",
-   "at": "2026-12-05",
-   "ok": false,
-   "reason": "Phone 's70' already covered in: مراجعة هاتف vivo S70: المواصفات الكاملة والتحليل الشامل للكاميرات"
-  },
-  {
-   "title": "Xiaomi 17",
-   "url": "https://www.gsmarena.com/xiaomi_17-14134.php",
-   "at": "2026-12-05",
-   "ok": false,
-   "reason": "Model code [17] with variants set() found in review: مراجعة شاملة لهاتف Xiaomi 17 Ultra: وحش التصوير بمعالج خارق"
-  },
-  {
-   "title": "Oppo Find X9 Ultra",
-   "url": "https://www.gsmarena.com/oppo_find_x9_ultra-14548.php",
-   "at": "2026-12-05",
-   "ok": false,
-   "reason": "Model code [x9] with variants {'ultra'} found in review: مراجعة Oppo Find X9 Ultra: العملاق الجديد يغزو الأسواق العالمية"
-  },
-  {
-   "title": "Samsung Galaxy S26 FE vs. Galaxy S26 Plus",
-   "url": "https://www.gsmarena.com/samsung_galaxy_s26_fe_vs_galaxy_s26_plus_battery_camera_price_compared-news-75379.php",
-   "at": "2026-12-05",
-   "ok": false,
-   "reason": "Phone 's26 fe' already covered in: مراجعة Samsung Galaxy S26 FE: بديل أرخص لـ S26 2026"
-  },
-  {
    "title": "Here's why iPhone 18 production keeps getting delayed - GSMArena.com news - GSMArena.com",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVk5ZbGsta21GR01OdXNWaEpwY1RXUFZzSUNKeWdZcWltRE1WZTZ3WnZPYWxRMzZ0MXZtR1FUaUVReEtvVU83aTNDX3gzWThIUnJkUzQ2ZTFoMXV5aC1nWmlaTGNzSnQ5U3g1SkxfZm05QmU4M3NFOTVQX19mUHNVck9QQzJlXzJON3hhallkRktiVnVxVFQ00gGTAUFVX3lxTFBrNHJVaTVQNkFhNC1PQTdielQ5VEJ6VnBvcjVYejRrODNOellCcFdNYkNZV3g1RG1Tc0RYT3BmdG10dXZXRFVNeWxrVnBTZER4QnQzcjI3TVFVWkdlY0R5RXZxZE1oYUkyT2Q0RUZTb2lsWEVENHlLMmRvb2c0OGFfcEZaakdnRllYdE9kbkVQZXF1MA?oc=5",
    "at": "2026-12-05",
@@ -3441,6 +3297,157 @@
    "ok": true,
    "kind": "review",
    "brand": "اخرى"
+  },
+  {
+   "title": "OnePlus Turbo 7 Pro vs OnePlus Turbo 7",
+   "url": "https://www.gsmarena.com/oneplus_turbo_7_pro_5g-15140.php||https://www.gsmarena.com/oneplus_turbo_7_5g-15141.php",
+   "at": "2026-12-18",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['oneplus', 'turbo']: مقارنة OnePlus Turbo 7 Pro ضد vivo S70: معركة عمالقة الأداء والشاشات"
+  },
+  {
+   "title": "OnePlus Turbo 7 vs vivo S70",
+   "url": "https://www.gsmarena.com/oneplus_turbo_7_5g-15141.php||https://www.gsmarena.com/vivo_s70_5g-15119.php",
+   "at": "2026-12-18",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['oneplus', 'turbo']: مقارنة OnePlus Turbo 7 Pro ضد vivo S70: معركة عمالقة الأداء والشاشات"
+  },
+  {
+   "title": "OnePlus Turbo 7 Pro",
+   "url": "https://www.gsmarena.com/oneplus_turbo_7_pro-15140.php",
+   "at": "2026-12-18",
+   "ok": false,
+   "reason": "Model code [7] with variants {'pro'} already covered in: مراجعة RugOne Xsnap 7 Pro: وحش المتانة الجديد بنظام أندرويد 16"
+  },
+  {
+   "title": "Xiaomi launches an affordable flashlight that can illuminate objects up to 410 meters away",
+   "url": "https://www.gizmochina.com/2026/12/17/xiaomi-mijia-high-brightness-flashlight-launched-specs-price/",
+   "at": "2026-12-18",
+   "ok": false,
+   "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "OnePlus Turbo 7 is company’s first 10,000mAh battery smartphone",
+   "url": "https://www.gizmochina.com/2026/12/17/oneplus-turbo-7-is-companys-first-10000mah-battery-smartphone/",
+   "at": "2026-12-18",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['oneplus', 'turbo']: مقارنة OnePlus Turbo 7 Pro ضد vivo S70: معركة عمالقة الأداء والشاشات"
+  },
+  {
+   "title": "Caviar launches new luxury iPhone 18 Pro models with exotic leather and tougher metal finishes",
+   "url": "https://www.gizmochina.com/2026/12/17/caviar-iphone-18-pro-royal-colors-challenge-collection-launched/",
+   "at": "2026-12-18",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (534 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Vivo V80 FE launches with ZEISS Cinematic Portrait, triple 50-megapixel cameras and 7,000mAh battery",
+   "url": "https://www.gizmochina.com/2026/12/17/vivo-v80-fe-launched-zeiss-cinematic-portrait-7000mah/",
+   "at": "2026-12-18",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (549 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Honor X90 Pro Max goes on pre-order",
+   "url": "https://www.gsmarena.com/honor_x90_pro_max_goes_on_preorder-news-75949.php",
+   "at": "2026-12-18",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (616 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "الموضوع مكرر مع مقال حديث منشور (ببطارية, ضخمة, هونر): هونر تؤكد رسمياً تطوير هاتف Honor Power3 ببطارية ضخمة"
+   ]
+  },
+  {
+   "title": "Report: Galaxy Z TriFold 2 will bring shorter and wider display",
+   "url": "https://www.gsmarena.com/report_galaxy_z_trifold_2_will_bring_shorter_and_wider_display-news-75945.php",
+   "at": "2026-12-18",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (427 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "vivo V80 FE launched in India",
+   "url": "https://www.gsmarena.com/vivo_v80_india_price_sale_date-news-75946.php",
+   "at": "2026-12-18",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (746 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "العنوان مكرر أو قريب جداً من مقال منشور: إطلاق هاتف Vivo Y6k ببطارية 6500 مللي أمبير"
+   ]
+  },
+  {
+   "title": "Realme 17 Ultra teased with \"185 AceFPS\" and shorter frame intervals",
+   "url": "https://www.gsmarena.com/realme_17_ultra_teased_with_185_acefps_and_shorter_frame_intervals-news-75947.php",
+   "at": "2026-12-18",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (415 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Motorola’s next Moto G Power gets exposed in new leak",
+   "url": "https://www.androidauthority.com/moto-g-power-2027-images-3747823/",
+   "at": "2026-12-18",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (503 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Report: Galaxy Z TriFold 2 will bring shorter and wider display - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZHpBZlFUZDVGcDc3WS1tbW9walNleDhrdFZpNXloM09tc09jNWhRdVhVQktCU2R5Rkx4XzdmbnZHdDI2cW9LN3FpVnBXZDh4Y3VvZDJRTlVheXFNc1dVVjhxNkRoa2FvUEItZU9Db2xKcUZFWGdoSm1jQnVGSHFCOTNLZldvcGFQcURrbV9GcHFOeERSMDgwbVNSazZnT09qejFDbNIBoAFBVV95cUxOR1h0bVdtZ280bFdHblMxLVF3MzBCUU1abEdiYVl6cDViT0w0YmVKZmd3MHM3LXA4bzk4RWlOYWo1NktQSEp1UktMTW80SmtYc3otd0ZIY3llMk5GMHhoV3V5Uk4wRlBrQ2ZtbC1WNm1WM2s0MzRwSGRkaUpER1k4YUZEN1FPZHowZ3RiYW8tYTQyakpyRUlhb3BPTDZ1cEgw?oc=5",
+   "at": "2026-12-18",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (463 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Honor confirms and teases the Power3 - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSXpIRXNIUVlYLU93MkxOeUtHZzhpajV0Vm9zbUxFYjlrSmhINDVTcC1ybFgzSU5pM05ldU96Nzk0R25ZYUhEbnZCRkZvVzFmOGotckZPaG5KUVJMOVFoYlI1VXZjd3A2RmlQQi1Eam5YUzlSMFN1SWQ1cVNESnBRMHRB0gF-QVVfeXFMTjdtTkNNbFlZY3JQQUE3S3lweTRjMDdJemFqMjNtdXFUQWVha1o4U1plOGhuTHREOXBvZ1l5N0M0c054blBib2I5V1otbXVZYWhjeDhOOFJFSDRuZ2RBejEzNDVXZkl3SDhRNUtYTkZxMDlkUUo3d2VCbU90R2Rn?oc=5",
+   "at": "2026-12-18",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['power3', 'teases']: هونر تؤكد رسمياً تطوير هاتف Honor Power3 ببطارية ضخمة"
+  },
+  {
+   "title": "Honor X90 Pro Max goes on pre-order - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80U044MlZkaEtOUXlGYkxVTXpHQm5OUmZRMmRDNUlGQ1BmakNFZkF0Wnp5ajZuSmRmYUcxWFJ2blhSNlJIMHpMWnpINTRzQThIVzhXN2hDWWJjZThJYVlsWkIzczZnajRKaElmZHhNMFVPQm1PRld3UF9IVHpTaFXSAXtBVV95cUxONE5Cb0p0X3V2N2tVWDNsOEhfdURxek80NXlLLUNBOFY1Qjd3RjdqSnR3YlV1N1U4WkdkWmRZaFVrVWdneW5jVFJpUEg5Rkh2aHpCMFR0QzJ2SUJOTWoxVVM4VFJpVHNTTThpWnA0MDFTNmU1S3NXZTk1Y28?oc=5",
+   "at": "2026-12-18",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (571 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
+   ]
+  },
+  {
+   "title": "Check out the iQOO 16s' camera samples - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1HeG1wRWFiSE9xYTV6MmxrbUZEQkc5SVVMeF8zS1h3NEZRT0JjaENDa1F6WFVrenJrV3dNS1VlZ19PZ044WW1SSXlpT1N4b2s5Z2FHLWY0eHoxdndvUWtSb3pOMVp5MTFSRGZXejU4UkfSAWxBVV95cUxOR25tOEM1VWUyN25YcUZpQ1NfSngzSzQ4LXVOTS1iaS02SjFuRy1ELUY3aEZnM1JYRG9kUk1DcWJ0bGRERlZrVVgzc0RYNGwxWkY1bW95VXQ2ZWRsazVybkpvOXBKd21FbkctNGE?oc=5",
+   "at": "2026-12-18",
+   "ok": false,
+   "reason": "Phone '16s' already covered in: مراجعة vivo iQOO 16s: تحليل شامل للمواصفات، السعر، والتقييم النهائي"
+  },
+  {
+   "title": "Honor's next outdoor phone appears with two headlight-style flashes - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTlhhYk5fRGY3RUZZNVl4MkhNTjhjTDgtOFpqWVU0SnE2UmduYWNvZ1pBTHk4YVhYdGp1UTdJTTgtWWc0VS12bkQyUzRVVVN2YmEydEJGMkZiU0x5bFg1VmRFZmlaYnZ1M3FiblVyS0tlMHl1SDh4aHAtR3JPMnlGY2Y2UzFRNGhHMmh5NnhTbUxNMThMdG5yZzhwWWd2TWFheWg0S05BaFhBbVI5MWJqcjBB?oc=5",
+   "at": "2026-12-18",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (744 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "OnePlus launches gaming-focused smartphone with 10,000 mAh battery and 165 Hz display - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNnJmYzF0amg4WU9KZ1VjWWZwdVdPVG1kTFFvSkNTbHpWaDgzb09zUkRueFJrem90Vmg3dmg1cWQ4aEJrMEVPVnpZWTdMVm5ybENaYW12X3RNajdYb1FNN3NQcDMwdHZBX2dWT0lnbl9OcXlkQmRYTHBpSXJqMTQ3T2VWeTNXcEJrOWJ6NENQemxtc1lOaHFMSG9zbWQ4b3ZnSnQ4VmhhRTJ0M1hqdGdocUE1WnhNQjRGQ1dmdFpwMjFnMlBpREF0eWVR?oc=5",
+   "at": "2026-12-18",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (675 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
   }
  ]
 }
