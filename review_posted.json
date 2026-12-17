@@ -1,22 +1,6 @@
 {
  "done": [
   {
-   "title": "Top 5 upcoming smartphone launches in December 2026",
-   "url": "https://www.gizmochina.com/2026/12/04/top-5-upcoming-smartphone-launches-in-december-2026/",
-   "at": "2026-12-04",
-   "ok": false,
-   "reason": [
-    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
-   ]
-  },
-  {
-   "title": "Xiaomi 18 seemingly shows up on Geekbench confirming its chipset",
-   "url": "https://www.gsmarena.com/xiaomi_18_seemingly_shows_up_on_geekbench_confirming_its_chipset-news-75773.php",
-   "at": "2026-12-04",
-   "ok": false,
-   "reason": "Phone 'xiaomi 18' already covered in: حجز مسبق لـ Xiaomi 18 بالصين: المواصفات الكاملة والموعد"
-  },
-  {
    "title": "iPhone 20 Pro may get a 3D-printed titanium mid-frame - GSMArena.com news - GSMArena.com",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZjBYWS1QR1J3TjhuMHZYZkNQV0dwcVlqclBZdmt2eXp5ZXdDcF9TeWhNVEVtaENoa0RhNzlJRXNWNUN6cUx5V201VWhqWXV4bkxYOXV0UjB2WlZpM1BoMGRoMnh1UEpOSUFKakdJQk5vbGNVTkVKcnhIWURTOXE2Qm9JWjYxVlNhNjlfOWhhTlMzSnZXbVHSAZIBQVVfeXFMUEpaaGhYUHRWOU5qdThzdkp5a3Rha2ZTazQ1UHpUWGFyTHRMVDl4dnVUVUI5eHo2WmhFR192VkxFeTNJSko0QW5YMFNiN0tNbGxXN3hzSk90R3RXYl9LQnJhOGdRTnV0eUpKWThtV0d3TEkzUFZUSE9RQi04S2hIYUJsajdWcDBXSnFiYjZ6YThKRlE?oc=5",
    "at": "2026-12-04",
@@ -3428,6 +3412,25 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (647 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Huawei's Nova 17 SE tipped to pack a massive 10,000mAh battery",
+   "url": "https://www.gsmarena.com/huaweis_nova_17_se_tipped_to_pack_a_massive_10000mah_battery-news-75939.php",
+   "at": "2026-12-17",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (738 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "العنوان مكرر أو قريب جداً من مقال منشور: أوبو تطور هاتفاً ببطارية عملاقة بسعة 12,000 مللي أمبير"
+   ]
+  },
+  {
+   "title": "Redmi Note 18 series to debut next week, will include a Pro Max variant - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbHRIaTNYTW1kRkxfLTRla1ZjTWpvSkRzajR4NTh5dVhmM3phQmlteGs4eEdaeVZaVGlnT0QxT1FNaHN3Ul9yVkFhS0hobTdQWnVVNVUzd1ZJX01JRzJ3b25PNkJsLWpySDJOTjJXN3BRczRlWmJNMFdEQ2c5NGl3X3o5Vkl6LUxIY1o2R3VnQThpS0htV0k4U2JOQkczb1NTemJRRFFvV2k3WDlkc0tz0gGrAUFVX3lxTE5RakJ6ZjdldW1yV2NvVFdKLU9sS1h6cEhMS0NDSno1Yl9WemYtWU0xdk1TU003VzkxYzMtNzNkSnNRU3dNY3luRnJQZGI4cE8xME82MXkzb2FYclpDQzF4NE03dWFIZGlGTlhxODZQTDFaSVdSV004aEVxVUFkcDhkelItSk56ZGd1V0daNmphTW1qZzNXeUlzT3d2aFkwdGp3MVcyM1BpTWR3SQ?oc=5",
+   "at": "2026-12-17",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (558 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
