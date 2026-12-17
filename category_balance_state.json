@@ -586,6 +586,17 @@
       ],
       "date": "2026-12-17",
       "ok": true
+    },
+    {
+      "id": "cb-news-unique-english-id-2026",
+      "bucket": "news",
+      "title": "طرق تدوير مخلفات الطعام منزلياً لزرعك في 2026",
+      "url": "https://www.egyptaway.com/2026/12/home-composting-guide-organic.html",
+      "labels": [
+        "أخبار"
+      ],
+      "date": "2026-12-17",
+      "ok": true
     }
   ],
   "used_img_ids": [
@@ -594,6 +605,9 @@
     "2582937",
     "356056",
     "607812",
-    "3184291"
+    "3184291",
+    "193003",
+    "3227986",
+    "2881233"
   ]
 }
