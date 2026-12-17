@@ -630,6 +630,17 @@
       ],
       "date": "2026-12-17",
       "ok": true
+    },
+    {
+      "id": "cb-phones-screen-refresh-rate-2026",
+      "bucket": "phones",
+      "title": "معدلات التحديث في هواتف 2026: هل تحتاج حقاً للشاشات السريعة؟",
+      "url": "https://www.egyptaway.com/2026/12/screen-refresh-rate-phones-2026.html",
+      "labels": [
+        "هواتف"
+      ],
+      "date": "2026-12-17",
+      "ok": true
     }
   ],
   "used_img_ids": [
@@ -650,6 +661,9 @@
     "404280",
     "e0FZwz4hkHCPDmLYgmfpWg-poxHZNROYlYRQnMfKzx2FmgMmCTfjHBuj82QncH-3NSoC8Q0vJQ_9HyMS2aqAs28=w1200",
     "7773867",
-    "275033"
+    "275033",
+    "2148217",
+    "799443",
+    "336948"
   ]
 }
