@@ -1,8 +1,7 @@
 name: توليد ونشر استوريهات جوجل (Google Web Stories)
 
 on:
-  schedule:
-    - cron: "35 * * * *"   # كل ساعة عند الدقيقة 35
+  # schedule disabled (2026-12-17): news.egyptaway.com switched from Web Stories to Arabic News Portal (news_portal.yml)
   workflow_dispatch:
     inputs:
       count:

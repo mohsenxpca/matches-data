@@ -1,0 +1,37 @@
+name: تحديث بوابة أخبار ايجبتاوى (news.egyptaway.com)
+
+on:
+  schedule:
+    - cron: "35 * * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "news_portal.py"
+      - ".github/workflows/news_portal.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: news-portal-deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy-news-portal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -u news_portal.py
+      - name: Deploy to gh-pages
+        uses: JamesIves/github-pages-deploy-action@v4
+        with:
+          folder: out_news
+          branch: gh-pages
+          clean: true
+          commit-message: "deploy: Arabic news portal with AdSense on news.egyptaway.com"
