@@ -1,17 +1,17 @@
-# تقرير الأرشفة اليومي الشامل — 2026-12-16
+# تقرير الأرشفة اليومي الشامل — 2026-12-17
 
-- **تاريخ وتوقيت التشغيل:** 2026-12-16 الساعة 15:39 (توقيت القاهرة)
+- **تاريخ وتوقيت التشغيل:** 2026-12-17 الساعة 10:42 (توقيت القاهرة)
 - **الهدف:** تسريع زحف وفهرسة مقالات اليوم والأمس في محركات البحث (Google, Bing, Yandex).
 
 ## موقع EGYPTAWAY (www.egyptaway.com)
-- إجمالي المقالات المفحوصة: 150 مقال (منها 106 مقال خلال آخر 14 يوم).
+- إجمالي المقالات المفحوصة: 150 مقال (منها 110 مقال خلال آخر 14 يوم).
 - إرسال IndexNow API: {'https://api.indexnow.org/indexnow': 200, 'https://www.bing.com/indexnow': 200}
-- روابط تعزيز الزحف الداخلي (Interlinks): تم إنشاء 18 رابط جديد لربط المقالات غير المؤرشفة.
+- روابط تعزيز الزحف الداخلي (Interlinks): تم إنشاء 20 رابط جديد لربط المقالات غير المؤرشفة.
 - إشعارات خرائط الموقع (Sitemaps Ping): {'google_https://www.egyptaway.com/sitemap.xml': 404, 'bing_https://www.egyptaway.com/sitemap.xml': 410, 'google_https://www.egyptaway.com/news-sitemap.xml': 404, 'bing_https://www.egyptaway.com/news-sitemap.xml': 410}
 
 ## موقع REVIEW (www.review-mobile.com)
-- إجمالي المقالات المفحوصة: 150 مقال (منها 43 مقال خلال آخر 14 يوم).
+- إجمالي المقالات المفحوصة: 150 مقال (منها 38 مقال خلال آخر 14 يوم).
 - إرسال IndexNow API: {'https://api.indexnow.org/indexnow': 403, 'https://www.bing.com/indexnow': 403}
-- روابط تعزيز الزحف الداخلي (Interlinks): تم إنشاء 5 رابط جديد لربط المقالات غير المؤرشفة.
+- روابط تعزيز الزحف الداخلي (Interlinks): تم إنشاء 6 رابط جديد لربط المقالات غير المؤرشفة.
 - إشعارات خرائط الموقع (Sitemaps Ping): {'google_https://www.review-mobile.com/sitemap.xml': 404, 'bing_https://www.review-mobile.com/sitemap.xml': 410}
 
