@@ -1,17 +1,6 @@
 {
  "done": [
   {
-   "title": "لماذا رفعت شاومي أسعار هواتفها للمرة الثالثة هذا العام؟",
-   "cand_title": "Xiaomi raises device prices for third time this year as memory costs surge - Chosunbiz",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DaFN6YWFvSTVZaEJHX19mY21ua1NUX2E2WDctYml0bHBocnpmelp6ZDhTMnZUU29fTE54dDhRdTBOdTdrckhHclMwLUxQRXpCQVZaZnQ5MmtPdXpOUGw3djNBMmEtclZ0OWVOdGVrQ0JNN280RWwxSzZn0gGOAUFVX3lxTE4xSm9CZFVjdVMweXdlMi1GLUVNQU9GYkw3N2sxQmdHc254V01mNHNUV3puMnMwTENXQlNpa01hMTRPdzZlLWcyaVBQZkdtcGNINlBqZmhwejBjZUhGLWliRUk4bVV3bldDQzh5alpkLTNrejloSHlSY1FPeHhEbnFKbXY1SEh4NXZRc2E4MFE?oc=5",
-   "raw_photo": "https://biz.chosun.com/resizer/v2/5VHCFQUKOJFKJJSY3AT2GKMR7I.png?auth=9d01edd3726d722612c4fa7c1d905e128c5bb53e7ebb97fda4a87411f5d5a57a&width=1200&height=630&smart=true",
-   "post_url": "https://www.review-mobile.com/2026/12/xiaomi-raises-device-prices-memory-costs.html",
-   "at": "2026-12-04T17:22:16+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "شاومي"
-  },
-  {
    "title": "Realme 17 Ultra is getting Snapdragon 8 Gen 5, 12GB RAM onboard",
    "url": "https://www.gizmochina.com/2026/12/04/realme-17-ultra-is-getting-snapdragon-8-gen-5-12gb-ram-onboard/",
    "at": "2026-12-04",
@@ -3434,6 +3423,15 @@
    "reason": [
     "طول المقال قصير (618 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
     "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
+   ]
+  },
+  {
+   "title": "Honor Power 3 announced with dual headlight-style LED flashes",
+   "url": "https://www.gizmochina.com/2026/12/17/honor-power-3-announced-with-dual-headlight-style-led-flashes/",
+   "at": "2026-12-17",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (580 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
