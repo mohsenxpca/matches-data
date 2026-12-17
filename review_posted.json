@@ -1,47 +1,6 @@
 {
  "done": [
   {
-   "title": "OnePlus’ upcoming sub-flagship spotted running last year’s Snapdragon chip",
-   "url": "https://www.gizmochina.com/2026/12/04/oneplus-upcoming-sub-flagship-spotted-running-last-years-snapdragon-chip/",
-   "at": "2026-12-04",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (622 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "T-Mobile’s latest trade-in deal gets you a free Pixel 11, even on older plans",
-   "url": "https://www.androidauthority.com/t-mobile-free-pixel-11-any-trade-in-3743067/",
-   "at": "2026-12-04",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (611 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "Commodore Launches 'Commodore Mobile' Cellular Service as its Callback 8020 Flip Phone Starts to Ship in Select Territories - PR Newswire",
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNX2tLd0NCWF9KcURpSFBYRC1mQ1p0RHI2MEJpZ3hPV0xvVnpmUmVpSVBVYUpSOEc1Tk5zc282ekd2NG9NSnY3NUdaSDNZRmY5dEtYVnN5LS10ejBGUFR0MktFSy00UThmYVh5X0pSTDFqMmVnRkkydXZLczBWWF9DbVMySmxVZ1ZvLWVxV3cxQnl3cEpja3ViZWt6ZXlwM0xsNVJQU2p2ZGVxNlBDNlFwZjNBYVZWQzlERUZBc19tZXBkNjBkT0hJeHo5S2dQblFueGlvOHIxdTF0Z0Y5a0NwYkNxdm5zRl9KYTVQQ1FhTlhzcGNrN2tmQzRlaHdNZTU3bFdBVGZETEM?oc=5",
-   "at": "2026-12-04",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (699 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
-   "title": "Pixel's tap to share is finally coming to Samsung, Xiaomi, Oppo, and more - Android Central",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPTG9POEVnZkRBbGtJblBIcjlWZllBMWd3MWxoRzhocF91SDV4b2FiTk1WX01Od3RSLU83S0ttb0x1eVItRmpoT016VjRMQ3I0RnpNX1YzazU2OXZocng1aHJMQmF5X290dDVaVXF3NzNrSDBlX1RBU1E1czhINjJKQlBpQzY5WXJ4RDhPQ0c0MkpTZkFiZGt2NXpFU3BSUm43aVkyYmdZc0Q1dU5UNEhFblYtdFZNa2wxWEhXdFhUZk5ON1d1Qk9LZE5McldIdnRTcU9oc0FnUmFXZzhrYnk0T25OZUhUTnJyZGRseDF3cXk3MUFUNmI0SS01RU5zTlpNY2c?oc=5",
-   "at": "2026-12-04",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
-   "title": "Commodore (yes that one) just launched an old-school flip phone and a cellular service plan - Engadget",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdzJMblB2NTVHcjBPZmJ1ZjJ1MUlUUHlGN2FZeGNvdWJwa0VrQmNKQTZwY19zb08zc0tRcF8yQmVjclZheGdlb01lUXl1a2tja1UzWGJrNVVMLTkzT2t1RG1hTUlET2g2OXNRS3paYURqS3laWEFaWWg2ZmxYanNKMzNfUHRvS3I3Tk0tWUlBMFZ0NDFleGFSQXU0b3llYnNHQ3VKY0hEODNrTG1JUXdXY0tZMDNMbFFTSzRIRndYY3g?oc=5",
-   "at": "2026-12-04",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['cellular', 'flip', 'service', 'commodore']"
-  },
-  {
    "title": "Commodore launched a mobile service for its retro flip phone. - The Verge",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONXg5enFGWU9zdDZTQ0pwbkp5NFhnMjJDUGhyYTBoN1dqY2kxUl9uNmxtR3FvRVUxYnE0UzRlMnJORXJicWhVNWJ2amYwMkFLZi1aMVpNQkZGMkJnUTRCb0dWa3Nxbzdvc29JVkxUdG1Xd3ZqNVllV1FrdXlrNUkta2dEaWdhTmlqaGZlZ1Y4LXdrb2JRaXVtdFpBODlON2M?oc=5",
    "at": "2026-12-04",
@@ -3443,6 +3402,45 @@
    "ok": true,
    "kind": "compare",
    "brand": "فيفو"
+  },
+  {
+   "title": "OnePlus Turbo 7 is official with a 10,000mAh battery",
+   "url": "https://www.gsmarena.com/oneplus_turbo_7_is_official_with_a_10000mah_battery-news-75960.php",
+   "at": "2026-12-18",
+   "ok": false,
+   "reason": "Model code [7] with variants set() already covered in: تسريب مواصفات OnePlus Turbo 7: قفزة تقنية هائلة للأداء"
+  },
+  {
+   "title": "OnePlus Turbo 7 Pro",
+   "url": "https://www.gsmarena.com/oneplus_turbo_7_pro_5g-15140.php",
+   "at": "2026-12-18",
+   "ok": false,
+   "reason": "Model code [7] with variants {'pro'} already covered in: مراجعة RugOne Xsnap 7 Pro: وحش المتانة الجديد بنظام أندرويد 16"
+  },
+  {
+   "title": "OnePlus Turbo 7",
+   "url": "https://www.gsmarena.com/oneplus_turbo_7_5g-15141.php",
+   "at": "2026-12-18",
+   "ok": false,
+   "reason": "Model code [7] with variants set() already covered in: تسريب مواصفات OnePlus Turbo 7: قفزة تقنية هائلة للأداء"
+  },
+  {
+   "title": "vivo V80 FE",
+   "url": "https://www.gsmarena.com/vivo_v80_fe_5g-15061.php",
+   "at": "2026-12-18",
+   "ok": false,
+   "reason": "Model code [v80] with variants {'fe'} already covered in: مراجعة شاملة لهاتف vivo V80 FE: مواصفات عملاق الفئة المتوسطة"
+  },
+  {
+   "title": "مراجعة Hotwav Cyber 19 Pro: المواصفات، السعر الشامل والمميزات",
+   "cand_title": "Hotwav Cyber 19 Pro",
+   "url": "https://www.gsmarena.com/hotwav_cyber_19_pro-15144.php",
+   "raw_photo": "https://fdn2.gsmarena.com/vv/pics/hotwav/hotwav-cyber-19-pro-1.jpg",
+   "post_url": "https://www.review-mobile.com/2026/12/hotwav-cyber-19-pro-review.html",
+   "at": "2026-12-18T00:06:56+02:00",
+   "ok": true,
+   "kind": "review",
+   "brand": "اخرى"
   }
  ]
 }
