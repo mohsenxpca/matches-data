@@ -641,6 +641,17 @@
       ],
       "date": "2026-12-17",
       "ok": true
+    },
+    {
+      "id": "cb-topup-eg-game-currency-conversion-2026",
+      "bucket": "topup",
+      "title": "حساب أسعار عملات الألعاب بالجنيه المصري 2026: دليلك الشامل",
+      "url": "https://www.egyptaway.com/2026/12/calculate-gaming-currency-prices-egypt.html",
+      "labels": [
+        "شحن الألعاب"
+      ],
+      "date": "2026-12-17",
+      "ok": true
     }
   ],
   "used_img_ids": [
@@ -664,6 +675,9 @@
     "275033",
     "2148217",
     "799443",
-    "336948"
+    "336948",
+    "9071735",
+    "3945683",
+    "9072219"
   ]
 }
