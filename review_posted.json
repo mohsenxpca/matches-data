@@ -1,33 +1,6 @@
 {
  "done": [
   {
-   "title": "Simsima Launches Its Travel eSIM App on iPhone and Android for Trips to Nearly 200 Countries - markets.businessinsider.com",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVVg2S05RZUpndElkaWpNWXpTZndRR0NMRTk2Z09DT2oyaXVZbUdHNWRlYXlwRU4zTTFzU3A0QnBXcnJSWVN2NHQ0bW9peGZzX0VDWnQ2bDh3UjRhUzV5RVRXbXVUOWhGVDFJTV9RU3hsRGdDMDVkdVg4U0l0MWRqZHhaU1JMeDBqQUl5dEtQVmlfckhYamM1TEdvQXFQNl9kQW80RGhtVi03ZFBpb0dENUNWSWxQOWFxWWpObE1DTGdQd1h5bzBZMXBGRWpmZERoQ3BJWkozdk44VUlqVXJDQ0tNMUVjZw?oc=5",
-   "at": "2026-12-04",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['launches', 'countries', 'iphone', 'simsima']"
-  },
-  {
-   "title": "لماذا يتفوق KDE Connect على Phone Link في ربط الأندرويد بالكمبيوتر؟",
-   "cand_title": "KDE Connect ties my Android phone to my Linux PC better than Phone Link ever managed on Windows - XDA",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbUlPSGh1bDRLOUNwVzZRYVNxcURDRjFyd0RMT0VueDVxeUNxTk5VTDhYTldTcUlPVUhhZTdCQ0pKZ2k2S25tY1BSUEljRUtudVp0MzBRaHI0U096UWZ2eDJQamFOWnJZTEVBckhOVFlaQld5azZDNGVzaUpMZms0eDJ3czRuYXh2YzhmYmFLX095TWxQZmZfTXFHdXNYVHFyb0JhVkEtbWVrc1E5ekNzMDV3SzNISUk2bFI2WVQtXzV2dkdRSnc?oc=5",
-   "raw_photo": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/06/shows-kde-connect-on-android-with-windows-11-laptop.png?w=1600&h=900&fit=crop",
-   "post_url": "https://www.review-mobile.com/2026/12/kde-connect-beats-phone-link.html",
-   "at": "2026-12-04T16:26:17+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "اخرى"
-  },
-  {
-   "title": "iPhone 18 production delay claims: latest update - NeoTeo",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOVJvVTE4SDJPZEMwTklrSWlOcFJJMC1KMndTaTE0dlNabHBTZmlINi1FOUkzQV80aU1DSXdmSXBhMjdESFozck5qUVVzS3NNcHpWTU1xVUdjOU1LTDloQkRsYi12bS1OS2Y3VGE3RDA1X0pZaUt3WWR0NDVQTUQyU2plMEpQdHM?oc=5",
-   "at": "2026-12-04",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (678 كلمة، والمطلوب 700+ كلمة للتوافق مع معايير أدسنس)"
-   ]
-  },
-  {
    "title": "Here's the ColorOS 17 December rollout schedule for Oppo, OnePlus, and Realme",
    "url": "https://www.gsmarena.com/heres_the_coloros_17_december_rollout_schedule_for_oppo_oneplus_and_realme-news-75777.php",
    "at": "2026-12-04",
@@ -3433,6 +3406,33 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (572 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Check out the iQOO 16s' camera samples",
+   "url": "https://www.gsmarena.com/iqoo_16s_camera_samples-news-75933.php",
+   "at": "2026-12-17",
+   "ok": false,
+   "reason": "Phone '16s' already covered in: مراجعة vivo iQOO 16s: تحليل شامل للمواصفات، السعر، والتقييم النهائي"
+  },
+  {
+   "title": "The 5 best One UI features Samsung brought to Galaxy phones in 2026",
+   "url": "https://www.sammobile.com/news/5-best-samsung-one-ui-features-2026/",
+   "at": "2026-12-17",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (540 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
+   ]
+  },
+  {
+   "title": "New Galaxy Z Fold 7, Z Flip 7 updates bring December 2026 security patch",
+   "url": "https://www.sammobile.com/news/new-galaxy-z-fold-7-z-flip-7-updates-bring-december-2026-security-patch/",
+   "at": "2026-12-17",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (748 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "الموضوع مكرر مع مقال حديث منشور (fold, galaxy, سامسونج): سامسونج تراهن على Galaxy Z Fold 9 كأكثر هواتفها القابلة للطي مبيعاً"
    ]
   }
  ]
