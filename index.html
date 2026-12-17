@@ -1,166 +1,147 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="utf-8">
-  <title>قصص ايجبتاوى المرئية | Google Web Stories</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="canonical" href="https://news.egyptaway.com/">
-  <link rel="icon" href="https://www.egyptaway.com/favicon.ico">
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>أخبار ايجبتاوى | أحدث أخبار مصر والرياضة والاقتصاد والتكنولوجيا 2026</title>
+  <meta name="description" content="بوابة أخبار ايجبتاوى: تغطية لحظية لأهم أخبار الرياضة، الاقتصاد، أسعار الذهب والدولار، الهواتف، الألعاب، والخدمات في مصر."/>
+  <link rel="canonical" href="https://news.egyptaway.com/"/>
+  <link rel="icon" href="https://www.egyptaway.com/favicon.ico"/>
+  <script async crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4492907070980138"></script>
   <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      background: #0b1329;
-      color: #ffffff;
-      padding: 20px 15px 40px;
-    }
-    .header { text-align: center; margin-bottom: 30px; padding: 10px 0; }
-    .logo-badge { display: inline-block; background: #eab308; color: #0b1329; font-weight: 800; font-size: 13px; padding: 4px 16px; border-radius: 20px; margin-bottom: 10px; }
-    h1 { font-size: 26px; font-weight: 800; color: #ffffff; margin-bottom: 8px; }
-    p.sub { color: #94a3b8; font-size: 15px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 15px; max-width: 900px; margin: 0 auto; }
-    @media(min-width: 600px) { .grid { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 20px; } }
-    .story-card { position: relative; display: block; height: 320px; border-radius: 16px; overflow: hidden; text-decoration: none; box-shadow: 0 4px 15px rgba(0,0,0,0.4); transition: transform 0.25s ease, box-shadow 0.25s ease; border: 1px solid rgba(255,255,255,0.08); }
-    .story-card:hover { transform: translateY(-5px); box-shadow: 0 8px 25px rgba(234, 179, 8, 0.25); }
-    .card-bg { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background-size: cover; background-position: center; }
-    .card-overlay { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: linear-gradient(180deg, rgba(11,19,41,0.1) 0%, rgba(11,19,41,0.5) 40%, rgba(11,19,41,0.96) 100%); padding: 16px; display: flex; flex-direction: column; justify-content: flex-end; }
-    .card-tag { align-self: flex-start; background: #eab308; color: #0b1329; font-weight: 700; font-size: 11px; padding: 3px 10px; border-radius: 12px; margin-bottom: 8px; }
-    .card-title { font-size: 15px; font-weight: 700; line-height: 1.35; color: #ffffff; margin-bottom: 6px; }
-    .card-date { font-size: 11px; color: #94a3b8; }
-    .footer { text-align: center; margin-top: 40px; color: #64748b; font-size: 13px; }
-    .footer a { color: #eab308; text-decoration: none; }
+    :root{--bg:#f8fafc;--card:#ffffff;--ink:#0f172a;--mut:#64748b;--acc:#ea580c;--navy:#0e1424;--bd:#e2e8f0}
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+    header{background:linear-gradient(90deg,var(--navy),#1e293b);color:#fff;border-bottom:3px solid var(--acc);position:sticky;top:0;z-index:50}
+    .wrap{max-width:1200px;margin:0 auto;padding:0 14px}
+    .top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;flex-wrap:wrap}
+    .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;font-weight:800;font-size:20px}
+    .brand img{height:34px;width:auto}
+    .nav-links{display:flex;gap:10px;flex-wrap:wrap}
+    .nav-links a{color:#e2e8f0;text-decoration:none;font-size:13.5px;font-weight:600;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.08)}
+    .nav-links a:hover{background:var(--acc);color:#fff}
+    .tabs{display:flex;gap:8px;overflow-x:auto;padding:14px 0 6px;scrollbar-width:none}
+    .tab{border:1px solid var(--bd);background:#fff;color:var(--ink);padding:7px 15px;border-radius:999px;font-size:13.5px;font-weight:700;cursor:pointer;white-space:nowrap}
+    .tab.active,.tab:hover{background:var(--acc);color:#fff;border-color:var(--acc)}
+    .ad-box{margin:16px auto;text-align:center;width:100%;overflow:hidden;min-height:90px}
+    .mid-ad{grid-column:1 / -1}
+    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:14px 0 28px}
+    @media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:600px){.grid{grid-template-columns:1fr}}
+    .card{background:var(--card);border:1px solid var(--bd);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s,box-shadow .15s}
+    .card:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(15,23,42,.08)}
+    .thumb{position:relative;display:block;aspect-ratio:16/9;background:#e2e8f0;overflow:hidden}
+    .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+    .badge{position:absolute;top:10px;right:10px;background:var(--acc);color:#fff;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px}
+    .body{padding:14px;display:flex;flex-direction:column;gap:8px;flex:1}
+    .body h2{font-size:16px;line-height:1.45}
+    .body h2 a{color:var(--ink);text-decoration:none}
+    .body h2 a:hover{color:var(--acc)}
+    .body p{font-size:13.5px;color:var(--mut);flex:1}
+    .meta{display:flex;align-items:center;justify-content:space-between;font-size:12px;color:var(--mut);padding-top:8px;border-top:1px solid var(--bd)}
+    .more{color:var(--acc);font-weight:700;text-decoration:none}
+    footer{background:var(--navy);color:#cbd5e1;padding:22px 0;margin-top:24px;text-align:center;font-size:13px}
+    footer a{color:#fbbf24;text-decoration:none;margin:0 8px}
   </style>
 </head>
 <body>
-  <div class="header">
-    <span class="logo-badge">ايجبتاوى ستوريز</span>
-    <h1>قصص الويب الإخبارية والتفاعلية</h1>
-    <p class="sub">تابع أحدث الأخبار والتغطيات البصرية بتنسيق Google Web Stories</p>
-  </div>
-  <div class="grid">
-      <a href="/improve-sleep-quality-guide-2026/" class="story-card">
-        <div class="card-bg" style="background-image: url('https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_uwXKOOHOytAy8qMCerNlcO7O4XISnKR4fkoaF0AF127CUfeDfjXGaKPu9EhxhZR5cSJSct8WigWcdXY5GX7a09e3Yv-I07yCIoZ1UJeCRDCgkxddwe7VW0fm1iTmHkCxG_yyiwq6pxY9MdaM5X0KOsvntD1I6RxA3DsrRPS9D1mZUy4GbzVQA_qI7Lnpgg-6rPdxsDp7oOMfLlfyDvSDPVzXBxRmNsNVAZUBJNj4YiPhSQPJ_isWAhqVB5BQcREOOc4Xjdzi57arN_=s1600');"></div>
-        <div class="card-overlay">
-          <span class="card-tag">منوعات</span>
-          <h2 class="card-title">أفضل طرق تحسين جودة النوم لعام 2026: دليل صحي عملي</h2>
-          <span class="card-date">2026-12-17</span>
-        </div>
+  <header>
+    <div class="wrap top">
+      <a class="brand" href="https://news.egyptaway.com/">
+        <img src="https://cdn.jsdelivr.net/gh/mohsenxpca/matches-data@main/img/ea_logo_dark_80.png" alt="أخبار ايجبتاوى"/>
+        <span>أخبار ايجبتاوى</span>
       </a>
-      <a href="/best-remote-jobs-egypt-2026/" class="story-card">
-        <div class="card-bg" style="background-image: url('https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_tV9pg3xQYR-RSROkd7RkRfB2-j6KpvpoEj1CPDR05NVymaJd_6CWfPrwa7qPpMF3Z-IUkKsrO1eu9MEeqgnZsOwdMg64GU563oocr5gfTYnDNmr1X0r9-PiXTXEjony7aQwhKMf7Op8HRS1H2Hbkv1beFvwGdb_a3SOiUWBE1HrUJ96t_FdOM4XOgrcyQ5yfkH_Qy6eQRx4hZzU1bsXa9h9GMH9Phe_FfGQrhWvwpBH1L1f-a39hLZ3-_GNTci5_fjg_Vmlw=s1600');"></div>
-        <div class="card-overlay">
-          <span class="card-tag">وظائف</span>
-          <h2 class="card-title">أفضل مواقع العمل عن بُعد للمصريين في 2026</h2>
-          <span class="card-date">2026-12-17</span>
-        </div>
-      </a>
-      <a href="/home-composting-guide-organic/" class="story-card">
-        <div class="card-bg" style="background-image: url('https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_tRVGH_s-pCA_ieLPKDztwFqhEvy-rrd8YUNVCAhGaOREol4ZxNWG8J1pEnaIXrK_k0rFVzKfX9ZPLT7YJ17fK4VRToT3cpAzCE7LPptwfSLF91GeEhSr3QyAebWKiX_q_HQK-hZdrXr7DKjNBp4dtwjh6KfxpaBuIbzAKds0IfaCdooUFoiWeqEehUVHHoyTGyv0Q3KgbXyuE61IecpZ39OWf6u6u7GPfbnBCvEFm3KbrxDa6b80INRoKencWNjrWtVz685zv3asEh5S3fnGvBX3HaeRI1-Js=s1600');"></div>
-        <div class="card-overlay">
-          <span class="card-tag">أخبار</span>
-          <h2 class="card-title">طرق تدوير مخلفات الطعام منزلياً لزرعك في 2026</h2>
-          <span class="card-date">2026-12-17</span>
-        </div>
-      </a>
-      <a href="/activate-digital-car-key-mobile-2026/" class="story-card">
-        <div class="card-bg" style="background-image: url('https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_uSgV1RsDkSOBRrZCi4xUBAn078-ifyxVTDdRhxJz27m_zo0vkL5MLC4skK6QROd9qjWCV9LjY4sOJTVBSpyKPOgbLotGevaN_FMMwAM4flrla4FWk0I1uXnK3EjueITWmQQlNEnNSik4Z6pYXiGpowdWmwTW9IQnxBEngzeQbleyNHMLUFEz9gfVKOOStIQlXw6e-6YyyIpk7Ds-VQ1OrublN84gz_rziAJSCX9YNF5S6RuQXNjgVW218qyFF63jnVk9LqtmMX_-KZGLqTtg=s1600');"></div>
-        <div class="card-overlay">
-          <span class="card-tag">اندرويد</span>
-          <h2 class="card-title">كيفية تفعيل ميزة المفتاح الرقمي لفتح سيارتك بالهاتف 2026</h2>
-          <span class="card-date">2026-12-17</span>
-        </div>
-      </a>
-      <a href="/insurance-funds-investment-growth-2026/" class="story-card">
-        <div class="card-bg" style="background-image: url('https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_ufhbtwFJwzvA95zyVO7DTxOHJ1D7PmjuJ0n21mUkXuA-Gy1ONKmrfOL5ITBbSkBXleO5vAJNnnI7Mgf0jtqerrufo26Yhh6AjUGbN8pGATSGlIoI1sS4uhwOYq7oLLRXAx4d8-oKV20LOh7YimWVH12h9zoMVL3SSO6SSmagvG7ITgcMhjFaZUHpldG7a5wgfBesvA3g=s1600');"></div>
-        <div class="card-overlay">
-          <span class="card-tag">اقتصاد</span>
-          <h2 class="card-title">9.9 مليار جنيه استثمارات صناديق التأمين الخاصة في 3 أشهر</h2>
-          <span class="card-date">2026-12-17</span>
-        </div>
-      </a>
-      <a href="/saudi-residency-renewal-guide-2027/" class="story-card">
-        <div class="card-bg" style="background-image: url('https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_uLlIsnbrlXPZZp1QdxVkik95YP_tYxR2GnWdFfFKFgLAFJTyxicSBizqCflUwClGJPaN6TIsxt0dypUeCAySBAqAVM7X0Hh9ZEgGGYsZm1UFzKuC5cbghCOrPO7rwE6gBMGEzHh2unnvPj0gGMoJgqgvSxObwViSobfjfbu86h7o9c_3nbm9q4iYQHOD6Zs4jfCjdfkA=s1600');"></div>
-        <div class="card-overlay">
-          <span class="card-tag">خدمات</span>
-          <h2 class="card-title">خطوات الاستعلام وتجديد الإقامة للمصريين بالسعودية 2027</h2>
-          <span class="card-date">2026-12-17</span>
-        </div>
-      </a>
-      <a href="/profit-from-print-on-demand-2026/" class="story-card">
-        <div class="card-bg" style="background-image: url('https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_va_FbX3BUROUO07vOV98XztYajpdVknYKym5UKALq-hiZWwtxstQavtZo4wuT4z4RQ_Lyj_qTMwN5Yvm2eMzM-ui9ESiHdv-pT4k7-yDBAIle6M3CcL5pNkZ5BhxILPVkzY9ATqUWp4twgFfbkjtdPbx7v1wpTEWOf-4E6pSHaR42Js4hRRS9oSJZAH9Fhy8Io06nEPpeDnrd5HzYS9_SmBmFo5G2e7B85pfjJw5K2sbLYR_TfBu7_sNfg-H61sz4U5ZwvC4Ab_Vxe=s1600');"></div>
-        <div class="card-overlay">
-          <span class="card-tag">الربح</span>
-          <h2 class="card-title">الربح من الطباعة عند الطلب 2026: دليلك لبدء مشروعك بدون رأس مال</h2>
-          <span class="card-date">2026-12-17</span>
-        </div>
-      </a>
-      <a href="/masry-ghazl-mahalla-match-result/" class="story-card">
-        <div class="card-bg" style="background-image: url('https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_u4GYn-Q5aYkOjNzuDLcYbWb0kjDNhr_BE1hbs7y4_TvXFIT3mtTOUdP4k90NoQrLBZHZh0BCybqG-kw2zUUkIaOTFH8jzSPmUstmHQsQomdDobyeU89iQMIJ4yBmPnc4W1NUwzyO9Eh0nnCHvlqbzcS_OOCdqAvzqtJC1qfse7h3EtjqhAODHOUvo=s1600');"></div>
-        <div class="card-overlay">
-          <span class="card-tag">أخبار الكورة</span>
-          <h2 class="card-title">نتيجة مباراة المصري وغزل المحلة 2-2 في الدوري المصري</h2>
-          <span class="card-date">2026-12-17</span>
-        </div>
-      </a>
-      <a href="/can-your-phone-detect-lies/" class="story-card">
-        <div class="card-bg" style="background-image: url('https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_vZ5Qr7Xgpg4EhFqbk8DzBJL_6ZUrmcFV5pZqbF9G2lHa8ljs4vGw33gs9kuwmTG9vuEzAgJBq1e-9p1xikSBu_no3TW_WHqQC8yGjYoSKFHbgGA4VnGOtn2SMzs6ZMTvi1cH7X_RN1m_22QkIYz1lfdLvtJD4UkkchSWvWvGIzqeBPcXRdRLBKtQ=s1600');"></div>
-        <div class="card-overlay">
-          <span class="card-tag">الذكاء الاصطناعى</span>
-          <h2 class="card-title">هل يستطيع هاتفك الذكي معرفة أنك تكذب؟.. تقنيات تحليل السلوك</h2>
-          <span class="card-date">2026-12-17</span>
-        </div>
-      </a>
-      <a href="/what-happens-to-whatsapp-messages-when/" class="story-card">
-        <div class="card-bg" style="background-image: url('https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_sSPYtfk6ArxiDju8mBnhlyxbQ0JNYYVvnM3Jp90bpv76byiSajKkLoICU9Y8XFMun16CiJJ0hAkFM9Ci-JP07XskmymdLN2U_6rWoBEuYbpRgA0dPYrme94wkE-fHwAAO_UU2FrWI2fhybNmFYc69hS6rxhUtonKUcloRIQNPY0gf4Vo8ez_w=s1600');"></div>
-        <div class="card-overlay">
-          <span class="card-tag">تطبيقات</span>
-          <h2 class="card-title">ماذا يحدث لرسائلك عند حذف واتساب؟.. تفاصيل مهمة</h2>
-          <span class="card-date">2026-12-17</span>
-        </div>
-      </a>
-      <a href="/automate-phone-tasks-smart-routines-2026/" class="story-card">
-        <div class="card-bg" style="background-image: url('https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_v6zoYmKcUGVdiw8T5530GD4gFdcx6PLom1BVbR0ABYjeGwFnbyi1ZHcM-Fv2ytZY-sw6vHvgrbDSYBGAklwRc2w0ZeLme-AVksAKvqB8_ERxoSz4EO_-V2mdg0_tA5HmwHsn2ARXzgmTbxQberWuQBKm0Zl6Mwct8H_yp83mMj0lXhE6Kw_LOv3-ezDLfQsxEf46s8eufnL3pnFKAXwgvkkwI7-91jGVuoX3Hdt1JDRxPRDQ-bM5VDhwyHea8uIjh0RvSCO_Yln731WWEyv8FYVxfJ=s1600');"></div>
-        <div class="card-overlay">
-          <span class="card-tag">اندرويد</span>
-          <h2 class="card-title">كيف تبرمج هاتفك للقيام بمهام تلقائية؟ دليل الروتين الذكي 2026</h2>
-          <span class="card-date">2026-12-16</span>
-        </div>
-      </a>
-      <a href="/best-offline-android-games-2026/" class="story-card">
-        <div class="card-bg" style="background-image: url('https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_sZq6Rkyd8LTsXpxZxE41Rm9PMCrwg8-VOxEw651PKy4KxfmZ7PeA-r3HeqRd7u5BFuIIyTEK-QTKC1XXwZQ-Xdo67tzE4F6t8NA2Eb7eWGTykR7qpEM-eEKvf9Je60FRoHfmg0MWCnhbPJW0LW8D8pnyr1WfMU1uiIeRUK7qSSWvAs2V0zpMcwH3G20EOS4j3SGxNDklTrv5ClyUc4dWYgOa0bDUBNfCb-jD26x2r3hKkI-uuxJ8-a18Wv2rLFgWZYFoRFdG5N2Jll=s1600');"></div>
-        <div class="card-overlay">
-          <span class="card-tag">ألعاب</span>
-          <h2 class="card-title">أفضل ألعاب أندرويد بدون نت 2026 بحجم خفيف وجرافيك قوي من جوجل بلاي</h2>
-          <span class="card-date">2026-12-16</span>
-        </div>
-      </a>
-      <a href="/free-up-phone-storage-2026/" class="story-card">
-        <div class="card-bg" style="background-image: url('https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_v6f6bRk96Zca6ZbEZV2tPAPysBytIbyiCLcAf03jz3rO6aMeaRizLWgJVv-yizfSmmQJULtw76C8YbUCkSqxMgqcjqbuzS2ylVrJv_nIMZs-oB5hE_OKWEs1fIVq_PLHVem9AAbtlwfl2amjDK9LQMz8h04P6S-HikRcNSv6xxQsRZulyXoFdlcQnoFTVPUgs-j_FKEJuskFy0DEt1Z8NLTaJYVsZaxQMVp2YEiwRwgwmRMfGHdM97BdvtnxFanLkKqB3G=s1600');"></div>
-        <div class="card-overlay">
-          <span class="card-tag">تقنية</span>
-          <h2 class="card-title">إخلاء مساحة الهاتف بدون حذف الصور 2026: أسرار ذكية لاستعادة هاتفك</h2>
-          <span class="card-date">2026-12-16</span>
-        </div>
-      </a>
-      <a href="/smart-online-shopping-tips-egypt-2026/" class="story-card">
-        <div class="card-bg" style="background-image: url('https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_tL2AGfl2m-ctXWIt8t4yc9NF6voF7zgcsbZeuY69c51ejA3dogYGG5y0LexJqhNlqUb0JfbOadjAeECyfc9pZIzF33tsvBRoE3TmCTbEPz7Vs-FQsl3LRMhKbUNudpEhiy-05FepMxKpXQR8Y3odibIYmj6fVQB5abMJNLcmJ6UAnDXVQ1ZuCrwfRoUzzJ4jQrdQkgwIqZNEFDDasY5pQoWpKrp2S_rzQAs9SoStas_CvzZ-htl-F0QUzWo71jR7egJY1w-JD-dYfM9xB36jQ=s1600');"></div>
-        <div class="card-overlay">
-          <span class="card-tag">منوعات</span>
-          <h2 class="card-title">التسوق الأونلاين الذكي في مصر 2026: كيف تقارن الأسعار وتتجنب المنتجات</h2>
-          <span class="card-date">2026-12-16</span>
-        </div>
-      </a>
-      <a href="/ahmed-rostom-fintech-tourism-egypt/" class="story-card">
-        <div class="card-bg" style="background-image: url('https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_uWoUvGo_XGFYUcwKBYixpNGDwXTs4Jxx5QVkZgRZWwLw5q6wXsKPEXdUPQBrZ49a6yYMmz5T6TRd-yZfi7kH5nopn2s7q_PIsvcFTfv_gQWtD0RFXBgdt96Ixx8DBdDlMZkNrMVNKDKn2EhAqyIb6liBhQz1v6tOU8aIqsLudIVKMfrBo2H3eZhZtIJT-P0CbmStIJmHExjNSvbtMbTw=s1600');"></div>
-        <div class="card-overlay">
-          <span class="card-tag">اقتصاد</span>
-          <h2 class="card-title">أحمد رستم: التكنولوجيا المالية تدعم عوائد السياحة المصرية</h2>
-          <span class="card-date">2026-12-16</span>
-        </div>
-      </a>
-  </div>
-  <div class="footer">
-    <p>جميع الحقوق محفوظة &copy; 2026 <a href="https://www.egyptaway.com/">ايجبتاوى</a></p>
-  </div>
+      <nav class="nav-links">
+        <a href="https://www.egyptaway.com/">الموقع الرئيسي</a>
+        <a href="https://www.egyptaway.com/p/matches-today.html">مباريات اليوم</a>
+        <a href="https://www.egyptaway.com/p/gold-prices-egypt.html">أسعار الذهب</a>
+        <a href="https://www.egyptaway.com/p/currency-prices-egypt.html">سعر الدولار</a>
+        <a href="https://www.egyptaway.com/p/mobile-prices-egypt.html">أسعار الهواتف</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="ad-box">
+      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-4492907070980138" data-ad-slot="8819678690" data-ad-format="auto" data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle=window.adsbygoogle||[]).push({});</script>
+    </div>
+
+    <div class="tabs" id="tabs"><button class="tab active" data-cat="الكل">الكل</button><button class="tab" data-cat="رياضة">رياضة</button><button class="tab" data-cat="خدمات">خدمات</button><button class="tab" data-cat="اقتصاد">اقتصاد</button><button class="tab" data-cat="هواتف">هواتف</button><button class="tab" data-cat="تقنية">تقنية</button><button class="tab" data-cat="ألعاب">ألعاب</button><button class="tab" data-cat="الربح">الربح</button><button class="tab" data-cat="منوعات">منوعات</button></div>
+
+    <section class="grid" id="grid">
+      <article class="card" data-cats="ألعاب"><a class="thumb" href="https://www.egyptaway.com/2026/12/protect-pubg-freefire-roblox-accounts.html" rel="noopener"><img src="https://wsrv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmohsenxpca%2Fmatches-data%2Fmain%2Fimg%2Fcb-protect-pubg-freefire-roblox-accounts-2026.jpg&amp;amp;w=1200&amp;amp;output=webp&amp;amp;q=85" alt="كيف تحمي حسابات ببجي وفري فاير وروبلوكس من السرقة 2026؟" loading="eager" width="640" height="360"/><span class="badge">ألعاب</span></a><div class="body"><h2><a href="https://www.egyptaway.com/2026/12/protect-pubg-freefire-roblox-accounts.html" rel="noopener">كيف تحمي حسابات ببجي وفري فاير وروبلوكس من السرقة 2026؟</a></h2><p>في عالم الألعاب الرقمية المتطور لعام 2026، أصبحت حسابات الألعاب في منصات شهيرة مثل ببجي موبايل، وفري فاير، وروبلوكس، كنزاً ثميناً يطمع ...</p><div class="meta"><span>2026-12-17</span><a class="more" href="https://www.egyptaway.com/2026/12/protect-pubg-freefire-roblox-accounts.html" rel="noopener">اقرأ التفاصيل ←</a></div></div></article>
+<article class="card" data-cats="منوعات"><a class="thumb" href="https://www.egyptaway.com/2026/12/improve-sleep-quality-guide-2026.html" rel="noopener"><img src="https://wsrv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmohsenxpca%2Fmatches-data%2Fmain%2Fimg%2Fcb-improve-sleep-quality-guide-2026.jpg&amp;amp;w=1200&amp;amp;output=webp&amp;amp;q=85" alt="أفضل طرق تحسين جودة النوم لعام 2026: دليل صحي عملي" loading="eager" width="640" height="360"/><span class="badge">منوعات</span></a><div class="body"><h2><a href="https://www.egyptaway.com/2026/12/improve-sleep-quality-guide-2026.html" rel="noopener">أفضل طرق تحسين جودة النوم لعام 2026: دليل صحي عملي</a></h2><p>يواجه الكثير من الناس صعوبة بالغة في الحصول على قسط كافٍ من الراحة الليلية، مما يؤثر بشكل مباشر على الإنتاجية والمزاج العام طوال اليوم....</p><div class="meta"><span>2026-12-17</span><a class="more" href="https://www.egyptaway.com/2026/12/improve-sleep-quality-guide-2026.html" rel="noopener">اقرأ التفاصيل ←</a></div></div></article>
+<article class="card" data-cats="وظائف"><a class="thumb" href="https://www.egyptaway.com/2026/12/best-remote-jobs-egypt-2026.html" rel="noopener"><img src="https://wsrv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmohsenxpca%2Fmatches-data%2Fmain%2Fimg%2Fcb-best-remote-jobs-egypt-2026.jpg&amp;amp;w=1200&amp;amp;output=webp&amp;amp;q=85" alt="أفضل مواقع العمل عن بُعد للمصريين في 2026" loading="eager" width="640" height="360"/><span class="badge">وظائف</span></a><div class="body"><h2><a href="https://www.egyptaway.com/2026/12/best-remote-jobs-egypt-2026.html" rel="noopener">أفضل مواقع العمل عن بُعد للمصريين في 2026</a></h2><p>شهد عام 2026 تحولاً جذرياً في سوق العمل المصري، حيث أصبح العمل عن بُعد ليس مجرد خيار مؤقت، بل استراتيجية مهنية يعتمد عليها آلاف الشباب ...</p><div class="meta"><span>2026-12-17</span><a class="more" href="https://www.egyptaway.com/2026/12/best-remote-jobs-egypt-2026.html" rel="noopener">اقرأ التفاصيل ←</a></div></div></article>
+<article class="card" data-cats="أخبار"><a class="thumb" href="https://www.egyptaway.com/2026/12/home-composting-guide-organic.html" rel="noopener"><img src="https://wsrv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmohsenxpca%2Fmatches-data%2Fmain%2Fimg%2Fcb-home-composting-guide-organic-fertilizer-2026.jpg&amp;amp;w=1200&amp;amp;output=webp&amp;amp;q=85" alt="طرق تدوير مخلفات الطعام منزلياً لزرعك في 2026" loading="lazy" width="640" height="360"/><span class="badge">أخبار</span></a><div class="body"><h2><a href="https://www.egyptaway.com/2026/12/home-composting-guide-organic.html" rel="noopener">طرق تدوير مخلفات الطعام منزلياً لزرعك في 2026</a></h2><p>تعتبر عملية تدوير مخلفات الطعام منزلياً واحدة من أهم الخطوات المستدامة التي يتبناها الكثيرون في عام 2026 للحفاظ على البيئة وتقليل حجم ا...</p><div class="meta"><span>2026-12-17</span><a class="more" href="https://www.egyptaway.com/2026/12/home-composting-guide-organic.html" rel="noopener">اقرأ التفاصيل ←</a></div></div></article>
+<article class="card" data-cats="اندرويد|شروحات"><a class="thumb" href="https://www.egyptaway.com/2026/12/activate-digital-car-key-mobile-2026.html" rel="noopener"><img src="https://wsrv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmohsenxpca%2Fmatches-data%2Fmain%2Fimg%2Fcb-activate-digital-car-key-mobile-2026.jpg&amp;amp;w=1200&amp;amp;output=webp&amp;amp;q=85" alt="كيفية تفعيل ميزة المفتاح الرقمي لفتح سيارتك بالهاتف 2026" loading="lazy" width="640" height="360"/><span class="badge">اندرويد</span></a><div class="body"><h2><a href="https://www.egyptaway.com/2026/12/activate-digital-car-key-mobile-2026.html" rel="noopener">كيفية تفعيل ميزة المفتاح الرقمي لفتح سيارتك بالهاتف 2026</a></h2><p>مرحباً بك عزيزي القارئ في موقع «ايجبتاوى»، حيث نقدم لك دائماً أحدث الشروحات التقنية التي تسهل حياتك اليومية وتواكب تطورات العصر الحديث ...</p><div class="meta"><span>2026-12-17</span><a class="more" href="https://www.egyptaway.com/2026/12/activate-digital-car-key-mobile-2026.html" rel="noopener">اقرأ التفاصيل ←</a></div></div></article>
+<article class="card" data-cats="اقتصاد"><a class="thumb" href="https://www.egyptaway.com/2026/12/insurance-funds-investment-growth-2026.html" rel="noopener"><img src="https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&amp;amp;cs=tinysrgb&amp;amp;w=1200&amp;amp;h=675&amp;amp;fit=crop" alt="9.9 مليار جنيه استثمارات صناديق التأمين الخاصة في 3 أشهر" loading="lazy" width="640" height="360"/><span class="badge">اقتصاد</span></a><div class="body"><h2><a href="https://www.egyptaway.com/2026/12/insurance-funds-investment-growth-2026.html" rel="noopener">9.9 مليار جنيه استثمارات صناديق التأمين الخاصة في 3 أشهر</a></h2><p>🔄 آخر تحديث: 2026-12-17 استطلاع وتصويت شارك برأيك: ما تقييمك لهذه القرارات والتحديثات الأخيرة؟ تصويت تفاعلي.. اختر تقييمك لمعرفة نتائج ...</p><div class="meta"><span>2026-12-17</span><a class="more" href="https://www.egyptaway.com/2026/12/insurance-funds-investment-growth-2026.html" rel="noopener">اقرأ التفاصيل ←</a></div></div></article>
+<div class="ad-box mid-ad"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-4492907070980138" data-ad-slot="8819678690" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>
+<article class="card" data-cats="خدمات"><a class="thumb" href="https://www.egyptaway.com/2026/12/saudi-residency-renewal-guide-2027.html" rel="noopener"><img src="https://images.pexels.com/photos/3184339/pexels-photo-3184339.jpeg?auto=compress&amp;amp;cs=tinysrgb&amp;amp;w=1200&amp;amp;h=675&amp;amp;fit=crop" alt="خطوات الاستعلام وتجديد الإقامة للمصريين بالسعودية 2027" loading="lazy" width="640" height="360"/><span class="badge">خدمات</span></a><div class="body"><h2><a href="https://www.egyptaway.com/2026/12/saudi-residency-renewal-guide-2027.html" rel="noopener">خطوات الاستعلام وتجديد الإقامة للمصريين بالسعودية 2027</a></h2><p>🔄 آخر تحديث: 2026-12-17 استطلاع وتصويت شارك برأيك: ما تقييمك لهذه القرارات والتحديثات الأخيرة؟ تصويت تفاعلي.. اختر تقييمك لمعرفة نتائج ...</p><div class="meta"><span>2026-12-17</span><a class="more" href="https://www.egyptaway.com/2026/12/saudi-residency-renewal-guide-2027.html" rel="noopener">اقرأ التفاصيل ←</a></div></div></article>
+<article class="card" data-cats="الربح"><a class="thumb" href="https://www.egyptaway.com/2026/12/profit-from-print-on-demand-2026.html" rel="noopener"><img src="https://wsrv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmohsenxpca%2Fmatches-data%2Fmain%2Fimg%2Fcb-profit-from-print-on-demand-2026.jpg&amp;amp;w=1200&amp;amp;output=webp&amp;amp;q=85" alt="الربح من الطباعة عند الطلب 2026: دليلك لبدء مشروعك بدون رأس مال" loading="lazy" width="640" height="360"/><span class="badge">الربح</span></a><div class="body"><h2><a href="https://www.egyptaway.com/2026/12/profit-from-print-on-demand-2026.html" rel="noopener">الربح من الطباعة عند الطلب 2026: دليلك لبدء مشروعك بدون رأس مال</a></h2><p>في عالم التجارة الإلكترونية المتطور لعام 2026، أصبح البحث عن مصادر دخل إضافية أمراً ضرورياً للكثيرين، وتبرز «الطباعة عند الطلب» (Print ...</p><div class="meta"><span>2026-12-17</span><a class="more" href="https://www.egyptaway.com/2026/12/profit-from-print-on-demand-2026.html" rel="noopener">اقرأ التفاصيل ←</a></div></div></article>
+<article class="card" data-cats="أخبار الكورة|رياضة"><a class="thumb" href="https://www.egyptaway.com/2026/12/masry-ghazl-mahalla-match-result.html" rel="noopener"><img src="https://raw.githubusercontent.com/mohsenxpca/matches-data/main/img/masry-ghazl-mahalla-match-result.jpg" alt="نتيجة مباراة المصري وغزل المحلة 2-2 في الدوري المصري" loading="lazy" width="640" height="360"/><span class="badge">أخبار الكورة</span></a><div class="body"><h2><a href="https://www.egyptaway.com/2026/12/masry-ghazl-mahalla-match-result.html" rel="noopener">نتيجة مباراة المصري وغزل المحلة 2-2 في الدوري المصري</a></h2><p>📌 أبرز النقاط في 30 ثانية انتهت المباراة بالتعادل الإيجابي بنتيجة يحتل المصري المركز 11 برصيد 14 المباراة القادمة للمصري ستكون أمام الج...</p><div class="meta"><span>2026-12-17</span><a class="more" href="https://www.egyptaway.com/2026/12/masry-ghazl-mahalla-match-result.html" rel="noopener">اقرأ التفاصيل ←</a></div></div></article>
+<article class="card" data-cats="الذكاء الاصطناعى|تقنية"><a class="thumb" href="https://www.egyptaway.com/2026/12/can-your-phone-detect-lies.html" rel="noopener"><img src="https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_vZ5Qr7Xgpg4EhFqbk8DzBJL_6ZUrmcFV5pZqbF9G2lHa8ljs4vGw33gs9kuwmTG9vuEzAgJBq1e-9p1xikSBu_no3TW_WHqQC8yGjYoSKFHbgGA4VnGOtn2SMzs6ZMTvi1cH7X_RN1m_22QkIYz1lfdLvtJD4UkkchSWvWvGIzqeBPcXRdRLBKtQ=s1600" alt="هل يستطيع هاتفك الذكي معرفة أنك تكذب؟.. تقنيات تحليل السلوك" loading="lazy" width="640" height="360"/><span class="badge">الذكاء الاصطناعى</span></a><div class="body"><h2><a href="https://www.egyptaway.com/2026/12/can-your-phone-detect-lies.html" rel="noopener">هل يستطيع هاتفك الذكي معرفة أنك تكذب؟.. تقنيات تحليل السلوك</a></h2><p>⚡ الخلاصة في سطرين تعرف على حقيقة قدرة الهواتف الذكية والذكاء الاصطناعي على اكتشاف الكذب من خلال تحليل سلوك المستخدم وطريقة الكتابة واس...</p><div class="meta"><span>2026-12-17</span><a class="more" href="https://www.egyptaway.com/2026/12/can-your-phone-detect-lies.html" rel="noopener">اقرأ التفاصيل ←</a></div></div></article>
+<article class="card" data-cats="تطبيقات"><a class="thumb" href="https://www.egyptaway.com/2026/12/what-happens-to-whatsapp-messages-when.html" rel="noopener"><img src="https://wsrv.nl/?url=https%3A//img.youm7.com/xlarge/20261214103106316_181.jpg&amp;amp;w=1200&amp;amp;output=webp&amp;amp;q=80" alt="ماذا يحدث لرسائلك عند حذف واتساب؟.. تفاصيل مهمة" loading="lazy" width="640" height="360"/><span class="badge">تطبيقات</span></a><div class="body"><h2><a href="https://www.egyptaway.com/2026/12/what-happens-to-whatsapp-messages-when.html" rel="noopener">ماذا يحدث لرسائلك عند حذف واتساب؟.. تفاصيل مهمة</a></h2><p>⚡ الخلاصة في سطرين تعرف على مصير رسائلك ومحادثاتك الخاصة عند حذف تطبيق واتساب من هاتفك، والفرق الأساسي بين حذف التطبيق وحذف الحساب والن...</p><div class="meta"><span>2026-12-17</span><a class="more" href="https://www.egyptaway.com/2026/12/what-happens-to-whatsapp-messages-when.html" rel="noopener">اقرأ التفاصيل ←</a></div></div></article>
+<article class="card" data-cats="اندرويد|هواتف"><a class="thumb" href="https://www.egyptaway.com/2026/12/automate-phone-tasks-smart-routines-2026.html" rel="noopener"><img src="https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_v6zoYmKcUGVdiw8T5530GD4gFdcx6PLom1BVbR0ABYjeGwFnbyi1ZHcM-Fv2ytZY-sw6vHvgrbDSYBGAklwRc2w0ZeLme-AVksAKvqB8_ERxoSz4EO_-V2mdg0_tA5HmwHsn2ARXzgmTbxQberWuQBKm0Zl6Mwct8H_yp83mMj0lXhE6Kw_LOv3-ezDLfQsxEf46s8eufnL3pnFKAXwgvkkwI7-91jGVuoX3Hdt1JDRxPRDQ-bM5VDhwyHea8uIjh0RvSCO_Yln731WWEyv8FYVxfJ=s1600" alt="كيف تبرمج هاتفك للقيام بمهام تلقائية؟ دليل الروتين الذكي 2026" loading="lazy" width="640" height="360"/><span class="badge">اندرويد</span></a><div class="body"><h2><a href="https://www.egyptaway.com/2026/12/automate-phone-tasks-smart-routines-2026.html" rel="noopener">كيف تبرمج هاتفك للقيام بمهام تلقائية؟ دليل الروتين الذكي 2026</a></h2><p>في عام 2026، لم يعد الهاتف مجرد جهاز للاتصال أو التصفح، بل أصبح مساعداً شخصياً ذكياً قادراً على إدارة تفاصيل حياتك اليومية دون تدخلك. ه...</p><div class="meta"><span>2026-12-16</span><a class="more" href="https://www.egyptaway.com/2026/12/automate-phone-tasks-smart-routines-2026.html" rel="noopener">اقرأ التفاصيل ←</a></div></div></article>
+<article class="card" data-cats="ألعاب|اندرويد"><a class="thumb" href="https://www.egyptaway.com/2026/12/best-offline-android-games-2026.html" rel="noopener"><img src="https://wsrv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmohsenxpca%2Fmatches-data%2Fmain%2Fimg%2Fcb-best-offline-android-games-2026.jpg&amp;amp;w=1200&amp;amp;output=webp&amp;amp;q=85" alt="أفضل ألعاب أندرويد بدون نت 2026 بحجم خفيف وجرافيك قوي من جوجل بلاي" loading="lazy" width="640" height="360"/><span class="badge">ألعاب</span></a><div class="body"><h2><a href="https://www.egyptaway.com/2026/12/best-offline-android-games-2026.html" rel="noopener">أفضل ألعاب أندرويد بدون نت 2026 بحجم خفيف وجرافيك قوي من جوجل بلاي</a></h2><p>في عام 2026، أصبح البحث عن ألعاب أندرويد لا تتطلب اتصالاً بالإنترنت أمراً ضرورياً للكثير من المستخدمين، سواء كنت في رحلة سفر طويلة، أو ...</p><div class="meta"><span>2026-12-16</span><a class="more" href="https://www.egyptaway.com/2026/12/best-offline-android-games-2026.html" rel="noopener">اقرأ التفاصيل ←</a></div></div></article>
+<article class="card" data-cats="تقنية"><a class="thumb" href="https://www.egyptaway.com/2026/12/free-up-phone-storage-2026.html" rel="noopener"><img src="https://wsrv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmohsenxpca%2Fmatches-data%2Fmain%2Fimg%2Fcb-free-up-phone-storage-2026.jpg&amp;amp;w=1200&amp;amp;output=webp&amp;amp;q=85" alt="إخلاء مساحة الهاتف بدون حذف الصور 2026: أسرار ذكية لاستعادة هاتفك" loading="lazy" width="640" height="360"/><span class="badge">تقنية</span></a><div class="body"><h2><a href="https://www.egyptaway.com/2026/12/free-up-phone-storage-2026.html" rel="noopener">إخلاء مساحة الهاتف بدون حذف الصور 2026: أسرار ذكية لاستعادة هاتفك</a></h2><p>في عام 2026، أصبحت الهواتف الذكية جزءاً لا يتجزأ من حياتنا اليومية، حيث نعتمد عليها في العمل، الترفيه، وتوثيق ذكرياتنا عبر الصور والفيد...</p><div class="meta"><span>2026-12-16</span><a class="more" href="https://www.egyptaway.com/2026/12/free-up-phone-storage-2026.html" rel="noopener">اقرأ التفاصيل ←</a></div></div></article>
+<article class="card" data-cats="منوعات"><a class="thumb" href="https://www.egyptaway.com/2026/12/smart-online-shopping-tips-egypt-2026.html" rel="noopener"><img src="https://wsrv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmohsenxpca%2Fmatches-data%2Fmain%2Fimg%2Fcb-smart-online-shopping-tips-egypt-2026.jpg&amp;amp;w=1200&amp;amp;output=webp&amp;amp;q=85" alt="التسوق الأونلاين الذكي في مصر 2026: كيف تقارن الأسعار وتتجنب المنتجات" loading="lazy" width="640" height="360"/><span class="badge">منوعات</span></a><div class="body"><h2><a href="https://www.egyptaway.com/2026/12/smart-online-shopping-tips-egypt-2026.html" rel="noopener">التسوق الأونلاين الذكي في مصر 2026: كيف تقارن الأسعار وتتجنب المنتجات</a></h2><p>شهد قطاع التجارة الإلكترونية في مصر تطوراً ملحوظاً مع دخول عام 2026، مما جعل عملية الشراء عبر الإنترنت خياراً يومياً لا غنى عنه للكثيري...</p><div class="meta"><span>2026-12-16</span><a class="more" href="https://www.egyptaway.com/2026/12/smart-online-shopping-tips-egypt-2026.html" rel="noopener">اقرأ التفاصيل ←</a></div></div></article>
+<article class="card" data-cats="اقتصاد"><a class="thumb" href="https://www.egyptaway.com/2026/12/ahmed-rostom-fintech-tourism-egypt.html" rel="noopener"><img src="https://wsrv.nl/?url=https%3A//media.elbalad.news/2026/12/large/6781977767047202612161132553255.jpg&amp;amp;w=1200&amp;amp;output=webp&amp;amp;q=80" alt="أحمد رستم: التكنولوجيا المالية تدعم عوائد السياحة المصرية" loading="lazy" width="640" height="360"/><span class="badge">اقتصاد</span></a><div class="body"><h2><a href="https://www.egyptaway.com/2026/12/ahmed-rostom-fintech-tourism-egypt.html" rel="noopener">أحمد رستم: التكنولوجيا المالية تدعم عوائد السياحة المصرية</a></h2><p>⚡ الخلاصة في سطرين أكد الدكتور أحمد رستم وزير التخطيط أن التكنولوجيا المالية ومنصات الدفع الإلكتروني ركيزة أساسية لتعظيم العوائد الاقتص...</p><div class="meta"><span>2026-12-16</span><a class="more" href="https://www.egyptaway.com/2026/12/ahmed-rostom-fintech-tourism-egypt.html" rel="noopener">اقرأ التفاصيل ←</a></div></div></article>
+<article class="card" data-cats="الذكاء الاصطناعى|وظائف"><a class="thumb" href="https://www.egyptaway.com/2026/12/job-interview-questions-answers-guide.html" rel="noopener"><img src="https://wsrv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmohsenxpca%2Fmatches-data%2Fmain%2Fimg%2Fcb-job-interview-questions-answers-guide-2026.jpg&amp;amp;w=1200&amp;amp;output=webp&amp;amp;q=85" alt="أهم أسئلة مقابلات العمل وإجاباتها الاحترافية 2026" loading="lazy" width="640" height="360"/><span class="badge">الذكاء الاصطناعى</span></a><div class="body"><h2><a href="https://www.egyptaway.com/2026/12/job-interview-questions-answers-guide.html" rel="noopener">أهم أسئلة مقابلات العمل وإجاباتها الاحترافية 2026</a></h2><p>تعتبر مقابلات العمل المحطة الأهم والأكثر تحدياً في رحلة البحث عن وظيفة الأحلام لكل شابري وباحث عن عمل في مصر والعالم العربي لعام 2026. ...</p><div class="meta"><span>2026-12-16</span><a class="more" href="https://www.egyptaway.com/2026/12/job-interview-questions-answers-guide.html" rel="noopener">اقرأ التفاصيل ←</a></div></div></article>
+<article class="card" data-cats="أخبار الكورة|رياضة"><a class="thumb" href="https://www.egyptaway.com/2026/12/manchester-city-bradford-city-result.html" rel="noopener"><img src="https://raw.githubusercontent.com/mohsenxpca/matches-data/main/img/manchester-city-bradford-city-result.jpg" alt="نتيجة مباراة مانشستر سيتي وبرادفورد سيتي 5-0 في كأس كاراباو" loading="lazy" width="640" height="360"/><span class="badge">أخبار الكورة</span></a><div class="body"><h2><a href="https://www.egyptaway.com/2026/12/manchester-city-bradford-city-result.html" rel="noopener">نتيجة مباراة مانشستر سيتي وبرادفورد سيتي 5-0 في كأس كاراباو</a></h2><p>📌 أبرز النقاط في 30 ثانية انتهت المباراة بفوز مانشستر سيتي بنتيجة 5-0 على برادفورد مباريات ربع النهائي من بطولة كأس يوم 2026-12-19 السا...</p><div class="meta"><span>2026-12-16</span><a class="more" href="https://www.egyptaway.com/2026/12/manchester-city-bradford-city-result.html" rel="noopener">اقرأ التفاصيل ←</a></div></div></article>
+<article class="card" data-cats="شروحات"><a class="thumb" href="https://www.egyptaway.com/2026/12/whatsapp-google-drive-backup-guide-2026.html" rel="noopener"><img src="https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_tMH8aubCy_qSUVZnYJvvfaf7wXIdUyc1Gmm0OrGVSRp3F74MHGTdfWioBJDqVOtMyeZyPwh5jDgLcABH5k8S7WFT7elYzGfnEYZtQA-VfM_1VK2pDeDGppWD_qY-FznfHHnw0zbywD9mb2-t_jw-Jr8lsdRbobvgWF1D6jmR1LGDFV6tKUKufDkHPq1bYHEsJ1V1rbmDG4iuaXewD58lKCdT9vT4tIjZfjLbXPAK1JklaQlHGF_zbJFHM-bX-mnDDHl68M4JRe9RoPYBgvsxo_3Ws=s1600" alt="شرح النسخ الاحتياطي لواتساب على جوجل درايف 2026 (دليل ذكي)" loading="lazy" width="640" height="360"/><span class="badge">شروحات</span></a><div class="body"><h2><a href="https://www.egyptaway.com/2026/12/whatsapp-google-drive-backup-guide-2026.html" rel="noopener">شرح النسخ الاحتياطي لواتساب على جوجل درايف 2026 (دليل ذكي)</a></h2><p>في عصرنا الرقمي الحالي، أصبحت محادثات واتساب بمثابة أرشيف شخصي ومهني لا يقدر بثمن. مع حلول عام 2026، ومع تزايد الاعتماد على تطبيق واتسا...</p><div class="meta"><span>2026-12-16</span><a class="more" href="https://www.egyptaway.com/2026/12/whatsapp-google-drive-backup-guide-2026.html" rel="noopener">اقرأ التفاصيل ←</a></div></div></article>
+<article class="card" data-cats="شحن الألعاب"><a class="thumb" href="https://www.egyptaway.com/2026/12/using-virtual-cards-for-game-topup.html" rel="noopener"><img src="https://wsrv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmohsenxpca%2Fmatches-data%2Fmain%2Fimg%2Fcb-using-virtual-cards-for-game-topup.jpg&amp;amp;w=1200&amp;amp;output=webp&amp;amp;q=85" alt="دليلك الشامل لاستخدام البطاقات الافتراضية لشحن الألعاب 2026" loading="lazy" width="640" height="360"/><span class="badge">شحن الألعاب</span></a><div class="body"><h2><a href="https://www.egyptaway.com/2026/12/using-virtual-cards-for-game-topup.html" rel="noopener">دليلك الشامل لاستخدام البطاقات الافتراضية لشحن الألعاب 2026</a></h2><p>في عالم الألعاب الرقمية المتسارع لعام 2026، أصبح تأمين عمليات الشراء داخل الألعاب أولوية قصوى لكل جيمر يرغب في الحفاظ على خصوصية بيانات...</p><div class="meta"><span>2026-12-16</span><a class="more" href="https://www.egyptaway.com/2026/12/using-virtual-cards-for-game-topup.html" rel="noopener">اقرأ التفاصيل ←</a></div></div></article>
+<article class="card" data-cats="تطبيقات"><a class="thumb" href="https://www.egyptaway.com/2026/12/smart-home-integration-guide-2026.html" rel="noopener"><img src="https://wsrv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmohsenxpca%2Fmatches-data%2Fmain%2Fimg%2Fcb-smart-home-integration-guide-2026.jpg&amp;amp;w=1200&amp;amp;output=webp&amp;amp;q=85" alt="دليلك الشامل لربط أجهزة المنزل الذكي في تطبيق واحد لعام 2026" loading="lazy" width="640" height="360"/><span class="badge">تطبيقات</span></a><div class="body"><h2><a href="https://www.egyptaway.com/2026/12/smart-home-integration-guide-2026.html" rel="noopener">دليلك الشامل لربط أجهزة المنزل الذكي في تطبيق واحد لعام 2026</a></h2><p>في عام 2026، لم يعد المنزل الذكي مجرد رفاهية تقنية، بل أصبح جزءاً أساسياً من حياتنا اليومية يهدف إلى توفير الوقت والجهد والطاقة. ومع تع...</p><div class="meta"><span>2026-12-16</span><a class="more" href="https://www.egyptaway.com/2026/12/smart-home-integration-guide-2026.html" rel="noopener">اقرأ التفاصيل ←</a></div></div></article>
+<article class="card" data-cats="الربح"><a class="thumb" href="https://www.egyptaway.com/2026/12/audio-transcription-jobs-guide-2026.html" rel="noopener"><img src="https://wsrv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmohsenxpca%2Fmatches-data%2Fmain%2Fimg%2Fcb-audio-transcription-jobs-guide-2026.jpg&amp;amp;w=1200&amp;amp;output=webp&amp;amp;q=85" alt="الربح من التفريغ الصوتي للملفات 2026: دليلك للبدء" loading="lazy" width="640" height="360"/><span class="badge">الربح</span></a><div class="body"><h2><a href="https://www.egyptaway.com/2026/12/audio-transcription-jobs-guide-2026.html" rel="noopener">الربح من التفريغ الصوتي للملفات 2026: دليلك للبدء</a></h2><p>مع دخولنا عام 2026، أصبح البحث عن مصادر دخل إضافية عبر الإنترنت ضرورة لا رفاهية، خاصة مع تطور تقنيات العمل عن بُعد. يبرز «التفريغ الصوت...</p><div class="meta"><span>2026-12-16</span><a class="more" href="https://www.egyptaway.com/2026/12/audio-transcription-jobs-guide-2026.html" rel="noopener">اقرأ التفاصيل ←</a></div></div></article>
+<article class="card" data-cats="أخبار"><a class="thumb" href="https://www.egyptaway.com/2026/12/etisalat-e-outage-egypt-2026.html" rel="noopener"><img src="https://images.pexels.com/photos/373543/pexels-photo-373543.jpeg?auto=compress&amp;amp;cs=tinysrgb&amp;amp;w=1200&amp;amp;h=675&amp;amp;fit=crop" alt="عطل مفاجئ في خدمات «اتصالات e&amp;» بمصر والشرق الأوسط 2026" loading="lazy" width="640" height="360"/><span class="badge">أخبار</span></a><div class="body"><h2><a href="https://www.egyptaway.com/2026/12/etisalat-e-outage-egypt-2026.html" rel="noopener">عطل مفاجئ في خدمات «اتصالات e&amp;» بمصر والشرق الأوسط 2026</a></h2><p>🔴 رادار متابعة الأعطال والبلاغات المباشرة في مصر لو الخدمة واقعة عندك أو بتواجه مشكلة في الشبكة والمكالمات، ادخل على الرادار وسجل بلاغك...</p><div class="meta"><span>2026-12-16</span><a class="more" href="https://www.egyptaway.com/2026/12/etisalat-e-outage-egypt-2026.html" rel="noopener">اقرأ التفاصيل ←</a></div></div></article>
+<article class="card" data-cats="خدمات"><a class="thumb" href="https://www.egyptaway.com/2026/12/35000-vacant-spots-private-universities.html" rel="noopener"><img src="https://wsrv.nl/?url=https%3A//media.gemini.media/img/large/2023/5/12/2023_5_12_14_14_43_925.webp&amp;amp;w=1200&amp;amp;output=webp&amp;amp;q=80" alt="فرص جديدة للطلاب: 35 ألف مكان شاغر بالجامعات الخاصة" loading="lazy" width="640" height="360"/><span class="badge">خدمات</span></a><div class="body"><h2><a href="https://www.egyptaway.com/2026/12/35000-vacant-spots-private-universities.html" rel="noopener">فرص جديدة للطلاب: 35 ألف مكان شاغر بالجامعات الخاصة</a></h2><p>🔄 آخر تحديث: 2026-12-16 استطلاع وتصويت شارك برأيك: ما تقييمك لهذه القرارات والتحديثات الأخيرة؟ تصويت تفاعلي.. اختر تقييمك لمعرفة نتائج ...</p><div class="meta"><span>2026-12-16</span><a class="more" href="https://www.egyptaway.com/2026/12/35000-vacant-spots-private-universities.html" rel="noopener">اقرأ التفاصيل ←</a></div></div></article>
+<article class="card" data-cats="هواتف"><a class="thumb" href="https://www.egyptaway.com/2026/12/choosing-smartphone-specs-egypt-2026.html" rel="noopener"><img src="https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_seOIpstzoBizYe7D4ZYOQq8UTUUQvh3baUeZsrX0G32_0sa-15fDFsT9ctIZEszc_vPxjpT0-UFlYTFIdbfHtI75f4MUXT8zK9pm6pvlbxZGuvE9qKcj6HZ29j7FuzEFBzQZWNiK9bQ6xDsgKDNN3jfDGXJVL6NhBN-qwxyGSUHz2kfelxt-Nvff-SEVsd62H-fM79fqjN7qVC9PcOjroB-mrn-okH0kqNMgRBMjATY7Y_oocaoEolfp4XhyQVHOTI7EiI7Zx1WU73-DrFWQ=s1600" alt="هل تحتاج هاتف 5G في مصر 2027؟ دليلك لاختيار المواصفات الأفضل" loading="lazy" width="640" height="360"/><span class="badge">هواتف</span></a><div class="body"><h2><a href="https://www.egyptaway.com/2026/12/choosing-smartphone-specs-egypt-2026.html" rel="noopener">هل تحتاج هاتف 5G في مصر 2027؟ دليلك لاختيار المواصفات الأفضل</a></h2><p>مع حلول عام 2027، أصبح سوق الهواتف الذكية في مصر أكثر تعقيداً من أي وقت مضى. تتسابق الشركات في عرض أرقام ضخمة ومواصفات مبهرة، لكن السؤا...</p><div class="meta"><span>2026-12-15</span><a class="more" href="https://www.egyptaway.com/2026/12/choosing-smartphone-specs-egypt-2026.html" rel="noopener">اقرأ التفاصيل ←</a></div></div></article>
+<article class="card" data-cats="ألعاب"><a class="thumb" href="https://www.egyptaway.com/2026/12/connect-bluetooth-controller-android.html" rel="noopener"><img src="https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_skyQgO-czbxw4J6OxS_azmWE8UVoIAhTrgj4HstZWqeXjmMkZ07DrhUqyWLNNR9xLeUvG6l6HbhaTgwbe6ExB8Dn84VmoKdVjVFm1FlsJ65cTTdmPTFucOr3NQx5kAwcl9XWtA9E82YhsqQLoCFFLMQA2wSc4cRUIDOI6FIfE_KGVuvnOymMPtpXhnyS4gqgbduKWmQe8nOYK20kjGRG84JoqPWFFMu7kLb2I10CAEKNrw19Fur7stMCtZz8N1PXvWmkiHnw52yej8ZNcvrIbveLjaK96Zv8Vw=s1600" alt="توصيل يد التحكم Bluetooth Controller بالموبايل 2027 وتشغيلها مع أشهر أ" loading="lazy" width="640" height="360"/><span class="badge">ألعاب</span></a><div class="body"><h2><a href="https://www.egyptaway.com/2026/12/connect-bluetooth-controller-android.html" rel="noopener">توصيل يد التحكم Bluetooth Controller بالموبايل 2027 وتشغيلها مع أشهر أ</a></h2><p>شهد عام 2027 طفرة هائلة في ألعاب الموبايل، حيث أصبحت الرسوميات وأسلوب اللعب لا يقلان قوة عن أجهزة الكونسول المنزلية. ومع تطور هذه الألع...</p><div class="meta"><span>2026-12-15</span><a class="more" href="https://www.egyptaway.com/2026/12/connect-bluetooth-controller-android.html" rel="noopener">اقرأ التفاصيل ←</a></div></div></article>
+<article class="card" data-cats="تقنية"><a class="thumb" href="https://www.egyptaway.com/2026/12/fast-wireless-charging-tips-2026.html" rel="noopener"><img src="https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_vue9L53JlJdxqEssSm8LxGgSKBiL3I-LT8FcfpJYHnMhDmKx2YtPv2Ja---M7b-UMcIujsJOcvK2eQSeq4Nw01o_Ep-zW6ge2EkTTy5impQgGo4VUOa5NaVL2B4t-aBvIupE8RqNE93fpTsRgdZ9YI6jgSOuDVLLsnJfe-UXZlnWY-IKfau2sgIVg_fACGM0kLMs3jk0Ex7-gTWgxnv8xIv5J3Ij4fOFGItXm66FsM4_wQ-aNfC492I3Bd62X4xLTsgVpwgQg6B6Lt=s1600" alt="دليل الشحن اللاسلكي السريع في هواتف 2027: حافظ على بطاريتك" loading="lazy" width="640" height="360"/><span class="badge">تقنية</span></a><div class="body"><h2><a href="https://www.egyptaway.com/2026/12/fast-wireless-charging-tips-2026.html" rel="noopener">دليل الشحن اللاسلكي السريع في هواتف 2027: حافظ على بطاريتك</a></h2><p>مع دخولنا عام 2027، أصبحت تقنية الشحن اللاسلكي جزءاً لا يتجزأ من حياتنا اليومية، حيث تخلصنا من فوضى الكابلات المتشابكة. ولكن مع تطور سر...</p><div class="meta"><span>2026-12-15</span><a class="more" href="https://www.egyptaway.com/2026/12/fast-wireless-charging-tips-2026.html" rel="noopener">اقرأ التفاصيل ←</a></div></div></article>
+<article class="card" data-cats="منوعات"><a class="thumb" href="https://www.egyptaway.com/2026/12/choose-student-laptop-egypt-guide-2026.html" rel="noopener"><img src="https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_s42ClFEKplTi3Lu_2g_i1rL2Wwjw7pMf449Z-rQ1C3ZaFZCstQcnqN4x3nHtFcwBQI6DvOxWRqRS8sAuxSpoMX8Km3c24lOlzfMRr-OksqLn4J-TDM4E9DxfpuxBHmI9yTOl3wswX4wLlJcA3agixFO7KTpEsJnhqPYXD9OBJ96uXmXmxQYa66z0GU8cs0EgKV8aBoskUUcgdywLR3i3BSz2Oz8uvNAY5DgPDkw8jRN_-uu721xvhFlnzoAmZD9TqG2a5CUORbsmiw_T7Dvxc6Pw=s1600" alt="أفضل لابتوب للجامعة في مصر 2027: دليلك الشامل" loading="lazy" width="640" height="360"/><span class="badge">منوعات</span></a><div class="body"><h2><a href="https://www.egyptaway.com/2026/12/choose-student-laptop-egypt-guide-2026.html" rel="noopener">أفضل لابتوب للجامعة في مصر 2027: دليلك الشامل</a></h2><p>مع انطلاق العام الدراسي الجديد في الجامعات المصرية، أصبح امتلاك جهاز لابتوب قوي وموثوق أمراً لا غنى عنه لكل طالب جامعي. لم يعد الكمبيوت...</p><div class="meta"><span>2026-12-15</span><a class="more" href="https://www.egyptaway.com/2026/12/choose-student-laptop-egypt-guide-2026.html" rel="noopener">اقرأ التفاصيل ←</a></div></div></article>
+<article class="card" data-cats="وظائف"><a class="thumb" href="https://www.egyptaway.com/2026/12/top-remote-work-skills-egypt-2026.html" rel="noopener"><img src="https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_ur_y2nkKAvmUFdoDnPmZ0QjxV73h495Pm-ajU9au2jlbx1N2NKXTFbzvZMbjxpz-g6wI1OSV-WRQM17ieF7mytjiU4HYun8uyg8qxbUdH71gbNBiUTDMjmK164WlHUOd9RHPs4vMYI4jM6ofDDtaxmTon1FjXGuM7w6GFxoP9hFlxbDun1RhK7MeZ108YeBKcJMezmQXtelI3k-_xKNyUCnghjydPe9sompr34HwKe3ZYVY6u94msd-iJ7xzaM_efS4kKS4Ew9J8PoaQ=s1600" alt="أهم مهارات العمل عن بُعد في مصر والخليج 2027: دليلك للتعلم المجاني" loading="lazy" width="640" height="360"/><span class="badge">وظائف</span></a><div class="body"><h2><a href="https://www.egyptaway.com/2026/12/top-remote-work-skills-egypt-2026.html" rel="noopener">أهم مهارات العمل عن بُعد في مصر والخليج 2027: دليلك للتعلم المجاني</a></h2><p>📌 أبرز النقاط في 30 ثانية نعم، في معظم وظائف العمل عن بُعد، المهارة العملية والملف الشخصي (Portfolio) القوي هما المعيار الأساسي للتوظيف...</p><div class="meta"><span>2026-12-15</span><a class="more" href="https://www.egyptaway.com/2026/12/top-remote-work-skills-egypt-2026.html" rel="noopener">اقرأ التفاصيل ←</a></div></div></article>
+<article class="card" data-cats="أخبار"><a class="thumb" href="https://www.egyptaway.com/2026/12/electricity-bill-inquiry-egypt-2026.html" rel="noopener"><img src="https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_u8066-pwfS0H98CsDuBO00Z8hDYUBwr18gMZBRWbrdnep6wv-2PHIPCtV-J-jbISZslg4hPdxHpl3pzY9ouPpn9cYZ_FCyJawxVomuhkYuil2-GKg11CqoldvmvY2wNA64BTvrYNpxoP9gLuTUlnzhOsyPorxWgM3Jm2zZWC4t5SPnGwgo-GXgUIGfYKBYvd5aLes8BKlvNofZI7pZ7YBg_7b6znYdvpiFcsv5z2uiH2vPpJxDd7Q4Vb_namd7tBuRK1pcHcRWk5dJYcHuvQ=s1600" alt="طريقة الاستعلام عن فاتورة الكهرباء يناير 2027 في مصر" loading="lazy" width="640" height="360"/><span class="badge">أخبار</span></a><div class="body"><h2><a href="https://www.egyptaway.com/2026/12/electricity-bill-inquiry-egypt-2026.html" rel="noopener">طريقة الاستعلام عن فاتورة الكهرباء يناير 2027 في مصر</a></h2><p>يُعد الاستعلام عن فاتورة الكهرباء لشهر يناير 2027 في مصر من أكثر الموضوعات بحثاً عبر محركات البحث ومنصات التواصل الاجتماعي، حيث يسعى مل...</p><div class="meta"><span>2026-12-15</span><a class="more" href="https://www.egyptaway.com/2026/12/electricity-bill-inquiry-egypt-2026.html" rel="noopener">اقرأ التفاصيل ←</a></div></div></article>
+<article class="card" data-cats="شروحات"><a class="thumb" href="https://www.egyptaway.com/2026/12/protect-phone-battery-winter-tips.html" rel="noopener"><img src="https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_vuJvUVEdE871KVSooU_BcCBi30ZMe_TR551iQgJjwZ5TH-640lqOjr-spNq0lE5-m34aLc2oWJ96BbBqkGZcEhkqZh56mzXPVrPQGo02Kp5lYUF4aeT4Kpk0_LutQYcoIkfYu4L62-0SoPjwuyEADPwqOVWfkkObT8v6Ngb4agVxgGf2XXhQo=s1600" alt="كيف تحمي بطارية هاتفك من التلف في الشتاء؟ 7 نصائح ذهبية" loading="lazy" width="640" height="360"/><span class="badge">شروحات</span></a><div class="body"><h2><a href="https://www.egyptaway.com/2026/12/protect-phone-battery-winter-tips.html" rel="noopener">كيف تحمي بطارية هاتفك من التلف في الشتاء؟ 7 نصائح ذهبية</a></h2><p>⚡ الخلاصة في سطرين تعرف على أسباب تأثر بطارية هاتفك بالبرودة وطرق حمايتها من التلف أو التوقف المفاجئ في الشتاء، مع 7 نصائح عملية للحفاظ...</p><div class="meta"><span>2026-12-15</span><a class="more" href="https://www.egyptaway.com/2026/12/protect-phone-battery-winter-tips.html" rel="noopener">اقرأ التفاصيل ←</a></div></div></article>
+<article class="card" data-cats="شحن الألعاب"><a class="thumb" href="https://www.egyptaway.com/2026/12/how-to-avoid-game-account-bans.html" rel="noopener"><img src="https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_sfG3mDqpY23CK53nkCJTfY041nBhG6weh64mmRTeUmDxBvmsjaO1UQDMMRX_hxAj1XQ9yp_GvWAgMcMebk9WeFbHsXq4NXkM6BOfWisa7oWUetJbloTz-oibUf6HWxk8EYea3KcJug52DE6t0QR7fqPROL_JqM2M7ZKXzvrNHBHIwwWOw4WtlzWgAuQmxnClEfaRtBz5Pd-b0l2VeM0O_b5qaA3MriYPZ1Ym2uTttHIZJHhZ9VZwFBIchPLhXSMzOY0RwvVZGyi8E=s1600" alt="كيف تتجنب حظر حسابك عند شحن الألعاب؟ دليل الأمان 2027" loading="lazy" width="640" height="360"/><span class="badge">شحن الألعاب</span></a><div class="body"><h2><a href="https://www.egyptaway.com/2026/12/how-to-avoid-game-account-bans.html" rel="noopener">كيف تتجنب حظر حسابك عند شحن الألعاب؟ دليل الأمان 2027</a></h2><p>في عالم الألعاب الرقمية الذي يشهد تطوراً متسارعاً في عام 2027، أصبح شحن العملات الافتراضية جزءاً أساسياً من تجربة اللاعبين، سواء لفتح ش...</p><div class="meta"><span>2026-12-15</span><a class="more" href="https://www.egyptaway.com/2026/12/how-to-avoid-game-account-bans.html" rel="noopener">اقرأ التفاصيل ←</a></div></div></article>
+<article class="card" data-cats="تطبيقات"><a class="thumb" href="https://www.egyptaway.com/2026/12/notion-mobile-app-productivity-2026.html" rel="noopener"><img src="https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_tS8qHKkw4zyx5TPRz0jM9rPp75UN5NNfkZRF4zocPLMXtkUkPX5-b75mMOn25cqP2u2gyBHIzxVcQ-0vbwF6nIT3D0MCQNO_A0YY7ofwupcY9vKwY2XB4yjqnGhq44eSbzZj51YCLpcwevq5bH_wuZXLbmsqmje57TT2tZnf_4FLlKF9o2iTkMnY0TAqzPZ3W9yRp0dLb6ETXAMS5qeqcql4BDCP-E8yUX3qSISF7davEFYqpf7RK35dek915KpxLyY_zVgbMYS9ipKTgt=s1600" alt="تطبيق Notion للموبايل 2027: دليلك الشامل لتنظيم حياتك ومهامك" loading="lazy" width="640" height="360"/><span class="badge">تطبيقات</span></a><div class="body"><h2><a href="https://www.egyptaway.com/2026/12/notion-mobile-app-productivity-2026.html" rel="noopener">تطبيق Notion للموبايل 2027: دليلك الشامل لتنظيم حياتك ومهامك</a></h2><p>في عام 2027، أصبح الوقت هو العملة الأغلى التي نمتلكها جميعاً. مع تسارع وتيرة الحياة اليومية سواء كنت طالباً تسعى للتفوق الدراسي، أو موظ...</p><div class="meta"><span>2026-12-15</span><a class="more" href="https://www.egyptaway.com/2026/12/notion-mobile-app-productivity-2026.html" rel="noopener">اقرأ التفاصيل ←</a></div></div></article>
+<article class="card" data-cats="الربح"><a class="thumb" href="https://www.egyptaway.com/2026/12/earn-from-short-video-editing-2026.html" rel="noopener"><img src="https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_sU5UZrBSdzr_tOGnBwSXQ7n7rSMeuZ_U3BVldOSPXoFLHCQ3iptQ6IFNdtj219ynEwNuIQBxGFKVtnMCuNUD-ltWITrJtIncn_xsna19kvJ92UIYc8Vkg1UhieZPYbN7APnf9x0hdH9NwmDl0WHAwl25a-8qWHGLvMrElwFg60j7oSU1wcQMFYPEQF_YvW6300Pbm5zxHKx4QW1WYzpQ1Lpw2Bln4ldcc39r0JQnhPiEU9T8Jre-HvETwjW9pBp4RVEt_00XFIW_uGabw=s1600" alt="الربح من مونتاج الفيديوهات القصيرة Reels وShorts: دليلك الشامل 2027" loading="lazy" width="640" height="360"/><span class="badge">الربح</span></a><div class="body"><h2><a href="https://www.egyptaway.com/2026/12/earn-from-short-video-editing-2026.html" rel="noopener">الربح من مونتاج الفيديوهات القصيرة Reels وShorts: دليلك الشامل 2027</a></h2><p>في عام 2027، أصبح المحتوى المرئي القصير هو العملة الأكثر قيمة في عالم الإنترنت. لم تعد فيديوهات Reels على إنستجرام وفيسبوك أو Shorts عل...</p><div class="meta"><span>2026-12-15</span><a class="more" href="https://www.egyptaway.com/2026/12/earn-from-short-video-editing-2026.html" rel="noopener">اقرأ التفاصيل ←</a></div></div></article>
+<article class="card" data-cats="أخبار الكورة|رياضة"><a class="thumb" href="https://www.egyptaway.com/2026/12/zamalek-pyramids-referee-conditions.html" rel="noopener"><img src="https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_sOM14WFgUyjfaByNeRb7WHQ8km-Om86mu1BH0jppG9N8CGGQSEAeHcpRruByWx_vneFuV-s-i-achS6pDt8h1a__GYjeDNmGoD85sqfROF1gv3V46uNwLDLBkWKhkkbDT08M2V77r4gJq_CP5JGghb8k1zLUrNFTv195qx_lzFiC4lsDwEc0hZlz-M84WU8oCYESW-=s1600" alt="كواليس حكام الزمالك وبيراميدز: هل يطلب أحدهم طاقمًا أجنبيًا؟" loading="lazy" width="640" height="360"/><span class="badge">أخبار الكورة</span></a><div class="body"><h2><a href="https://www.egyptaway.com/2026/12/zamalek-pyramids-referee-conditions.html" rel="noopener">كواليس حكام الزمالك وبيراميدز: هل يطلب أحدهم طاقمًا أجنبيًا؟</a></h2><p>📌 أبرز النقاط في 30 ثانية مباراة الزمالك وبيراميدز تقام يوم 28 ديسمبر ضمن الجولة 13 من الدوري. لائحة الرابطة تشترط سداد تكاليف الحكام ا...</p><div class="meta"><span>2026-12-15</span><a class="more" href="https://www.egyptaway.com/2026/12/zamalek-pyramids-referee-conditions.html" rel="noopener">اقرأ التفاصيل ←</a></div></div></article>
+<article class="card" data-cats="اقتصاد"><a class="thumb" href="https://www.egyptaway.com/2026/12/uber-egypt-raises-prices-fuel.html" rel="noopener"><img src="https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_tsUNG7SbEcw7DCYdOGcfcOGxrjkdoQKY8MV_bc0LnDRVnoDkvH_rIXmeChcQ5aKMR65w0dLq-kz1vo_Bcb0Td-sUM1lihePky-x4aTVxNAo9uGgxtsR6Tngd2soBt6N2B0r98s7KsBVv1ROkHuTVknWF7r0_CjglUrf9C9ZGvNv47uGjSagR2-AwMMU0TCTgml1FlfbvxVz6w=s1600" alt="أوبر مصر ترفع أسعار خدماتها بعد زيادة الوقود" loading="lazy" width="640" height="360"/><span class="badge">اقتصاد</span></a><div class="body"><h2><a href="https://www.egyptaway.com/2026/12/uber-egypt-raises-prices-fuel.html" rel="noopener">أوبر مصر ترفع أسعار خدماتها بعد زيادة الوقود</a></h2><p>🔄 آخر تحديث: 2027-12-15 استطلاع وتصويت شارك برأيك: ما تقييمك لهذه القرارات والتحديثات الأخيرة؟ تصويت تفاعلي.. اختر تقييمك لمعرفة نتائج ...</p><div class="meta"><span>2026-12-15</span><a class="more" href="https://www.egyptaway.com/2026/12/uber-egypt-raises-prices-fuel.html" rel="noopener">اقرأ التفاصيل ←</a></div></div></article>
+    </section>
+
+    <div class="ad-box">
+      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-4492907070980138" data-ad-slot="2110914821" data-ad-format="autorelaxed"></ins>
+      <script>(adsbygoogle=window.adsbygoogle||[]).push({});</script>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>© 2026 أخبار ايجبتاوى — آخر تحديث: 2026-12-17 17:59 بتوقيت القاهرة</p>
+      <p style="margin-top:8px;">
+        <a href="https://www.egyptaway.com/">ايجبتاوى</a>
+        <a href="https://www.egyptaway.com/p/about-us.html">من نحن</a>
+        <a href="https://www.egyptaway.com/p/privacy-policy.html">سياسة الخصوصية</a>
+        <a href="https://www.egyptaway.com/p/contact-us.html">اتصل بنا</a>
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    (function(){
+      var tabs=document.querySelectorAll('#tabs .tab'), cards=document.querySelectorAll('#grid .card');
+      tabs.forEach(function(btn){
+        btn.addEventListener('click',function(){
+          tabs.forEach(function(b){b.classList.remove('active');});
+          btn.classList.add('active');
+          var cat=btn.getAttribute('data-cat');
+          cards.forEach(function(c){
+            var cs=(c.getAttribute('data-cats')||'').split('|');
+            c.style.display=(cat==='الكل'||cs.indexOf(cat)!==-1)?'flex':'none';
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
