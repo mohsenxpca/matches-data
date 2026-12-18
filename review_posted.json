@@ -1,20 +1,6 @@
 {
  "done": [
   {
-   "title": "vivo V80 FE vs Huawei Pura X Max",
-   "url": "https://www.gsmarena.com/vivo_v80_fe_5g-15061.php||https://www.gsmarena.com/huawei_pura_x_max_5g-14607.php",
-   "at": "2026-12-05",
-   "ok": false,
-   "reason": "Phone 'v80 fe' already covered in: مراجعة شاملة لهاتف vivo V80 FE: مواصفات عملاق الفئة المتوسطة"
-  },
-  {
-   "title": "HMD Rise vs Huawei Mate X8",
-   "url": "https://www.gsmarena.com/hmd_rise-15113.php||https://www.gsmarena.com/huawei_mate_x8_5g-15022.php",
-   "at": "2026-12-05",
-   "ok": false,
-   "reason": "Phone 'x8' already covered in: مراجعة POCO X8 2026: بطارية حتى 9000 ومقاومة IP69K وشاشة AMOLED والسعر"
-  },
-  {
    "title": "Oppo Find X10 will get a new color in the UK next week",
    "url": "https://www.gsmarena.com/oppo_find_x10_olive_green_uk_launch_date-news-75791.php",
    "at": "2026-12-05",
@@ -3443,6 +3429,22 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (676 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "OnePlus Turbo 7 is official with a 10,000mAh battery - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbHVpVHlHZkZid1A2ZFNXV3lhTm12TFMzNjNKWlNubXdweG41OFBKcEZPS0J3Y183eGx4cmp0XzdOdll1bUYtb19JX2N3WF9lVGJoUDg2Y05aSERSSkQxWGRwZE10OTJTZklydThWOEViSW1iYklQREpSNjk3a3ljaVhRemFmWUd6ckZ0RUg2U283WElFZnfSAZIBQVVfeXFMTWl2UjZDeWVoS2N4cF94akdVcGlreVRGVVozMmtDeWFZSjRWNVczOXhQaUpRMGNpTmRUaDdqYjhrZ1dGU29MTUE2aVpIN2hyRmVqODFGT2w1ZzJ2a0huNzVKVFJYVmVLRThqbWp0bWNHQ1Nta002NmJJX0JnbHh1VWVMdHcybF9qbzltZlFyc0dwY3c?oc=5",
+   "at": "2026-12-18",
+   "ok": false,
+   "reason": "Model code [7] with variants set() already covered in: تسريب مواصفات OnePlus Turbo 7: قفزة تقنية هائلة للأداء"
+  },
+  {
+   "title": "Samsung Galaxy smartphone leaks with 10 years of updates and unusual features - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQnlVVEc0YVVkeUZJbVVLQ1lTU01BLWJPeEJEV081YzVvUU9DaEdHUEtNRlJVaUs0MkVLWUozTWdpcnY1MTZ3MnZJVnR1NF9aZDFxZzJfMF9oQzQ1eHA2Nks3Q2RPY1RKazRYYjdpeFdPbVdqNEJzSk45Wm9HLUV4ZjZ1UjRUOUNENUY3d0h2UU1qTmtfZmhxeFR0TElTQ2lNUndOSDFrUHdBaFhqOU5uV0w4NEk1TWFOYnY0UGxFMA?oc=5",
+   "at": "2026-12-18",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (491 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
