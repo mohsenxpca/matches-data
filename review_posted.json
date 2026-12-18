@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "Xiaomi Clip unboxing and hands-on",
-   "url": "https://www.gsmarena.com/xiaomi_clip_handson-news-75762.php",
-   "at": "2026-12-06",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (571 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Samsung has these three colors planned for its upcoming Galaxy A18 5G",
    "url": "https://www.sammobile.com/news/samsung-three-colors-upcoming-galaxy-a18-5g/",
    "at": "2026-12-06",
@@ -3443,6 +3434,15 @@
    "at": "2026-12-18",
    "ok": false,
    "reason": "Recent story overlap on key terms ['oneplus', 'turbo']: مقارنة OnePlus Turbo 7 Pro ضد vivo S70: معركة عمالقة الأداء والشاشات"
+  },
+  {
+   "title": "Upcoming smartphone with a ~13,500mAh battery now available to pre-order - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeU1MWlpjUmZhcUFfY1lQOGtCV0RRRlFUWHI5em9ZWnRweHJ3bmUtaU9CWkMwQlUwWFZRLVQ4bTBBcGtCdWZOQmpQbnlUVDNiOXdJejdET2w5cVJWcUtVS3ZlZEZmaVlKOW9VdW1hWEdTT01xVDN2ODhnMG9iSnhORWxoNVVwWEtWUHJYZFY3RjR2b0lxcFRFTWhFTjk2eThhQk1lYXVrS3VUdHdLaFZxWWJVUVRMTEU?oc=5",
+   "at": "2026-12-18",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (540 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
   }
  ]
 }
