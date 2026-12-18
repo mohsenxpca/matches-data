@@ -751,6 +751,17 @@
       ],
       "date": "2026-12-18",
       "ok": true
+    },
+    {
+      "id": "srv-cairo-metro-lines-tickets-guide-2026",
+      "bucket": "services",
+      "title": "دليل مترو القاهرة والقطار الكهربائي 2026: خريطة المحطات والاشتراكات",
+      "url": "https://www.egyptaway.com/2026/12/cairo-metro-lines-stations-guide-2026.html",
+      "labels": [
+        "خدمات"
+      ],
+      "date": "2026-12-18",
+      "ok": true
     }
   ],
   "used_img_ids": [
@@ -804,6 +815,9 @@
     "5077047",
     "5077047",
     "887751",
-    "3184306"
+    "3184306",
+    "270348",
+    "887751",
+    "5077047"
   ]
 }
