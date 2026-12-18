@@ -1,17 +1,6 @@
 {
  "done": [
   {
-   "title": "عمالقة الذكاء الاصطناعي يهددون سامسونج: هل تقترب نهاية الهواتف",
-   "cand_title": "Meta and OpenAI could become Samsung’s newest smartphone rivals",
-   "url": "https://www.sammobile.com/news/meta-openai-become-samsung-newest-smartphone-rivals/",
-   "raw_photo": "https://www.sammobile.com/wp-content/uploads/2026/08/Galaxy-S26-FE-hands-on-20.jpg",
-   "post_url": "https://www.review-mobile.com/2026/12/meta-openai-challenge-samsung.html",
-   "at": "2026-12-05T09:03:25+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "سامسونج"
-  },
-  {
    "title": "vivo V80 FE vs Huawei Pura X Max",
    "url": "https://www.gsmarena.com/vivo_v80_fe_5g-15061.php||https://www.gsmarena.com/huawei_pura_x_max_5g-14607.php",
    "at": "2026-12-05",
@@ -3446,6 +3435,15 @@
    "at": "2026-12-18",
    "ok": false,
    "reason": "Phone 'fold 9' already covered in: سامسونج تراهن على Galaxy Z Fold 9 كأكثر هواتفها القابلة للطي مبيعاً"
+  },
+  {
+   "title": "OnePlus launches smartphone with 200 MP camera, large 9,000 mAh battery and 185 Hz display - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWEJzUFdlUWZDN3hKYTNvOWcydC1xZ1hfemFIdHNLLWNGSHI3ZXBqblBiei1DS2pGSlowRk02WHJOZDBYTUY3Sk9vZkhDUE5MWjZxX2JjNjMwS2tLY3FCTk5kOEprUUkzc1FPYXMtYlNzVllZb2gydTV4ZUFRWWFoeXR0UUdOVTZhX21CemEyX3d4NzRfZ3FmcVVHNjhYRVdCeUppUV9pMUJRd0d6Qkg3LU1xX0FvWk1EU0JJdUxBQWxwNm0tOV9aRmxUY19tQ28?oc=5",
+   "at": "2026-12-18",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (676 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
   }
  ]
 }
