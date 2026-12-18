@@ -1,25 +1,6 @@
 {
  "done": [
   {
-   "title": "Deal: the Galaxy S26 Ultra is £460 off and Samsung UK is offering £200 cashback - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcnJmeThCbzQtWGdPQl9iMThFNHNjS00waTg5Z3NLMmdIblJTSjNSQ3YwQnlaa2ZXM1JJWjk2NEJZODV2UnBWNDNXN3o4SHdDbkJCYVVqOWIwbFFvbUthbGtLQ1V0akkyZU5TNU1kM0hQNF9lV01xbEdCVTlkeURmNjlpRi1oZnMzYllvWjI1MDV6SDBDUWowRzF0VHhnelJUSGlhTXRuREJsSV80eVlTQV9vR25vMUHSAbMBQVVfeXFMTmNPcVpySWtlNFVIUVhBd3AyRWR6NzloaDdlX19faGFNQTY3ME1aZzVlajR3VGI4Z3VoeXdkZmczaWI1R3VCSm83MGZaaHo0YXhMc0FDanJjdEhsM3V6aGFnTklaR2pfYml6SldPTlNpRUxRbFY0VUkydF90YVRzZGR4Z2FPOXVaM3EzWnpVZEFKMG50dHNGb3NFVHJXQlI5XzlwRy1leDZtQW5vNWhQeEY0a2s?oc=5",
-   "at": "2026-12-07",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (394 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
-    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
-   ]
-  },
-  {
-   "title": "Next-gen Linux smartphone gets more powerful RISC-V processor at no extra cost - Notebookcheck",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZE9kb0dxMi1YclZHMms4OUx4ZDdfdklpMVZOTkVhWDJLODIxSkdabEVUTW9oRU4zNDA4MjNHbml1ZktmOXlwdzB6bkVkLTV2YVZ1UF9Bcmd3d2dkX2YyVWlhWlBlNkthdkpMeGxocXAxeHp2dlZZa2ZTeExlbVVmQTdvamJHaTZBWExoU28yS0NQTkVXZzROeVNHa3NDVHNDUzQxa2xRMHBPTW1UdDFPSGVrZHFUbDVxeU9NbWttcGs?oc=5",
-   "at": "2026-12-07",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (456 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Our best look yet at Motorola’s upcoming, compact flagship - Notebookcheck",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaURDTmZYT2VxcjNFSFNWSF9OTlNNU0c0Y3NCSVUyRVNsMUZUVVF1WTg0WjVHcndwRjZwbk1naGU5bjliaUNrTkszZzhnLUtMWWlpTEdaMXZjZUVRYkUycWduNHg4YThjVWdQSzcxWjlHQ3JSQVcxNmpwZjI3aHZYZF9YMWtaYUdpWmJ0WWZmUG5FbUp4Vm1weEdMZ2xQbTJITU1GNQ?oc=5",
    "at": "2026-12-07",
@@ -3435,6 +3416,22 @@
    "at": "2026-12-18",
    "ok": false,
    "reason": "Phone 'z90' already covered in: مراجعة ZTE nubia Z90: وحش الأداء المدعوم بالذكاء الاصطناعي"
+  },
+  {
+   "title": "Google Pixel 11a leak reveals Tensor G6, brighter display, and better battery life",
+   "url": "https://www.androidauthority.com/google-pixel-11a-retail-leak-specs-3748143/",
+   "at": "2026-12-18",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (473 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Motorola Razr Flex 27 US pricing leaks, and it’s $100 cheaper than Z Fold 8",
+   "url": "https://www.androidauthority.com/motorola-razr-flex-27-us-price-leak-3748132/",
+   "at": "2026-12-18",
+   "ok": false,
+   "reason": "Phone 'flex 27' already covered in: مراجعة Motorola Razr Flex 27: المواصفات الكاملة والسعر والتقييم الشامل"
   }
  ]
 }
