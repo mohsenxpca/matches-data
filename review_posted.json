@@ -1,79 +1,6 @@
 {
  "done": [
   {
-   "title": "vivo S70",
-   "url": "https://www.gsmarena.com/vivo_s70_5g-15119.php",
-   "at": "2026-12-07",
-   "ok": false,
-   "reason": "Model code [s70] with variants set() already covered in: مراجعة هاتف vivo S70: المواصفات الكاملة والتحليل الشامل للكاميرات"
-  },
-  {
-   "title": "itel A300+ vs vivo iQOO 16s",
-   "url": "https://www.gsmarena.com/itel_a300+-15008.php||https://www.gsmarena.com/vivo_iqoo_16s_5g-15115.php",
-   "at": "2026-12-07",
-   "ok": false,
-   "reason": "Phone '16s' already covered in: مراجعة vivo iQOO 16s: تحليل شامل للمواصفات، السعر، والتقييم النهائي"
-  },
-  {
-   "title": "Xiaomi 18 vs itel A300+",
-   "url": "https://www.gsmarena.com/xiaomi_18_5g-15118.php||https://www.gsmarena.com/itel_a300+-15008.php",
-   "at": "2026-12-07",
-   "ok": false,
-   "reason": [
-    "العنوان قصير جداً أو غير مكتمل",
-    "طول المقال قصير (0 كلمة، والمطلوب 900+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
-    "المقال يجب أن يحتوي على عناوين فرعية <h2>"
-   ]
-  },
-  {
-   "title": "vivo S70 vs vivo iQOO 16s",
-   "url": "https://www.gsmarena.com/vivo_s70_5g-15119.php||https://www.gsmarena.com/vivo_iqoo_16s_5g-15115.php",
-   "at": "2026-12-07",
-   "ok": false,
-   "reason": "Phone '16s' already covered in: مراجعة vivo iQOO 16s: تحليل شامل للمواصفات، السعر، والتقييم النهائي"
-  },
-  {
-   "title": "itel A300+",
-   "url": "https://www.gsmarena.com/itel_a300+-15008.php",
-   "at": "2026-12-07",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (789 كلمة، والمطلوب 900+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
-    "العنوان مكرر أو قريب جداً من مقال منشور: مراجعة شاملة لهاتف vivo Y11s: المواصفات، السعر، المميزات والعيوب"
-   ]
-  },
-  {
-   "title": "Motorola Razr Flex 27 vs itel A300+",
-   "url": "https://www.gsmarena.com/motorola_razr_flex_5g-14975.php||https://www.gsmarena.com/itel_a300+-15008.php",
-   "at": "2026-12-07",
-   "ok": false,
-   "reason": [
-    "العنوان قصير جداً أو غير مكتمل",
-    "طول المقال قصير (0 كلمة، والمطلوب 900+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
-    "المقال يجب أن يحتوي على عناوين فرعية <h2>"
-   ]
-  },
-  {
-   "title": "Xiaomi 18 vs Motorola Razr Flex 27",
-   "url": "https://www.gsmarena.com/xiaomi_18_5g-15118.php||https://www.gsmarena.com/motorola_razr_flex_5g-14975.php",
-   "at": "2026-12-07",
-   "ok": false,
-   "reason": [
-    "العنوان قصير جداً أو غير مكتمل",
-    "طول المقال قصير (0 كلمة، والمطلوب 900+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
-    "المقال يجب أن يحتوي على عناوين فرعية <h2>"
-   ]
-  },
-  {
-   "title": "vivo S70 vs itel A300+",
-   "url": "https://www.gsmarena.com/vivo_s70_5g-15119.php||https://www.gsmarena.com/itel_a300+-15008.php",
-   "at": "2026-12-07",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (576 كلمة، والمطلوب 900+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "مراجعة Motorola Razr Flex 27: المواصفات الكاملة والسعر والتقييم الشامل",
    "cand_title": "Motorola Razr Flex 27",
    "url": "https://www.gsmarena.com/motorola_razr_flex_5g-14975.php",
@@ -3428,6 +3355,74 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (426 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Xiaomi 18",
+   "url": "https://www.gsmarena.com/xiaomi_18_5g-15118.php",
+   "at": "2026-12-19",
+   "ok": false,
+   "reason": "Model code [18] with variants set() already covered in: هاتف شاومي 18 النسخة العالمية يأتي ببطارية أصغر من الصينية"
+  },
+  {
+   "title": "iPhone Air 2, 18 and 18e dummy units detail their design changes",
+   "url": "https://www.gsmarena.com/iphone_air_2_18_and_18e_dummy_units_detail_their_design_changes-news-75984.php",
+   "at": "2026-12-19",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (511 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "ChatGPT Voice on iPhone gets full-duplex video - 9to5Mac",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVGxfajZpclozQ2J4djFVbEQtcmRwMmM2eEo2d01ZT3NEa0xldDdHWE1FREtEU3NFY250RWhtVlJscFl0MnJfUnVTVy1hZ3lGbWJfS2NBWU9vemw3WGVuMHhoWk5hQks5SzljUVR5cERudVhTZGFBOEZRZkxuSXgwRlFXWmo5OG01M1E?oc=5",
+   "at": "2026-12-19",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (386 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Dummy units reveal new iPhone 18, iPhone 18e, and iPhone Air 2 details - 9to5Mac",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJaENDS3Jod3lfUElKS0tIdWg4MWg3Ty1zRDNpQmcwUS1TTWl4RW1lZGppb0I4dTM2UXBpcHZBQk9WNHRPVHNuSGgyXzNldHgxMzdTVlRvbDdGbGJlaXR5NnkwWmRvMUFlVERaa1UtZDVrbUx1?oc=5",
+   "at": "2026-12-19",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (482 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "iPhone screen protectors work perfectly on the Honor Magic 9 Pro Max, and that's hilariously amazing - 9to5Google",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZkxaMmR1ZThPX000QW9ncDBSdjgxTmRwVWZ4SEtpck5ESFd3aDVrVmU0MGYzZXg2NEkwMWJEcFVBUkhPQUk4bnNEWVRqMUk5MWlhUWI0cnU2eGkyZ29hQ1NhMjdFSE5OeXQ3X1pUZmhHU3R1b3NrT09veGxzVnJVLU9MUjFhREpreTNhTzJkYTMzWHRUam5UN2pYQXlCT2JvcEQ2Sm53QkZFbjVWYl9qdFBXTldBaW1PODUzRk5RclNZNzRrTkkzZ1UzQTBjQQ?oc=5",
+   "at": "2026-12-19",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (487 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Samsung's upcoming Galaxy A38 just leaked, and here's what it looks like - PhoneArena",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN2hlTXc0T3hwTWZyZ2xEMHhyNDFvOS1IS3BlMjR2VF9rZkVLZTZNN2hMUUZTeWJVN1pEcDZKeFV6ejY0U3dOVlA1X1JPeUtGa20wSUtyTnM5N3RQYWVlNFV0UEZEcC04X2xPdmMzaU1hUmE3REdMS3hSWWVvdTBHaHA4TWUzMGpUNkRIdHdGdUhTTVFTQlV5VVY1d3l2WXNYM1VHR1dza1FUTEdnd2VN?oc=5",
+   "at": "2026-12-19",
+   "ok": false,
+   "reason": "Phone 'a38' already covered in: مراجعة Samsung Galaxy A38: المواصفات الكاملة والسعر والعيوب"
+  },
+  {
+   "title": "Nomad is back on Android, and its Galaxy S26 Ultra leather cases were worth the wait - 9to5Google",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZXllY1IzNjVydTBRaDB3b19WXy1mUF9JdlFZOHRVY3VTZmhIRkVKM3pjemw3UWRZTjVkaG1PSTJCaDhmSUoxaWxfdzBFeUtMSFlVajJ5aldRcVAyU2ktYkZmRU5zdkxlWXVVamZqSk5HOUREVlF2QXZfMlJqUjRwaGQ4MG44ZnN4UnhfS3UzUUhZcmFOQlJFUE9SM21GbHg1a1F1eFdGWTFmellOQ2pGNFZGX2duSk1WVGc?oc=5",
+   "at": "2026-12-19",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (456 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Galaxy S26 Ultra long-term look: The year Samsung settled [Video] - 9to5Google",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWjVycFJYbmllbU5XcDZoZTExMUIyQlItQVcyV1d1RklZYWYxMEtpbkh6VVQxYWFIVTNIaGxJRkpHbTVYV2g4N2FiQU9lZDJFRzBvYmVGd0tsckVsaVQ0eUdQQV9GYUx4N2hvWkRrMVFZRldDQ0VfdXVQYi0zeXVxTVo2UWVJSkNFaDYwVE5XTm15ZlBtNDBtWWhkd1M5QQ?oc=5",
+   "at": "2026-12-19",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (705 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
