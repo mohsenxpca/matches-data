@@ -740,6 +740,17 @@
       ],
       "date": "2026-12-18",
       "ok": true
+    },
+    {
+      "id": "cb-phones-battery-health-tips-2026",
+      "bucket": "phones",
+      "title": "طريقة الحفاظ على بطارية الهاتف وعمرها الافتراضي 2026",
+      "url": "https://www.egyptaway.com/2026/12/how-to-protect-phone-battery-2026.html",
+      "labels": [
+        "هواتف"
+      ],
+      "date": "2026-12-18",
+      "ok": true
     }
   ],
   "used_img_ids": [
@@ -790,6 +801,9 @@
     "248526",
     "7862657",
     "4549414",
-    "5077047"
+    "5077047",
+    "5077047",
+    "887751",
+    "3184306"
   ]
 }
