@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Huawei's wide Pura flagship said to feature dual periscope cameras - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaUhKOHBpc1JEUWNwck12eHNMTTBWQmxzQzFBeHFPMExGaWJibWVVaFJaU250MmQwNGJ5V3hfRW5tb0JVb05SWXdiQ2VpU2k0NWhybGdvOTdoa1N0X3pSWUtHd1ZOYm5GU3puVzJUbW1JYkQ5NFFsUGNsTlhqU05ORGNKblVLa3JxUHFQNGxnLTFVWGg4WUgtX0JTQnJZb1hJTjFRQnNhQnfSAaQBQVVfeXFMUDZqcU1KRkdDU3BndEVrQnhJMVVMR3FtNkk1QkdvMmt3cmxtYU11OGQ2YU9SczdZVjFoOURfWnVlUlh0bzh6czlKRGxlYkJPOGhLZ0d1QnpVaEcyaVR2bEpSTWJqczI2QVU3NElmeVZvbGhzbV9oeVF0b0JQdkNTMHdNRlVEWXRBdEZGb0p4VXhQR0xTYkZ1d1lzaEt6ZmlQUzNBTEE?oc=5",
-   "at": "2026-12-05",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['pura', 'flagship', 'periscope', 'dual']"
-  },
-  {
    "title": "Deal: the Galaxy S26 Ultra is £460 off and Samsung UK is offering £200 cashback",
    "url": "https://www.gsmarena.com/deal_the_galaxy_s26_ultra_is_460_off_and_samsung_uk_is_offering_200_cashback-news-75784.php",
    "at": "2026-12-05",
@@ -3444,6 +3437,15 @@
    "at": "2026-12-18",
    "ok": false,
    "reason": "Model code [17] with variants set() already covered in: تفاصيل رلمي 17 برو.. بطارية عملاقة وتصميم جديد كلياً"
+  },
+  {
+   "title": "Apple says iPhone XS Max is now obsolete - 9to5Mac",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0wSllFQmRBNkpraGFaOUtBSjRVbFJlYlVITkI3SnlNaGhET3FZanlURFRJUC1BQXpGazlCc21JTG9fQ2hjMVE3dlJHLUJKY3o2bEU3RGVQOHVWUUc2NFQ2Z1dsdzRuMDF2c1ZiQ1FrdzlMd204T0t4Um1rM0c?oc=5",
+   "at": "2026-12-18",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (549 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
   }
  ]
 }
