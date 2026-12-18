@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "Xiaomi Clip unboxing and hands-on - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RVkc3ZnR3WDBPWDJVV0pCMzlDRU9LaDYyYVZod3BwSW54czZ1VFZBLXNtQUtQbHk0RWcxZ0hWc1k1MjBaeVc2WktQekFqUE02MDRQSlB1WUNiSWYtNzBSS2J5ZjJIaGZGNE9N0gFnQVVfeXFMTm9rbkdSQ3ctTzZYYnh0YXRKRzFhY0hIUEtkUEFIRExrZFptQUxVNDR1TWx5TXo0WGdCeFpheHUzN0JONEdoaE9OdXZQS1FiYmI3dGdYTmUtSEVKeFpmZVAxQTRNc2doRQ?oc=5",
-   "at": "2026-12-07",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (543 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Deal: the Galaxy S26 Ultra is £460 off and Samsung UK is offering £200 cashback - GSMArena.com news - GSMArena.com",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcnJmeThCbzQtWGdPQl9iMThFNHNjS00waTg5Z3NLMmdIblJTSjNSQ3YwQnlaa2ZXM1JJWjk2NEJZODV2UnBWNDNXN3o4SHdDbkJCYVVqOWIwbFFvbUthbGtLQ1V0akkyZU5TNU1kM0hQNF9lV01xbEdCVTlkeURmNjlpRi1oZnMzYllvWjI1MDV6SDBDUWowRzF0VHhnelJUSGlhTXRuREJsSV80eVlTQV9vR25vMUHSAbMBQVVfeXFMTmNPcVpySWtlNFVIUVhBd3AyRWR6NzloaDdlX19faGFNQTY3ME1aZzVlajR3VGI4Z3VoeXdkZmczaWI1R3VCSm83MGZaaHo0YXhMc0FDanJjdEhsM3V6aGFnTklaR2pfYml6SldPTlNpRUxRbFY0VUkydF90YVRzZGR4Z2FPOXVaM3EzWnpVZEFKMG50dHNGb3NFVHJXQlI5XzlwRy1leDZtQW5vNWhQeEY0a2s?oc=5",
    "at": "2026-12-07",
@@ -3437,6 +3428,13 @@
    "ok": true,
    "kind": "review",
    "brand": "ريد ماجيك"
+  },
+  {
+   "title": "ZTE nubia Z90 vs OnePlus Turbo 7",
+   "url": "https://www.gsmarena.com/zte_nubia_z90_5g-15146.php||https://www.gsmarena.com/oneplus_turbo_7_5g-15141.php",
+   "at": "2026-12-18",
+   "ok": false,
+   "reason": "Phone 'z90' already covered in: مراجعة ZTE nubia Z90: وحش الأداء المدعوم بالذكاء الاصطناعي"
   }
  ]
 }
