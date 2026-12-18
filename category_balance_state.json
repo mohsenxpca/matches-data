@@ -674,6 +674,17 @@
       ],
       "date": "2026-12-18",
       "ok": true
+    },
+    {
+      "id": "diy-home-plumbing-guide-2026",
+      "bucket": "tutorials",
+      "title": "دليل إصلاح أعطال السباكة المنزلية البسيطة بنفسك 2026",
+      "url": "https://www.egyptaway.com/2026/12/diy-home-plumbing-repairs-guide-2026.html",
+      "labels": [
+        "شروحات"
+      ],
+      "date": "2026-12-18",
+      "ok": true
     }
   ],
   "used_img_ids": [
@@ -706,6 +717,9 @@
     "607812",
     "4386158",
     "164527",
-    "248526"
+    "248526",
+    "3944405",
+    "3184291",
+    "47261"
   ]
 }
