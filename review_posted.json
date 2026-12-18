@@ -1,33 +1,6 @@
 {
  "done": [
   {
-   "title": "Samsung Galaxy A18 5G to launch in three familiar colors",
-   "url": "https://www.gsmarena.com/samsung_galaxy_a18_5g_to_launch_in_three_familiar_colors-news-75788.php",
-   "at": "2026-12-07",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (347 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Samsung Galaxy A18 5G to launch in three familiar colors - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc2VmbVlKQy1laXZaY25VeWl3Z3ZZQThrT0ZHSWQzeXBtZHJ0UG5pUlE1UTFKRFZIVUVCNzJBQ2VZLXlDZG95S1MtT3JfQnAyM0VpTTNoWkNEcTBsUzlnWjNMYUtqd1B0UnNFNkFiSDlaRUpFdk5zN3ljRHNwdGYzTmZjZVpDeE9UVEVzanFZWTlpUDBwMC1pLXhCbnTSAZgBQVVfeXFMUEpoQWpZcHJGTFJEVzg2dUxzRlN3Vm9PdVUzVDY5U1o1OU9oZWNWcHAxel9uUllaZHE4eDdZYW9WNC1lTGVSOWI5Q05oOHdPbmZRVnlCUnhnQ3JYS0pKNlZDTzYzQktpRGxaMUVNTVBIQjBCbV82VE1TY1p3dXhuMFBMOGQtUkk2X3duczdjLVd1Q3phU0ZGME4?oc=5",
-   "at": "2026-12-07",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (462 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Vote on your favorite phone of 2026: final round - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeVI5X1BacGNhaVZRZDBQbE1la1RQRTNWRmVOZjU1UXRLR0NaYTBhMXd6S0lxT1hXdklsemtkMVVFcU01a2Q1Z2F0MFNyTUJIeXd2eDRZejZzUk1oS09JVE8xZzc2ZldWRTR6Z1ZLZkkwUTVaS2IwVGl4cW1FWFBsQ0Z1eF9kcTBlRHIweXA5Z2tPNDczaGxpZlFnUTdsWnZialNwd2dkbnk5aUR5c0JXclV0MEZ3d2FYb2fSAbYBQVVfeXFMT2dVSWJVSmducGpUeFJCZzk4OS1FTFc0NVRYUFJjRkVDcjNlaGpSWm1SWUVfb24xTDl1NmFscTFXYjdhenhleWRWV2RLczhGSFZqa2ZYU2NXd0tpZXpOY0FEV2RGdXhUd1lUd2RxMTUzczIyYm1jRFB5ZmFMQjRsYUJNdmxSNnMybHl0cDVjZXNKTk01a0plLTctTndoenBpY1BlcEh6b3hJVlhjLXBtckZaUHZzc0E?oc=5",
-   "at": "2026-12-07",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (442 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Xiaomi Clip unboxing and hands-on - GSMArena.com news - GSMArena.com",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RVkc3ZnR3WDBPWDJVV0pCMzlDRU9LaDYyYVZod3BwSW54czZ1VFZBLXNtQUtQbHk0RWcxZ0hWc1k1MjBaeVc2WktQekFqUE02MDRQSlB1WUNiSWYtNzBSS2J5ZjJIaGZGNE9N0gFnQVVfeXFMTm9rbkdSQ3ctTzZYYnh0YXRKRzFhY0hIUEtkUEFIRExrZFptQUxVNDR1TWx5TXo0WGdCeFpheHUzN0JONEdoaE9OdXZQS1FiYmI3dGdYTmUtSEVKeFpmZVAxQTRNc2doRQ?oc=5",
    "at": "2026-12-07",
@@ -3439,6 +3412,31 @@
    "at": "2026-12-18",
    "ok": false,
    "reason": "Phone 'flex 27' already covered in: مراجعة Motorola Razr Flex 27: المواصفات الكاملة والسعر والتقييم الشامل"
+  },
+  {
+   "title": "ZTE nubia Z90 vs OnePlus Turbo 7 Pro",
+   "url": "https://www.gsmarena.com/zte_nubia_z90_5g-15146.php||https://www.gsmarena.com/oneplus_turbo_7_pro_5g-15140.php",
+   "at": "2026-12-18",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['oneplus', 'turbo']: مقارنة OnePlus Turbo 7 Pro ضد vivo S70: معركة عمالقة الأداء والشاشات"
+  },
+  {
+   "title": "OnePlus Turbo 7 vs vivo S70 Pro",
+   "url": "https://www.gsmarena.com/oneplus_turbo_7_5g-15141.php||https://www.gsmarena.com/vivo_s70_pro_5g-15126.php",
+   "at": "2026-12-18",
+   "ok": false,
+   "reason": "Phone 's70 pro' already covered in: مراجعة vivo S70 Pro: وحش الأداء الجديد بكاميرا استثنائية وسعر منافس"
+  },
+  {
+   "title": "مراجعة ZTE nubia Z90: وحش الأداء المدعوم بالذكاء الاصطناعي",
+   "cand_title": "ZTE nubia Z90",
+   "url": "https://www.gsmarena.com/zte_nubia_z90_5g-15146.php",
+   "raw_photo": "https://fdn2.gsmarena.com/vv/pics/zte/zte-nubia-z90-11.jpg",
+   "post_url": "https://www.review-mobile.com/2026/12/zte-nubia-z90-comprehensive-review.html",
+   "at": "2026-12-18T12:28:24+02:00",
+   "ok": true,
+   "kind": "review",
+   "brand": "ريد ماجيك"
   }
  ]
 }
