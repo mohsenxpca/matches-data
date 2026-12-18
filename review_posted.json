@@ -1,24 +1,6 @@
 {
  "done": [
   {
-   "title": "مراجعة Motorola Razr Flex 27: المواصفات الكاملة والسعر والتقييم الشامل",
-   "cand_title": "Motorola Razr Flex 27",
-   "url": "https://www.gsmarena.com/motorola_razr_flex_5g-14975.php",
-   "raw_photo": "https://fdn2.gsmarena.com/vv/pics/motorola/motorola-razr-flex-27-0.jpg",
-   "post_url": "https://www.review-mobile.com/2026/12/motorola-razr-flex-27-review.html",
-   "at": "2026-12-07T17:47:51+02:00",
-   "ok": true,
-   "kind": "review",
-   "brand": "موتورولا"
-  },
-  {
-   "title": "Xiaomi 18",
-   "url": "https://www.gsmarena.com/xiaomi_18-15118.php",
-   "at": "2026-12-07",
-   "ok": false,
-   "reason": "Model code [18] with variants set() already covered in: شاومي 18 ينطلق رسمياً 10 ديسمبر بمواصفات ثورية وبطارية ضخمة"
-  },
-  {
    "title": "iPhone 20 Pro’s 3D-printed titanium frame is claimed to be 80% more drop-resistant",
    "url": "https://www.gizmochina.com/2026/12/07/iphone-20-pros-3d-printed-titanium-frame-is-claimed-to-be-80-more-drop-resistant/",
    "at": "2026-12-08",
@@ -3424,6 +3406,24 @@
    "reason": [
     "طول المقال قصير (705 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
+  },
+  {
+   "title": "vivo S70",
+   "url": "https://www.gsmarena.com/vivo_s70_5g-15119.php",
+   "at": "2026-12-19",
+   "ok": false,
+   "reason": "Model code [s70] with variants set() already covered in: مراجعة هاتف vivo S70: المواصفات الكاملة والتحليل الشامل للكاميرات"
+  },
+  {
+   "title": "مراجعة شاملة لهاتف Xiaomi Poco F8 Ultra: المواصفات والعيوب والسعر",
+   "cand_title": "Xiaomi Poco F8 Ultra",
+   "url": "https://www.gsmarena.com/xiaomi_poco_f8_ultra-14301.php",
+   "raw_photo": "https://fdn2.gsmarena.com/vv/pics/xiaomi/xiaomi-poco-f8-ultra-111.jpg",
+   "post_url": "https://www.review-mobile.com/2026/12/xiaomi-poco-f8-ultra-review-specs.html",
+   "at": "2026-12-19T01:32:24+02:00",
+   "ok": true,
+   "kind": "review",
+   "brand": "شاومي"
   }
  ]
 }
