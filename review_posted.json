@@ -1,16 +1,6 @@
 {
  "done": [
   {
-   "title": "Our best look yet at Motorola’s upcoming, compact flagship - Notebookcheck",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaURDTmZYT2VxcjNFSFNWSF9OTlNNU0c0Y3NCSVUyRVNsMUZUVVF1WTg0WjVHcndwRjZwbk1naGU5bjliaUNrTkszZzhnLUtMWWlpTEdaMXZjZUVRYkUycWduNHg4YThjVWdQSzcxWjlHQ3JSQVcxNmpwZjI3aHZYZF9YMWtaYUdpWmJ0WWZmUG5FbUp4Vm1weEdMZ2xQbTJITU1GNQ?oc=5",
-   "at": "2026-12-07",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (364 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
-    "الموضوع مكرر مع مقال حديث منشور (القادم, رازر, فليكس, موتورولا): موتورولا رازر فليكس القادم: هل يغير قواعد الهواتف القابلة للطي؟"
-   ]
-  },
-  {
    "title": "Samsung Galaxy A37 - Full phone specifications - GSMArena.com",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WdzJDdHRERU5uUjNLMm90N3VSTXg3MU5tR2p4NGRDZS1DUF93OGxwWXBSYTRuNG9ZN1c2UUhBbDFTdDB6dy1tRVJrUEpmY3NSVmtiYVlrNkh5MXRLR1JTTTlnajlJWEE?oc=5",
    "at": "2026-12-07",
@@ -3432,6 +3422,17 @@
    "at": "2026-12-18",
    "ok": false,
    "reason": "Phone 'flex 27' already covered in: مراجعة Motorola Razr Flex 27: المواصفات الكاملة والسعر والتقييم الشامل"
+  },
+  {
+   "title": "مراجعة Hotwav X100 Mecha: هل يستحق الاقتناء؟",
+   "cand_title": "Hotwav X100 Mecha",
+   "url": "https://www.gsmarena.com/hotwav_x100_mecha-15134.php",
+   "raw_photo": "https://fdn2.gsmarena.com/vv/pics/hotwav/hotwav-x100-mecha-1.jpg",
+   "post_url": "https://www.review-mobile.com/2026/12/hotwav-x100-mecha-comprehensive-review.html",
+   "at": "2026-12-18T14:48:22+02:00",
+   "ok": true,
+   "kind": "review",
+   "brand": "اخرى"
   }
  ]
 }
