@@ -1,10 +1,10 @@
 {
-  "etisalat-uae": {
-    "title": "Skipped duplicate اتصالات الإمارات e&",
-    "at": "2026-12-16T01:51:02.839111+02:00"
-  },
   "etisalat": {
     "title": "Skipped duplicate اتصالات e&",
     "at": "2026-12-18T01:46:09.342002+02:00"
+  },
+  "etisalat-uae": {
+    "title": "Skipped duplicate اتصالات الإمارات e&",
+    "at": "2026-12-18T02:06:35.052545+02:00"
   }
 }
