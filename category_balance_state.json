@@ -663,6 +663,17 @@
       ],
       "date": "2026-12-18",
       "ok": true
+    },
+    {
+      "id": "cb-money-unique-english-id-2026",
+      "bucket": "money",
+      "title": "الربح من إدارة حسابات السوشيال ميديا للشركات في 2026",
+      "url": "https://www.egyptaway.com/2026/12/profit-managing-local-business-social.html",
+      "labels": [
+        "الربح"
+      ],
+      "date": "2026-12-18",
+      "ok": true
     }
   ],
   "used_img_ids": [
@@ -692,6 +703,9 @@
     "9072219",
     "1042143",
     "818043",
-    "607812"
+    "607812",
+    "4386158",
+    "164527",
+    "248526"
   ]
 }
