@@ -685,6 +685,17 @@
       ],
       "date": "2026-12-18",
       "ok": true
+    },
+    {
+      "id": "cb-topup-parental-control-2026",
+      "bucket": "topup",
+      "title": "كيف تتحكم في نفقات ألعاب أطفالك؟ دليل الرقابة الأبوية 2026",
+      "url": "https://www.egyptaway.com/2026/12/control-kids-game-spending-guide-2026.html",
+      "labels": [
+        "شحن الألعاب"
+      ],
+      "date": "2026-12-18",
+      "ok": true
     }
   ],
   "used_img_ids": [
@@ -720,6 +731,9 @@
     "248526",
     "3944405",
     "3184291",
-    "47261"
+    "47261",
+    "7915286",
+    "7915264",
+    "7915495"
   ]
 }
