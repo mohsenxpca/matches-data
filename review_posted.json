@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "Vote on your favorite phone of 2026: final round",
-   "url": "https://www.gsmarena.com/fanfavorite_phones_of_2026_round_1_results_here_are_the_top_3_in_each_category-news-75751.php",
-   "at": "2026-12-07",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (474 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Samsung Galaxy A18 5G to launch in three familiar colors",
    "url": "https://www.gsmarena.com/samsung_galaxy_a18_5g_to_launch_in_three_familiar_colors-news-75788.php",
    "at": "2026-12-07",
@@ -3441,6 +3432,13 @@
    "at": "2026-12-18",
    "ok": false,
    "reason": "Phone 'a38' already covered in: مراجعة Samsung Galaxy A38: المواصفات الكاملة والسعر والعيوب"
+  },
+  {
+   "title": "Motorola Razr Flex 27 to be powered by an upcoming 'advanced' Snapdragon chip",
+   "url": "https://www.gsmarena.com/motorola_razr_flex_27_processor_tipped-news-75968.php",
+   "at": "2026-12-18",
+   "ok": false,
+   "reason": "Phone 'flex 27' already covered in: مراجعة Motorola Razr Flex 27: المواصفات الكاملة والسعر والتقييم الشامل"
   }
  ]
 }
