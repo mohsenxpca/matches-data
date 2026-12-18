@@ -707,6 +707,17 @@
       ],
       "date": "2026-12-18",
       "ok": true
+    },
+    {
+      "id": "cb-variety-unique-english-id-2026",
+      "bucket": "variety",
+      "title": "طريقة تنظيف الشاشات الذكية بأمان بدون خدوش - دليل 2026",
+      "url": "https://www.egyptaway.com/2026/12/how-to-clean-smart-screens-2026.html",
+      "labels": [
+        "منوعات"
+      ],
+      "date": "2026-12-18",
+      "ok": true
     }
   ],
   "used_img_ids": [
@@ -748,6 +759,9 @@
     "7915495",
     "1181359",
     "3861964",
-    "374074"
+    "374074",
+    "193004",
+    "267394",
+    "3184291"
   ]
 }
