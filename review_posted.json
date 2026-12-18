@@ -1,26 +1,6 @@
 {
  "done": [
   {
-   "title": "Deal: the Samsung Galaxy Z Fold8 is up to $450 off - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONzNIdXZlMWxWRTA1NkZqRXh5cDFZbkE0TTdHTVgzY1ZtUUNXU01kY2hqU2R6ZzhBQWNHU1VkeWFEXzdvNVNEazNzZW9fbDgzMlNQb3Rjc1I0RjlxdUZSWHRjQ0QyVVJnZTJFWHFpa3NRaTFUbGFhUmtmTk4zSldpVWt2clBQc3ZRRXFXQ3dmaGREd9IBjgFBVV95cUxQaHhqdHFKZlZ4eWpFVzB2V20wODVYdWJpR1h5N2xhY3hpR2o4TUVoRVNIbWNwbkQ1YXZMZG9sdEhZTTM0TmpFbEllZnBlUEdpSXljejZRSVZZbDhiZHVzMVdZLTRPUGxfLUhsbl93N09sOFhoeGowMWE0eXFuZFpTeTBiYXFuZzE2UXljYmxn?oc=5",
-   "at": "2026-12-06",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (374 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
-    "العنوان مكرر أو قريب جداً من مقال منشور: خصم هائل 350 دولار على سامسونج جالاكسي زد فولد 8 قبل العروض"
-   ]
-  },
-  {
-   "title": "Motorola explains how it built the world’s brightest smartphone display - Notebookcheck",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSlRQeVF0Yzh1bnhRZkhSZFRnSElxOXFXd21jRlNlQVVxdzB1TnhBYmhIUkRYU0NfXzRzU3ZDaDE0RHNwUDdVcThEZ3FYVnl2X0tNU01JZVRYMzJERzRnVWx4MW5zLURfbmExUURiYjkzZEJ4VHpVanBSQWt3Q3VxaGpVQ1dHWjROWmlDTG42MWp2eFhkTVU0dEh3RnVjWWRPWUZYdUJ1ZE1mYXQxaXBTbWV1dG5MY2c?oc=5",
-   "at": "2026-12-06",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (544 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
-    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
-   ]
-  },
-  {
    "title": "Xiaomi Clip unboxing and hands-on",
    "url": "https://www.gsmarena.com/xiaomi_clip_handson-news-75762.php",
    "at": "2026-12-06",
@@ -3449,6 +3429,20 @@
    "reason": [
     "طول المقال قصير (625 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
+  },
+  {
+   "title": "Motorola Razr Flex 27 tipped to feature an unannounced Snapdragon 8 Gen 5 ‘Advanced’ chip",
+   "url": "https://www.androidauthority.com/motorola-razr-flex-2027-snapdragon-8-gen-5-advanced-leak-3747988/",
+   "at": "2026-12-18",
+   "ok": false,
+   "reason": "Phone 'flex 27' already covered in: مراجعة Motorola Razr Flex 27: المواصفات الكاملة والسعر والتقييم الشامل"
+  },
+  {
+   "title": "OnePlus Turbo 7 Pro - Full phone specifications - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wekh2dTIyaG91WFhvWG5vVHNRWm9TUnJCbEF4ZFNha3VxcTc5bjk5T3BBOF9tclNJWEsxdFdvTHVJdzV5QTJVYUUtT200RzhKTm9WQmVkNlBZU3I4TGlfQjVjX2R6WTdY?oc=5",
+   "at": "2026-12-18",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['oneplus', 'turbo']: مقارنة OnePlus Turbo 7 Pro ضد vivo S70: معركة عمالقة الأداء والشاشات"
   }
  ]
 }
