@@ -696,6 +696,17 @@
       ],
       "date": "2026-12-18",
       "ok": true
+    },
+    {
+      "id": "cb-news-unique-english-id-2026-2863",
+      "bucket": "news",
+      "title": "طريقة استخراج كارت الخدمات المتكاملة 2026 والشروط",
+      "url": "https://www.egyptaway.com/2026/12/integrated-services-card-steps-2026.html",
+      "labels": [
+        "أخبار"
+      ],
+      "date": "2026-12-18",
+      "ok": true
     }
   ],
   "used_img_ids": [
@@ -734,6 +745,9 @@
     "47261",
     "7915286",
     "7915264",
-    "7915495"
+    "7915495",
+    "1181359",
+    "3861964",
+    "374074"
   ]
 }
