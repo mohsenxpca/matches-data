@@ -1,16 +1,6 @@
 {
  "done": [
   {
-   "u": "https://www.skynewsarabia.com/sport/1904304-%D8%A8%D9%81%D8%A7%D8%B1%D9%82-0-06-%D9%86%D9%82%D8%B7%D8%A9-%D8%A3%D9%88%D8%B3%D9%8A%D9%85%D9%8A%D9%86-%D8%B5%D9%84%D8%A7%D8%AD-%D9%8A%D8%AA%D8%B5%D8%AF%D8%B1-%D8%AA%D9%82%D9%8A%D9%8A%D9%85%D8%A7%D8%AA-%D8%AF%D9%88%D8%B1%D9%8A-%D8%AA%D8%B1%D9%83%D9%8A%D8%A7",
-   "t": "بفارق 0.06 نقطة عن أوسيمين.. صلاح يتصدر تقييمات دوري تركيا",
-   "title": "محمد صلاح يتصدر تقييمات الدوري التركي بمتوسط 7.95",
-   "url": "https://www.egyptaway.com/2026/11/mohamed-salah-turkish-league-ratings.html",
-   "photo": "https://images.pexels.com/photos/26694125/pexels-photo-26694125.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200&amp;h=675&amp;fit=crop",
-   "at": "2026-11-13T10:56:37.384770+02:00",
-   "ok": true,
-   "type": "trends"
-  },
-  {
    "u": "https://www.youm7.com/story/2026/11/13/تحليل-صور-وفيديوهات-Qalu-تطبيق-رقمي-بالـ-AI-يفهم-اللهجات/7616679",
    "t": "تحليل صور وفيديوهات.. Qalu تطبيق رقمي بالـ AI يفهم اللهجات العربية ويرصد الأزمات",
    "at": "2026-11-13",
@@ -3377,6 +3367,16 @@
    "url": "https://www.egyptaway.com/2026/12/flick-monitors-laporta-fitness-app.html",
    "photo": "https://wsrv.nl/?url=https%3A//media.elbalad.news/2026/12/large/7582138659524202612180839413941.jpg&w=1200&output=webp&q=80",
    "at": "2026-12-18T08:49:13.453908+02:00",
+   "ok": true,
+   "type": "publisher_rss"
+  },
+  {
+   "u": "https://www.youm7.com/story/2026/12/18/مكالمة-واتساب-من-رقم-لا-تعرفه-كيف-تستفيد-من-الكتم/7588048",
+   "t": "مكالمة واتساب من رقم لا تعرفه؟.. كيف تستفيد من الكتم وفحص الخصوصية؟",
+   "title": "مكالمة واتساب من رقم غريب؟.. خطوات الكتم وفحص الخصوصية",
+   "url": "https://www.egyptaway.com/2026/12/whatsapp-unknown-callers-privacy-checkup.html",
+   "photo": "https://images.pexels.com/photos/1294886/pexels-photo-1294886.jpeg?auto=compress&cs=tinysrgb&w=1200&h=675&fit=crop",
+   "at": "2026-12-19T01:31:36.744935+02:00",
    "ok": true,
    "type": "publisher_rss"
   }
