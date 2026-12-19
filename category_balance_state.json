@@ -840,12 +840,20 @@
       ],
       "date": "2026-12-19",
       "ok": true
+    },
+    {
+      "id": "srv-home-internet-quota-saving-egypt-2026",
+      "bucket": "services",
+      "title": "كيف تحافظ على باقة الإنترنت الأرضي في مصر 2026 طوال الشهر؟ إعدادات تقل",
+      "url": "https://www.egyptaway.com/2026/12/save-home-internet-quota-egypt-2026.html",
+      "labels": [
+        "خدمات"
+      ],
+      "date": "2026-12-19",
+      "ok": true
     }
   ],
   "used_img_ids": [
-    "e0FZwz4hkHCPDmLYgmfpWg-poxHZNROYlYRQnMfKzx2FmgMmCTfjHBuj82QncH-3NSoC8Q0vJQ_9HyMS2aqAs28=w1200",
-    "7773867",
-    "275033",
     "2148217",
     "799443",
     "336948",
@@ -902,6 +910,9 @@
     "3182773",
     "1440727",
     "3945659",
-    "356056"
+    "356056",
+    "437037",
+    "887751",
+    "1092644"
   ]
 }
