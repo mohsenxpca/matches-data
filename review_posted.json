@@ -1,28 +1,6 @@
 {
  "done": [
   {
-   "title": "Vivo S70 Flagship Edition tipped with Snapdragon 8s Gen 4 and 8,000mAh battery ahead of December 14 launch",
-   "url": "https://www.gizmochina.com/2026/12/08/vivo-s70-flagship-edition-leak-8000mah-battery-ultrasonic-fingerprint/",
-   "at": "2026-12-08",
-   "ok": false,
-   "reason": [
-    "العنوان قصير جداً أو غير مكتمل",
-    "طول المقال قصير (0 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
-    "المقال يجب أن يحتوي على عناوين فرعية <h2>"
-   ]
-  },
-  {
-   "title": "Samsung Galaxy A58 renders leak",
-   "url": "https://www.gsmarena.com/samsung_galaxy_a58_renders_leak-news-75808.php",
-   "at": "2026-12-08",
-   "ok": false,
-   "reason": [
-    "العنوان قصير جداً أو غير مكتمل",
-    "طول المقال قصير (0 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
-    "المقال يجب أن يحتوي على عناوين فرعية <h2>"
-   ]
-  },
-  {
    "title": "ما مواصفات ومميزات هاتف موتورولا الجديد؟",
    "url": "https://www.masrawy.com/news/tech-reports/details/2026/12/8/3090749/%D9%85%D8%A7-%D9%85%D9%88%D8%A7%D8%B5%D9%81%D8%A7%D8%AA-%D9%88%D9%85%D9%85%D9%8A%D8%B2%D8%A7%D8%AA-%D9%87%D8%A7%D8%AA%D9%81-%D9%85%D9%88%D8%AA%D9%88%D8%B1%D9%88%D9%84%D8%A7-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF-",
    "at": "2026-12-08",
@@ -3419,6 +3397,25 @@
    "at": "2026-12-20",
    "ok": false,
    "reason": "Recent story overlap on key terms ['changes', 'iphone']: تسريبات هواتف آيفون 18 وAir 2 تكشف عن تغييرات جذرية في التصميم"
+  },
+  {
+   "title": "Redmi Note 18 Pro Max has its battery capacity officially confirmed - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcHJ1X1ZSZnRrZlphSF80OHRFZlRCenNDelV4eDA4a0VLQW92X1RvdnNQQm96b0R5M2pXNUM4ek1rbDZfRzkyOHRTR3Nldlo0ZzZOWjU1Vi1HSlZRdVNPOWJpamltOGlyVmdMVGYyVzVnYWRtSmtYalo1bHFaYlJPcDNmVDk0SkZWaGlqei1hVC1DQmRSMmdqbWN5bEFfeDlENGh1QVc0ZWZFaVnSAacBQVVfeXFMTXhLRzVhT0x4LTFkNXE0am9zQ3Y5NFlObGp4MGxqa19hNUVNQUllUnlabVVOODdiR0gxOVZZVnkzWjhCS19SVjRvU0FOZzFjWTVSUjFXb0pOQXZCdF9td1EtRFNZSGxmRzMxMWV1R29ZZzJEM1U0aW9jV291VjFxTlhNTHZ1Z0FRR2NzY1E1Q291LTRLcXpzdUk0OTVLd0UwdVZqbDF6Y0E?oc=5",
+   "at": "2026-12-20",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (610 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Deal: the Samsung Galaxy S26 Ultra is under $1,000 again - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeVRqMkVRNzdXN3p1QWVSUUpvZW1CaGpXM0JFdU1aSkhjMGszejVRcU53bzl0RFRKQktGbmsyN2ZvTW1KVnItTlpQeGNFaHVSWWNBOTBTMy1QcElxNEdRYXYxUl9RZWp3X05uRU1ndnhNSVREX1VPV2xEMmY4alFDVWNYTnNWeEEzWEttc3RwZHBkenpvRkxQcNIBlAFBVV95cUxOQzA5YjlXcEkxLWQ1SjNYOHVCcDN3ZTA0UlltWVFubnEzTkZXcF9WeXgwRU10S0E0UWltUENQcGR2b1ZJbmMzLVNSbURpamVadHptOHhnQzdTQWt1NGsteUhHU0s3cWM3MU9qdWppb2VQQVpNUHc5Wm84WWc4eTdKeWlFdmlkR2NFX1kxRzFwY2R0UHFQ?oc=5",
+   "at": "2026-12-20",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (478 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
+   ]
   }
  ]
 }
