@@ -1,16 +1,6 @@
 {
  "done": [
   {
-   "u": "https://www.masrawy.com/sports/sports-arab-international/details/2026/11/13/3078352/%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%A3%D8%B3%D8%A8%D8%A7%D9%86%D9%8A-%D9%8A%D9%82%D8%B1%D8%B1-%D8%A5%D9%8A%D9%82%D8%A7%D9%81-%D8%A7%D9%84%D8%AD%D8%A7%D8%B1%D8%B3-%D8%AE%D9%8A%D8%B3%D9%88%D8%B3-%D8%A3%D9%88%D9%88%D9%86%D9%88-12-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A8%D8%B9%D8%AF-%D9%88%D9%81%D8%A7%D8%A9-%D8%AF%D9%8A-%D9%85%D9%8A%D8%AC%D9%8A%D9%84",
-   "t": "الاتحاد الأسباني يقرر إيقاف الحارس خيسوس أوونو 12 مباراة بعد وفاة دي ميجيل",
-   "title": "إيقاف الحارس خيسوس أوونو 12 مباراة بعد وفاة دي ميجيل",
-   "url": "https://www.egyptaway.com/2026/11/jesus-owono-suspended-12-matches.html",
-   "photo": "https://images.pexels.com/photos/26694125/pexels-photo-26694125.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200&amp;h=675&amp;fit=crop",
-   "at": "2026-11-14T00:16:45.910992+02:00",
-   "ok": true,
-   "type": "publisher_rss"
-  },
-  {
    "u": "https://www.eremnews.com/sports/bbwnyt4",
    "t": "بث مباشر لمباراة الأرجنتين وأوروغواي",
    "at": "2026-11-14",
@@ -3375,6 +3365,16 @@
    "reason": [
     "الأرقام دي مش موجودة في المصدر، احذفها: 9",
     "الـ body 380 كلمة بس، لازم 530 على الأقل"
+   ]
+  },
+  {
+   "u": "https://al-ain.com/article/banque-misr-offers-flex-plus-deposit",
+   "t": "عائد شهري يصل إلى 17.5%.. تفاصيل أحدث شهادة ادخار في بنك مصر لعام 2026",
+   "at": "2026-12-20",
+   "ok": false,
+   "reason": [
+    "اكتب الأرقام بالأرقام مش بالحروف (آلاف)",
+    "الموضوع منشور مسبقاً (تطابق في الكيانات ({'بنك', 'عائد'}) مع تشابه نصي مع: تفاصيل شهادات البنك الأهلي 2027: العائد وأرباح الـ 200 ألف)"
    ]
   }
  ]
