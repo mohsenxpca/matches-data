@@ -1,22 +1,6 @@
 {
  "done": [
   {
-   "title": "Motorola Razr Flex 27 leaks in new set of images",
-   "url": "https://www.gsmarena.com/motorola_razr_flex_27_leaks_in_new_set_of_images_-news-75797.php",
-   "at": "2026-12-08",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['flex', 'motorola', 'razr']: مراجعة Motorola Razr Flex 27: المواصفات الكاملة والسعر والتقييم الشامل"
-  },
-  {
-   "title": "Here's your first look at the upcoming vivo S70 lineup",
-   "url": "https://www.gsmarena.com/heres_your_first_look_at_the_upcoming_vivo_s70_lineup-news-75795.php",
-   "at": "2026-12-08",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (589 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Motorola Razr Flex 27 leaks in new set of images - GSMArena.com news - GSMArena.com",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc2hSTmRJZEF5VHZYTG5FQllFejR1NVRUajE3Ym05bTdWUENUb04wX0lRb0ZzYm5ndDMxSVNrWEVHU3FlN0Y5cGlYZFRtcFJ3U1dsWkFkd0ZfTUhTR3dXdmU3bWxJamthUFUtWnFwSl9lVnp5UlhKUkNXUUswbEFnU1hEMzdCTUtGajZVblVfclFydnPSAY8BQVVfeXFMTWpoVXZZeDFGSnhJYTVnaThzQlJUUDBSdXVPaHZnRnJvNzlFeld3R3RZVUQyVzhQa0dKM1U4Y3BVU294TUJfV01keDB5dFNVOTc3dDNpU2xXdEhpZ0x3VVNEanQ4aU9raHFFTVVBOW1IRm42d1ZicVRtV3NCZVJXRTh0T0NPSUlsM1QwUi1PVXM?oc=5",
    "at": "2026-12-08",
@@ -3424,6 +3408,26 @@
     "طول المقال قصير (569 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
     "الموضوع مكرر مع مقال حديث منشور (fold, galaxy, سامسونج): سامسونج تراهن على Galaxy Z Fold 9 كأكثر هواتفها القابلة للطي مبيعاً"
    ]
+  },
+  {
+   "title": "iQOO is joining the wide screen craze, new rumor claims - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPU2FqNnU5OWpBUFlkUFZWNTFTWmFsOFJwSFdCY3dHNDlJRm9ZRGdJeE92N09PcGgyOFRRRHdfRXNVeXNmZk41dU1GeFhBMlhieENwaW5WTXBCYnU1VURWLU56VFRxb2JtbHgyYTBFSTUzbHlhYjY2QzJDUC1HTThmQmlxNlRncXU0YzRSYnJhemtDRXV6QlBTM29n?oc=5",
+   "at": "2026-12-19",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (619 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "تسريبات هواتف آيفون 18 وAir 2 تكشف عن تغييرات جذرية في التصميم",
+   "cand_title": "iPhone Air 2, 18 and 18e dummy units detail their design changes - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPU3k2bkRESFgtSkxSOXpYbVBSRk93Y2JBS181WFpJdXhLM3prcXdXNUFMNld0OW5rTHBQaWxPLUY3allmN3NWbk5hNTI1VURYelZpTXJ4a3dNcklXTkJQenI5d01NNTVMNF9aV29BaUxUbFhyNjMyRHRhXzl5bEJtcEJVWnJpTnJpSG90NUJvN05KSDlVOS04RTQ0anlDNlUxQWUzRkdR0gGiAUFVX3lxTE10LTZkdXNiOFhKZ3hrRUs1OHJiSlU5U3VkNThNUnFPcmFCZFJuZ2JYYmJBenBiRnBqNVo0eTU1amNOYjhjaEMxVDJkWkVhWk5NQS05VWlTdDAyWlNTSElYekR3UjdxMWtCelVoakRJT2RuamtiNHpOMm9HcXBwNUZZZXlsaXpnaEpwLUlEYktqR1g5bDFYb0plQXBEUG5HV3hOdw?oc=5",
+   "raw_photo": "https://fdn.gsmarena.com/imgroot/news/26/12/iphone-air-2-18-18e-case-molds/-952x498w6/gsmarena_000.jpg",
+   "post_url": "https://www.review-mobile.com/2026/12/iphone-18-air-2-dummy-units.html",
+   "at": "2026-12-19T08:19:23+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "أبل"
   }
  ]
 }
