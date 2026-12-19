@@ -829,12 +829,20 @@
       ],
       "date": "2026-12-19",
       "ok": true
+    },
+    {
+      "id": "cb-games-football-management-2026",
+      "bucket": "games",
+      "title": "أفضل ألعاب إدارة كرة القدم للهواتف 2026: دليلك للتدريب",
+      "url": "https://www.egyptaway.com/2026/12/best-mobile-football-management-games.html",
+      "labels": [
+        "ألعاب"
+      ],
+      "date": "2026-12-19",
+      "ok": true
     }
   ],
   "used_img_ids": [
-    "699122",
-    "3184292",
-    "404280",
     "e0FZwz4hkHCPDmLYgmfpWg-poxHZNROYlYRQnMfKzx2FmgMmCTfjHBuj82QncH-3NSoC8Q0vJQ_9HyMS2aqAs28=w1200",
     "7773867",
     "275033",
@@ -891,6 +899,9 @@
     "4386370",
     "3182812",
     "193003",
-    "3182773"
+    "3182773",
+    "1440727",
+    "3945659",
+    "356056"
   ]
 }
