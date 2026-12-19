@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "Xiaomi 18 will cost more, says Lu Weibing as memory prices jump over 400%",
-   "url": "https://www.gizmochina.com/2026/12/07/xiaomi-18-standard-model-pro-price-hike/",
-   "at": "2026-12-08",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (692 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Honor Magic9 Pro Max is getting a striking new color",
    "url": "https://www.gsmarena.com/honor_magic9_pro_max_is_getting_a_striking_new_color-news-75799.php",
    "at": "2026-12-08",
@@ -3420,6 +3411,15 @@
    "at": "2026-12-19",
    "ok": false,
    "reason": "Model code [z90] with variants set() already covered in: مراجعة ZTE nubia Z90: وحش الأداء المدعوم بالذكاء الاصطناعي"
+  },
+  {
+   "title": "Redmi Note 18 Pro Max has its battery capacity officially confirmed",
+   "url": "https://www.gsmarena.com/redmi_note_18_pro_max_has_its_battery_capacity_officially_confirmed-news-75987.php",
+   "at": "2026-12-19",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (459 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
   }
  ]
 }
