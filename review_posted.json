@@ -1,22 +1,6 @@
 {
  "done": [
   {
-   "title": "Honor Magic9 Pro Max is getting a striking new color",
-   "url": "https://www.gsmarena.com/honor_magic9_pro_max_is_getting_a_striking_new_color-news-75799.php",
-   "at": "2026-12-08",
-   "ok": false,
-   "reason": "Phone 'magic9 pro max' already covered in: مراجعة Honor Magic9 Pro Max: وحش الكاميرات بشراكة ARRI وبطارية"
-  },
-  {
-   "title": "Oppo tipped to bring a surprise with next flagship lineup naming",
-   "url": "https://www.gsmarena.com/the_name_of_oppos_next_flagship_lineup_might_surprise_you-news-75798.php",
-   "at": "2026-12-08",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (695 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Motorola Razr Flex 27 leaks in new set of images",
    "url": "https://www.gsmarena.com/motorola_razr_flex_27_leaks_in_new_set_of_images_-news-75797.php",
    "at": "2026-12-08",
@@ -3419,6 +3403,26 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (459 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "New Galaxy S23 FE update is live, and it’s still stuck on One UI 8.5",
+   "url": "https://www.sammobile.com/news/new-samsung-galaxy-s23-fe-update-released-not-one-ui-9/",
+   "at": "2026-12-19",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (633 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
+   ]
+  },
+  {
+   "title": "Samsung firmware updates, December 18, 2026: Galaxy S26, Z Fold 8, and more",
+   "url": "https://www.sammobile.com/news/samsung-firmware-updates-december-18-2026/",
+   "at": "2026-12-19",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (569 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "الموضوع مكرر مع مقال حديث منشور (fold, galaxy, سامسونج): سامسونج تراهن على Galaxy Z Fold 9 كأكثر هواتفها القابلة للطي مبيعاً"
    ]
   }
  ]
