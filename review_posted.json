@@ -1,24 +1,6 @@
 {
  "done": [
   {
-   "title": "ما مواصفات ومميزات هاتف موتورولا الجديد؟",
-   "url": "https://www.masrawy.com/news/tech-reports/details/2026/12/8/3090749/%D9%85%D8%A7-%D9%85%D9%88%D8%A7%D8%B5%D9%81%D8%A7%D8%AA-%D9%88%D9%85%D9%85%D9%8A%D8%B2%D8%A7%D8%AA-%D9%87%D8%A7%D8%AA%D9%81-%D9%85%D9%88%D8%AA%D9%88%D8%B1%D9%88%D9%84%D8%A7-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF-",
-   "at": "2026-12-08",
-   "ok": false,
-   "reason": [
-    "العنوان قصير جداً أو غير مكتمل",
-    "طول المقال قصير (0 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
-    "المقال يجب أن يحتوي على عناوين فرعية <h2>"
-   ]
-  },
-  {
-   "title": "Xiaomi 18 to debut on December 10, new color option revealed - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY1gwNlAtVE5Fd3BiMkdWMEpoVkxpZVZXUUhvbmlfelpNSmJRUHhlM3kwSHJ4eGlKQjlMTXVRWjV1TlhxYmc3Y2x3SHlZSzktbDJNMUJPZHR3Zm9NTVduMnBjSENUSTljVnk2Q3BDUkRVeFNZMnEyS3hQUkR0SWJXajNPN1lTWHJIbXhUUnNHNFlMLVAxUWpVZUJRLWgwd9IBnAFBVV95cUxQZnltNnJueFpTWUlrWG9TMGwxZml3Q1FyMkU5ZWdQVXN0TmZrMkVySFNUakNsaUk0QVVtbWRCUnRFaUxBbE8wN3JXTXExeXFuZ2ZMR21zZkVzeEpuN1VTdmNOdDFYanlNLVp2czh1UHdIdDhYeW11QXg3c19KNUZMSFNuN0k1XzlLRVZFRHVTbmVpemM4RWtqMkZ6R1o?oc=5",
-   "at": "2026-12-08",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['color', 'debut', 'december', 'option']: شاومي 18 ينطلق رسمياً 10 ديسمبر بمواصفات ثورية وبطارية ضخمة"
-  },
-  {
    "title": "Samsung Galaxy A58 renders leak - GSMArena.com news - GSMArena.com",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aM2llRC15QTdDSm5tTTlhM1YzT3NNSUhZdUVSeHVobWNUYnBOX1dSdzAyQzFhOUZuNFp2V215NGwzbTZxZjRJY0dUVU5tNklDNnJ2WWNYandTSXRBMktISmtKaGg0cGN2TmhhNEZSVGFkQ2J2R0w1eUllSdIBd0FVX3lxTFBCN084SEtQbDBVR0FVTTZEYTliQTR3WFFXQ2ljaFBjdlJ2S3haV1ppcGh5cTJVcVg2Y1AzM0V3M2Ridi1jd3pMT2Y5VHdJMFNlNDktTXc5WlI0UDdUOVpnSGx5VnlaLTBrZmdjOXdlNWtrNS1tcHhJ?oc=5",
    "at": "2026-12-08",
@@ -3415,6 +3397,22 @@
    "reason": [
     "طول المقال قصير (478 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
     "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
+   ]
+  },
+  {
+   "title": "iPhone Air 2, 18 and 18e dummy units detail their design changes - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPU3k2bkRESFgtSkxSOXpYbVBSRk93Y2JBS181WFpJdXhLM3prcXdXNUFMNld0OW5rTHBQaWxPLUY3allmN3NWbk5hNTI1VURYelZpTXJ4a3dNcklXTkJQenI5d01NNTVMNF9aV29BaUxUbFhyNjMyRHRhXzl5bEJtcEJVWnJpTnJpSG90NUJvN05KSDlVOS04RTQ0anlDNlUxQWUzRkdR?oc=5",
+   "at": "2026-12-20",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['changes', 'design', 'detail', 'dummy']: تسريبات هواتف آيفون 18 وAir 2 تكشف عن تغييرات جذرية في التصميم"
+  },
+  {
+   "title": "Oppo smartphone with a ~12,000mAh battery gets a launch date - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ3RxaGlKTkRiWnNQeUx4dDRxY2VxNjV0MmpvWlF6eDA2UGtuLUJ0cS0yOWlMUndSZzBIRzlwWVZGSnFFUFdvVVZacm80WHBaMDVtMjRLelZBZVJDQ0g0RDk2LTVsUzlpcTNKbUNKWkU4OWkwWEZYOUl0Sl8tZVV1d2owOHhtSS1fTEZEN056U294a3RHNkJ3MWY5MEtPLUZpYVlnczUwRQ?oc=5",
+   "at": "2026-12-20",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (594 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
