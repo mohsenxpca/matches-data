@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "Tensor G6 vs MediaTek Dimensity 9500: Benchmark score, spec sheet, and more",
-   "url": "https://www.gizmochina.com/2026/12/07/tensor-g6-vs-mediatek-dimensity-9500-benchmark-score-spec-sheet-and-more/",
-   "at": "2026-12-08",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (556 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Xiaomi 18 will cost more, says Lu Weibing as memory prices jump over 400%",
    "url": "https://www.gizmochina.com/2026/12/07/xiaomi-18-standard-model-pro-price-hike/",
    "at": "2026-12-08",
@@ -3422,6 +3413,13 @@
    "at": "2026-12-19",
    "ok": false,
    "reason": "Model code [18] with variants set() already covered in: هاتف شاومي 18 النسخة العالمية يأتي ببطارية أصغر من الصينية"
+  },
+  {
+   "title": "ZTE nubia Z90",
+   "url": "https://www.gsmarena.com/zte_nubia_z90-15146.php",
+   "at": "2026-12-19",
+   "ok": false,
+   "reason": "Model code [z90] with variants set() already covered in: مراجعة ZTE nubia Z90: وحش الأداء المدعوم بالذكاء الاصطناعي"
   }
  ]
 }
