@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "iPhone 20 Pro’s 3D-printed titanium frame is claimed to be 80% more drop-resistant",
-   "url": "https://www.gizmochina.com/2026/12/07/iphone-20-pros-3d-printed-titanium-frame-is-claimed-to-be-80-more-drop-resistant/",
-   "at": "2026-12-08",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (686 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Tensor G6 vs MediaTek Dimensity 9500: Benchmark score, spec sheet, and more",
    "url": "https://www.gizmochina.com/2026/12/07/tensor-g6-vs-mediatek-dimensity-9500-benchmark-score-spec-sheet-and-more/",
    "at": "2026-12-08",
@@ -3424,6 +3415,13 @@
    "ok": true,
    "kind": "review",
    "brand": "شاومي"
+  },
+  {
+   "title": "Xiaomi 18",
+   "url": "https://www.gsmarena.com/xiaomi_18-15118.php",
+   "at": "2026-12-19",
+   "ok": false,
+   "reason": "Model code [18] with variants set() already covered in: هاتف شاومي 18 النسخة العالمية يأتي ببطارية أصغر من الصينية"
   }
  ]
 }
