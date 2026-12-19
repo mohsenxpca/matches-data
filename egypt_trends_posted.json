@@ -1,36 +1,6 @@
 {
  "done": [
   {
-   "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5aWUZWcmJsVXBxMVp1d0ZNVkkyTGpPOUUxRXAtT2FjRWtLa2YxdFh0bS1GZnNidHhiZ1piRklFaU5PRXlJWGpQTzc0YTV1TklG?oc=5",
-   "t": "إجازة رأس السنة 2027.. الفئات المستحقة قانونًا وموقف عطلة الجمعة - الحق والضلال",
-   "at": "2026-11-13",
-   "ok": false,
-   "reason": [
-    "الأرقام دي مش موجودة في المصدر، احذفها: 1",
-    "الموضوع منشور مسبقاً (تطابق في 4 كيانات جوهرية ({'موظفين', 'رسميه', 'اجازه', '2027'}) مع: تفاصيل أول إجازة رسمية للموظفين في مصر لعام 2027)"
-   ]
-  },
-  {
-   "u": "https://www.youm7.com/story/2026/11/13/إصلاحات-لا-تصمد-عطل-Microsoft-يربك-Outlook-وCopilot-عالميًا/7616810",
-   "t": "إصلاحات لا تصمد.. عطل Microsoft يربك Outlook وCopilot عالميًا",
-   "title": "عطل Microsoft يربك Outlook وCopilot عالمياً لأكثر من 15 ساعة",
-   "url": "https://www.egyptaway.com/2026/11/microsoft-outage-global-impact-2026.html",
-   "photo": "https://images.pexels.com/photos/30651230/pexels-photo-30651230.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200&amp;h=675&amp;fit=crop",
-   "at": "2026-11-13T13:36:46.853429+02:00",
-   "ok": true,
-   "type": "publisher_rss"
-  },
-  {
-   "u": "https://www.elbalad.news/7179167",
-   "t": "يناير يشهد غربلة في الأهلي.. 3 لاعبين على أعتاب الرحيل",
-   "title": "يناير يشهد غربلة في الأهلي.. 3 لاعبين على أعتاب الرحيل",
-   "url": "https://www.egyptaway.com/2026/11/january-ahly-players-leaving.html",
-   "photo": "https://images.pexels.com/photos/26694125/pexels-photo-26694125.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200&amp;h=675&amp;fit=crop",
-   "at": "2026-11-13T15:16:49.881385+02:00",
-   "ok": true,
-   "type": "publisher_rss"
-  },
-  {
    "u": "https://www.masrawy.com/news/news_economy/details/2026/11/13/3078170/%D8%A3%D8%B3%D9%87%D9%85-%D9%85%D8%A7%D9%8A%D9%83%D8%B1%D9%88%D8%B3%D9%88%D9%81%D8%AA-%D8%AA%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-2-6-%D8%A8%D8%B9%D8%AF-%D8%AA%D8%B9%D8%B7%D9%84-%D8%A3%D9%88%D8%AA%D9%84%D9%88%D9%83-%D9%88%D8%AA%D9%8A%D9%85%D8%B2",
    "t": "أسهم مايكروسوفت تتراجع 2.6% بعد تعطل أوتلوك وتيمز",
    "at": "2026-11-13",
@@ -3375,6 +3345,34 @@
    "ok": false,
    "reason": [
     "الأرقام دي مش موجودة في المصدر، احذفها: 24"
+   ]
+  },
+  {
+   "u": "https://www.youm7.com/story/2026/12/19/آيفون-18-يفاجئ-عشاق-آبل-بتصميم-جديد-وداعًا-لنتوء-الكاميرا/7659880",
+   "t": "آيفون 18 يفاجئ عشاق آبل بتصميم جديد.. وداعًا لنتوء الكاميرا البارز؟",
+   "at": "2026-12-19",
+   "ok": false,
+   "reason": [
+    "الـ body 466 كلمة بس، لازم 530 على الأقل"
+   ]
+  },
+  {
+   "u": "https://www.youm7.com/story/2026/12/19/تزامنا-مع-عمرة-رجب-آخر-أسعار-الريال-السعودي-فى-عطلة/7659669",
+   "t": "تزامنا مع عمرة رجب.. آخر أسعار الريال السعودي فى عطلة السبت",
+   "at": "2026-12-19",
+   "ok": false,
+   "reason": [
+    "الـ body 356 كلمة بس، لازم 530 على الأقل",
+    "الموضوع منشور مسبقاً (نسبة تطابق مرتفعة مع مقال منشور: أسعار الذهب في السعودية اليوم: ترقب حذر وتأثيرات عالمية)"
+   ]
+  },
+  {
+   "u": "https://www.elbalad.news/7222648",
+   "t": "ضبط 1218 لتر بنزين ورصد تلاعب بمعايير طلمبات التموين بمحطات الوقود بالمنيا",
+   "at": "2026-12-19",
+   "ok": false,
+   "reason": [
+    "اكتب الأرقام بالأرقام مش بالحروف (الفين)"
    ]
   }
  ]
