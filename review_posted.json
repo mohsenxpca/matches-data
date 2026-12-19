@@ -1,20 +1,6 @@
 {
  "done": [
   {
-   "title": "Motorola Razr Flex 27 leaks in new set of images - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc2hSTmRJZEF5VHZYTG5FQllFejR1NVRUajE3Ym05bTdWUENUb04wX0lRb0ZzYm5ndDMxSVNrWEVHU3FlN0Y5cGlYZFRtcFJ3U1dsWkFkd0ZfTUhTR3dXdmU3bWxJamthUFUtWnFwSl9lVnp5UlhKUkNXUUswbEFnU1hEMzdCTUtGajZVblVfclFydnPSAY8BQVVfeXFMTWpoVXZZeDFGSnhJYTVnaThzQlJUUDBSdXVPaHZnRnJvNzlFeld3R3RZVUQyVzhQa0dKM1U4Y3BVU294TUJfV01keDB5dFNVOTc3dDNpU2xXdEhpZ0x3VVNEanQ4aU9raHFFTVVBOW1IRm42d1ZicVRtV3NCZVJXRTh0T0NPSUlsM1QwUi1PVXM?oc=5",
-   "at": "2026-12-08",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['flex', 'motorola', 'razr']: مراجعة Motorola Razr Flex 27: المواصفات الكاملة والسعر والتقييم الشامل"
-  },
-  {
-   "title": "Xiaomi 18 to debut on December 10, new color option revealed - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN0tyQkstRlcwVEwtc25NdDM3aHd6eXNqSGYxbnRkUTBIZnA2R0ZkZXpmUDl1c2FaVXJENXBaYnRZb2xkdFVhSktDOUcxSjlwUTJTc2UtNVNrZkt3MUJjZjMzMDRuZmNzTGZMRjdXaDBTaXdzVEZDM0ZDX0t5akotSDA0bHBZUmpLeUM5aVVDeWE3amdxeDNpdFNYdVo4eHhT0gGcAUFVX3lxTFBmeW02cm54WlNZSWtYb1MwbDFmaXdDUXIyRTllZ1BVc3ROZmsyRXJIU1RqQ2xpSTRBVW1tZEJSdEVpTEFsTzA3cldNcTF5cW5nZkxHbXNmRXN4Sm43VVN2Y050MVhqeU0tWnZzOHVQd0h0OFh5bXVBeDdzX0o1RkxIU243STVfOUtFVkVEdVNuZWl6YzhFa2oyRnpHWg?oc=5",
-   "at": "2026-12-08",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['color', 'debut', 'december', 'option']: شاومي 18 ينطلق رسمياً 10 ديسمبر بمواصفات ثورية وبطارية ضخمة"
-  },
-  {
    "title": "Honor Magic9 Pro Max is getting a striking new color - GSMArena.com news - GSMArena.com",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNc3ZyYzU2dUN5NjQtNnV0UlFrX1JWcmpjSmFqWk1wTk5kTy1NUnVCTExZTEZ5aDBwOE5wMG9QZWl3dFBTcmNKZ2hWdjEtUDIzYWFna2piSzhlMzBYOFh4c3hyam5oS0t2VmIybFV3S3FrcDVGOG9Wd3pfbW1uU2gwLXlIYkJjMkJMN0VKVEZqYlJoR2RZamYw0gGTAUFVX3lxTE96R0ctTTZ6dnBiVXNSRENxUHBRUzctb09tN2s1ZkVVNC1qelg2UWJSNnJqVzhkRHV1QWNFMUV1TllBQ3JzMjBRV1NxMTRMZ1ZxbVo4ck1uR19MbW1odjdYSnNGY2JUM3RIdE1WQnVsLW5uUjVSam5IYWxCLVZfM3JqMElQUjhiUnFrZGRwTkRLNThsTQ?oc=5",
    "at": "2026-12-08",
@@ -3428,6 +3414,20 @@
    "ok": true,
    "kind": "news",
    "brand": "أبل"
+  },
+  {
+   "title": "OnePlus Turbo 7 vs OnePlus Turbo 7 Pro",
+   "url": "https://www.gsmarena.com/oneplus_turbo_7_5g-15141.php||https://www.gsmarena.com/oneplus_turbo_7_pro_5g-15140.php",
+   "at": "2026-12-19",
+   "ok": false,
+   "reason": "Phone 'turbo 7 pro' already covered in: مقارنة OnePlus Turbo 7 Pro ضد vivo S70: معركة عمالقة الأداء والشاشات"
+  },
+  {
+   "title": "ZTE nubia Z90 vs vivo S70 Pro",
+   "url": "https://www.gsmarena.com/zte_nubia_z90_5g-15146.php||https://www.gsmarena.com/vivo_s70_pro_5g-15126.php",
+   "at": "2026-12-19",
+   "ok": false,
+   "reason": "Phone 'z90' already covered in: مراجعة ZTE nubia Z90: وحش الأداء المدعوم بالذكاء الاصطناعي"
   }
  ]
 }
