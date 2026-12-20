@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-19 10:01:42",
+  "timestamp": "2026-12-20 10:07:50",
   "dry_run": false,
-  "scanned": 641,
-  "repaired": 0,
+  "scanned": 642,
+  "repaired": 1,
   "fixes": {
-    "broken_links": 0,
+    "broken_links": 1,
     "boilerplate_stripped": 0,
-    "widgets_cleaned": 0,
+    "widgets_cleaned": 1,
     "sources_named": 0,
     "captions_cleaned": 0,
     "titles_fixed": 0,
@@ -21,7 +21,7 @@
       "id": "1748806171203983532",
       "title": "افضل بطارية موبايل ايفون في مصر 2027",
       "url": "https://www.review-mobile.com/2026/12/2026_01710310798.html",
-      "words": 473
+      "words": 487
     },
     {
       "id": "5171331465538133218",
@@ -30,5 +30,15 @@
       "words": 509
     }
   ],
-  "details": []
+  "details": [
+    {
+      "id": "6578309125037296536",
+      "title": "استيراد الهواتف الرائدة من الصين: دليلك الشامل للمخاطر والمميزات",
+      "url": "https://www.review-mobile.com/2026/12/importing-chinese-flagship-phones-guide.html",
+      "fixes": [
+        "Removed misplaced phone price/CTA/poll widgets from news post",
+        "Fixed broken link: /2026/11/xiaomi-15-ultra-review.html -> /2026/12/xiaomi-poco-f8-ultra-review-specs.html"
+      ]
+    }
+  ]
 }
