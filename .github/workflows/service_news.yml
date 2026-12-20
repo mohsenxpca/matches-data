@@ -3,7 +3,7 @@ name: تغطية أخبار الخدمات العاجلة (إسكان وبنوك
 on:
   workflow_dispatch:
   schedule:
-    - cron: "45 2,10,18 * * *"  # 3 times daily (spaced 8h) for urgent Egyptian services
+    - cron: "45 10 * * *"  # reduced to 1/day to focus Egyptaway on winning clusters
   push:
     branches:
       - main

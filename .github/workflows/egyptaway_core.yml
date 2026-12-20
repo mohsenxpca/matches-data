@@ -3,7 +3,7 @@ name: نشر أعمدة ايجبتاوى الأساسية (Egyptaway Core Daily)
 on:
   schedule:
     # نشر يومي منتظم: مرتين يومياً لتغطية الأعمدة الأساسية اللي الموقع ماسك فيها كلمات في جوجل
-    - cron: "30 6,16 * * *"
+    - cron: "30 6 * * *"  # reduced to 1/day to focus Egyptaway on winning clusters
   workflow_dispatch:
     inputs:
       dry_run:

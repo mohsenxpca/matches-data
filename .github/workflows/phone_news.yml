@@ -16,7 +16,7 @@ on:
         required: false
         default: "0"
   schedule:
-    - cron: "20 8,16 * * *"  # calm 1/day phones news on Egyptaway (strictly capped by fair-share gatekeeper + Review dedup)
+    - cron: "20 16 * * *"  # reduced to 1/day to focus Egyptaway on winning clusters
   push:
     branches:
       - main

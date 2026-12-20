@@ -10,7 +10,7 @@ on:
         description: "تجربة بدون نشر (1 = تجربة)"
         default: "0"
   schedule:
-    - cron: "15 */4 * * *"  # every 4 hours: spaced high-value Egypt trends (max 3/day)
+    - cron: "15 14 * * *"  # reduced to 1/day to focus Egyptaway on winning clusters
 
 permissions:
   contents: write

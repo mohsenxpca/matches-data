@@ -3,7 +3,7 @@ name: توازن كل تصنيفات ايجبتاوى اليومي (13 تصني�
 on:
   schedule:
     # كل ساعتين احتياطياً (بجانب النبض كل 30 دقيقة في service_news.yml) — 13 تصنيف × مقال يومياً بفاصل 80 دقيقة min
-    - cron: "35 */2 * * *"
+    - cron: "35 9 * * *"  # reduced to 1/day to focus Egyptaway on winning clusters
   workflow_dispatch:
     inputs:
       bucket:
