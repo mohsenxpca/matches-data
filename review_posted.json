@@ -1,152 +1,6 @@
 {
  "done": [
   {
-   "title": "itel A300+ vs Motorola Edge 70 Neo",
-   "url": "https://www.gsmarena.com/itel_a300+-15008.php||https://www.gsmarena.com/motorola_edge_70_neo_5g-15040.php",
-   "at": "2026-12-08",
-   "ok": false,
-   "reason": "Phone 'edge 70 neo' already covered in: سعر ومواصفات Motorola Edge 70 Neo رسميًا.. كشف التفاصيل الكاملة"
-  },
-  {
-   "title": "Realme 17 Ultra officially teased as brand announces new slogan",
-   "url": "https://www.gsmarena.com/realme_17_ultra_new_brand_slogan-news-75809.php",
-   "at": "2026-12-08",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (502 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "The first OnePlus phone with a 10,000mAh battery could arrive as soon as this month",
-   "url": "https://www.androidauthority.com/oneplus-turbo-7-10000-mah-battery-3743898/",
-   "at": "2026-12-08",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (528 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "iQOO 16s is official with a 7,650mAh battery, coming to India next month alongside the iQOO 16",
-   "url": "https://www.gsmarena.com/iqoo_16s_is_official_with_a_7650mah_battery_coming_to_india_next_month_alongside_the_iqoo_16-news-75810.php",
-   "at": "2026-12-08",
-   "ok": false,
-   "reason": "Model code [16s] with variants set() already covered in: مراجعة vivo iQOO 16s: تحليل شامل للمواصفات، السعر، والتقييم النهائي"
-  },
-  {
-   "title": "iQOO 16s launches with Snapdragon 8s Gen 4 and a 7,650mAh battery, iQOO 16 tags along",
-   "url": "https://www.gizmochina.com/2026/12/08/iqoo-16s-launches-iqoo-16-malaysia-snapdragon-8s-gen-4/",
-   "at": "2026-12-08",
-   "ok": false,
-   "reason": "Phone '16s' already covered in: مراجعة vivo iQOO 16s: تحليل شامل للمواصفات، السعر، والتقييم النهائي"
-  },
-  {
-   "title": "Vote for our Reader’s Choice Award for the best phone of 2026! (Semi-Final Round)",
-   "url": "https://www.androidauthority.com/best-phone-2026-readers-choice-voting-3742678/",
-   "at": "2026-12-08",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (428 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "iQOO 16s is official with a 7,650mAh battery, coming to India next month alongside the iQOO 16 - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMW5aNXFLdGRVbmVlbkotdjhlbWxDcmtZcWRQVWNuakNLdm9JTUpuVk4ySVJXUXZFZmxkOUhXb1gwMDVnanE4V0dLMUxvaDNoT2pCUXBEUW91NzBYVWlMZjJxTzNpWUdvdUxleVBVTWs2aUgtN2hNemoxVkJmNDl0UUFGdXVMRE15bUU5clBqbU03XzVmQnd2ekExMEpJdmxyUlFoeDNCSWNPb3RHZGNXOU1GaklWZzZKS1dRcmVVaVhzTkRCSk52OXUzVWbSAcgBQVVfeXFMTko3LURnYTBDYWhTYm9xaUs3ekhHWUd3LTNJaUVfXzR2bGg5dFVTMllNb0pyUy14WXNRLS1XN29rdWI0Y3liVlFYWXRxMERieEhYVVdneDhTWXRDeHZSb0w2WU80eGI0VGlQLWEwUkNCUGdDVzV4QjdPSWxnZFU5a3NNMGVhZnZCbUlZQlo5eGxrMGV0MURCRXNCR3RLWGg0ZU1ZTlo5ZFRkNnhwd09wdzNFZXluQXkzLXpOR0FpbTBwSFdjdmo1WVA?oc=5",
-   "at": "2026-12-08",
-   "ok": false,
-   "reason": "Model code [16s] with variants set() already covered in: مراجعة vivo iQOO 16s: تحليل شامل للمواصفات، السعر، والتقييم النهائي"
-  },
-  {
-   "title": "سامسونج تراهن على Galaxy Z Fold 9 كأكثر هواتفها القابلة للطي مبيعاً",
-   "cand_title": "Samsung expects the wide Galaxy Z Fold 9 to be its most popular foldable in 2027",
-   "url": "https://www.androidauthority.com/samsung-galaxy-z-fold-9-trifold-2-production-plans-3743967/",
-   "raw_photo": "https://www.androidauthority.com/wp-content/uploads/2026/09/Samsung-Galaxy-Z-Fold-8-in-hand-showing-folding-screen-scaled-1.jpg",
-   "post_url": "https://www.review-mobile.com/2026/12/samsung-galaxy-z-fold-9-production.html",
-   "at": "2026-12-08T14:03:28+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "سامسونج"
-  },
-  {
-   "title": "vivo S70",
-   "url": "https://www.gsmarena.com/vivo_s70-15119.php",
-   "at": "2026-12-08",
-   "ok": false,
-   "reason": "Model code [s70] with variants set() already covered in: مراجعة هاتف vivo S70: المواصفات الكاملة والتحليل الشامل للكاميرات"
-  },
-  {
-   "title": "Honor Magic8 Pro",
-   "url": "https://www.gsmarena.com/honor_magic8_pro-14231.php",
-   "at": "2026-12-08",
-   "ok": false,
-   "reason": "Model code [magic8] with variants {'pro'} already covered in: مراجعة HONOR Magic8 Pro: تليفوتو 200 ميجابكسل وبطارية 7100 مللي أمبير وSnapdragon 8 Elite Gen 5"
-  },
-  {
-   "title": "Pixel 11 buyers are getting empty boxes, and Google is denying refunds",
-   "url": "https://www.gizmochina.com/2026/12/08/pixel-11-buyers-are-getting-empty-boxes-and-google-is-denying-refunds/",
-   "at": "2026-12-09",
-   "ok": false,
-   "reason": "Phone 'pixel 11' already covered in: أفضل أغطية حماية لهواتف Pixel 11: تجربة عملية مع خيارات Bellroy"
-  },
-  {
-   "title": "Red Magic 12 Pro gaming phone gets a new Skyfrost colorway",
-   "url": "https://www.gizmochina.com/2026/12/08/red-magic-12-pro-gaming-phone-gets-a-new-skyfrost-colorway/",
-   "at": "2026-12-09",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (463 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Moto G Power 2027 emerges in listing",
-   "url": "https://www.gsmarena.com/moto_g_power_2027_emerges_in_listing_-news-75815.php",
-   "at": "2026-12-09",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (449 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Samsung cuts its 2027 smartphone production plan and the A series is most impacted",
-   "url": "https://www.gsmarena.com/samsung_cuts_its_2027_smartphone_production_plan_and_the_a_series_is_most_impacted-news-75818.php",
-   "at": "2026-12-09",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['2027', 'most', 'production']: سامسونج تراهن على Galaxy Z Fold 9 كأكثر هواتفها القابلة للطي مبيعاً"
-  },
-  {
-   "title": "Realme 17 5G reportedly set for a January 2027 launch",
-   "url": "https://www.gsmarena.com/realme_17_5g_reportedly_set_for_a_january_2027_launch-news-75814.php",
-   "at": "2026-12-09",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (538 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "OnePlus 12R starts getting ColorOS 17 ahead of schedule",
-   "url": "https://www.androidauthority.com/coloros-17-oneplus-12r-3744144/",
-   "at": "2026-12-09",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (479 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Samsung's smartphone plans for 2027 include wide Galaxy Z Fold 9 focus, 'aggressive' targets - 9to5Google",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJUjZhd2VjOXVPUFpQVlpZVzBudGJ3cmx5cVpvQzdxZkhFUWZWRHEwZ2JRMTlDS2NBcUVRenI4Nk1sMWhYQlNxd3J2MS1qUEdwNXJkRWFMcGZ4aGh6SjVvNEpfMHNJT0plMG1OTzdPS2pPY1dkX2c?oc=5",
-   "at": "2026-12-09",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['2027', 'fold', 'galaxy', 'wide']: سامسونج تراهن على Galaxy Z Fold 9 كأكثر هواتفها القابلة للطي مبيعاً"
-  },
-  {
-   "title": "Galaxy S26 Ultra gets leather cases from Nomad, and there’s more to come - 9to5Google",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaUpnbl8tVnl4Qnd6SHN1b3lQc1BkSmgwX1R6dlBaaGJLdy1JUGNQVDBCY0wwaW1jbFFGcXliNUc2RkZTLTFiX00yLWFuLVFGQlVwVE90a3RnTURKVWhjVVhMY1Z1TVpJcldkVnNMOXIxM2lxQ3dTbUl4S3FEUXE1T0hlRlFIOUpkNGFsUDhKdFZYTE5QbUdEN0FtWWZHSUE3N1EtLTBMZHM?oc=5",
-   "at": "2026-12-09",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (439 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "The Muse Charm doesn’t need to replace your phone to be a win for Meta - 9to5Google",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSnJBM2hEYmNtMGFEV2loemNJdjJKVkdDVjNkTFF5akNUcE9UR0NtaDlPRzdJd08wazBoQ2hIVnF5V1hhNVV1Qy11QTRNUVBYOTFtLS12Si1DVnJTcU9aRVZmaTFBdTNRMEttckkxamZWdzFnVFpUaUdrcE5ORUVleFljQkJEd3Q1Nl9rUlpZRnJsTnFVaEdPYU1rNFVHdGEtVm1aVzR4TQ?oc=5",
    "at": "2026-12-09",
@@ -3418,6 +3272,158 @@
    "ok": true,
    "kind": "review",
    "brand": "اخرى"
+  },
+  {
+   "title": "Xiaomi’s dual-lens outdoor security camera reaches Europe with 355° tracking for under €80",
+   "url": "https://www.gizmochina.com/2026/12/20/xiaomis-dual-lens-outdoor-security-camera-reaches-europe-with-355-tracking-for-under-e80/",
+   "at": "2026-12-21",
+   "ok": false,
+   "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "Honor Play 11m launched with a 7,500mAh battery, Snapdragon 4 Gen 4 chip",
+   "url": "https://www.gizmochina.com/2026/12/20/honor-play-11m-launched-with-a-7500mah-battery-snapdragon-4-gen-4-chip/",
+   "at": "2026-12-21",
+   "ok": false,
+   "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "Weekly poll: what do you think about the Honor Magic9 Pro Max?",
+   "url": "https://www.gsmarena.com/weekly_poll_what_do_you_think_about_the_honor_magic9_pro_max-news-75951.php",
+   "at": "2026-12-21",
+   "ok": false,
+   "reason": "Phone 'magic9 pro max' already covered in: مراجعة Honor Magic9 Pro Max: وحش الكاميرات بشراكة ARRI وبطارية"
+  },
+  {
+   "title": "Deals: Xiaomi 18 Pro and Pro Max, Oppo Find X10 discounted, Galaxy phones get cashback deals",
+   "url": "https://www.gsmarena.com/deals_xiaomi_18_pro_and_pro_max_oppo_find_x10_discounted_galaxy_phones_get_cashback_deals-news-75972.php",
+   "at": "2026-12-21",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (565 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Weekly poll results: the Xiaomi 18 might prove more popular than its Pro sibling",
+   "url": "https://www.gsmarena.com/weekly_poll_results_the_xiaomi_18_might_prove_more_popular_than_its_pro_sibling-news-75952.php",
+   "at": "2026-12-21",
+   "ok": false,
+   "reason": "Phone 'xiaomi 18' already covered in: مقارنة Xiaomi 18 ضد Huawei Pura X Max: أيهما أفضل للشراء؟"
+  },
+  {
+   "title": "Xiaomi Redmi Note 18 series leaks in full",
+   "url": "https://www.gsmarena.com/xiaomi_redmi_note_18_series_leaks_in_full-news-75992.php",
+   "at": "2026-12-21",
+   "ok": false,
+   "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "Auracast explained: How to broadcast Bluetooth audio from your Android phone",
+   "url": "https://www.androidauthority.com/how-to-use-auracast-features-compatible-android-devices-3743534/",
+   "at": "2026-12-21",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (397 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Xiaomi Redmi Note 18 series leaks in full - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeGR3eHBmQW1ndi1HcGUwQ2VNSXZ6S1R2LUxINDFuNmZpTTdYbjZ5bHJld2VENE93VHUyVFNUQk5WV1liT0NLaFNLaG4yeVJDdjlOelZfSnpXM0FoMDZzRGs0MnFaVXJtcXhnQW5Kdm9JYnV3eGxlUnc3RWZaeEg0anJVNF9lbWRn0gGEAUFVX3lxTE1TSVVFS05uQVUwUlhMN1ZUSjlyWVluSDNQeFl2WEVqZ25fSW8zVFNiYUFSM0ZxVUJKWkNwSjdOSU9RZV8wZDlRa1FCcmJVX3lBdWRYcHMtSW10RTZBY250VjUyMG5sWGhTcGJxTUJCc29hMFJzVGlKUHlmRE5HMmZ0ejVnTw?oc=5",
+   "at": "2026-12-21",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (421 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Weekly poll results: the Xiaomi 18 might prove more popular than its Pro sibling - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdm1xdG5yNXVSdGlXRUpydng2S1ZjdTdVLXZUZVo1WFdEM2Rma2ZQcDYweDNCRXJKcTFlTWxsM0s4R3VKYVF0UlNsTHl3RWlaQ2NFaVdfdlU5b0EwTHZFeFNweTM4NHZIdXR2Q1Nwb1d4RHVKa183Skt1TFJZWGxnODhmUVdGdlVIclNJVVg3N1V6V2kwWTR4NHhTblJNOGY3YUY5aXlBSUo4NFhtR2JTR2ZzS0xuUXFORFUw0gG3AUFVX3lxTE9kOC1KdjBtWm5vR3hJXzRPaDY5WmNHOW0wXzR6dl9SMnBsQkc1Yl9Xa2h5Yms5V0w1cUgtNmlVdTZrYnRSMVE3TmtBaURsRm5Pa1pPWDVsei1GbXhpU2RNbU1NaG5rYV9lVUliU1V4N3ZrUXpBT2JHZUJtektpN2JoTVBUeXRwajVreHBxaHJKS05FX0J5VFR3VEZxRzhEbkhyc0wxNWF5OWltR3pkaEN4Sk8wOFRwZw?oc=5",
+   "at": "2026-12-21",
+   "ok": false,
+   "reason": "Phone 'xiaomi 18' already covered in: مقارنة Xiaomi 18 ضد Huawei Pura X Max: أيهما أفضل للشراء؟"
+  },
+  {
+   "title": "Deal: you can get the Galaxy S26 with a £310 discount and £150 cashback - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZU95NDJMZGJ5VXlKRFlWb2JCajFfa2FoUk5mMmNVWTFIZXd6QmplWElJd3ZJRGt6aXZwT2d6OEE1blhBb2t2a29ncFJWUHVkUkxxN1FUc21iTF9WYWxFcU5JSWZBSXp0THFPcjlranRmTzZGX0s5WXR2eWdVUXF6S01YclI3MW9ma3VqOG5idnhqTDJjNGx5Mk9tOVBUTWNLM3l4cmdXN2RnbjdK0gGoAUFVX3lxTE9vU016Y0paN2pLRHBuSmJrTHk5aFdJUEZUdkFpM3RnTnN6QUFlbFh4ak9KNHFKWHNpU1JMSDRKT1hsOEF3SmRaNjBaRmVCWTNPb3lXYTJNMlhWb2lybnE5OFdGZXY2b0w0SWN6ZmhWT1BhdFNfamRvaGZ4Vzh0bWlvc3EtR3NkTDcxWUxHeU5vZTJsS19KamgwT0xSa1BIZ0RRdDFsOUwzNA?oc=5",
+   "at": "2026-12-21",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (430 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Deals: Xiaomi 18 Pro and Pro Max, Oppo Find X10 discounted, Galaxy phones get cashback deals - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZWJyTlRNc0N4Z3hOVGF2QjVfcmhDZF93YmVWX2gwN0NoaWJCUElVVTlFbjNPeFRZd3FaOVNtVkoxem5nczNZdnBjb21QY3V2cTljY3hUd0sydDR2Y3owb1dtWmtxZ3BjbE9nUDN2bTlhZUNobGFqeEdrRF81R2xjTDVjaE0xQWN6bllVZHVlbDRyTGJiTy1UcVNDWjh0TTNhaGVWQ2QzNXJwdC03RlZKV28xcFJJejBwMUJqS2VSYnRLMjVsSllCcNIBxAFBVV95cUxNWXBlYVF0LTUxZmhmRXlwMEFMZTMzbUh0VWxLUF9VWXAzdGphQW9yTGF0SEhjd3F6X3UxTHBReFAwUkFxbzN0QWZsZWJiRVdXNUE3QVRlTXdqVnNoSFIyNFRQdkhIUDR5MDZDY3pyUUM4RWdKWk82UDRpaGh0ZUltcXJuWGJIdjQwbWNwcUEwQnZTSEE1TTRSX3B4YVRrdUZrbHFvenBFQWtVeVJVa0tSMzRyRDNJREFSaGcxTTdPdFMwZTVa?oc=5",
+   "at": "2026-12-21",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (359 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "OnePlus Turbo 7 - Full phone specifications - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5lVkFncUNFM21RR25KaHh0c1A5cEtMN1o5cWdhcmc3dlozMkdtdHRWNjVSQ2hoTXZHRzZPblQ3Q283REhPTlQzT0d0RWhkVVgwVUd5UTNCNDkxWk9UcXdYUDFKUQ?oc=5",
+   "at": "2026-12-21",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (495 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Entry-level Snapdragon 5G smartphone with 7,500 mAh battery and up to 12 GB RAM unveiled - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQN2VyM2NUX3hwemNZSXd0emdfVE9XVkdSUDRYV0YyWjR6TVQtQW4wVG95WE4zbDRoMlUtdEdmRnloV1d5a3FzSUp3a1ZGMHE0cnZ3Sk1fUTkzeENRNkVfT254RUdkYnQyek9xMTd1RDdZNi1scUFwY1FzNUFmTlZWRzlScV9FeWhTYVd5dHE0a3Z0NlgzdXhpQ3NsUk9IRzRuMEd4LXNYOFVwNXRSdzBlVmZnNHotN2tCX1FJb1BvaFdOODBpLU9qa1R6SkdnZw?oc=5",
+   "at": "2026-12-21",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (643 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Oppo reveals camera-focused 5G smartphone with three 50 MP cameras and 7,000 mAh battery - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSU5penR0eWxDbXIyVjJuU2djYl9vOFFhcUpIQzVpa2JhWlNfQzBYcU5lM0dXUEhOQmhqcEcyQXNtdGpSOGxaNWxRUHZTM0JkSk1oUnllS0FHQ0lfNDJHNFhPYkxoSUlNVF9aVGRDdktORFdWY1JhREl4dGZjcl9XbXBQdFpiT1hnVUctVUNfVVRpblZoV3NjNmxJTTBVcFc4WTdpbno0aHNucDdUTjloSjdnOG1Jb0VXTGhXeDVJS24yOUdncm5wNFZrdU5FUQ?oc=5",
+   "at": "2026-12-21",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (579 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Vivo releases mid-range 5G phone with 8,000 mAh battery, up to 16 GB RAM and 512 GB storage - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQmdQdzlVMEZlZUhiT3I5eDl3QXhoQW5hSjNMSDJSdFRTZG5OaUJvOFltaHNCaWRmc1NwYWVwQndQSDBoSElBQlgwaWtYaTJrYUU1eGx1bVllU2RaaHZfTkRxcWplSHRDTEd3VzJXWTFEc1k0Y3NlRjBNYzJCZnllTHBHM1A3NDhOVUZhVjVuSVdWVGV4LTRVNFVNWHBMX1l0RnRoNExzS29tdjZqZE1PZU5wWTNVSHVHb01TajVUcEFJYVM4VElFRE51ek5rVHRP?oc=5",
+   "at": "2026-12-21",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (573 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "العنوان مكرر أو قريب جداً من مقال منشور: إطلاق هاتف Vivo Y6k ببطارية 6500 مللي أمبير"
+   ]
+  },
+  {
+   "title": "New budget 5G phone launches with 120 Hz display, 5,000 mAh battery, side fingerprint scanner - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZllPYjFtMC1vbDN6WG5paDg2bnZ1b2FIdW5BdXlieWphVUl6TkJ2STdWSVN4LWVHUVN1VERWcWVRaE5iV2FJdktDU3hvQ25WVGhkNVhWT25FVG4yRktNaFk5NEdZVkJMVzh5S0dfN2l0UVkyTi1CVk5oRnBMdkVwRER6VXFabm9ObDhBcF9LdHR6SXExRVVKVjN0N2ZydkpiNDdPZXowWXc4Ujhwem9uWFMtYXY5eTE3bXFCTHQ0dXJDdFp6Uzl4emcwYkd5QV9tMUE?oc=5",
+   "at": "2026-12-21",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (498 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "OnePlus’s next global phone may be a familiar face with one notable compromise - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVDltYkdKdURXbExyRXZCRTlYWEVOYlI0aXRSUkFVRG5BcXE1MllSWWZ6aHlZRTMtcGVpdi0tckxyWE1HWkZNeGE0azg5eF9VX2g2bG5XX2tsXzZ5U0hKSDN2LW96NXk2MTBhenNZcDRQMnJ2YjVEQlhFeDNYaXhBRktmd1NJaURBQjkwaFBHTmdvakZ6QlMwSjFRdkxDcDBfZjhHY0NVMVo0QWF4WWdSSExaeE92QWRsWW5zV01HdWc?oc=5",
+   "at": "2026-12-21",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (441 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
+   ]
+  },
+  {
+   "title": "New flagship tipped for 12,000 mAh battery, 100 W charging and 8.8 mm chassis - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT1hEQ2tWcFRmQXNHYm82VDJURHNnQ29LWlBiV3lsbUw4R3k0QS04NVdobDRLSGdCc0pDeEJQS1FSUEtLaWlzWHhxZi1lazBuZmFBdF9YQ25rSnlVUHg5X24tTFhfV01BRlpZaFROa250NHJpaDFsb2NzZkhUNzhfYXllTVJOSVExT3RkVnpWaVE5RFZ0WWtvTW1SVlRJM2hmNWlSWk0zSjFrSWhNcXREalgydkt1VVJZZklXcWtn?oc=5",
+   "at": "2026-12-21",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (588 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
   }
  ]
 }
