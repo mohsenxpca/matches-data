@@ -1,27 +1,6 @@
 {
  "done": [
   {
-   "title": "vivo iQOO 16s vs Xiaomi 18",
-   "url": "https://www.gsmarena.com/vivo_iqoo_16s_5g-15115.php||https://www.gsmarena.com/xiaomi_18_5g-15118.php",
-   "at": "2026-12-08",
-   "ok": false,
-   "reason": "Phone '16s' already covered in: مراجعة vivo iQOO 16s: تحليل شامل للمواصفات، السعر، والتقييم النهائي"
-  },
-  {
-   "title": "vivo S70 vs Motorola Razr Flex 27",
-   "url": "https://www.gsmarena.com/vivo_s70_5g-15119.php||https://www.gsmarena.com/motorola_razr_flex_5g-14975.php",
-   "at": "2026-12-08",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['flex', 'motorola', 'razr']: مراجعة Motorola Razr Flex 27: المواصفات الكاملة والسعر والتقييم الشامل"
-  },
-  {
-   "title": "vivo iQOO 16s vs vivo S70",
-   "url": "https://www.gsmarena.com/vivo_iqoo_16s_5g-15115.php||https://www.gsmarena.com/vivo_s70_5g-15119.php",
-   "at": "2026-12-08",
-   "ok": false,
-   "reason": "Phone '16s' already covered in: مراجعة vivo iQOO 16s: تحليل شامل للمواصفات، السعر، والتقييم النهائي"
-  },
-  {
    "title": "itel A300+ vs Motorola Edge 70 Neo",
    "url": "https://www.gsmarena.com/itel_a300+-15008.php||https://www.gsmarena.com/motorola_edge_70_neo_5g-15040.php",
    "at": "2026-12-08",
@@ -3413,6 +3392,31 @@
    "at": "2026-12-20T07:33:29+02:00",
    "ok": true,
    "kind": "news",
+   "brand": "اخرى"
+  },
+  {
+   "title": "vivo S70 Pro vs ZTE nubia Z90",
+   "url": "https://www.gsmarena.com/vivo_s70_pro_5g-15126.php||https://www.gsmarena.com/zte_nubia_z90_5g-15146.php",
+   "at": "2026-12-20",
+   "ok": false,
+   "reason": "Phone 'z90' already covered in: مراجعة ZTE nubia Z90: وحش الأداء المدعوم بالذكاء الاصطناعي"
+  },
+  {
+   "title": "OnePlus Turbo 7 Pro vs ZTE nubia Z90",
+   "url": "https://www.gsmarena.com/oneplus_turbo_7_pro_5g-15140.php||https://www.gsmarena.com/zte_nubia_z90_5g-15146.php",
+   "at": "2026-12-20",
+   "ok": false,
+   "reason": "Phone 'z90' already covered in: مراجعة ZTE nubia Z90: وحش الأداء المدعوم بالذكاء الاصطناعي"
+  },
+  {
+   "title": "مراجعة هاتف Hotwav Hyper 8E: التحليل الشامل للمواصفات والمتانة الخارقة",
+   "cand_title": "Hotwav Hyper 8E",
+   "url": "https://www.gsmarena.com/hotwav_hyper_8e-15150.php",
+   "raw_photo": "https://fdn2.gsmarena.com/vv/pics/hotwav/hotwav-h-yper-8e-1.jpg",
+   "post_url": "https://www.review-mobile.com/2026/12/hotwav-hyper-8e-review.html",
+   "at": "2026-12-20T13:03:01+02:00",
+   "ok": true,
+   "kind": "review",
    "brand": "اخرى"
   }
  ]
