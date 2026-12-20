@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "Google officially ends software support for the Pixel 6 and Pixel 6 Pro",
-   "url": "https://www.androidauthority.com/google-pixel-6-pro-end-of-software-support-3743885/",
-   "at": "2026-12-08",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (378 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "vivo iQOO 16s vs Xiaomi 18",
    "url": "https://www.gsmarena.com/vivo_iqoo_16s_5g-15115.php||https://www.gsmarena.com/xiaomi_18_5g-15118.php",
    "at": "2026-12-08",
@@ -3412,6 +3403,17 @@
    "reason": [
     "طول المقال قصير (598 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
+  },
+  {
+   "title": "استيراد الهواتف الرائدة من الصين: دليلك الشامل للمخاطر والمميزات",
+   "cand_title": "Importing a flagship from China? Here’s what you need to know first",
+   "url": "https://www.gizmochina.com/2026/12/20/importing-a-flagship-from-china-heres-what-you-need-to-know-first/",
+   "raw_photo": "https://www.gizmochina.com/wp-content/uploads/2026/11/honor-magic-9-pro-max-1024x576.jpg",
+   "post_url": "https://www.review-mobile.com/2026/12/importing-chinese-flagship-phones-guide.html",
+   "at": "2026-12-20T07:33:29+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "اخرى"
   }
  ]
 }
