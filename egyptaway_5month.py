@@ -70,10 +70,19 @@ SEEDS = [
     ("شروحات", "شروحات تقنية لحل مشاكل الإنترنت والواي فاي وتسريع الموبايل وأدوات الذكاء الاصطناعي المجانية وطرق الربح الحقيقية 2027"),
 ]
 
-ZEDA_CTA = """<div class="ea-zeda-cta" style="background:linear-gradient(135deg,#0B2447 0%,#143866 100%);color:#fff;border-radius:12px;padding:18px 20px;margin:20px 0;text-align:center;border:2px solid #E65100;">
-  <div style="font-size:18px;font-weight:800;margin-bottom:6px;color:#fff;">اشحن ألعابك فوراً بأرخص سعر في مصر عبر زيدا شوب</div>
-  <div style="font-size:14px;color:#e2e8f0;margin-bottom:14px;">شدات ببجي موبايل • جواهر فري فاير • كوينز 8 بول بول • موبايل ليجندز • فالورانت — شحن فوري بالـ ID وفودافون كاش وإنستاباي</div>
-  <a href="https://www.zeda-shop.com/" rel="noopener" style="display:inline-block;background:#E65100;color:#fff;font-weight:800;font-size:15px;padding:10px 26px;border-radius:8px;text-decoration:none;" target="_blank">اشحن الآن من Zeda Shop</a>
+ZEDA_CTA = """<div class="ea-zeda-guide" style="background:#f8fafc;border:2px solid #E65100;border-radius:12px;padding:18px 20px;margin:22px 0;">
+  <h2 style="margin-top:0;color:#0B2447;font-size:20px;">طريقة الشحن الفوري خطوة بخطوة من موقع زيدا شوب (Zeda Shop)</h2>
+  <p style="margin:8px 0 12px;line-height:1.8;">إذا كنت تبحث عن أسرع وأضمن طريقة لشحن ألعابك في مصر بدون باسورد وبأرخص سعر، يوفّر لك موقع <a href="https://www.zeda-shop.com/" rel="noopener" style="color:#E65100;font-weight:800;" target="_blank">زيدا شوب (zeda-shop.com)</a> الشحن المباشر بالـ ID فقط عبر الخطوات التالية:</p>
+  <ol style="margin:0 0 14px;padding-right:20px;line-height:1.95;font-size:15px;">
+    <li>ادخل إلى متجر <a href="https://www.zeda-shop.com/" rel="noopener" style="color:#0B2447;font-weight:700;" target="_blank">Zeda Shop</a> واختر اللعبة المطلوبة (ببجي موبايل، فري فاير، 8 بول بول، موبايل ليجندز، أو فالورانت).</li>
+    <li>اختر الباقة المناسبة لك من القائمة — جميع الأسعار معروضة بالجنيه المصري بشكل شفاف وبدون رسوم مخفية.</li>
+    <li>أدخل معرّف اللاعب الخاص بك (<strong>Player ID</strong>) فقط بشكل صحيح — <strong>لا يطلب الموقع أبداً كلمة المرور أو تسجيل الدخول</strong>.</li>
+    <li>اختر وسيلة الدفع: <strong>فودافون كاش، إنستاباي (InstaPay)، أورنج كاش، اتصالات كاش، أو WE Pay</strong>.</li>
+    <li>أكمل الدفع وتابع تأكيد الطلب؛ تصلك الشدات أو الجواهر أو الكوينز داخل حسابك خلال دقائق قليلة.</li>
+  </ol>
+  <div style="text-align:center;">
+    <a href="https://www.zeda-shop.com/" rel="noopener" style="display:inline-block;background:#E65100;color:#fff;font-weight:800;font-size:15px;padding:10px 26px;border-radius:8px;text-decoration:none;" target="_blank">ابدأ الشحن الآن من زيدا شوب</a>
+  </div>
 </div>"""
 
 HUB_LINKS = """<div class="ea-hub-links" style="background:#f8fafc;border:1px solid #cbd5e1;border-right:4px solid #0B2447;border-radius:10px;padding:14px 18px;margin:22px 0;">
@@ -164,6 +173,53 @@ def call_gemini(prompt):
     raise RuntimeError(f"Gemini failed: {last}")
 
 
+def find_related_posts(tok, title, label, max_n=5):
+    try:
+        items = b_api("GET", f"/blogs/{BLOG_ID}/posts", tok, {"status": "live", "maxResults": 100, "fetchBodies": "false"}).get("items", [])
+    except Exception:
+        return []
+    words = {w for w in re.findall(r"[\u0621-\u064A]{3,}", title) if w not in {"في", "من", "على", "إلى", "عن", "أفضل", "طريقة", "مصر", "2027", "2026"}}
+    scored = []
+    for p in items:
+        if p.get("title") == title or not p.get("url"):
+            continue
+        score = 4 if label in (p.get("labels") or []) else 0
+        score += len(words & set(re.findall(r"[\u0621-\u064A]{3,}", p.get("title", "")))) * 3
+        if score > 0:
+            scored.append((score, p))
+    scored.sort(key=lambda x: -x[0])
+    return [p for _, p in scored[:max_n]]
+
+
+def inject_backlink_into_old(tok, new_url, new_title, related_posts, st):
+    updated = 0
+    box = (
+        f'<div class="ea-mesh-new" style="background:#eef2ff;border:1px solid #c7d2fe;border-right:4px solid #E65100;'
+        f'border-radius:10px;padding:12px 16px;margin:18px 0;">'
+        f'<strong>اقرأ أيضاً (دليل محدث 2027):</strong> '
+        f'<a href="{html.escape(new_url)}" style="color:#0B2447;font-weight:700;text-decoration:underline;">{html.escape(new_title)}</a>'
+        f'</div>'
+    )
+    bk = st.setdefault("backlinked", {})
+    for p in related_posts[:3]:
+        pid = p["id"]
+        if bk.get(pid, 0) >= 2:
+            continue
+        try:
+            full = b_api("GET", f"/blogs/{BLOG_ID}/posts/{pid}", tok)
+            c = full.get("content", "")
+            if new_url in c:
+                continue
+            idx = c.find("</p>")
+            nc = (c[: idx + 4] + "\n" + box + c[idx + 4 :]) if idx != -1 else (c + "\n" + box)
+            b_api("PATCH", f"/blogs/{BLOG_ID}/posts/{pid}", tok, body={"content": nc})
+            bk[pid] = bk.get(pid, 0) + 1
+            updated += 1
+        except Exception:
+            pass
+    return updated
+
+
 def pick_unique_img(label, recent_imgs):
     pool = IMG_POOLS[label]
     avail = [u for u in pool if u not in recent_imgs[-6:]]
@@ -222,22 +278,38 @@ def main():
         f'<p style="margin-top:6px;">{html.escape(q["a"])}</p></details>'
         for q in (art.get("faq") or [])[:4]
     )
+    tok = None if dry else blogger_token()
+    related_posts = [] if dry else find_related_posts(tok, art["title"], label, max_n=5)
+    mesh_html = ""
+    if related_posts:
+        li = "".join(
+            f'<li><a href="{html.escape(r["url"])}" style="color:#0B2447;font-weight:700;text-decoration:underline;">{html.escape(r["title"])}</a></li>'
+            for r in related_posts
+        )
+        mesh_html = (
+            f'<div class="ea-related-mesh" style="background:#eef2ff;border:1px solid #c7d2fe;border-right:4px solid #E65100;border-radius:10px;padding:14px 18px;margin:20px 0;">'
+            f'<div style="font-weight:800;font-size:16px;color:#0B2447;margin-bottom:8px;">مقالات مرتبطة تهمك على إيجبتاوي (شبكة القراءة المتكاملة):</div>'
+            f'<ul style="margin:0;padding-right:18px;line-height:1.9;font-size:14.5px;">{li}</ul></div>'
+        )
     zeda_html = (ZEDA_CTA + "\n") if label == "ألعاب" else ""
     full_html = (
         f'<div class="separator" style="text-align:center;margin:14px 0;"><img src="{img_u}" alt="{html.escape(art["title"])}" width="1000" height="563" style="max-width:100%;height:auto;border-radius:10px;"/></div>\n'
-        f'{zeda_html}{art["body"]}\n{table_html}\n{HUB_LINKS}\n<h3>الأسئلة الشائعة</h3>{faq_html}'
+        f'{zeda_html}{art["body"]}\n{table_html}\n{mesh_html}\n{HUB_LINKS}\n<h3>الأسئلة الشائعة</h3>{faq_html}'
     )
     if dry:
         print(f"[DRY RUN] Would publish [{label}]: {art['title']} | img={img_u[:55]}")
         return
 
-    tok = blogger_token()
     slug = re.sub(r"[^a-z0-9-]+", "-", (art.get("slug") or "egyptaway-2027").lower()).strip("-") or "egyptaway-2027"
     d = b_api("POST", f"/blogs/{BLOG_ID}/posts", tok, {"isDraft": "true"}, {"kind": "blogger#post", "title": slug.replace("-", " "), "content": full_html, "labels": [label]})
     b_api("POST", f"/blogs/{BLOG_ID}/posts/{d['id']}/publish", tok, {"publishDate": now.isoformat()})
     b_api("PATCH", f"/blogs/{BLOG_ID}/posts/{d['id']}", tok, body={"title": art["title"]})
     info = b_api("GET", f"/blogs/{BLOG_ID}/posts/{d['id']}", tok)
-    print(f"✅ PUBLISHED [{st.get('count',0)+1}/750] [{label}]: {info.get('url')} | {art['title']}")
+    new_url = info.get("url", "")
+    print(f"✅ PUBLISHED [{st.get('count',0)+1}/750] [{label}]: {new_url} | {art['title']}")
+    if new_url and related_posts:
+        bk_n = inject_backlink_into_old(tok, new_url, art["title"], related_posts, st)
+        print(f"  [Backlink Mesh] Injected link to new post into {bk_n} related old posts.")
 
     st["count"] = st.get("count", 0) + 1
     st.setdefault("done_titles", []).append(art["title"])
