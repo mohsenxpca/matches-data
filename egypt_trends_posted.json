@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "u": "https://www.almountakhab.com/node/16232835",
-   "t": "كأس إفريقيا للأمم.. نسخة المغرب 2025 الأضخم عبر التاريخ",
-   "at": "2026-11-14",
-   "ok": false,
-   "reason": [
-    "اكتب الأرقام بالأرقام مش بالحروف (مائة)"
-   ]
-  },
-  {
    "u": "https://news.google.com/rss/articles/CBMixgNBVV95cUxPQXZZb2c2TFV5TE1LcGJjN1lpb3hrRkw3XzFhZDZHdDRiMTAxcWQ2Rm9Kb0tKTzlmc0NUckgtcmkyMU0xdjFLOXFOOE1RaGJjMGxSZGhvWkFvMXlSU1VBdnRXN0Q5akNIb0VlVkMweWwyeG82WUdTUU05N0hQSl9VajdUeUtyaWJMUVFrOFV1TDhtR1FoQzNha0xQbjc3ODZrMjRLbzZBcnRiQnBaU1dCR3BQWXBpVkFoRzlEUDY1bHN2U3BOTHJOSnpRZkpiVXlEYWFmN3d5QnhhMERrTGZDUzV2bEdRbUxZU1dhVnhkSTRHd3duUHVzRTdxdmx5N1JFd1dmNHFNa2pvUHFtLWVDQkF5TVIwemltcGprTDQ1NkxHUUtPR2pwTDhvT1FBUm9xUTZHLW5rNGRoRWxPZnUwNjNCSWdrVGE3SDJPLS1aX1N0RXo0TXktS05BTWhmUldmOTNvQ2wtR2pWRGtLTEN4c0FSUUxnRmV1RzNaN2NITWxqdUdUVmZZbmNGdzVYWDd0VnhEdFkzVWxCSUNSWmpFekhpUWtrQWdIWHFvbS1QVnhfcWdzdVFwZ0xjc3E1d2pLWWRic2xR?oc=5",
    "t": "أسباب إيقاف بطاقة التموين وخطوات تقديم التظلم لاستعادة الدعم - موقع المصطبة",
    "at": "2026-11-14",
@@ -3375,6 +3366,16 @@
    "url": "https://www.egyptaway.com/2026/12/claude-new-voice-features-update.html",
    "photo": "https://wsrv.nl/?url=https%3A//img.youm7.com/xlarge/202603261015271527_181.jpg&w=1200&output=webp&q=80",
    "at": "2026-12-20T02:49:12.311497+02:00",
+   "ok": true,
+   "type": "publisher_rss"
+  },
+  {
+   "u": "https://www.youm7.com/story/2026/12/20/تحديث-iOS-27-3-يقدم-ميزتين-جديدتين-لمشتركى-iCloud/7660725",
+   "t": "تحديث iOS 27.3 يقدم ميزتين جديدتين لمشتركى iCloud+",
+   "title": "تحديث iOS 27.3: ميزتان جديدتان لمشتركي iCloud+ تعرف عليهما",
+   "url": "https://www.egyptaway.com/2026/12/ios-27-3-icloud-plus-features.html",
+   "photo": "https://wsrv.nl/?url=https%3A//img.youm7.com/xlarge/20170111050613613.jpg&w=1200&output=webp&q=80",
+   "at": "2026-12-20T04:09:12.554766+02:00",
    "ok": true,
    "type": "publisher_rss"
   }
