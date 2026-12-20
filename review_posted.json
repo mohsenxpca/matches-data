@@ -1,17 +1,6 @@
 {
  "done": [
   {
-   "title": "Samsung Galaxy A58 renders leak - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aM2llRC15QTdDSm5tTTlhM1YzT3NNSUhZdUVSeHVobWNUYnBOX1dSdzAyQzFhOUZuNFp2V215NGwzbTZxZjRJY0dUVU5tNklDNnJ2WWNYandTSXRBMktISmtKaGg0cGN2TmhhNEZSVGFkQ2J2R0w1eUllSdIBd0FVX3lxTFBCN084SEtQbDBVR0FVTTZEYTliQTR3WFFXQ2ljaFBjdlJ2S3haV1ppcGh5cTJVcVg2Y1AzM0V3M2Ridi1jd3pMT2Y5VHdJMFNlNDktTXc5WlI0UDdUOVpnSGx5VnlaLTBrZmdjOXdlNWtrNS1tcHhJ?oc=5",
-   "at": "2026-12-08",
-   "ok": false,
-   "reason": [
-    "العنوان قصير جداً أو غير مكتمل",
-    "طول المقال قصير (0 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
-    "المقال يجب أن يحتوي على عناوين فرعية <h2>"
-   ]
-  },
-  {
    "title": "Google officially ends software support for the Pixel 6 and Pixel 6 Pro",
    "url": "https://www.androidauthority.com/google-pixel-6-pro-end-of-software-support-3743885/",
    "at": "2026-12-08",
@@ -3413,6 +3402,15 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (594 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Samsung firmware updates, December 19, 2026: Galaxy Z Fold 8 and Flip 8 lead with 180 rollouts",
+   "url": "https://www.sammobile.com/news/samsung-firmware-updates-december-19-2026/",
+   "at": "2026-12-20",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (598 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
