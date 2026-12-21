@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "Samsung’s 10,000-nit OLED panel debuts in a Chinese phone",
-   "url": "https://www.sammobile.com/news/samsung-oled-panel-10000-nits-brightness-debuts-iqoo-16/",
-   "at": "2026-12-09",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (538 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Samsung Galaxy Z Flip 9 could stick with a 10MP selfie camera for the eighth straight generation",
    "url": "https://www.sammobile.com/news/galaxy-z-flip-9-same-selfie-camera-resolution-original-flip/",
    "at": "2026-12-09",
@@ -3422,6 +3413,17 @@
    "reason": [
     "طول المقال قصير (593 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
+  },
+  {
+   "title": "إطلاق هاتف Crosscall Core-X7 المتين بمواصفات صناعية قوية",
+   "cand_title": "Durable 6.1-inch Android smartphone arrives with 8-core CPU, microSD support, and 8 GB RAM - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZkYwMS1RQjdmM1dScDFyeU9tcGVRZm5vSXJkX05BenUxVjMyMU5COGp5cjI4dk9KZXB3ZXdmUGZfZ2hFVXRXeERZNHlYNGRYaVhQMk42LTRoaWJQaGtLY3BUMWdOSjZrWmxRR2RUQ1NhM0F3QmtabHRSVE9ieS1yZmt0NTdXYXA4d1NOREJQUjFPREo2T3AwUlBUVE5PSExHeFNOeDdkcG5rLWx3UWtEUTdHaHZSWnp2dVZ2Q0YyS0JFa1J5aVBneHVGNERQQQ?oc=5",
+   "raw_photo": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/crosscall_core_x7_smartphone_launch.jpg",
+   "post_url": "https://www.review-mobile.com/2026/12/crosscall-core-x7-rugged-smartphone.html",
+   "at": "2026-12-21T07:43:24+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "اخرى"
   }
  ]
 }
