@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "u": "https://www.oppo.com/eg/articles/a7-pro-5g/long-lasting-smooth-performance-smartphones-daily-use/",
-   "t": "أي هاتف يحافظ على سلاسة أدائه بعد سنوات من الاستخدام اليومي؟",
-   "at": "2026-11-14",
-   "ok": false,
-   "reason": [
-    "الأرقام دي مش موجودة في المصدر، احذفها: 2000، 4300"
-   ]
-  },
-  {
    "u": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxPbGRaWHdNSExwWXFqb0V5NVN6blg0RmdiNkZTdVpZX0pfWm9oVmtZSXhENTBLN0F4cG5SeGZjcjZjeXRVYmlidXgzOGlvUlJ4UGdxTVpEZzc1WUw2UGtUNmxZLTdvenJGZUhDakhnaTYwbjBaOUJ1ZHEyV2NCYmhDMzFKTFBSSHo0c25ISlVVUEhOV3NrN2ZVVlpaQ2Y3cnlOa3BtUkNXb1FTdWVqX2hlOUNRRUl5VEstS3RlNjdhMnBiQ3d1QnZ1SDkycjZ1VkFyQU5RN0U2WDVBbWNpTjNITFlXMDE3UjZWRGhiTXlfSW9oa0JlZXNLZEQyTnFwQmt6U0JRVDJnck1jaTB2d1J6WGhWSDhCbE9rX1ZUNzB4dHNJZy11eEFEMjZLaTR2czFYOUhkN2JQS2NfT2VVa3B5RGtjallFRUJQUmlHcHBWZnZRRXhTc2xkbTZTLVdqRl9ndV9Hd0twRDZ1Wm9yVTJ3QTFXNTRZTGx0T2NOczhPaE9sbjhoME80RXBLTUNTWmFpMnRoWlk3X2ZIc0dpOHJKYUlKeHhJZTlqVjhQVU1hNmY1Qk5BNEhDcmxaamktaTh0RGhRcWJEWm9PMmVURXVReV9B0gHMA0FVX3lxTFA1bGw1aDJXaWZRV0J5T19rbXotM0pmRUxoSXd1VFZ6QkpVRFZrUXoxZW1feEMzUGQxMTFMeEExX3IyVmNsWGl0dG90Qi1ubnN6NWRqUmZtTllxeFF3UThwRDF2aFBKeFFWYVhtc3kwSDVXUUJmejcwVVZIWnRsSzI2UHhWU0ozV1dfX18wQnYxVko4T0JFS1JFbnQtWE5TRWQ0a09QbG14Y0hDa2F1eEpHODFqZ2tUZXloUzRXYnVGU2M0YkpweFBRLVVKRzAybW5meDBrMWRPNjVLQkZZWnVSRjlsQlZPV2szbzBraThSZzhjakxfUmVxelhHdGpCZkZXWkhXdkFDNnh3Mmp4dldlX002WXNabmY3RFJmOXdFeGJ4OE0yQ1I1dmRNc2kyY1l2RDNBVWFhck04RFVWQzhPcDJjRmZfNTlLTUJkcXlrdEhKQTNHeGMtMmFfS09VNGJ2YlFrYlZZU1dvalh5ZmhfU2FGWU94eG10Z01mcnJLWU9JQlNDdHZHd3I1alhrTmx5d2FmbkZYWjktTVpUVEI3bjhqM1Jvd0NQRnJFTk1oR2RMNkZ6c0tzc0lPRDl6eUxOMGRlRUhJcGhxWnU?oc=5",
    "t": "حالة الطقس فى مطروح والساحل الشمالى وسيوة اليوم السبت 14 /11/ 2026 - اليوم السابع",
    "title": "استقرار الطقس ودرجات الحرارة بمطروح والساحل الشمالي وسيوة",
@@ -3375,6 +3366,15 @@
    "reason": [
     "اكتب الأرقام بالأرقام مش بالحروف (مئة)",
     "الـ body 336 كلمة بس، لازم 530 على الأقل"
+   ]
+  },
+  {
+   "u": "https://www.elbalad.news/7225289",
+   "t": "رئيس وزراء كرواتيا يشهد ختام بطولة تومو لكرة الماء بالغردقة.. ونجله يحصد الميدالية الذهبية",
+   "at": "2026-12-21",
+   "ok": false,
+   "reason": [
+    "الـ body 409 كلمة بس، لازم 530 على الأقل"
    ]
   }
  ]
