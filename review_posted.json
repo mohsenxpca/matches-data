@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Samsung cuts its 2027 smartphone production plan and the A series is most impacted - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUHVCQ1hRR1Y3TktRODA4cnNaalBzM3I0aWMyMHNtTEZuU0d5bmx4RTVJc19VLUNFeGxXRFlTcGVKWGE1ZFNjTVFpS1hfYUR2cXNqcTZUU3ZGNGlZeU5aVWFVS1VGOE9aSEUxcC1xTXNKSlF5eXMzcGZ3b2lhVWJEdTVxWWVhcDF0elpBSlVRYjcxcDZFbFpOS0JmVnRSYzc4TUNJYkFEbS16MWxzTXF2WHhKa1RhOTRvdzZ0bXg3QdIBuwFBVV95cUxNV3h6eFdfWHFYWmxXMGZNZ1NodTZqaXdZOWFLQXpmMWctNUtZdWlBR2lndTVDTy1RaEpycGhzbXFMbVY3ZFFHVGhJVFNFQ0hkT3A4c1pycEM1aUdVb0dZSk93NkZaM3k0OWlOTlFrdkhFLXlrb2RFenlkeE5aZGp5bmdjTVFxWVJqUC1qV1FDMUN2X1VrMTQ3OURmX3NrZTZDTTk4QlRBcE5hTXUwVFUzREhYMEVNVC1KUGVF?oc=5",
-   "at": "2026-12-09",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['2027', 'most', 'production']: سامسونج تراهن على Galaxy Z Fold 9 كأكثر هواتفها القابلة للطي مبيعاً"
-  },
-  {
    "title": "Realme 17 Ultra officially teased as brand announces new slogan - GSMArena.com news - GSMArena.com",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1COHJKVWNfWWlwaDVQWEdXNnNjSU1IUDVxZVZCMmtQcV84Z1NrWEpUNjE0b0VhbnhkYl9qek4xczFNOHFzVGxfQ0RKSUxqYXlHV25FWjk5V083bTNza3dtT3ZZSlQxVE1vcWN5MFhGWHBMeUpER2pZUXQ5bS3SAXhBVV95cUxQbU5OWTZpZ09hQ0VtM3YwMnk4OUVNNGhncDhaNVBHckRseUpxVWdXMWhPNVVNRFZTM1JoSXBOeGJjby1mSmxFMUZ3b0tyQmptbzNKTVJlUTZnU2liQnlPWlNCSkR0VGVBMmt5a2NzSmM5VksyS1V2TUs?oc=5",
    "at": "2026-12-09",
@@ -3422,6 +3415,15 @@
    "at": "2026-12-21",
    "ok": false,
    "reason": "Model code [magic8] with variants {'pro'} already covered in: مراجعة HONOR Magic8 Pro: تليفوتو 200 ميجابكسل وبطارية 7100 مللي أمبير وSnapdragon 8 Elite Gen 5"
+  },
+  {
+   "title": "Samsung firmware updates, December 20, 2026: Galaxy S26, Galaxy Z Flip 8, and more",
+   "url": "https://www.sammobile.com/news/samsung-firmware-updates-december-20-2026/",
+   "at": "2026-12-21",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (447 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
   }
  ]
 }
