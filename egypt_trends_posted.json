@@ -1,35 +1,6 @@
 {
  "done": [
   {
-   "u": "https://www.youm7.com/story/2026/11/14/كيف-تحافظ-على-بطارية-اللابتوب-وتطيل-عمرها-7-نصائح-مهمة/7614729",
-   "t": "كيف تحافظ على بطارية اللابتوب وتطيل عمرها؟.. 7 نصائح مهمة",
-   "at": "2026-11-14",
-   "ok": false,
-   "reason": [
-    "الأرقام دي مش موجودة في المصدر، احذفها: 0، 100"
-   ]
-  },
-  {
-   "u": "https://www.elbalad.news/7179668",
-   "t": "متخليش العروض الوهمية تضحك عليك.. حماية المستهلك يوجه 8 نصائح ذهبية قبل الشراء في «الجمعة البيضاء»",
-   "title": "8 نصائح ذهبية قبل الشراء في الجمعة البيضاء لتجنب العروض الوهمية",
-   "url": "https://www.egyptaway.com/2026/11/white-friday-consumer-protection-tips.html",
-   "photo": "https://images.pexels.com/photos/259027/pexels-photo-259027.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200&amp;h=675&amp;fit=crop",
-   "at": "2026-11-14T07:33:32.654827+02:00",
-   "ok": true,
-   "type": "publisher_rss"
-  },
-  {
-   "u": "https://www.elbalad.news/7179915",
-   "t": "عودة حركة القطارات بمحطة مصر بالإسكندرية بعد اصطدام جرار بالصدادة",
-   "title": "عودة حركة القطارات بمحطة مصر بالإسكندرية بعد حادث التصادم",
-   "url": "https://www.egyptaway.com/2026/11/resumption-train-traffic-alexandria.html",
-   "photo": "https://images.pexels.com/photos/1036867/pexels-photo-1036867.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200&amp;h=675&amp;fit=crop",
-   "at": "2026-11-14T10:00:30.965456+02:00",
-   "ok": true,
-   "type": "publisher_rss"
-  },
-  {
    "u": "https://www.oppo.com/eg/articles/a7-pro-5g/long-lasting-smooth-performance-smartphones-daily-use/",
    "t": "أي هاتف يحافظ على سلاسة أدائه بعد سنوات من الاستخدام اليومي؟",
    "at": "2026-11-14",
@@ -3376,6 +3347,34 @@
    "ok": false,
    "reason": [
     "كلمة رسميًا مش موجودة في المصدر، احذفها"
+   ]
+  },
+  {
+   "u": "https://www.elbalad.news/7225186",
+   "t": "لماذا يقبل الأطفال على ألعاب السكوشي والدامبلنج؟.. 7 أسباب وراء انتشارها",
+   "at": "2026-12-21",
+   "ok": false,
+   "reason": [
+    "الـ body 445 كلمة بس، لازم 530 على الأقل"
+   ]
+  },
+  {
+   "u": "https://mof.gov.eg/ar/media/ministry-news/news-114",
+   "t": "«المالية» تعلن مواعيد صرف مرتبات العاملين بالدولة فى يناير وفبراير ومارس ٢٠٢٧",
+   "at": "2026-12-21",
+   "ok": false,
+   "reason": [
+    "الـ body 419 كلمة بس، لازم 530 على الأقل"
+   ]
+  },
+  {
+   "u": "https://al-sharq.com/article/21/12/2026/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%8A%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D9%88%D8%B3%D8%B7-%D8%AA%D8%B1%D9%82%D8%A8-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B6%D8%AE%D9%85-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9",
+   "t": "الدولار يتراجع وسط ترقب بيانات التضخم الأمريكية",
+   "at": "2026-12-21",
+   "ok": false,
+   "reason": [
+    "اكتب الأرقام بالأرقام مش بالحروف (مئة)",
+    "الـ body 336 كلمة بس، لازم 530 على الأقل"
    ]
   }
  ]
