@@ -1,16 +1,6 @@
 {
  "done": [
   {
-   "u": "https://www.elbalad.news/7179756",
-   "t": "أخبار الوادي الجديد| تجاوز المستهدف في التطعيم ضد الحصبة .. منة الله تحصد برونزية الجمهورية في ألعاب القوى",
-   "title": "أخبار الوادي الجديد: إنجازات طبية ورياضية مشرفة للمحافظة",
-   "url": "https://www.egyptaway.com/2026/11/new-valley-news-achievements.html",
-   "photo": "https://images.pexels.com/photos/194511/pexels-photo-194511.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200&amp;h=675&amp;fit=crop",
-   "at": "2026-11-14T03:33:27.695082+02:00",
-   "ok": true,
-   "type": "publisher_rss"
-  },
-  {
    "u": "https://www.youm7.com/story/2026/11/14/كيف-تحافظ-على-بطارية-اللابتوب-وتطيل-عمرها-7-نصائح-مهمة/7614729",
    "t": "كيف تحافظ على بطارية اللابتوب وتطيل عمرها؟.. 7 نصائح مهمة",
    "at": "2026-11-14",
@@ -3378,6 +3368,15 @@
    "at": "2026-12-21T01:22:22.297289+02:00",
    "ok": true,
    "type": "publisher_rss"
+  },
+  {
+   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQmxmRWhQVzM2Uk5Pbm9yeEttMXJvb3FjLTB6d1QtZ1Q4X1J4RHgzc3o0X1lzeV9GaVFtZTV2RGotWFZfNUZIcDZGU3pUWC1OR3ZXY21pNzdwdFRPN2Ntc1dJd01ySU5KV2pvWVFXNmlEUXY4TTFXbDlDdlQ1WVRIX1JxQ1hkeWE3MHJHbzliV1dMLVdYeGtDc0k2RUROSTJoVEFneXZmT1hyRTRIZjROSkQ5b3Vtc2da?oc=5",
+   "t": "التوقيت الصيفي في الولايات المتحدة 2027: موعد تقديم الساعة وتأخيرها في مارس ونوفمبر - arabcanadanews.ca",
+   "at": "2026-12-21",
+   "ok": false,
+   "reason": [
+    "كلمة رسميًا مش موجودة في المصدر، احذفها"
+   ]
   }
  ]
 }
