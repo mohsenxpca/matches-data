@@ -1,24 +1,6 @@
 {
  "done": [
   {
-   "title": "Apple showcases French R&D lab as Ternus meets astronaut who used iPhone aboard the ISS - 9to5Mac",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNmo5bFh3d2Q3dVowNGpyZVZlN0RFTERweHN6SHBqeGJ3VnRvUzZiTzNWVXl4NmN3Umc4aU5rRWtEZE5zVXVWc3JxLS1ucUlRUk5Wajc0OUE2ZUVnX08tbC1vb2gtV29jc05CVDd0Zk80OUlCbzBiTDdUSHROR0ZXOVZCVC1pN0dwdEEycVZDRm85akZxUzAxSkZOZ0o1eGh5QnlyWU05V2NXdGxtVUtxS3VFaElpU21SUnc?oc=5",
-   "at": "2026-12-10",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (417 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Galaxy Z Fold 8 runs Qwen4-35B-A3B on its NPU at 22 tokens per second",
-   "url": "https://www.gizmochina.com/2026/12/09/galaxy-z-fold-8-runs-qwen4-35b-a3b-on-its-npu-at-22-tokens-per-second/",
-   "at": "2026-12-10",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (533 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Here's your first look at the upcoming Infinix Note 70 Pro - GSMArena.com news - GSMArena.com",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQnhZSzZMLWFlMmRodDBoQ3BORHJyVXdMTXIzNVRSVzJpU21FdDZaeU5PWVdBNXg5OGs2bzlwa1gtMGJPZkNyU1M2V3E5NEFqS1laVE04WjNUbk9xb1ZSVDJ0VHh2azZ2bklKaUNubXcyY1RMbmdBZ2paOU9JbjBSMDZfTEVhMHFzLWliMGRDNHB6eGpZNVR0eXRkUTRoZ9IBmgFBVV95cUxNZ0hsVE5FUnFvcV8zanBtWFh5WUJQRUhkRWRFRk5mWWpKdklfWWpEN2xfWVlFZnZ3YTdUdlVFX1pKNld6OVhWNW0xcjFXeDhubVFNbFVNbmRWUzFjZWstWEJ3XzlUMWwyNEZLb1FiWElyQ3dDbUNnRXQxb25vV1IzOGlQQTNpWG5PTS1WUlNZN09YNTgxTXhEVUd3?oc=5",
    "at": "2026-12-10",
@@ -3427,6 +3409,24 @@
    "at": "2026-12-22",
    "ok": false,
    "reason": "Model code [x8] with variants {'pro', 'max'} already covered in: مراجعة POCO X8 Pro Max 2026: بطارية 8500 وشاشة 6.83 بوصة"
+  },
+  {
+   "title": "Samsung Cash could be coming to Galaxy phones in the UK",
+   "url": "https://www.sammobile.com/news/samsung-cash-could-be-coming-galaxy-phones-uk/",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (488 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Samsung firmware updates, December 21, 2026: Galaxy Z Flip 7, Flip 6, and more",
+   "url": "https://www.sammobile.com/news/samsung-firmware-updates-december-21-2026/",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (455 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
   }
  ]
 }
