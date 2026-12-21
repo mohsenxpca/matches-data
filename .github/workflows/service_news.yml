@@ -1,9 +1,9 @@
-name: تغطية أخبار الخدمات العاجلة (إسكان وبنوك وبنزين وتنسيق وتأشيرات)
+﻿name: تغطية أخبار الخدمات العاجلة (إسكان وبنوك وبنزين وتنسيق وتأشيرات)
 
 on:
   workflow_dispatch:
   schedule:
-    - cron: "45 10 * * *"  # reduced to 1/day to focus Egyptaway on winning clusters
+    # - cron: "45 10 * * *"  # reduced to 1/day to focus Egyptaway on winning clusters
   push:
     branches:
       - main

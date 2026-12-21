@@ -1,9 +1,9 @@
-name: أخبار التقنية على ايجبتاوى
+﻿name: أخبار التقنية على ايجبتاوى
 
 # بيتشغّل كل يوم 08:40 UTC من Cloudflare (egyptaway-scheduler) مش من cron جيت هب، علشان جيت هب كان بيأخره ساعات ويكرره
 on:
   schedule:
-    - cron: "40 20 * * *"  # reduced to 1/day to focus Egyptaway on winning clusters
+    # - cron: "40 20 * * *"  # reduced to 1/day to focus Egyptaway on winning clusters
   workflow_dispatch:
     inputs:
       count:

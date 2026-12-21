@@ -1,4 +1,4 @@
-name: أخبار وتسريبات الهواتف الذكية على ايجبتاوى (نشر فوري)
+﻿name: أخبار وتسريبات الهواتف الذكية على ايجبتاوى (نشر فوري)
 
 on:
   workflow_dispatch:
@@ -16,7 +16,7 @@ on:
         required: false
         default: "0"
   schedule:
-    - cron: "20 16 * * *"  # reduced to 1/day to focus Egyptaway on winning clusters
+    # - cron: "20 16 * * *"  # reduced to 1/day to focus Egyptaway on winning clusters
   push:
     branches:
       - main

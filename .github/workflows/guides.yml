@@ -1,8 +1,8 @@
-name: مقال منوعات اليومي لايجبتاوى (Daily Misc & Guides)
+﻿name: مقال منوعات اليومي لايجبتاوى (Daily Misc & Guides)
 
 on:
   schedule:
-    - cron: "15 11 * * *"   # مرة واحدة يومياً الساعة 1:15 ظهراً بتوقيت القاهرة
+    # - cron: "15 11 * * *"   # مرة واحدة يومياً الساعة 1:15 ظهراً بتوقيت القاهرة
   workflow_dispatch:
     inputs:
       dry_run:
