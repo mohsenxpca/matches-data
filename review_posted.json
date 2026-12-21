@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "Samsung Galaxy Z Flip 9 could stick with a 10MP selfie camera for the eighth straight generation",
-   "url": "https://www.sammobile.com/news/galaxy-z-flip-9-same-selfie-camera-resolution-original-flip/",
-   "at": "2026-12-09",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (485 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Samsung launches Galaxy S26 Defence Edition for European armed forces",
    "url": "https://www.sammobile.com/news/samsung-galaxy-s26-defence-edition-european-armed-forces/",
    "at": "2026-12-09",
@@ -3424,6 +3415,13 @@
    "ok": true,
    "kind": "news",
    "brand": "اخرى"
+  },
+  {
+   "title": "Hotwav X100 SE",
+   "url": "https://www.gsmarena.com/hotwav_x100_se-15135.php",
+   "at": "2026-12-21",
+   "ok": false,
+   "reason": "Model code [x100] with variants set() already covered in: مراجعة Hotwav X100 Mecha: هل يستحق الاقتناء؟"
   }
  ]
 }
