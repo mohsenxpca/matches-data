@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-20 10:07:50",
+  "timestamp": "2026-12-21 11:48:22",
   "dry_run": false,
-  "scanned": 642,
+  "scanned": 644,
   "repaired": 1,
   "fixes": {
-    "broken_links": 1,
+    "broken_links": 0,
     "boilerplate_stripped": 0,
     "widgets_cleaned": 1,
     "sources_named": 0,
@@ -32,12 +32,11 @@
   ],
   "details": [
     {
-      "id": "6578309125037296536",
-      "title": "استيراد الهواتف الرائدة من الصين: دليلك الشامل للمخاطر والمميزات",
-      "url": "https://www.review-mobile.com/2026/12/importing-chinese-flagship-phones-guide.html",
+      "id": "7298859848204410015",
+      "title": "إطلاق هاتف Crosscall Core-X7 المتين بمواصفات صناعية قوية",
+      "url": "https://www.review-mobile.com/2026/12/crosscall-core-x7-rugged-smartphone.html",
       "fixes": [
-        "Removed misplaced phone price/CTA/poll widgets from news post",
-        "Fixed broken link: /2026/11/xiaomi-15-ultra-review.html -> /2026/12/xiaomi-poco-f8-ultra-review-specs.html"
+        "Removed misplaced phone price/CTA/poll widgets from news post"
       ]
     }
   ]
