@@ -1,16 +1,6 @@
 {
  "done": [
   {
-   "u": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxPbGRaWHdNSExwWXFqb0V5NVN6blg0RmdiNkZTdVpZX0pfWm9oVmtZSXhENTBLN0F4cG5SeGZjcjZjeXRVYmlidXgzOGlvUlJ4UGdxTVpEZzc1WUw2UGtUNmxZLTdvenJGZUhDakhnaTYwbjBaOUJ1ZHEyV2NCYmhDMzFKTFBSSHo0c25ISlVVUEhOV3NrN2ZVVlpaQ2Y3cnlOa3BtUkNXb1FTdWVqX2hlOUNRRUl5VEstS3RlNjdhMnBiQ3d1QnZ1SDkycjZ1VkFyQU5RN0U2WDVBbWNpTjNITFlXMDE3UjZWRGhiTXlfSW9oa0JlZXNLZEQyTnFwQmt6U0JRVDJnck1jaTB2d1J6WGhWSDhCbE9rX1ZUNzB4dHNJZy11eEFEMjZLaTR2czFYOUhkN2JQS2NfT2VVa3B5RGtjallFRUJQUmlHcHBWZnZRRXhTc2xkbTZTLVdqRl9ndV9Hd0twRDZ1Wm9yVTJ3QTFXNTRZTGx0T2NOczhPaE9sbjhoME80RXBLTUNTWmFpMnRoWlk3X2ZIc0dpOHJKYUlKeHhJZTlqVjhQVU1hNmY1Qk5BNEhDcmxaamktaTh0RGhRcWJEWm9PMmVURXVReV9B0gHMA0FVX3lxTFA1bGw1aDJXaWZRV0J5T19rbXotM0pmRUxoSXd1VFZ6QkpVRFZrUXoxZW1feEMzUGQxMTFMeEExX3IyVmNsWGl0dG90Qi1ubnN6NWRqUmZtTllxeFF3UThwRDF2aFBKeFFWYVhtc3kwSDVXUUJmejcwVVZIWnRsSzI2UHhWU0ozV1dfX18wQnYxVko4T0JFS1JFbnQtWE5TRWQ0a09QbG14Y0hDa2F1eEpHODFqZ2tUZXloUzRXYnVGU2M0YkpweFBRLVVKRzAybW5meDBrMWRPNjVLQkZZWnVSRjlsQlZPV2szbzBraThSZzhjakxfUmVxelhHdGpCZkZXWkhXdkFDNnh3Mmp4dldlX002WXNabmY3RFJmOXdFeGJ4OE0yQ1I1dmRNc2kyY1l2RDNBVWFhck04RFVWQzhPcDJjRmZfNTlLTUJkcXlrdEhKQTNHeGMtMmFfS09VNGJ2YlFrYlZZU1dvalh5ZmhfU2FGWU94eG10Z01mcnJLWU9JQlNDdHZHd3I1alhrTmx5d2FmbkZYWjktTVpUVEI3bjhqM1Jvd0NQRnJFTk1oR2RMNkZ6c0tzc0lPRDl6eUxOMGRlRUhJcGhxWnU?oc=5",
-   "t": "حالة الطقس فى مطروح والساحل الشمالى وسيوة اليوم السبت 14 /11/ 2026 - اليوم السابع",
-   "title": "استقرار الطقس ودرجات الحرارة بمطروح والساحل الشمالي وسيوة",
-   "url": "https://www.egyptaway.com/2026/11/weather-matrouh-siwa-forecast.html",
-   "photo": "https://images.pexels.com/photos/125510/pexels-photo-125510.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200&amp;h=675&amp;fit=crop",
-   "at": "2026-11-14T10:36:30.836375+02:00",
-   "ok": true,
-   "type": "public_query"
-  },
-  {
    "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5kaU16b0FmVU9GOEpnSkphZzlyM1Y1SktBQ1dwaUphTzhhRGhIeVc5TUJpT3gzbzRRN2UtcUZVOTRHSV90MGVwY2VtOUNNOElU?oc=5",
    "t": "التربية تشكل فريق عمل لمتابعة ادعاءات التلاعب بدرجات الامتحانات - موقع كلمة الإخباري",
    "at": "2026-11-14",
@@ -3375,6 +3365,17 @@
    "ok": false,
    "reason": [
     "الـ body 409 كلمة بس، لازم 530 على الأقل"
+   ]
+  },
+  {
+   "u": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNOWtFZEZYQ1ZPUWpuMjN3eGYxUW1iMlUzWVFIOER6RUFZYWVSb1Q4bkRmTVA2M1ZRbVpqSE5yOTRWaFdtR3hmSkpHTEE2d2ZOX0J2T2xfT0dleGJyeVhXTGlWMEYxdVFkSGN1cWUxal9iY1M3ZnVKNWwxaTVobDBsTmV6T3NlVnBYUDJETHA0c3h0TE9QeGVJNFRHUGJZcmc1Y0hzR2M4MFhqYTQ2TXE4RHljS2hPQW5reWhoUGlqRV9PbDZpcTJWcktfYUk2c3RBOWNzYmtkRDZDcDhPOWlORkxSR2tXb2FLUzVMRFVfb3lMc3FNY3pCc1JrVXRiMnk4b0w1NW41d1U0WklPaWJoTl9DMUpYNEFlZHprWG5KWUtKUy0ySjNnZHdkeC1DcVdLeWZNZm9DUlNMbFdBZVZBTjAtc2NfN29RWkotN2N0R1hwM1Z6dkZN?oc=5",
+   "t": "كيف أجبرت القطارات البشرية على توحيد ساعاتها؟ - الجزيرة نت",
+   "at": "2026-12-21",
+   "ok": false,
+   "reason": [
+    "الأرقام دي مش موجودة في المصدر، احذفها: 10",
+    "اكتب الأرقام بالأرقام مش بالحروف (آلاف)",
+    "الـ body 474 كلمة بس، لازم 530 على الأقل"
    ]
   }
  ]
