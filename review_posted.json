@@ -1,214 +1,6 @@
 {
  "done": [
   {
-   "title": "itel A300X",
-   "url": "https://www.gsmarena.com/itel_a300x-15121.php",
-   "at": "2026-12-09",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (885 كلمة، والمطلوب 900+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Motorola Razr Flex 27 vs Motorola Edge 70 Neo",
-   "url": "https://www.gsmarena.com/motorola_razr_flex_5g-14975.php||https://www.gsmarena.com/motorola_edge_70_neo_5g-15040.php",
-   "at": "2026-12-09",
-   "ok": false,
-   "reason": "Phone 'flex 27' already covered in: مراجعة Motorola Razr Flex 27: المواصفات الكاملة والسعر والتقييم الشامل"
-  },
-  {
-   "title": "vivo Y32 vs itel A300X",
-   "url": "https://www.gsmarena.com/vivo_y32_5g-15122.php||https://www.gsmarena.com/itel_a300x-15121.php",
-   "at": "2026-12-09",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (595 كلمة، والمطلوب 900+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "vivo Y32 vs vivo iQOO 16s",
-   "url": "https://www.gsmarena.com/vivo_y32_5g-15122.php||https://www.gsmarena.com/vivo_iqoo_16s_5g-15115.php",
-   "at": "2026-12-09",
-   "ok": false,
-   "reason": "Phone '16s' already covered in: مراجعة vivo iQOO 16s: تحليل شامل للمواصفات، السعر، والتقييم النهائي"
-  },
-  {
-   "title": "vivo Y32",
-   "url": "https://www.gsmarena.com/vivo_y32_5g-15122.php",
-   "at": "2026-12-09",
-   "ok": false,
-   "reason": "Model code [y32] with variants set() already covered in: مراجعة vivo Y32 2026: بطارية 8000 مللي أمبير والمواصفات والسعر"
-  },
-  {
-   "title": "itel A300X vs Xiaomi 18",
-   "url": "https://www.gsmarena.com/itel_a300x-15121.php||https://www.gsmarena.com/xiaomi_18_5g-15118.php",
-   "at": "2026-12-09",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (607 كلمة، والمطلوب 900+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Huawei Mate X8 vs vivo S70",
-   "url": "https://www.gsmarena.com/huawei_mate_x8_5g-15022.php||https://www.gsmarena.com/vivo_s70_5g-15119.php",
-   "at": "2026-12-09",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (629 كلمة، والمطلوب 900+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Huawei Mate X8",
-   "url": "https://www.gsmarena.com/huawei_mate_x8_5g-15022.php",
-   "at": "2026-12-09",
-   "ok": false,
-   "reason": [
-    "الموضوع مكرر مع مقال حديث منشور (القابلة, الهواتف, للطي؟): موتورولا رازر فليكس القادم: هل يغير قواعد الهواتف القابلة للطي؟"
-   ]
-  },
-  {
-   "title": "Caviar unveils its most expensive Samsung smartphone yet, priced at a staggering $81,000",
-   "url": "https://www.gizmochina.com/2026/12/09/caviar-most-expensive-samsung-galaxy-smartphones-unveiled-specs-price/",
-   "at": "2026-12-10",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (576 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Galaxy S26 Defence Edition is Samsung’s new military-focused smartphone",
-   "url": "https://www.gizmochina.com/2026/12/09/galaxy-s26-defence-edition-samsung-military-smartphone/",
-   "at": "2026-12-10",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (498 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "iPhone Air 3 might not exist",
-   "url": "https://www.gsmarena.com/iphone_air_3_might_not_exist-news-75833.php",
-   "at": "2026-12-10",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (288 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Here's your first look at the upcoming Infinix Note 70 Pro",
-   "url": "https://www.gsmarena.com/heres_your_first_look_at_the_upcoming_infinix_note_70_pro-news-75837.php",
-   "at": "2026-12-10",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (526 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Samsung Galaxy S26 Defence Edition announced for armed forces",
-   "url": "https://www.gsmarena.com/samsung_galaxy_s26_defence_edition_features_price_sale_date-news-75830.php",
-   "at": "2026-12-10",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (495 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "vivo V80 FE's India launch date announced",
-   "url": "https://www.gsmarena.com/vivo_v80_fe_india_launch_date-news-75825.php",
-   "at": "2026-12-10",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (499 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "OnePlus Turbo 7's battery capacity may be a record-breaker for the brand",
-   "url": "https://www.gsmarena.com/oneplus_turbo_7s_battery_capacity_may_be_a_recordbreaker_for_the_brand-news-75822.php",
-   "at": "2026-12-10",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (556 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
-    "العنوان مكرر أو قريب جداً من مقال منشور: أوبو تطور هاتفاً ببطارية عملاقة بسعة 12,000 مللي أمبير"
-   ]
-  },
-  {
-   "title": "Xiaomi 18 has its SoC and battery capacity confirmed, live images are out",
-   "url": "https://www.gsmarena.com/xiaomi_18_has_its_soc_and_battery_capacity_confirmed_live_images_are_out-news-75821.php",
-   "at": "2026-12-10",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (391 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "GrapheneOS releases experimental builds for all four Pixel 11 models",
-   "url": "https://www.androidauthority.com/grapheneos-experimental-builds-pixel-11-3744837/",
-   "at": "2026-12-10",
-   "ok": false,
-   "reason": "Phone 'pixel 11' already covered in: أفضل أغطية حماية لهواتف Pixel 11: تجربة عملية مع خيارات Bellroy"
-  },
-  {
-   "title": "Samsung’s new P7 Wanderer SSD sticks to your phone like a MagSafe wallet",
-   "url": "https://www.androidauthority.com/samsung-p7-wanderer-ssd-3744746/",
-   "at": "2026-12-10",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (452 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Samsung Galaxy S26 Defence Edition announced for armed forces - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNk11Z1d1TGlyVmhCVnM0TllZd1NmTUdXS3hVZU1PdWUzcXY0d3Y4WkJKX1JabUR2NHRDZ28wLUN5bEE5dU9yMEFUMm1ON3dTMjIyazRQUGNoYUJGR3lOQUE2cV9rLWxXaGk5R3p6YTZXeFR1NHFKbmZqbEptOW52U3dFeWpJRVdlM2thR2YtZVhVajBfQl9OOVNfRWViZk9F0gGcAUFVX3lxTFB1S0pIMzI5UnZHY3A3MkRiTlRCbEZwNjRpOXV5ZThjS1BRc2NMWk9Pb210N0lHakYxcDJNRXVuR3FNMGRLYTZtRDk3SllSSk55eWwxNi13Q1ZDb2w2ZWppVmNIRHBseGlJRERiZlRsTThic3BHV2FYcnlSOWw0WHJYUzhUVGdPQ3o5a2xieWVNa2kwQjNyN1hTTXBXbg?oc=5",
-   "at": "2026-12-10",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (452 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "iPhone Air 3 might not exist - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9HOFFSWVcxN1RMZkc4c3BxWDVrWnM4aFdFQ2QzcUFRTGltWXFjb0VXS3JpcTI5cTgzOS1LSWdadXlIck1xMTl0NEhNT2taUHZqQ1Fjeno0by1OQmltbmVNRlA4ZnZiN0NLd015ZVVBZTduSzE4Z2400gFzQVVfeXFMT0RoVG5JLVU2STJjRVhxYmhINVVyVk5uYVdvc2Z1Um5MQ3lZdy1xbmhvTy1SUWhicUkwQi1GcVFEdXZOQW90bTVwSTVuZHRyMWVkMF9hOXRwMnZmckRuYURhRmFnZ21iNDNNRVZNZUpRVmt6QQ?oc=5",
-   "at": "2026-12-10",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (361 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Xiaomi 18 has its SoC and battery capacity confirmed, live images are out - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOVk1eGx5RXRDWnBuOFVzNEFrR2xpdkdwdHpCa2Mwam1IQVNUOGdZWFlYdW80OG5SMUROMlN2NWdjU1JmR2pCSHMwdGRTVmw1SWxjalJxZFNZNXRjMThJR3VqYVRyNHVUM1dWekVfNDVFOFpkR3h5c291ejcydXBNS3FNQWwtNUNObk1NbndNOTVpaWZUZlZEanJVZTNlcGlnbVJDSXNpWkJhRlVNZEE0eXZ30gGuAUFVX3lxTE1zWWc0d3dfd3gwck9ERW9mWDRPNHFfRHJiZXlZWktORDVjQ1hNS0FidV9pX2pUMDlvSWszMTVCV3ROZWhyUEoxLWZvM2VuSWdvX3NuWFZISU5WenRsVmdtZzM0NGd0d3ZHOUpQcW9hRGRGMjU3MmY2b1N1TDVKNnlWd3FnUjJ4S09xVlA2MHBWZjg1NGRXY2l4ZU9ZYngyeFpBQXdjcmJxWndLY0pNQQ?oc=5",
-   "at": "2026-12-10",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (428 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "OnePlus Turbo 7's battery capacity may be a record-breaker for the brand - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTUZYdVRuUC1lSmViR2V3YUI2OFk2a3ZEVHRIakVpTjl2eW5hRzFycjNtQUExaWE0TXN0MUhnN01BcXpYa0tsMS1BUW5JcTdhN1dRTzZXOFYxbjhBYllDbW1wajhfRmdTcGptZGFMaXI4TTVnRy1iZk93Z2VYRkZVdmRaaGotbzlYWnBmdDRYMmxKVEZNQVNhbndkUzlsRTdUczloeXloblVycV9hckFJ0gGrAUFVX3lxTFBIQXhxMG1HdXF2d2JHYjNKZS03RmJKX2xRYmhfNnJHcEtvbHBOOUhSZ0R5ZUowNjhIcGEwLWtxcXFHY3ZRTzRBTkVsQk1iYTRPTEtyTmpNbE1WdWhsWFAtQTdodU8yanFwcjdfTlg1a3ZBXzAzVHRmMERKVmk5cmdxbEh0enRSdGVHOU5WNG94OVVDLXdORmNPTFVINlFiTU1BVGFSU1JrT1pkOA?oc=5",
-   "at": "2026-12-10",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (519 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
-    "العنوان مكرر أو قريب جداً من مقال منشور: أوبو تطور هاتفاً ببطارية عملاقة بسعة 12,000 مللي أمبير"
-   ]
-  },
-  {
-   "title": "Apple releases beautiful new wallpaper for iPhone and Mac, download here - 9to5Mac",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNVNWN0pWZHBsNEVFelZEd3hUd0NWV1BDZks5TUtiNmhqWUhFbnpJc3JfZjY1Q1dMSk42QWlpRHBIYmc2dFVrdUdxcEwzQlloNmpDZXRXbUNublJiWTZFWjFVVTQxd3VwbDVMb2dtbmxGdEJ4WkpfWVk5WEVEUm1xMGlJWk5xQkVxREplLXY4OGEyU2NPQmsyMGZQdXhXWGRtaVk5UzZn?oc=5",
-   "at": "2026-12-10",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
-   "title": "Google wants your feedback on Android Scam Detection in Messages, Phone app - 9to5Google",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9IWkxTYkZmQUZOWHVBWWZ5QUpWYmpJM2lwQzJGLUZRTVRUZ1AwNVM3UmpwTW13T1BrSTJDejMxb1Y5YXNFdzlZc3VCclRCOXBPOGc0amNWb01mRkdEUTBiTjRyWF9iY3lMaWk5QVJKNllrNV9x?oc=5",
-   "at": "2026-12-10",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (639 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Nothing Phone (3) is the latest Android phone to get AirDrop support - 9to5Google",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRllwVTBmVmVfV2RRbW4zR2ZhXzJ0NWt2ZkdNbWcyX3FFa21VelBTMWJwcFlESy1ueHlac1JzT3NLMTFtQWEzd0RrQXJNaXV5bm1vSzZNZklqWUt2TkJxYUVKRWdvdUQ4VmE0WG5YaGc3anR5X1JrNUx6OHZ6ZVJGaDRQSQ?oc=5",
    "at": "2026-12-10",
@@ -3422,6 +3214,221 @@
    "ok": true,
    "kind": "review",
    "brand": "اخرى"
+  },
+  {
+   "title": "Alleged Nothing Phone (5a) Lite listing reveals several downgrades including just 4GB RAM and HD+ display",
+   "url": "https://www.gizmochina.com/2026/12/21/alleged-nothing-phone-5a-lite-listing-reveals-several-downgrades-including-just-4gb-ram-and-hd-display/",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (543 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "REDMI Note 18 Pro series introduces real-time gait analysis to warn of potential falls",
+   "url": "https://www.gizmochina.com/2026/12/21/redmi-note-18-pro-series-introduces-real-time-gait-analysis-to-warn-of-potential-falls/",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (556 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Xiaomi 18 Pro and Xiaomi 18 Pro Max are now available in the UK",
+   "url": "https://www.gsmarena.com/xiaomi_18_pro_and_xiaomi_18_pro_max_are_now_available_in_the_uk-news-76013.php",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (507 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
+   ]
+  },
+  {
+   "title": "A new Moto G landed in Geekbench with a surprising chipset",
+   "url": "https://www.gsmarena.com/a_new_moto_g_landed_in_geekbench_with_a_surprising_chipset-news-76007.php",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (465 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Here's when you can buy the Huawei Mate X8 with the teleconverter kit",
+   "url": "https://www.gsmarena.com/heres_when_you_can_buy_the_huawei_mate_x8_teleconverter_kit-news-76008.php",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (488 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Honor shows off the X90 Pro Max’s colors while a live image leaks",
+   "url": "https://www.gsmarena.com/honor_shows_off_the_x90_pro_maxs_colors_while_a_live_image_leaks-news-76006.php",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (511 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Motorola's wide foldable surfaces in hands-on and unboxing videos",
+   "url": "https://www.gsmarena.com/motorolas_wide_foldable_surfaces_in_handson_and_unboxing_videos-news-76005.php",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (524 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "العنوان مكرر أو قريب جداً من مقال منشور: تسريب صور حية لهاتف موتورولا القابل للطي الجديد"
+   ]
+  },
+  {
+   "title": "Nothing Phone (5a) Lite emerges in listing",
+   "url": "https://www.gsmarena.com/nothing_phone_5a_lite_emerges_in_listing-news-75999.php",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (437 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Honor Play11m goes official with a Snapdragon 4 Gen 4 chipset and 7,500mAh battery",
+   "url": "https://www.gsmarena.com/honor_play11m_goes_official_with_a_snapdragon_4_gen_4_chipset_and_7500mah_battery-news-75998.php",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "Here's a quick look at the new Oppo Reno17",
+   "url": "https://www.gsmarena.com/heres_a_quick_look_at_the_new_oppo_reno17-news-75997.php",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (673 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Deal: Samsung Galaxy Z Fold8 is £460 off and you can get £200 cashback from Samsung UK",
+   "url": "https://www.gsmarena.com/deal_the_samsung_galaxy_z_fold8_is_460_off_and_you_can_get_200_cashback_from_samsung_uk-news-75973.php",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (511 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Some Samsung Galaxy phones are randomly playing music, and users can’t figure out why",
+   "url": "https://www.androidauthority.com/samsung-galaxy-random-music-playback-3748863/",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (502 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Here's when you can buy the Huawei Mate X8 with the teleconverter kit - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQN0FBR0ZmRnQyOWQ0cTZlYk1tOTQ2Rlozd2ZyMUh0WUtyRXBQR3JZMFR1RHRsV2Q5ZEhfWURSUTBoNjFIREIwcTNfUVdpM1Vtd0h5eWE3SnEzcUlkMG5CYXo3OWY1RWlHMUh1Z0ZROFpfU1Y2RjV5THo3RDc1anVwdjVxS05seWtGaUxRV1FuTmZSV2RQbDlrSDNEMVIzR0tW0gGcAUFVX3lxTE8xa1pLYVc1VGVzbUtYYzByVVFfTVQyb2V5SGJiZ2RoTHZ3amVLTWg4V2sxcHBoVGVBdDEwRmFjZkpTN1Npdk93V1d1MGR2QnBlVWNaNkZPY0FVXzhIQkdhSkRBemRQa0F6RU5YTGIxdE5TaHI1a2dUUURmSk9RaGxueTNzNmdqa1o3elZ5RDMtZ09wa0RCSDhib3FQRw?oc=5",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (461 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Honor shows off the X90 Pro Max’s colors while a live image leaks - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc1UyYjZXSkEyVDEwamloNlUzcXZHN3hYZkRGQVpDRXVoTHlUQm4yaTBqNC1RUFBHNkgxanpmZFZhWWVvS3hGbTJ4VVNMeVJ3UE02VV9DR0lURFdHTEI3TWdmVnQxWXpaYWp3MEJJa1JnaG55elFvdnBxTE1kWldKWGt6TzJrMG5NX2FFV1l0ZmJwc1lZQU9IcXc4TmFsUHNSQU5ZNlN0WdIBowFBVV95cUxQdGV5a2NJQ0xoRGxnaTIyeVQzYmY5WFlUUnZDcG9jNHNNeGc1SVY4S3FQakJVOWhZOEFKZWRLcEljSkktd2dlMDJRbGEwQWhUdW1FT2k1ZnVtWlRSaDctX1hqY3NXaEtIYU9kRnplMEJsS1BfQjRzeEdWLW0tY0swYWxzRmd0YTNpSjI5WE1qLXhQekpmbzg4MjZCUTYxS2pfVXZB?oc=5",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (429 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Motorola's wide foldable surfaces in hands-on and unboxing videos - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMXpYM215ci1WZDZxV1RsQmxHN2g1Z3BTT1pvZjcwb3djQ3pqeTBUVkE1QnpVNXc1Smtrd0NWeDhubHBlVGdRLXMtSnkwT2c4SC1VRjYxN05wMTk1QUV5OFpJTXRTXzJzNTZRN3hPS0Z1ZWpLVkh0RXVtVHhQNmdneURmQUcxTWdQV05iX1MtdmV1Tm5LVjdMLUhCanVUcWtZbm9HQnN3?oc=5",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (446 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "العنوان مكرر أو قريب جداً من مقال منشور: تسريب صور حية لهاتف موتورولا القابل للطي الجديد"
+   ]
+  },
+  {
+   "title": "A new Moto G landed in Geekbench with a surprising chipset - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZmV5N2Z2X0FSRkt1NjRrcUhnVlVFTzAzem43em9iS2x5cVQyb0xxQ19Hd2VmMnFEMDRwTUIwTmMxNlBWSGdsN3NJdnc3azhiUFJFWEdhSW1wLXZWWkF6bjFmRngxZURDSHFHdURPdG1nRGVxcmtRQnQ0Z2NHbEdGWFhTSFA0VUlXNFZ6SmxQWmRySi1NSWFxdnJoZ1QxTknSAZsBQVVfeXFMTXRQRDRmR2NKZmpSR3dNZUdOVVV0N0tBSGRkb2hvV3BMOXZGX2RSeTBRaGRJSmdCejJRVXktd1dDdjlYX3lxNlFuTzE0ek1MS2gxc1lOUWdjemlJVk9HejVubGZYa0ljMUdvMzJmNEU4R1BVWFpxOTJxU3NOUUFtMmR1ZHV1ZGhQMHpyUWJKMlJ3TEhkNlljQmNudE0?oc=5",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (384 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
+   ]
+  },
+  {
+   "title": "Honor Play11m goes official with a Snapdragon 4 Gen 4 chipset and 7,500mAh battery - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVVJuaDZoeWpQeGIwYk04ZFRpVHhFdks5UlY4cVRoOWptR180LTVCcGt2ZUNaT2tNS1hWMThZX1kwMTE0MUtWajFRekp5R1B0eHpTVUJ2NDktSEE4NVVBSm91NzJZWDNHWENGeGZwanJoaUtWTEJmNmNGV2VLUXgtV2FpMnB3Q0VwckZlazhoeHMtMVB1RVlfdVZCNUExNzBybXZYMHdlMk9iaHE5ZTF5SF9SQ1R0WmlOZ0xJZ3dR0gG6AUFVX3lxTFBHd1pER2VzMGdaakJHMFNVekxfeUpFSDVUazdtVTVubWNLaS04MTYzQzRnZjRxVFZCRDg3MmZ5LUZMWW81am1tdC1RNmp2OEN4X21rX1cyenhPYi00TVhOQWZqVmpqMVRBbTU0Q1JOVENaZXlsa19Vdi00T1JjMjRHS0YyQ3dTMm1kTWNLcFcxQmUyQ29COFp6TFRvRkVSQ3REdEl6Z2dkdUQ3bXQxTTk4VWE4bHhPVkJqQQ?oc=5",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (513 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "الموضوع مكرر مع مقال حديث منشور (honor, ببطارية, ضخمة, هونر): هونر تؤكد رسمياً تطوير هاتف Honor Power3 ببطارية ضخمة"
+   ]
+  },
+  {
+   "title": "Xiaomi 18 Pro and Xiaomi 18 Pro Max are now available in the UK - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdXVhbTVxNVMxTHozaTdiekZOYk9zWVEzdFAwQXU4bHZOOGU2WUJYMmVGYVJzODlJbTVqamM1Y0FIblBZNXBhUGpmeGllcFREVF9yZXJrUlNqUUVSZ2tvNnZZZWc4LVV4WlJXRlEtWGhLeFY3ZzUtNTJPZ2luUUNkVlJtN0tqdk03aVZ5ME5RQVhoaWx0VXNDdjhkOGlocWFQSDlRTGJB0gGiAUFVX3lxTE1xbzU0VHhxaGFDMmgweHRjTHcyMWdoanFlSmhydkRyMlZuYWtoZ3ZrV1kwQm9jVjBPdkEyWEwxSWF0YXNHcFBPdlp3QkQyS013WTJKQ1A3RWZhZWJ6LURyV3JidXlQWmVSSUhrQ0t5VmhMR3YwWi1RWUJjVXhpV1pac1hOTUM1aFlkWEQ4T0pod3czU3IwUVV2bWdqMENQcHVkUQ?oc=5",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "Nothing Phone (5a) Lite emerges in listing - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUzFFRlBwcEJVYjA0TXdndTZGck42aFA3NUtRbGN4UUpiazZENnc5ajRYMUo1UFpwVFJjUm41MXZrcmZEY3JxUGpjZjdxT0VwWmxmZnVXbkJrb29hZHpYV0czekpzaGZxTzl4cnBrVXMwLXJFaUhMREtIZ2RNU1gyMEpmN0JLajTSAYMBQVVfeXFMTkdYYVJMOGJCUEVZR01EMnlDQjJjdFJWUzJQbEVBcDF4dHBIQk1xQ1dPbWo3M0h0S1hwT2JtemFPS0FFNHl6akcwdXpxcF9PVW01TldqMmJSanc2LW5RczlnQ3lpenBOQ1hfY1M1T1FSZlhOMVBCTkVsd0VpQW1Xb2JxV00?oc=5",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (341 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Here's a quick look at the new Oppo Reno17 - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQczNSSVo2V3lfVndEYS1lQXJXUllpUXRCUDFncDl5NmptT0x3eUx5MUF2ZzVfV3NQcXVLQ1VuZUFMZFFzN3VoYkRXb1hOTkJlekxYTm1zTXdWOGFfcmV5dW1IVW9IckdWQm1YNEItdVFqV1RuVm9EVlB5UjVjeW0yWGVWUG1COE5G0gGEAUFVX3lxTFBxT2dpekJqTkh1el95d0dZekdiTjRFaWZXZGNkdHFGWXNlZVlad2VtS05MUlMydGFCSEQ5SmU0U1Zaa1FFb1JEczB4ZWlfRFN2WE1OY202ZVljV1JDbVZSMUEwU3ZOMDFqS3NKNk9BVXU1Z0RXcXgwclZPNnU4UE1hMHMzTQ?oc=5",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (547 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Google releases Antigravity app on Android and iPhone - 9to5Google",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iQmlEMWRuNXk0YjFINDRlM2RDb3ZSUTZqdkprVVNoZ09SV1BMbUxReHVoWDVZM1pGNEU3WnNZNkhHUE5SQ2ZRc21fOXRRQ0lILXBSeUd3VFctZzlYdlIzTmN4eHdLcUdHQk1RWWVtcWxKMU9OSmtr?oc=5",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "Card-sized Android phone debuts with 5G connectivity, flip-up camera, and \"latest chipset\" - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUk1nTncwcDRLdUdfUW03UzlOY3d6NXZMLUFyYXR0cWJVdlNqYVpuNHI4V3l2X1dXWGFRLVVSdWE1bTVLOGNpVWxmQUFydUpicGRuRy1uS0hiVHZXeE51dEFsWEtGMUVEbUpENXZ5S3J6WkZHTG1ObnZtUnhnWVFTQmFwYVVjOXEzemVlYWZBUkdGUGJoM3Z2OXN6ZFRJTnBiWVkyQXdSaFZpZFBkc2RFckZxekJfcmFmTTJza1V3OENpSU1QQkpDTWtpcw?oc=5",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (568 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Apple iPhone: Leak reveals new Apple Photos app - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTHVDbEhaYnF6VUtncm9fWTBkQzJTODRPNG53YjhiOWdzWk5RMVQwRlhLMUxkbGJWYUwwcXpMR1pKTlJUY2RPMDNNV1ppdHlKcy1ZM3NBQzl6VVZJWk9CallnRUs5eDV2aENWRmZ4dF9KNERTUGpmVW1GNC1YbjRlT3dMR0pwVklyZURNSEduWWxLenR2UkE?oc=5",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (392 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Global launch window leaks for new premium wide foldable with \"record-breaking\" battery - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONThmY3ZmWTJLNDNmRlNYNUNMYUM5RW5aOXRrLWpQVmp1dllUdHN4S2lVNl9kdHBwbThtVzlXQnFTX1h6T2pWa0dXbmxid3ljZVg4MXB0WURjR0dYNlM3elA3dXcxTVFnZXp4M0d5X1g1ODRRTTVhZjlyUFBDeG15YW9HejhUMktzYWczMW5tLXFHb0k3UUk0ZExnZ3hyWVk5MXFSVDlSSTJqbnJod1RIX0ZfVGVHMHlfSWVPYkFLMThXN20zU1luU2xB?oc=5",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (506 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
   }
  ]
 }
