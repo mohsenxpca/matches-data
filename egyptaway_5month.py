@@ -70,18 +70,35 @@ SEEDS = [
     ("شروحات", "شروحات تقنية لحل مشاكل الإنترنت والواي فاي وتسريع الموبايل وأدوات الذكاء الاصطناعي المجانية وطرق الربح الحقيقية 2027"),
 ]
 
-ZEDA_CTA = """<div class="ea-zeda-guide" style="background:#f8fafc;border:2px solid #E65100;border-radius:12px;padding:18px 20px;margin:22px 0;">
-  <h2 style="margin-top:0;color:#0B2447;font-size:20px;">طريقة الشحن الفوري خطوة بخطوة من موقع زيدا شوب (Zeda Shop)</h2>
-  <p style="margin:8px 0 12px;line-height:1.8;">إذا كنت تبحث عن أسرع وأضمن طريقة لشحن ألعابك في مصر بدون باسورد وبأرخص سعر، يوفّر لك موقع <a href="https://www.zeda-shop.com/" rel="noopener" style="color:#E65100;font-weight:800;" target="_blank">زيدا شوب (zeda-shop.com)</a> الشحن المباشر بالـ ID فقط عبر الخطوات التالية:</p>
+ZEDA_GAME_LINKS = [
+    (("فري فاير", "free fire", "جواهر"), "https://www.zeda-shop.com/2026/12/free-fire-gift-card-egypt.html?utm_source=egyptaway&utm_medium=article&utm_campaign=freefire", "فري فاير"),
+    (("ببجي", "pubg", "شدات"), "https://www.zeda-shop.com/2026/12/pubg-uc-redeem-code-egypt.html?utm_source=egyptaway&utm_medium=article&utm_campaign=pubg", "ببجي موبايل"),
+    (("8 بول", "8 ball", "بلياردو"), "https://www.zeda-shop.com/2026/11/8-ball-pool-cash-coins-egypt.html?utm_source=egyptaway&utm_medium=article&utm_campaign=8ball", "8 بول بول"),
+    (("فالورانت", "valorant"), "https://www.zeda-shop.com/2026/11/valorant-points-egypt.html?utm_source=egyptaway&utm_medium=article&utm_campaign=valorant", "فالورانت"),
+    (("موبايل ليجند", "mobile legends", "mlbb"), "https://www.zeda-shop.com/2026/12/mobile-legends-gift-card-egypt.html?utm_source=egyptaway&utm_medium=article&utm_campaign=mlbb", "موبايل ليجندز"),
+]
+
+
+def build_zeda_guide(title):
+    tl = (title or "").lower()
+    url = "https://www.zeda-shop.com/?utm_source=egyptaway&utm_medium=article&utm_campaign=gaming"
+    gname = "ألعابك المفضلة"
+    for kws, u, nm in ZEDA_GAME_LINKS:
+        if any(k in tl for k in kws):
+            url, gname = u, nm
+            break
+    return f"""<div class="ea-zeda-guide" style="background:#f8fafc;border:2px solid #E65100;border-radius:12px;padding:18px 20px;margin:22px 0;">
+  <h2 style="margin-top:0;color:#0B2447;font-size:20px;">طريقة شحن {gname} خطوة بخطوة من زيدا شوب (Zeda Shop)</h2>
+  <p style="margin:8px 0 12px;line-height:1.8;">إذا كنت تبحث عن أسرع وأضمن طريقة لشحن {gname} في مصر بدون باسورد وبأرخص سعر، يوفّر لك موقع <a href="{url}" rel="noopener" style="color:#E65100;font-weight:800;" target="_blank">زيدا شوب (zeda-shop.com)</a> الشحن المباشر بالـ ID فقط عبر الخطوات التالية:</p>
   <ol style="margin:0 0 14px;padding-right:20px;line-height:1.95;font-size:15px;">
-    <li>ادخل إلى متجر <a href="https://www.zeda-shop.com/" rel="noopener" style="color:#0B2447;font-weight:700;" target="_blank">Zeda Shop</a> واختر اللعبة المطلوبة (ببجي موبايل، فري فاير، 8 بول بول، موبايل ليجندز، أو فالورانت).</li>
+    <li>ادخل مباشرة إلى <a href="{url}" rel="noopener" style="color:#0B2447;font-weight:700;" target="_blank">صفحة شحن {gname} على زيدا شوب</a>.</li>
     <li>اختر الباقة المناسبة لك من القائمة — جميع الأسعار معروضة بالجنيه المصري بشكل شفاف وبدون رسوم مخفية.</li>
     <li>أدخل معرّف اللاعب الخاص بك (<strong>Player ID</strong>) فقط بشكل صحيح — <strong>لا يطلب الموقع أبداً كلمة المرور أو تسجيل الدخول</strong>.</li>
     <li>اختر وسيلة الدفع: <strong>فودافون كاش، إنستاباي (InstaPay)، أورنج كاش، اتصالات كاش، أو WE Pay</strong>.</li>
-    <li>أكمل الدفع وتابع تأكيد الطلب؛ تصلك الشدات أو الجواهر أو الكوينز داخل حسابك خلال دقائق قليلة.</li>
+    <li>أكمل الدفع وتابع تأكيد الطلب؛ تصلك الشحنة داخل حسابك خلال دقائق قليلة.</li>
   </ol>
   <div style="text-align:center;">
-    <a href="https://www.zeda-shop.com/" rel="noopener" style="display:inline-block;background:#E65100;color:#fff;font-weight:800;font-size:15px;padding:10px 26px;border-radius:8px;text-decoration:none;" target="_blank">ابدأ الشحن الآن من زيدا شوب</a>
+    <a href="{url}" rel="noopener" style="display:inline-block;background:#E65100;color:#fff;font-weight:800;font-size:15px;padding:10px 26px;border-radius:8px;text-decoration:none;" target="_blank">اشحن {gname} الآن من زيدا شوب</a>
   </div>
 </div>"""
 
@@ -300,7 +317,7 @@ def main():
             f'<div style="font-weight:800;font-size:16px;color:#0B2447;margin-bottom:8px;">مقالات مرتبطة تهمك على إيجبتاوي (شبكة القراءة المتكاملة):</div>'
             f'<ul style="margin:0;padding-right:18px;line-height:1.9;font-size:14.5px;">{li}</ul></div>'
         )
-    zeda_html = (ZEDA_CTA + "\n") if label == "ألعاب" else ""
+    zeda_html = (build_zeda_guide(art.get("title", "")) + "\n") if label == "ألعاب" else ""
     faq_block = f'<h3>الأسئلة الشائعة</h3>{faq_html}' if faq_html else ''
     full_html = (
         f'<div class="separator" style="text-align:center;margin:14px 0;"><img src="{img_u}" alt="{html.escape(art["title"])}" width="1000" height="563" style="max-width:100%;height:auto;border-radius:10px;"/></div>\n'
