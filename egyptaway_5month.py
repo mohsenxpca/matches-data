@@ -241,22 +241,31 @@ def main():
 
     label, seed = SEEDS[st.get("count", 0) % len(SEEDS)]
     avoid = " | ".join(st.get("done_titles", [])[-25:])
-    prompt = f"""أنت خبير سيو ومحرر تقني في موقع «إيجبتاوى» (egyptaway.com).
+    styles = [
+        ("دليل عملي مباشر في نقاط", "ابدأ مباشرة بالإجابة العملية في أول فقرتين، ثم خطوات مرقمة واضحة ونصائح قصيرة من واقع الاستخدام."),
+        ("مقارنة ومراجعة مفصلة", "قدّم نظرة سريعة على الخيارات المتاحة، وقارن بينها بواقعية مع مميزات وعيوب كل خيار ومين يناسبه إيه."),
+        ("سؤال وجواب بأسلوب مبسط", "اكتب المقال في صورة أسئلة حقيقية يبحث عنها المستخدم المصري والعربي وإجابات دقيقة ومباشرة."),
+        ("شرح مبسط مع تحذيرات الأخطاء الشائعة", "ركّز على الخطوات الصحيحة وأكثر 3-4 أخطاء بيقع فيها الناس وإزاي يتجنبوها بسهولة."),
+    ]
+    style_name, style_guide = random.choice(styles)
+    include_faq = random.random() < 0.5
+    prompt = f"""أنت محرر تقني مصري حقيقي تكتب بأسلوب بشري طبيعي لموقع «إيجبتاوى» (egyptaway.com).
 اكتب مقالاً عربياً أصلياً ومفيداً جداً ومختلفاً تماماً عن العناوين السابقة لعام 2027.
 القسم: {label}
 مجال المقال: {seed}
+الأسلوب المطلوب لهذا المقال: {style_name} — {style_guide}
 عناوين سابقة ممنوع تكرارها: {avoid or "لا يوجد"}
 
 الشروط:
-- طول المقال لا يقل عن 900 كلمة عربية مقسمة إلى عناوين <h2> وفقرات قصيرة واضحة.
+- طول المقال بين 750 و1000 كلمة عربية بأسلوب بشري سلس، وتجنب الكليشيهات الآلية مثل: (يُعد موضوع، في عالمنا المتسارع، في هذا الدليل الشامل، مما لا شك فيه، الجدير بالذكر، في الختام).
 - بدون أي سياسة أو حروب أو فن أو روابط APK مهكرة.
 - أرجع JSON صالح فقط:
 {{
   "title": "عنوان عربي قوي وجذاب أقل من 68 حرفاً يحتوي 2027",
   "slug": "english-slug-3-to-6-words",
-  "body": "<h2>...</h2><p>...</p>...",
+  "body": "<p>...</p>...",
   "rows": [["البند", "القيمة أو الكود"]],
-  "faq": [{{"q": "سؤال؟", "a": "إجابة."}}, {{"q": "سؤال؟", "a": "إجابة."}}, {{"q": "سؤال؟", "a": "إجابة."}}]
+  "faq": { '[{"q": "سؤال؟", "a": "إجابة."}]' if include_faq else '[]' }
 }}"""
     art = call_gemini(prompt)
     img_u = pick_unique_img(label, st.get("recent_imgs", []))
@@ -292,9 +301,10 @@ def main():
             f'<ul style="margin:0;padding-right:18px;line-height:1.9;font-size:14.5px;">{li}</ul></div>'
         )
     zeda_html = (ZEDA_CTA + "\n") if label == "ألعاب" else ""
+    faq_block = f'<h3>الأسئلة الشائعة</h3>{faq_html}' if faq_html else ''
     full_html = (
         f'<div class="separator" style="text-align:center;margin:14px 0;"><img src="{img_u}" alt="{html.escape(art["title"])}" width="1000" height="563" style="max-width:100%;height:auto;border-radius:10px;"/></div>\n'
-        f'{zeda_html}{art["body"]}\n{table_html}\n{mesh_html}\n{HUB_LINKS}\n<h3>الأسئلة الشائعة</h3>{faq_html}'
+        f'{zeda_html}{art["body"]}\n{table_html}\n{mesh_html}\n{HUB_LINKS}\n{faq_block}'
     )
     if dry:
         print(f"[DRY RUN] Would publish [{label}]: {art['title']} | img={img_u[:55]}")
