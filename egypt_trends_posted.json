@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5kaU16b0FmVU9GOEpnSkphZzlyM1Y1SktBQ1dwaUphTzhhRGhIeVc5TUJpT3gzbzRRN2UtcUZVOTRHSV90MGVwY2VtOUNNOElU?oc=5",
-   "t": "التربية تشكل فريق عمل لمتابعة ادعاءات التلاعب بدرجات الامتحانات - موقع كلمة الإخباري",
-   "at": "2026-11-14",
-   "ok": false,
-   "reason": [
-    "الـ body 444 كلمة بس، لازم 530 على الأقل"
-   ]
-  },
-  {
    "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51YWdIZjJMN0p0RHZlT3I0TXdZRDlGZVh1a2xQSEQ1UjVVcngzUFZVaVJOX2Y4VDdKaFQ3R0p4djhPRzZJQUZZVzBhQVFkXzNTRTN1REhvV2ZpcnFOV1V3?oc=5",
    "t": "استعدادًا للامتحانات.. توجيهات بضبط المنظومة التعليمية وتكثيف المتابعة الميدانية للمدارس بالجيزة - المصري اليوم",
    "at": "2026-11-14",
@@ -3376,6 +3367,18 @@
     "الأرقام دي مش موجودة في المصدر، احذفها: 10",
     "اكتب الأرقام بالأرقام مش بالحروف (آلاف)",
     "الـ body 474 كلمة بس، لازم 530 على الأقل"
+   ]
+  },
+  {
+   "u": "https://www.youm7.com/story/2026/12/21/اللايك-البنفسجى-يثير-فضول-مستخدمى-فيسبوك-ما-قصته-وهل-يظهر/7663035",
+   "t": "اللايك البنفسجى يثير فضول مستخدمى فيسبوك.. ما قصته وهل يظهر لجميع الحسابات؟",
+   "at": "2026-12-21",
+   "ok": false,
+   "reason": [
+    "الـ body 0 كلمة بس، لازم 530 على الأقل",
+    "العنوان لازم أقل من 70 حرف",
+    "الـ slug لازم 3-7 كلمات إنجليزي صغير بشرطات",
+    "الوصف لازم 140-160 حرف"
    ]
   }
  ]
