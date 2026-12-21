@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "Moto G Power 2027 emerges in listing - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbGpDaExhZmYtc2tHWS1LMUc1ZDdDNzdaUGh3VzNEQkhJMXFWMlI2WFMzcnVNNFF3b2FjWFJ1Ni01eEVyS2hNNHV3TXk5WDYtSXFlbWpreVp2OUpJV2g3LUlIb2twQk5aeTlUZDRTbklPVGhUYjd1anBXTDVxVWNKWENTY9IBf0FVX3lxTE5OenNRMDZNMXBKaXVveWNFTkp6OTBwc3FhcUxiZVp3bHQxMTFfVkNUV1kyYUJ3T3h3bng5VzhpcFdtdWtnX0U1bDlIUnBOcllVU2RzZWI0T2libklfdENvTDU0OHRpOGw1MkljT2FOdV90anhBb2xaT3ZTY2FfUWM?oc=5",
-   "at": "2026-12-09",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (468 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Xiaomi 18 hands-on photos show the Crushed Ice Purple model ahead of launch",
    "url": "https://www.gizmochina.com/2026/12/09/xiaomi-18-hands-on-photos-show-the-crushed-ice-purple-model-ahead-of-launch/",
    "at": "2026-12-09",
@@ -3426,6 +3417,13 @@
    "reason": [
     "طول المقال قصير (483 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
+  },
+  {
+   "title": "Your next phone could get caught in another 20% to 30% chip price hike",
+   "url": "https://www.gizmochina.com/2026/12/21/your-next-phone-could-get-caught-in-another-20-to-30-chip-price-hike/",
+   "at": "2026-12-21",
+   "ok": false,
+   "reason": "Same live topic cluster 'اخرى:price_hike': هل ستدفع أكثر؟ هواتف 2027 ستكون أغلى بنسبة 30% والسبب مفاجئ"
   }
  ]
 }
