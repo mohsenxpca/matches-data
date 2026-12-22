@@ -1,24 +1,6 @@
 {
  "done": [
   {
-   "title": "مقارنة Xiaomi 18 ضد Huawei Pura X Max: أيهما أفضل للشراء؟",
-   "cand_title": "Xiaomi 18 vs Huawei Pura X Max",
-   "url": "https://www.gsmarena.com/xiaomi_18_5g-15118.php||https://www.gsmarena.com/huawei_pura_x_max_5g-14607.php",
-   "raw_photo": "https://fdn2.gsmarena.com/vv/pics/xiaomi/xiaomi-18-11.jpg",
-   "post_url": "https://www.review-mobile.com/2026/12/xiaomi-18-vs-huawei-pura-x.html",
-   "at": "2026-12-10T11:07:47+02:00",
-   "ok": true,
-   "kind": "compare",
-   "brand": "شاومي"
-  },
-  {
-   "title": "Xiaomi 18 goes official with 7,250 mAh battery, same chip and cameras as the 18 Pro",
-   "url": "https://www.gsmarena.com/xiaomi_18_goes_official_with_7250_mah_battery_same_chip_and_cameras_as_the_18_pro-news-75858.php",
-   "at": "2026-12-11",
-   "ok": false,
-   "reason": "Model code [7] with variants {'pro'} already covered in: مراجعة RugOne Xsnap 7 Pro: وحش المتانة الجديد بنظام أندرويد 16"
-  },
-  {
    "title": "Huawei Pura X Max review",
    "url": "https://www.gsmarena.com/huawei_pura_x_max-review-3016.php",
    "at": "2026-12-11",
@@ -3425,6 +3407,22 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (629 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Apple iPhone 17",
+   "url": "https://www.gsmarena.com/apple_iphone_17-14050.php",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": "Model code [17] with variants set() already covered in: تفاصيل رلمي 17 برو.. بطارية عملاقة وتصميم جديد كلياً"
+  },
+  {
+   "title": "New leak says HONOR could soon follow Apple, Google, HMD with MagSafe-style wireless charging",
+   "url": "https://www.androidauthority.com/honor-flagship-phone-magnets-qi-2-3749022/",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (609 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
