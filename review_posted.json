@@ -1,16 +1,6 @@
 {
  "done": [
   {
-   "title": "Galaxy S26 gets December 2026 security update",
-   "url": "https://www.sammobile.com/news/galaxy-s26-gets-december-2026-security-update/",
-   "at": "2026-12-10",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (580 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
-    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
-   ]
-  },
-  {
    "title": "هاتف شاومي 18 النسخة العالمية يأتي ببطارية أصغر من الصينية",
    "cand_title": "Xiaomi 18 global version has a smaller battery, and we’re not surprised",
    "url": "https://www.gizmochina.com/2026/12/10/xiaomi-18-global-version-has-a-smaller-battery-and-were-not-surprised/",
@@ -3430,6 +3420,15 @@
    "reason": [
     "طول المقال قصير (539 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
     "الموضوع مكرر مع مقال حديث منشور (القابل, للطي, موتورولا): تسريب صور حية لهاتف موتورولا القابل للطي الجديد"
+   ]
+  },
+  {
+   "title": "Violet Phone launches for $99 with VioletOS, not Android or Linux",
+   "url": "https://www.gizmochina.com/2026/12/22/violet-phone-launches-for-99-with-violetos-not-android-or-linux/",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (579 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
