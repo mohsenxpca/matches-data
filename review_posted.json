@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Huawei Pura X Max review",
-   "url": "https://www.gsmarena.com/huawei_pura_x_max-review-3016.php",
-   "at": "2026-12-11",
-   "ok": false,
-   "reason": "Non-digit model ['huawei', 'pura'] already covered in: مقارنة HMD Rise ضد Huawei Pura X Max 2026: تحليل شامل وحاسم"
-  },
-  {
    "title": "Huawei Pura X Max review - GSMArena.com",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNcUNSclR4c0tEQms4MTJ6NzdTWUJ1dm9NVDU4NDRiTnhsTGh2QWYxMUg1Z1V6dFMwVHhhLUxnRnp2UlFIc3hvaV83QVdpWXp5TTNaUzNqOHM1WnpfWTY1cGJ0WHZJS0ZneWc?oc=5",
    "at": "2026-12-11",
@@ -3423,6 +3416,15 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (609 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "After EU pressure: Apple voluntarily opens up iPhone ecosystem in Japan - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNzRMeG9TNl9WY0tlQXVhWDlDN0NjaGt2UVlTRkV5LXdPWjlsUktZelhfSWRsS3JybXZWU3VKQThueDlGclNCZlVwTENtTnp0MThEWWNhTGl4RFMwTEFXQjZwMnpYUEZad3hvaTJUMzBTckZEOTBZR0FFNmFqVW10ZU1xU2ZHWXk0SHhVM0xCT0tGMi1xQUV3LXBRVlB6V0dSdG9mQVItTXVxWGxBSG9wWTBFWUstUQ?oc=5",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (470 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
