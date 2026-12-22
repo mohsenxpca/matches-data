@@ -1,24 +1,6 @@
 {
  "done": [
   {
-   "title": "Here's your first look at the upcoming Infinix Note 70 Pro - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQnhZSzZMLWFlMmRodDBoQ3BORHJyVXdMTXIzNVRSVzJpU21FdDZaeU5PWVdBNXg5OGs2bzlwa1gtMGJPZkNyU1M2V3E5NEFqS1laVE04WjNUbk9xb1ZSVDJ0VHh2azZ2bklKaUNubXcyY1RMbmdBZ2paOU9JbjBSMDZfTEVhMHFzLWliMGRDNHB6eGpZNVR0eXRkUTRoZ9IBmgFBVV95cUxNZ0hsVE5FUnFvcV8zanBtWFh5WUJQRUhkRWRFRk5mWWpKdklfWWpEN2xfWVlFZnZ3YTdUdlVFX1pKNld6OVhWNW0xcjFXeDhubVFNbFVNbmRWUzFjZWstWEJ3XzlUMWwyNEZLb1FiWElyQ3dDbUNnRXQxb25vV1IzOGlQQTNpWG5PTS1WUlNZN09YNTgxTXhEVUd3?oc=5",
-   "at": "2026-12-10",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (394 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Nothing Phone (3) gets AirDrop support through Quick Share",
-   "url": "https://www.gsmarena.com/nothing_phone_3_gets_airdrop_support_through_quick_share-news-75840.php",
-   "at": "2026-12-10",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (499 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Samsung Galaxy A38: Everything you need to know",
    "url": "https://www.sammobile.com/news/samsung-galaxy-a38-everything-to-know/",
    "at": "2026-12-10",
@@ -3426,6 +3408,26 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (455 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "iKKO teases MindOne II with a 120Hz AMOLED display, triple cameras, 5G & eSIM support",
+   "url": "https://www.gizmochina.com/2026/12/21/ikko-mindone-ii-teased/",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (522 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
+   ]
+  },
+  {
+   "title": "Motorola's wide foldable surfaces in hands-on and unboxing videos - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMXpYM215ci1WZDZxV1RsQmxHN2g1Z3BTT1pvZjcwb3djQ3pqeTBUVkE1QnpVNXc1Smtrd0NWeDhubHBlVGdRLXMtSnkwT2c4SC1VRjYxN05wMTk1QUV5OFpJTXRTXzJzNTZRN3hPS0Z1ZWpLVkh0RXVtVHhQNmdneURmQUcxTWdQV05iX1MtdmV1Tm5LVjdMLUhCanVUcWtZbm9HQnN30gGiAUFVX3lxTE5Xdm1iaXRyZ21Da3RJWDU1Um1WeVZocVM1QmNmVGJzbnN1NXF1Y3JSeE1ueHdybVFXR3JCRkRzTTBYa3A0aERNa0Z6dDNfU0IyTXhiUGxGUi1zRXFCOHhJbHJsaFpLaWJDUF9DeXZJWVRtcXBOM045U1c2cHFDRHRRMTVoa25fbnFJNHNhMmI0aGxITE5ZNXJSZEZFbjlKcVJVUQ?oc=5",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (498 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "العنوان مكرر أو قريب جداً من مقال منشور: تسريب صور حية لهاتف موتورولا القابل للطي الجديد"
    ]
   }
  ]
