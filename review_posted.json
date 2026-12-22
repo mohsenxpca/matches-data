@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "New ‘iPhone 20’ leak raises a very big question about Apple’s lineup - 9to5Mac",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNHpaS2FmMk1GZURWUmVCRERpSkFoUm9zUVBmbW1jRjRnc1otakw1Q282bWc5bmxoUkx6bUFIdThabjg4ZjJJSjFZRUd0bDF2VkdlVDhDQk0waTBndjhBMnZlUTBobG8wY2V5UklSeFBpNk1WZTdlRHJPT1FJYXpXR2thbngtTXdnWlZWSlVuamFYNG85R0dVQm5WTVdWQQ?oc=5",
-   "at": "2026-12-11",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (469 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Supply chain report claims there will be four iPhone Pro models next year - 9to5Mac",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMUVqNktWRzk1U3ZicHg3VmNjTXhTcEhtRVl4T1hWd19BYkVwZ3dpMTY0UXRqNks4ODRwTU9aZDVNaE1xNnVwSjRlLTh0ZmEyMEZPTnE0UTVZR0FkUUoxOTdZcHVQZU0td29vdFlPNUlNaFFiV1o5S3UyekZCRG1tcWxVR0tYYm5HaVZNVHl2akk3OWNMMkU4Q1l4a1paa282UlBwaHVBTHI?oc=5",
    "at": "2026-12-11",
@@ -3440,6 +3431,13 @@
    "reason": [
     "طول المقال قصير (534 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
+  },
+  {
+   "title": "Samsung Exynos 2700 announced with up to 19% higher CPU performance and 33% better GPU performance - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9obVpPM3czR1hna0IySnFCdUM4Ty1mYVhiWVBON1pqUy1CSVZCeklBNWtYTWdQZ3BBMjJFMHhLbERSUmVJeGU0cEhKRzM3ZHJJSUVXaFlHS0FMclRYaTd0MEN5RGs1LVQ4RFdlSDBkZ1lsa1dGSDRON1JSRFJMTVnSAXtBVV95cUxNb0tGMjNvLUFYZFZ0Z3U0VmFvSXF1M2xWZjRrZk0zWVU5R20tMEs4azJGbG9hamVQQ1M4Vk9nTktrSHBnOWtjZ0RSRFpuMFNLUlB5TXgxVjJ1bFpkSHhwMTJRbGtiU2VPVE82eFExaUZIUVVudVluSVkzdW8?oc=5",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": "out_of_phone_scope"
   }
  ]
 }
