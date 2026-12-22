@@ -1,26 +1,6 @@
 {
  "done": [
   {
-   "title": "شاومي أول شركة تتبنى معالج كوالكوم Firewheel للذكاء الاصطناعي",
-   "cand_title": "Exclusive: Xiaomi lines up the first phone with Qualcomm's HBM-class AI chip - Notebookcheck",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOHFSU2FRWUlJWV9qaEo1ZURtMkxPSUJ2Y0d2UDFpYkxfMnVxRUFlbVM3bFJiZzk2dFZ3S2o0UkI4aDc5UU9NN2RJVkJHZEJ2NGlFY1lkb205bTgzRUlTUU52ODVuR01rNFdzd09fU19ZRWtHZS1DRGtnejgxeF96S0tEUlpVVmNJdGhnbERqVWtRdUx0UHlZeGZBNVlpWFpPSDBiUTVZMVBaQ1dtb3JjdTlRcHZqWFpLbTNCYw?oc=5",
-   "raw_photo": "https://www.notebookcheck.net/fileadmin/Notebooks/Xiaomi/18_Pro_Max/aPic_Xiaomi_18_Pro_Max-4089.jpg",
-   "post_url": "https://www.review-mobile.com/2026/12/xiaomi-first-qualcomm-firewheel-ai-chip.html",
-   "at": "2026-12-11T03:18:02+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "شاومي"
-  },
-  {
-   "title": "The Best Square Foldable Is Back! HUAWEI Mate X8 Quick Review",
-   "url": "https://www.gizmochina.com/2026/12/11/the-best-square-foldable-is-back-huawei-mate-x8-quick-review/",
-   "at": "2026-12-11",
-   "ok": false,
-   "reason": [
-    "العنوان طويل (71 حرفاً، والحد الأقصى 70 حرفاً): اختصره كجملة عربية كاملة ومفيدة بدون قطع"
-   ]
-  },
-  {
    "title": "Apple’s iPhone 21 Pro could get its own version of Samsung’s Privacy Display",
    "url": "https://www.gizmochina.com/2026/12/11/apples-iphone-21-pro-could-get-its-own-version-of-samsungs-privacy-display/",
    "at": "2026-12-12",
@@ -3443,6 +3423,23 @@
    "at": "2026-12-22",
    "ok": false,
    "reason": "Model code [x8s] with variants set() already covered in: مراجعة Xiaomi Poco X8s: هل يغير قواعد الفئة المتوسطة في 2026؟"
+  },
+  {
+   "title": "Honor brings its ARRI-tuned Magic9 Pro Max to the Middle East",
+   "url": "https://www.gsmarena.com/honor_brings_its_arrituned_magic9_pro_max_to_the_middle_east-news-76023.php",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": "Phone 'magic9 pro max' already covered in: مراجعة Honor Magic9 Pro Max: وحش الكاميرات بشراكة ARRI وبطارية"
+  },
+  {
+   "title": "TCL’s paper-like 60 XE NXTPAPER 5G phone is 28% off",
+   "url": "https://www.androidauthority.com/tcl-60-xe-nxtpaper-5g-offer-3749333/",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (599 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
+   ]
   }
  ]
 }
