@@ -1,24 +1,6 @@
 {
  "done": [
   {
-   "title": "Vivo S70 chipset, battery size confirmed ahead of December 14 launch",
-   "url": "https://www.gizmochina.com/2026/12/11/vivo-s70-confirmed-with-snapdragon-8s-gen-4-and-a-massive-8000mah-battery/",
-   "at": "2026-12-12",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (444 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Realme 17 Ultra could cost more than Galaxy S26 in India",
-   "url": "https://www.gizmochina.com/2026/12/11/realme-17-ultra-could-cost-more-than-galaxy-s26-in-india/",
-   "at": "2026-12-12",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (575 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "These Motorola phones are reportedly getting costlier by Rs 3000",
    "url": "https://www.gizmochina.com/2026/12/11/these-motorola-phones-are-reportedly-getting-costlier-by-rs-3000/",
    "at": "2026-12-12",
@@ -3438,6 +3420,20 @@
    "at": "2026-12-22",
    "ok": false,
    "reason": "Recent story overlap on key terms ['note', 'redmi']: مقارنة Redmi Note 18 Pro Max و Pro (China): أيهما أفضل؟"
+  },
+  {
+   "title": "Xiaomi Redmi Note 18 Pro Max",
+   "url": "https://www.gsmarena.com/xiaomi_redmi_note_18_pro_max-15163.php",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": "Model code [18] with variants {'pro', 'max'} already covered in: مقارنة Redmi Note 18 Pro Max و Pro (China): أيهما أفضل؟"
+  },
+  {
+   "title": "Honor brings its ARRI-tuned Magic9 Pro Max to the Middle East - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeW5Xb3lMaHNTNDRlZzl4VnktdE9CQmtMa2Voenh4U3hvWjJKc1JLcEJ2MXdaUmR1cGlJVmIyeEtlNmFrdFVRNGh1Z0VOdERvZFdFeFlBWFFxVVlkZmRFbEZjTEZ1Wk0zSGhQbTFSeDdNR3NrbEt3bWtycFpJbkFpV2l4aW01Z09tS3otSkgydEhTWDBISVpTRzFKTU16dXY5dGfSAZ4BQVVfeXFMUFJjWjVwemwyNkx0Y2dTRnR5X2kxcVQ2eUJPV2ZwTXdkdUkzT0F1LTQwQXZZV1E0dWE5eUlYZHFkQnpsMjFscXNEenZBZjExd3hVLTAzaE1PdWR1bU50TXI1eWxBR2JsQlVBYkdkQ3hBRWlfZzNxNGJ0VnNwcWg3NGZKWFJ6T1BLUmh2QjlTckU2enNvRm8yRHk1WUdmMlE?oc=5",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": "Phone 'magic9 pro max' already covered in: مراجعة Honor Magic9 Pro Max: وحش الكاميرات بشراكة ARRI وبطارية"
   }
  ]
 }
