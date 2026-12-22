@@ -1,29 +1,6 @@
 {
  "done": [
   {
-   "title": "Galaxy Z Fold 9 getting a bigger battery in a thinner design, report - 9to5Google",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONzd2Z0lfWXFVd1A4TnotTXMwLWlSY2tpYi1qektkMUFQcHhXLW9QdjJEUzBQcEo0RE5FQmYxQ05OR1JPdlMzUTVQbW1zNnhMbHh1NWRHNVJlMng5dzhVVUEzOUNWb0l2QVZ4WFlsLUxkTXBmVUpQeEhxbGk5T19qM284OUJKODJYUWhiWGNUWllCV2F6QUNLR1lBNWFDMWNkSWVHcQ?oc=5",
-   "at": "2026-12-11",
-   "ok": false,
-   "reason": "Phone 'fold 9' already covered in: سامسونج تراهن على Galaxy Z Fold 9 كأكثر هواتفها القابلة للطي مبيعاً"
-  },
-  {
-   "title": "Here are five Messages features I’ve been loving lately on iPhone - 9to5Mac",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tTEVSWkRIN2lXUjhiUGZBVE9NRUpBQjc4WHJLZlZkOXdzbTkwZDQ5ZmxqSnhxVHpDOWg3ODFJTURnUkE0Q1hzNzFyXzlVUjN0ckdHRFFYVG9fWk5IZFZVNU1uTDA2UWhSZm1sVkZB?oc=5",
-   "at": "2026-12-11",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (327 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Xiaomi 18 Pro Max",
-   "url": "https://www.gsmarena.com/xiaomi_18_pro_max_5g-14958.php",
-   "at": "2026-12-11",
-   "ok": false,
-   "reason": "Model code [18] with variants {'pro', 'max'} already covered in: Xiaomi 18 Pro Max مراجعة سعر ومواصفات أحدث هواتف شاومي الرائدة"
-  },
-  {
    "title": "Xiaomi 18 Pro",
    "url": "https://www.gsmarena.com/xiaomi_18_pro_5g-14959.php",
    "at": "2026-12-11",
@@ -3439,6 +3416,32 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (711 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Redmi Note 18 Pro Max launches with 10,080mAh battery and Dimensity 7550-Ultra",
+   "url": "https://www.gizmochina.com/2026/12/22/redmi-note-18-pro-max-launches-with-10080mah-battery-and-dimensity-7550-ultra/",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['note', 'redmi']: مقارنة Redmi Note 18 Pro Max و Pro (China): أيهما أفضل؟"
+  },
+  {
+   "title": "HUAWEI Pura X Max hands-on: Have Samsung and Apple caught up?",
+   "url": "https://www.androidauthority.com/huawei-pura-x-max-preview-hands-on-impressions-3747288/",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (715 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
+   ]
+  },
+  {
+   "title": "Google Pixel 10 drops to a record-low $499 on Amazon",
+   "url": "https://www.androidauthority.com/google-pixel-10-amazon-deal-3749278/",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (562 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
