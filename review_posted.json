@@ -1,29 +1,6 @@
 {
  "done": [
   {
-   "title": "itel A300X vs vivo Y32",
-   "url": "https://www.gsmarena.com/itel_a300x-15121.php||https://www.gsmarena.com/vivo_y32_5g-15122.php",
-   "at": "2026-12-11",
-   "ok": false,
-   "reason": "Phone 'y32' already covered in: مقارنة شاملة وحاسمة: Huawei Pura X Max ضد vivo Y32"
-  },
-  {
-   "title": "vivo iQOO 16s vs Oscal Flow 2",
-   "url": "https://www.gsmarena.com/vivo_iqoo_16s_5g-15115.php||https://www.gsmarena.com/oscal_flow_2-15123.php",
-   "at": "2026-12-11",
-   "ok": false,
-   "reason": "Phone '16s' already covered in: مراجعة vivo iQOO 16s: تحليل شامل للمواصفات، السعر، والتقييم النهائي"
-  },
-  {
-   "title": "Apple’s new iPhone feature can block most apps if you miss an installment payment",
-   "url": "https://www.gizmochina.com/2026/12/10/apples-new-iphone-feature-can-block-most-apps-if-you-miss-an-installment-payment/",
-   "at": "2026-12-11",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (421 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Honor X10 Note’s new images show off a dedicated case featuring a built-in kickstand",
    "url": "https://www.gizmochina.com/2026/12/10/honor-x10-notes-new-images-show-off-a-dedicated-case-featuring-a-built-in-kickstand/",
    "at": "2026-12-11",
@@ -3435,6 +3412,32 @@
    "ok": true,
    "kind": "review",
    "brand": "اوبو"
+  },
+  {
+   "title": "Oppo A7 Pro",
+   "url": "https://www.gsmarena.com/oppo_a7_pro_5g-14928.php",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": "Model code [a7] with variants {'pro'} already covered in: مراجعة Oppo A7 Pro: المواصفات الشاملة، السعر، المميزات والعيوب"
+  },
+  {
+   "title": "Leak says the iPhone 18 will ditch the sculpted rear glass design",
+   "url": "https://www.gsmarena.com/leak_says_the_iphone_18_will_ditch_the_sculpted_rear_glass_design-news-76016.php",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (525 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "الموضوع مكرر مع مقال حديث منشور (آيفون, التصميم, تكشف): تسريبات هواتف آيفون 18 وAir 2 تكشف عن تغييرات جذرية في التصميم"
+   ]
+  },
+  {
+   "title": "Xiaomi announces entry-level phone with 8,888mAh battery and 7-inch OLED display - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVHdDWjRwUjFjaTB4UjBudXBoV05wMTU0dG1PdlV1MnZVUldpNWpnZG1UZXNHQjFzMDVYSmtHZG1EeGtzZVRlZjJyakRuUlJZRmVFVW9nSnhyWmMya1A4UWx4QXpVblM1d1B0X2VtOEpETGJ1bzVHbmUtaDlCOGFmSG55elVXa1ZFUGFvNlhNTFd4OXFOcDBNX2xVRWpDZkhYRUt1bFRXZjBHeHB4QmQ2QXVDOVBoMGdvSlJIR0RNdGpKODA?oc=5",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (541 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
   }
  ]
 }
