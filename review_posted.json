@@ -1,16 +1,6 @@
 {
  "done": [
   {
-   "title": "Samsung Galaxy A58: Everything you need to know",
-   "url": "https://www.sammobile.com/news/samsung-galaxy-a58-everything-to-know/",
-   "at": "2026-12-10",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (560 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
-    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
-   ]
-  },
-  {
    "title": "Samsung updates Galaxy A54, A34 with December 2026 security patch",
    "url": "https://www.sammobile.com/news/samsung-updates-galaxy-a54-a34-with-december-2026-security-patch/",
    "at": "2026-12-10",
@@ -3430,6 +3420,15 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (632 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Oppo's new launch plans for the Find N7, the Pocket camera, and the wide candybar leak",
+   "url": "https://www.gsmarena.com/oppos_new_launch_plans_for_the_find_n7_the_pocket_camera_and_the_wide_candybar_leak-news-76012.php",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (416 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
