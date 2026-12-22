@@ -1,27 +1,6 @@
 {
  "done": [
   {
-   "title": "Xiaomi 18 Pro",
-   "url": "https://www.gsmarena.com/xiaomi_18_pro_5g-14959.php",
-   "at": "2026-12-11",
-   "ok": false,
-   "reason": "Model code [18] with variants {'pro'} already covered in: مراجعة Xiaomi 18 Pro 2026: المواصفات والسعر"
-  },
-  {
-   "title": "Xiaomi Poco X8s",
-   "url": "https://www.gsmarena.com/xiaomi_poco_x8s_5g-15038.php",
-   "at": "2026-12-11",
-   "ok": false,
-   "reason": "Model code [x8s] with variants set() already covered in: مراجعة Xiaomi Poco X8s: هل يغير قواعد الفئة المتوسطة في 2026؟"
-  },
-  {
-   "title": "Xiaomi 18 Pro",
-   "url": "https://www.gsmarena.com/xiaomi_18_pro-14959.php",
-   "at": "2026-12-11",
-   "ok": false,
-   "reason": "Model code [18] with variants {'pro'} already covered in: مراجعة Xiaomi 18 Pro 2026: المواصفات والسعر"
-  },
-  {
    "title": "First look: Compact Calling Cards and Nano Banana Remix in Google’s Phone app",
    "url": "https://www.androidauthority.com/calling-card-nano-banana-remix-3745325/",
    "at": "2026-12-11",
@@ -3442,6 +3421,29 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (562 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Xiaomi 18 Pro Max",
+   "url": "https://www.gsmarena.com/xiaomi_18_pro_max_5g-14958.php",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": "Model code [18] with variants {'pro', 'max'} already covered in: مقارنة Redmi Note 18 Pro Max و Pro (China): أيهما أفضل؟"
+  },
+  {
+   "title": "Redmi Note 18 Pro Max arrives with a 10,080mAh battery",
+   "url": "https://www.gsmarena.com/redmi_note_18_pro_max_arrives_with_a_10080mah_battery-news-76022.php",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['note', 'redmi']: مقارنة Redmi Note 18 Pro Max و Pro (China): أيهما أفضل؟"
+  },
+  {
+   "title": "New mid-range Xiaomi phone launches with 10,080mAh battery and bright 6.83-inch AMOLED screen - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSUpDZlFEWnM4N3N0d0lnNnNFdElZaTFjdTZsSE8zQmd6ZGxlQVM0eW9TQkpKeVZoZklxbmdTMjh3SEZKVWxIN2lDWWVpTGVUa2g1dWxpbGNyX0JTOGZKS2hVVFB6dFZJanh3OHduZlBBd2s3TzA0TVp6ZjJRV0NkMDNhRVM1SS1OdGtnUWIzWVJCYlAwN2s3aktJZjdVT1NxcERvOVJRcXl3Q2d6QjNkc2R5RjdfMHJsTEJOTmt0d3VzNDdNelJSRGlTSU1tT0Z6YkxoQQ?oc=5",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (663 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
