@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "Apple’s iPhone 21 Pro could get its own version of Samsung’s Privacy Display",
-   "url": "https://www.gizmochina.com/2026/12/11/apples-iphone-21-pro-could-get-its-own-version-of-samsungs-privacy-display/",
-   "at": "2026-12-12",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (353 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Vivo S70 chipset, battery size confirmed ahead of December 14 launch",
    "url": "https://www.gizmochina.com/2026/12/11/vivo-s70-confirmed-with-snapdragon-8s-gen-4-and-a-massive-8000mah-battery/",
    "at": "2026-12-12",
@@ -3440,6 +3431,13 @@
     "طول المقال قصير (599 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
     "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
    ]
+  },
+  {
+   "title": "Redmi Note 18 Pro and Note 18 launch with up to 9,350mAh battery and 7-inch display",
+   "url": "https://www.gizmochina.com/2026/12/22/redmi-note-18-pro-and-note-18-launch-with-up-to-9350mah-battery-and-7-inch-display/",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['note', 'redmi']: مقارنة Redmi Note 18 Pro Max و Pro (China): أيهما أفضل؟"
   }
  ]
 }
