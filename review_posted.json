@@ -1,37 +1,6 @@
 {
  "done": [
   {
-   "title": "هاتف شاومي 18 النسخة العالمية يأتي ببطارية أصغر من الصينية",
-   "cand_title": "Xiaomi 18 global version has a smaller battery, and we’re not surprised",
-   "url": "https://www.gizmochina.com/2026/12/10/xiaomi-18-global-version-has-a-smaller-battery-and-were-not-surprised/",
-   "raw_photo": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-18-Curshed-Purple-Back.jpg",
-   "post_url": "https://www.review-mobile.com/2026/12/xiaomi-18-global-smaller-battery.html",
-   "at": "2026-12-10T04:58:24+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "شاومي"
-  },
-  {
-   "title": "Xiaomi 18 vs itel A300X",
-   "url": "https://www.gsmarena.com/xiaomi_18_5g-15118.php||https://www.gsmarena.com/itel_a300x-15121.php",
-   "at": "2026-12-10",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (674 كلمة، والمطلوب 900+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "مقارنة شاملة وحاسمة: Huawei Pura X Max ضد vivo Y32",
-   "cand_title": "Huawei Pura X Max vs vivo Y32",
-   "url": "https://www.gsmarena.com/huawei_pura_x_max_5g-14607.php||https://www.gsmarena.com/vivo_y32_5g-15122.php",
-   "raw_photo": "https://fdn2.gsmarena.com/vv/pics/huawei/huawei-pura-x-max-1.jpg",
-   "post_url": "https://www.review-mobile.com/2026/12/huawei-pura-x-max-vs-vivo.html",
-   "at": "2026-12-10T10:37:12+02:00",
-   "ok": true,
-   "kind": "compare",
-   "brand": "فيفو"
-  },
-  {
    "title": "Huawei Pura X Max",
    "url": "https://www.gsmarena.com/huawei_pura_x_max_5g-14607.php",
    "at": "2026-12-10",
@@ -3430,6 +3399,31 @@
    "reason": [
     "طول المقال قصير (579 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
+  },
+  {
+   "title": "Oppo's new launch plans for the Find N7, the Pocket camera, and the wide candybar leak - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZmFvN05pWUZJeUxvaUpsREJhcEpGR2xKcElWelBINkdIWUhHX3NXVThHRXVEQy14X0hIZUEzU3B4eG10bkxUWE5YdUZwNC1lSUZEVnBIXzN6eUpTdWNsQURpNkp4UE1IY1VyQjk1c19ycEMwalkzWU5nRnZxUzZBQmw4elE2SU5EMFhfNE1tT0tmUlZ0Sjd3SVprZHJrTmU2M19KN0tFQVNIVXVSSUYycHVDTm44cEhxbWpfOEhGdFjSAbwBQVVfeXFMTVhaRk5ucF9kZzR1dUpjRXVaMDRicVJQdUJMRFdTWnZkOTVNa05uamRHdERXa2cwX0c3eUQ3UVRSVl94UDhoNXBldVFFOVhxUHNSWUlsOTVjWVdlWWlocGpwbjY3c0ZIdnhSQkpRR3Raa25scVd0V1FXbFdoc3JBMUc1Q0M2bDJkMEtucUJ1bFpvQ1NLS0plaHVjeXVka2tBUmdaX1B6WXJ2MU00SVczLWdzS2dGcjctLURuUUs?oc=5",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (509 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Oppo 5G phone with 12,000 mAh battery, up to 12 GB RAM and 512 GB storage revealed - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONFJ3WGxPbDI5NmQ3NFJkcnIyRjVjZ3BnVnhiUW9HV0xUa19YeUNiVVdpRWl5LVQ2X0h2YTNRTDJwS2lZclc5QTZUNFQ0TE9nR2hPMF9VY1JIanloVkJ0dnVzZmtCV0p2RERnazZjUmstS2M3NVVuTFpzUFhkX3o5Nk5rMXp3VGFZMUc2RVZDNGNEa3FETmhtTWVJQjVCM3hsSHNYZTVHRVkxLTRpVzJWbnh1WF9nY3VNR0J1WWFvUTZMZGtD?oc=5",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (650 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Budget Android smartphone breaks cover with 7000 mAh battery, 8 GB RAM, and 1 TB microSD support - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNFVZWGlKV3RMYWdGcFhKbmdXZHA1OWNqMFRiODVKcVIwdzliWDlFdXlhZFV4ejExdF9fdE11MXh6T0dia0xqa0tfZlhwblprNHctRFNxOF9lTEs4MG56QWhPdVpFVkZfN2xud3N2REdUOTBNaWZEdmtUbk1id2Z2WUNzWkR4akF2SzRjN1JCNzcyM2pWYUVoTkx6V29OX1ZTR3g2dzhNSmRvMGg2ZWJSemxWV3YyRTNtbFhCVTlZVHZmUDdXTkxuUHlETXMxRENCeGNMakJB?oc=5",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['microsd', 'notebookcheck', 'support']: إطلاق هاتف Crosscall Core-X7 المتين بمواصفات صناعية قوية"
   }
  ]
 }
