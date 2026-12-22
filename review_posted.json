@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "These Motorola phones are reportedly getting costlier by Rs 3000",
-   "url": "https://www.gizmochina.com/2026/12/11/these-motorola-phones-are-reportedly-getting-costlier-by-rs-3000/",
-   "at": "2026-12-12",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (415 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "OnePlus Turbo 7 design revealed, Turbo 7 Pro chipset confirmed",
    "url": "https://www.gsmarena.com/oneplus_turbo_7_design_revealed_turbo_7_pro_chipset_confirmed-news-75874.php",
    "at": "2026-12-12",
@@ -3434,6 +3425,17 @@
    "at": "2026-12-22",
    "ok": false,
    "reason": "Phone 'magic9 pro max' already covered in: مراجعة Honor Magic9 Pro Max: وحش الكاميرات بشراكة ARRI وبطارية"
+  },
+  {
+   "title": "موتورولا تستعد لإطلاق Moto AI Pin: كاميرا ذكية بخصوصية معززة",
+   "cand_title": "Motorola’s Moto AI Pin surfaces in two colors with an automatic lens cover for privacy",
+   "url": "https://www.androidauthority.com/moto-ai-pin-leak-3749394/",
+   "raw_photo": "https://www.androidauthority.com/wp-content/uploads/2026/12/Moto-AI-Pin-Leak-Featured.jpg",
+   "post_url": "https://www.review-mobile.com/2026/12/motorola-moto-ai-pin-leaked-details.html",
+   "at": "2026-12-22T20:03:07+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "موتورولا"
   }
  ]
 }
