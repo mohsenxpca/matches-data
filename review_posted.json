@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Xiaomi 18 could get a smaller battery outside China",
-   "url": "https://www.gsmarena.com/xiaomi_18_could_get_a_smaller_battery_outside_china-news-75843.php",
-   "at": "2026-12-11",
-   "ok": false,
-   "reason": "Phone 'xiaomi 18' already covered in: مقارنة Xiaomi 18 ضد Huawei Pura X Max: أيهما أفضل للشراء؟"
-  },
-  {
    "title": "Forgot speed dial still exists? Here’s how to set it up on your Samsung Galaxy phone",
    "url": "https://www.sammobile.com/news/how-to-set-up-speed-dial-samsung-galaxy-phone/",
    "at": "2026-12-11",
@@ -3442,6 +3435,17 @@
     "طول المقال قصير (389 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
     "العنوان مكرر أو قريب جداً من مقال منشور: تسريب يكشف تفاصيل تصميم هواتف آيفون برو القادمة"
    ]
+  },
+  {
+   "title": "مقارنة Redmi Note 18 Pro Max و Pro (China): أيهما أفضل؟",
+   "cand_title": "Xiaomi Redmi Note 18 Pro Max vs Xiaomi Redmi Note 18 Pro (China)",
+   "url": "https://www.gsmarena.com/xiaomi_redmi_note_18_pro_max_5g-15163.php||https://www.gsmarena.com/xiaomi_redmi_note_18_pro_5g_(china)-15164.php",
+   "raw_photo": "https://fdn2.gsmarena.com/vv/pics/xiaomi/xiaomi-redmi-note-18-pro-max-2.jpg",
+   "post_url": "https://www.review-mobile.com/2026/12/compare-redmi-note-18-pro-max.html",
+   "at": "2026-12-22T14:37:43+02:00",
+   "ok": true,
+   "kind": "compare",
+   "brand": "شاومي"
   }
  ]
 }
