@@ -1,27 +1,6 @@
 {
  "done": [
   {
-   "title": "Huawei Pura X Max review - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNcUNSclR4c0tEQms4MTJ6NzdTWUJ1dm9NVDU4NDRiTnhsTGh2QWYxMUg1Z1V6dFMwVHhhLUxnRnp2UlFIc3hvaV83QVdpWXp5TTNaUzNqOHM1WnpfWTY1cGJ0WHZJS0ZneWc?oc=5",
-   "at": "2026-12-11",
-   "ok": false,
-   "reason": "Non-digit model ['huawei', 'pura'] already covered in: مقارنة HMD Rise ضد Huawei Pura X Max 2026: تحليل شامل وحاسم"
-  },
-  {
-   "title": "Xiaomi 18 goes official with 7,250 mAh battery, same chip and cameras as the 18 Pro - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPekEyUDFEU2dCb0lCb3AtektpTDV3OTJVbmdUUkxJSW1rMlo2SlBZWHNiUlJyeVVpQnJYdndWb0l1dS1mQzM4akR1M2k5VnRCdERtRTBwdWRJRnRHMDJQaUFTTG5QRzJfejJrTXUtZHAtX3B2OXVzYkx0MUZUN2cxNXB5alR4MXdGZzFKQ2NXMDlyMjZtcHJYV2lDU3V2LVItRWZkLS1vRFZHaFZkVmJvNDJtOTBMMURQeWNhamVn0gG6AUFVX3lxTE1FY2RTRS1SdVpWaTNkaWxiaXdHZV9SMFR5R3VJM3NzUkUtTFhQLVN1VjVOS0VzU1dRWUFfMDljUWJZSnhvRXNvZGtiVlVtWHNaSVA5LXNSS2xqak5IYkY1TXFoRlp4Vlp2NWV2MlAxYUFZR056M09fdXVRUHgzM0NESlJiWkxpR3FTRllEcTctUUVKdU9xbzN2Y293S01YNExlNU1uM2xpbXJtdUZCaXl1WEljOEk5dHZwdw?oc=5",
-   "at": "2026-12-11",
-   "ok": false,
-   "reason": "Model code [7] with variants {'pro'} already covered in: مراجعة RugOne Xsnap 7 Pro: وحش المتانة الجديد بنظام أندرويد 16"
-  },
-  {
-   "title": "Oscal Flow 2",
-   "url": "https://www.gsmarena.com/oscal_flow_2-15123.php",
-   "at": "2026-12-11",
-   "ok": false,
-   "reason": "Model code [2] with variants set() already covered in: شاهد الهاتف المنسي: كيف كان سيبدو Pixel 2 XL من تصنيع HTC؟"
-  },
-  {
    "title": "itel A300X vs vivo Y32",
    "url": "https://www.gsmarena.com/itel_a300x-15121.php||https://www.gsmarena.com/vivo_y32_5g-15122.php",
    "at": "2026-12-11",
@@ -3426,6 +3405,36 @@
    "reason": [
     "طول المقال قصير (470 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
+  },
+  {
+   "title": "Oppo A7 Ultra vs Honor Play11m",
+   "url": "https://www.gsmarena.com/oppo_a7_ultra_5g-15162.php||https://www.gsmarena.com/honor_play11m_5g-15154.php",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (781 كلمة، والمطلوب 900+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Oppo A7 Ultra vs OnePlus Turbo 7",
+   "url": "https://www.gsmarena.com/oppo_a7_ultra_5g-15162.php||https://www.gsmarena.com/oneplus_turbo_7_5g-15141.php",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": [
+    "العنوان طويل (81 حرفاً، والحد الأقصى 70 حرفاً): اختصره كجملة عربية كاملة ومفيدة بدون قطع",
+    "طول المقال قصير (899 كلمة، والمطلوب 900+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "مراجعة Oppo A7 Ultra: وحش الفئة المتوسطة القادم",
+   "cand_title": "Oppo A7 Ultra",
+   "url": "https://www.gsmarena.com/oppo_a7_ultra_5g-15162.php",
+   "raw_photo": "https://fdn2.gsmarena.com/vv/pics/oppo/oppo-a7-ultra-1.jpg",
+   "post_url": "https://www.review-mobile.com/2026/12/oppo-a7-ultra-comprehensive-review.html",
+   "at": "2026-12-22T11:40:22+02:00",
+   "ok": true,
+   "kind": "review",
+   "brand": "اوبو"
   }
  ]
 }
