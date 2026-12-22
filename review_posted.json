@@ -1,22 +1,6 @@
 {
  "done": [
   {
-   "title": "First look: Compact Calling Cards and Nano Banana Remix in Google’s Phone app",
-   "url": "https://www.androidauthority.com/calling-card-nano-banana-remix-3745325/",
-   "at": "2026-12-11",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (406 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Google prepares 24-hour warning for users of a Pixel 11 photo feature - PhoneArena",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQjh6V2F4bEpvMnduT29PdE9FdUJfQ1pTM0dtRG1pYlMtU3FibXFJLVRuZEJkS3p0TlRkOEhteVJUb3Bvb2N4eTA4aDJWMEt3SlV0bnpJLUtwZzg5RE1va0ZXd0dMN3Yxb3liVURqZmZaNVFJOExjU1NVVXlScTFxNERYNFhVLUFqYng1ZUlzYUFxWUQ2cjFfVXgxREN5eExuM0E?oc=5",
-   "at": "2026-12-11",
-   "ok": false,
-   "reason": "Phone 'pixel 11' already covered in: أفضل أغطية حماية لهواتف Pixel 11: تجربة عملية مع خيارات Bellroy"
-  },
-  {
    "title": "شاومي أول شركة تتبنى معالج كوالكوم Firewheel للذكاء الاصطناعي",
    "cand_title": "Exclusive: Xiaomi lines up the first phone with Qualcomm's HBM-class AI chip - Notebookcheck",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOHFSU2FRWUlJWV9qaEo1ZURtMkxPSUJ2Y0d2UDFpYkxfMnVxRUFlbVM3bFJiZzk2dFZ3S2o0UkI4aDc5UU9NN2RJVkJHZEJ2NGlFY1lkb205bTgzRUlTUU52ODVuR01rNFdzd09fU19ZRWtHZS1DRGtnejgxeF96S0tEUlpVVmNJdGhnbERqVWtRdUx0UHlZeGZBNVlpWFpPSDBiUTVZMVBaQ1dtb3JjdTlRcHZqWFpLbTNCYw?oc=5",
@@ -3445,6 +3429,20 @@
    "reason": [
     "طول المقال قصير (663 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
+  },
+  {
+   "title": "Xiaomi 18 Pro",
+   "url": "https://www.gsmarena.com/xiaomi_18_pro_5g-14959.php",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": "Model code [18] with variants {'pro'} already covered in: مراجعة Xiaomi 18 Pro 2026: المواصفات والسعر"
+  },
+  {
+   "title": "Xiaomi Poco X8s",
+   "url": "https://www.gsmarena.com/xiaomi_poco_x8s_5g-15038.php",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": "Model code [x8s] with variants set() already covered in: مراجعة Xiaomi Poco X8s: هل يغير قواعد الفئة المتوسطة في 2026؟"
   }
  ]
 }
