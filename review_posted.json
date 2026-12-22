@@ -1,29 +1,6 @@
 {
  "done": [
   {
-   "title": "Honor X10 Note’s new images show off a dedicated case featuring a built-in kickstand",
-   "url": "https://www.gizmochina.com/2026/12/10/honor-x10-notes-new-images-show-off-a-dedicated-case-featuring-a-built-in-kickstand/",
-   "at": "2026-12-11",
-   "ok": false,
-   "reason": "Phone 'x10' already covered in: فرصة ذهبية: خصم 200 جنيه إسترليني على Oppo Find X10 بمناسبة الجمعة"
-  },
-  {
-   "title": "Xiaomi 18 is the company’s year-end flagship, and it doesn’t disappoint",
-   "url": "https://www.gizmochina.com/2026/12/10/xiaomi-18-launch-price-specifications-dual-200mp-cameras/",
-   "at": "2026-12-11",
-   "ok": false,
-   "reason": "Phone 'xiaomi 18' already covered in: مقارنة Xiaomi 18 ضد Huawei Pura X Max: أيهما أفضل للشراء؟"
-  },
-  {
-   "title": "Huawei MatePad Air Z and a book-shaped Wi-Fi 7 router head global",
-   "url": "https://www.gizmochina.com/2026/12/10/huawei-matepad-air-z-wifi-mesh-x2-pro-global/",
-   "at": "2026-12-11",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (533 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Huawei Pura X Max goes global: The wide foldable finally leaves China",
    "url": "https://www.gizmochina.com/2026/12/10/huawei-pura-x-max-global-launch/",
    "at": "2026-12-11",
@@ -3437,6 +3414,35 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (541 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Oppo A7 Pro Max",
+   "url": "https://www.gsmarena.com/oppo_a7_pro_max_5g-14828.php",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": [
+    "العنوان طويل (75 حرفاً، والحد الأقصى 70 حرفاً): اختصره كجملة عربية كاملة ومفيدة بدون قطع"
+   ]
+  },
+  {
+   "title": "Hotwav A36",
+   "url": "https://www.gsmarena.com/hotwav_a36-15136.php",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": [
+    "العنوان طويل (84 حرفاً، والحد الأقصى 70 حرفاً): اختصره كجملة عربية كاملة ومفيدة بدون قطع",
+    "طول المقال قصير (863 كلمة، والمطلوب 900+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "الموضوع مكرر مع مقال حديث منشور (hotwav, شامل, للمواصفات): مراجعة Hotwav X26 Ultra: تحليل شامل للمواصفات والسعر"
+   ]
+  },
+  {
+   "title": "Leak says the iPhone 18 will ditch the sculpted rear glass design - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd09SRUFhd2JQb3BNSTlrLWtYQy1BMGc3Rnd1dnd3VFFNSUpTSG9OT2poZVdQcHAzTGlvSkNFQjMzYWdxQWF3aGNCV1JkbWNIcWtOSEhWNWNzbXdQWFpNNHktT3AxMUJ5alFiMGdfd0N6ZVFoX05zaHY4Vl8zd3NBYlRsT1FveVhXMXVTNTd0UUdzd2ZxYlNYSVBnNTJDMmt4VHd1R1VILV8?oc=5",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (420 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
