@@ -1,65 +1,6 @@
 {
  "done": [
   {
-   "title": "OnePlus Turbo 7 design revealed, Turbo 7 Pro chipset confirmed",
-   "url": "https://www.gsmarena.com/oneplus_turbo_7_design_revealed_turbo_7_pro_chipset_confirmed-news-75874.php",
-   "at": "2026-12-12",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (482 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "New leak fills in the camera specs of the Huawei Pura 100 Pro and Pro Max",
-   "url": "https://www.gsmarena.com/new_leak_fills_in_the_camera_specs_of_the_huawei_pura_100_pro_and_pro_max-news-75876.php",
-   "at": "2026-12-12",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (481 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Prices and chipsets for the entire Realme 17 series leak",
-   "url": "https://www.gsmarena.com/prices_and_chipsets_for_the_entire_realme_17_series_leak-news-75867.php",
-   "at": "2026-12-12",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
-   "title": "Huawei MatePad Air Z goes global",
-   "url": "https://www.gsmarena.com/huawei_matepad_air_z_goes_global-news-75871.php",
-   "at": "2026-12-12",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (339 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Xiaomi to be the first to use Qualcomm's Firewheel AI coprocessor",
-   "url": "https://www.gsmarena.com/xiaomi_to_be_the_first_to_use_qualcomms_firewheel_ai_coprocessor-news-75864.php",
-   "at": "2026-12-12",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['firewheel', 'qualcomm']: شاومي أول شركة تتبنى معالج كوالكوم Firewheel للذكاء الاصطناعي"
-  },
-  {
-   "title": "Huawei teases the global launch of the Mate X8",
-   "url": "https://www.gsmarena.com/huawei_teases_the_global_launch_of_the_mate_x8-news-75862.php",
-   "at": "2026-12-12",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (643 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Huawei FreeBuds 7 go global alongside new colors for FreeClip 2 and FreeClip 2S",
-   "url": "https://www.gsmarena.com/huawei_freebuds_7_go_global_alongside_new_colors_for_freeclip_2_and_freeclip_2s-news-75839.php",
-   "at": "2026-12-12",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (470 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Qualcomm’s dedicated AI chip could debut in a Xiaomi phone destined for global markets",
    "url": "https://www.androidauthority.com/xiaomi-qualcomm-dedicated-ai-chip-3745813/",
    "at": "2026-12-12",
@@ -3436,6 +3377,61 @@
    "ok": true,
    "kind": "news",
    "brand": "موتورولا"
+  },
+  {
+   "title": "Xiaomi 18T lineup could expand to three models, including a Pro Max variant",
+   "url": "https://www.gizmochina.com/2026/12/22/xiaomi-18t-lineup-could-expand-to-three-models-including-a-pro-max-variant/",
+   "at": "2026-12-23",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (619 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Redmi Note 18 and Note 18 Pro debut with bigger batteries, the Pro switches to MediaTek",
+   "url": "https://www.gsmarena.com/redmi_note_18_and_note_18_pro_debut_with_bigger_batteries_the_pro_switches_to_mediatek-news-76025.php",
+   "at": "2026-12-23",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['note', 'redmi']: مقارنة Redmi Note 18 Pro Max و Pro (China): أيهما أفضل؟"
+  },
+  {
+   "title": "Redmi Note 18 and Note 18 Pro debut with bigger batteries, the Pro switches to MediaTek - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTm9TS2kxOFRua21UUXRLVDNybmpWaXF3ZXBOUGJIV29DWjI2dGNWNHZWY0tnMWxpWVJ4X09zU3p1Y0RCLVhrZjF4ZnVuZXZsaGlZcUhqa1k1SllIUWpZdTU2NGxUVlhoVVVTOEZBRXdOUGtSX2w0M25McUpERjdRQkdUUTFKcFM0c0Z2bkJtUzdCdzdzbkd5ei0tS2ZFMlpnQTE5SGJVSFkyaTQtRVo2U1hsSFNzMTMtY1I3VWxjdmpLcWds0gHAAUFVX3lxTE5ScVhVZ3MzZ2t4M0dnMUJEa3AtN19JcjdGeGhsakhmOHFNMjVlNzN5SmEzVzQtdTl4eGdzb3NUYnh5RWJESVNBU0dFeDdpZjFacGZPMXAtM0oyV3p3UVpXNHd1WGZpeXFoTDJpRVBKVnhWNnZvX1hBd2lRUUx3NWlDdUFYNVpKNS1iQ1ZUb3Bpc1dXTkdKRDkwNUJiZVhZQzFLaXBwdUNqcmQ2b2NmUFNHbTE3RWVTMWlvcFVKZHE3Vg?oc=5",
+   "at": "2026-12-23",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['note', 'redmi']: مقارنة Redmi Note 18 Pro Max و Pro (China): أيهما أفضل؟"
+  },
+  {
+   "title": "Honor's next flagship tipped to feature magnetic wireless charging support - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcUUxNkhLWTBzYTB0aWtfWXhwR3diN0dReGFmemk4UlEyUk9sWTloTHJ3dG1GS1RRT1JQTHkwY1NoU3VMYng0Vl9SMjkzM3lmY0s2a0twMjhYa0NCNDJENG9uemxRVEU0elNaLUVaZmhlZWhFLTBwcUlOU2NOdXhmSEg0U19zc2hSVE5nODVnSTEtOS1ybGo0TkIzXzFGT21JOGhvdnJSZ0drbGFWdzd4TzI5MNIBrwFBVV95cUxQelNvZm9RN3ktdW5oMUlPOXVvcjNsbVl0em9Zd1dUTmUtZDdXczBnOHdKQWFYbFFDaDU2bjNweTB0Z2ZiM3Q1UEtTZkdkazhreGlIS19FTTd5MExISy1MVE9hdnIxaERHQlNMcGxoVFJ1czd2alFPYWtGcjFWRHR1UGQ3VXlqVFJZYU1CRmI0c00zbGJld3p4bFZ2WGhXM29IaVBTUmUyeENKbWV6QXkw?oc=5",
+   "at": "2026-12-23",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (440 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Redmi Note 18 Pro Max arrives with a 10,080mAh battery - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVHpSWDlkTE9nS3NmZ002bU5KQUxfRWRjZE5UNGU2d0pRc2pnU0VIc0tlbzdnN3Jja0tSUmZ0RDF1em41VU5UZFNid0xqdHdPQlpvS1gxVjJZbmpod0xaaTRoY1I3VWhORnhGb3M0X1I2ZGRZLTd0R28tZW4zNmpybW1GVTcyclF5QTlOQkpwSkVvLW8yZGFsZtIBlAFBVV95cUxPVnlubE9mT0pwTExxYTFIb2Vlc01vMjlVamZuV2J1LVhkYVV2alNMd1ZuR3pYTUxCVzZOb0kzTnBTcS00UWNYTFRMTHl4VHplYmNXU25SUW9vUnl6clJKcTRkSlRUNnNOWkdBZ1NRQ3pfR0VxWDNVdDREYlQ3czBBVHZHYkZIRC1Rb1N2YWxQNXE1Q1M4?oc=5",
+   "at": "2026-12-23",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['note', 'redmi']: مقارنة Redmi Note 18 Pro Max و Pro (China): أيهما أفضل؟"
+  },
+  {
+   "title": "Motorola's Razr Flex 27 may become the cheapest way into the wide-foldable club - PhoneArena",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdGJlcXJWRWY3M0VJeEp1Wi1VR3FNWFYzcWVrQVc1enpnWWs0WTZZSkltdzlTV1pzMTFJOU4tWmxZMnd4c2RLakxHSXNsckFSZl9KUWdSb2RXc1I1ZEdtYk5QTXJXNl9FZzhoQkFPalNXbndsSWdUWWVrT2tGTjg0OW56TkRXdmhhTkF5R1E2VU5ObVNKSnRBOTBxSzdqamN4dGljY0djSEdmLXExa3E1cU95QjN2a091UGJV?oc=5",
+   "at": "2026-12-23",
+   "ok": false,
+   "reason": "Phone 'flex 27' already covered in: مراجعة Motorola Razr Flex 27: المواصفات الكاملة والسعر والتقييم الشامل"
+  },
+  {
+   "title": "Exynos 2700 goes official: Samsung claims up to 33% higher GPU performance - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVkdsZWc5RHB5aUJjbVlrWnZIcnNlVThzaHZJLTVKNkFhZzc4SWdUOXBRdG9MRG15MEZPa3k5MWZlc0hJOEdPSHcyX0pEUzBoOUtGY1NfRGpvdUxXSFNlQk5CRTRTd1h6RzhRSGo4NFI3eUNMZG4zd1ZGcG13d3ctX1I4SElkeko5aEdVZW1ScXdWVWZtTUlOUGM4ZW5wTXFYLWl4cDVxWW91RHYyOGlES2dPWG55Mlpp?oc=5",
+   "at": "2026-12-23",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (567 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
   }
  ]
 }
