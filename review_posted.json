@@ -1,58 +1,6 @@
 {
  "done": [
   {
-   "title": "OnePlus Turbo 7 Pro gets a new Wind God Armor cooling system",
-   "url": "https://www.gizmochina.com/2026/12/10/oneplus-turbo-7-pro-gets-a-new-wind-god-armor-cooling-system/",
-   "at": "2026-12-11",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (433 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "iPhone 20 Pro and Pro Max each rumored to come in two versions",
-   "url": "https://www.gsmarena.com/iphone_20_pro_and_pro_max_each_rumored_to_come_in_two_versions-news-75850.php",
-   "at": "2026-12-11",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (580 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Huawei Pura X Max wide foldable makes its global debut",
-   "url": "https://www.gsmarena.com/the_wide_huawei_pura_x_max_foldable_has_finally_made_its_global_debut-news-75829.php",
-   "at": "2026-12-11",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (453 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "More Xiaomi 18 live images leak ahead of its imminent unveiling",
-   "url": "https://www.gsmarena.com/more_xiaomi_18_live_images_leak_ahead_of_its_imminent_unveiling-news-75849.php",
-   "at": "2026-12-11",
-   "ok": false,
-   "reason": "Phone 'xiaomi 18' already covered in: مقارنة Xiaomi 18 ضد Huawei Pura X Max: أيهما أفضل للشراء؟"
-  },
-  {
-   "title": "Oppo Pocket key specs revealed",
-   "url": "https://www.gsmarena.com/oppo_pocket_key_specs_revealed_-news-75848.php",
-   "at": "2026-12-11",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (521 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Xiaomi 18 Pro's India launch date announced",
-   "url": "https://www.gsmarena.com/xiaomi_18_pro_india_launch_date-news-75845.php",
-   "at": "2026-12-11",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (414 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Xiaomi 18 could get a smaller battery outside China",
    "url": "https://www.gsmarena.com/xiaomi_18_could_get_a_smaller_battery_outside_china-news-75843.php",
    "at": "2026-12-11",
@@ -3443,6 +3391,56 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (490 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Xiaomi Redmi Note 18 Pro Max vs Oppo A7 Ultra",
+   "url": "https://www.gsmarena.com/xiaomi_redmi_note_18_pro_max_5g-15163.php||https://www.gsmarena.com/oppo_a7_ultra_5g-15162.php",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": "Phone 'a7 ultra' already covered in: مراجعة Oppo A7 Ultra: وحش الفئة المتوسطة القادم"
+  },
+  {
+   "title": "Xiaomi Redmi Note 18 Pro Max vs Honor Play11m",
+   "url": "https://www.gsmarena.com/xiaomi_redmi_note_18_pro_max_5g-15163.php||https://www.gsmarena.com/honor_play11m_5g-15154.php",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": [
+    "العنوان طويل (77 حرفاً، والحد الأقصى 70 حرفاً): اختصره كجملة عربية كاملة ومفيدة بدون قطع",
+    "الموضوع مكرر مع مقال حديث منشور (xiaomi, أيهما, للشراء؟): مقارنة Xiaomi 18 ضد Huawei Pura X Max: أيهما أفضل للشراء؟"
+   ]
+  },
+  {
+   "title": "Xiaomi Redmi Note 18 Pro Max",
+   "url": "https://www.gsmarena.com/xiaomi_redmi_note_18_pro_max_5g-15163.php",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": "Model code [18] with variants {'pro', 'max'} already covered in: Xiaomi 18 Pro Max مراجعة سعر ومواصفات أحدث هواتف شاومي الرائدة"
+  },
+  {
+   "title": "Honor Magic9 Pro Max makes Middle East and Africa debut with dual 200MP cameras",
+   "url": "https://www.gizmochina.com/2026/12/22/honor-magic9-pro-max-middle-east-africa-launch/",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": "Phone 'magic9 pro max' already covered in: مراجعة Honor Magic9 Pro Max: وحش الكاميرات بشراكة ARRI وبطارية"
+  },
+  {
+   "title": "The $99 Violet Phone ditches Android in favor of vibe coding your own OS and apps",
+   "url": "https://www.androidauthority.com/violet-phone-vibe-coding-3749192/",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (530 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Leak says the iPhone 18 will ditch the sculpted rear glass design - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd09SRUFhd2JQb3BNSTlrLWtYQy1BMGc3Rnd1dnd3VFFNSUpTSG9OT2poZVdQcHAzTGlvSkNFQjMzYWdxQWF3aGNCV1JkbWNIcWtOSEhWNWNzbXdQWFpNNHktT3AxMUJ5alFiMGdfd0N6ZVFoX05zaHY4Vl8zd3NBYlRsT1FveVhXMXVTNTd0UUdzd2ZxYlNYSVBnNTJDMmt4VHd1R1VILV_SAaQBQVVfeXFMT29CUnZJZGdzRXN2X05NMVY4M0J1RGJhNDN4VVVkYkFNdG5vMmh2NHNzQVIxQ1ZYaFJQcDF2ZXdkeXlQQ2QtZW1EcWo3Y0ZEVGZaSUlWWGZucXBwTC1JNTB3YWNEc3hUS3N3ZGltNmgxSjFZNGVTQnEwQ3BGQWhuNHRCVV9feFZmM0RCc2ZZQlFYaXFoVkxMWWU1cXNEMko0WlBJTnY?oc=5",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (389 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "العنوان مكرر أو قريب جداً من مقال منشور: تسريب يكشف تفاصيل تصميم هواتف آيفون برو القادمة"
    ]
   }
  ]
