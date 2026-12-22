@@ -1,23 +1,6 @@
 {
  "done": [
   {
-   "title": "Qualcomm’s dedicated AI chip could debut in a Xiaomi phone destined for global markets",
-   "url": "https://www.androidauthority.com/xiaomi-qualcomm-dedicated-ai-chip-3745813/",
-   "at": "2026-12-12",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['chip', 'qualcomm']: شاومي أول شركة تتبنى معالج كوالكوم Firewheel للذكاء الاصطناعي"
-  },
-  {
-   "title": "Running iOS on your Android phone is now as simple as sideloading an APK",
-   "url": "https://www.androidauthority.com/idroid-run-ios-on-android-3745743/",
-   "at": "2026-12-12",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (365 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
-    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
-   ]
-  },
-  {
    "title": "Nothing Phone 3 512GB is back to $599 with $200 off",
    "url": "https://www.androidauthority.com/nothing-phone-3-512gb-deal-3745707/",
    "at": "2026-12-12",
@@ -3431,6 +3414,24 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (567 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Samsung Awards 2026: The best Galaxy products, the flop, and what needs to change in 2027",
+   "url": "https://www.sammobile.com/news/samsung-awards-2026-best-galaxy-products-of-the-year/",
+   "at": "2026-12-23",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (355 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Samsung firmware updates, December 22, 2026: Galaxy S26, Z Fold 8, and more",
+   "url": "https://www.sammobile.com/news/samsung-firmware-updates-december-22-2026/",
+   "at": "2026-12-23",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (438 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
