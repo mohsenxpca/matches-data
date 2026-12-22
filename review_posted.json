@@ -1,58 +1,6 @@
 {
  "done": [
   {
-   "title": "Forgot speed dial still exists? Here’s how to set it up on your Samsung Galaxy phone",
-   "url": "https://www.sammobile.com/news/how-to-set-up-speed-dial-samsung-galaxy-phone/",
-   "at": "2026-12-11",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (545 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Apple’s bezel-less iPhone 20 Pro should send Samsung straight back to the drawing board",
-   "url": "https://www.sammobile.com/news/apple-iphone-20-pro-wake-up-call-for-samsung/",
-   "at": "2026-12-11",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (483 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Galaxy Fit 4 leak reveals three color options, hints at imminent launch",
-   "url": "https://www.sammobile.com/news/galaxy-fit-4-leak-reveals-three-color-options-hints-imminent-launch/",
-   "at": "2026-12-11",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
-   "title": "Samsung launches P7 Wanderer SSD with built-in magnets that its phones lack",
-   "url": "https://www.sammobile.com/news/samsung-portable-p7-wanderer-ssd-launched-built-in-magnets-phones-lack/",
-   "at": "2026-12-11",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (454 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Huawei Pura X Max wide foldable makes its global debut - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSDZlZjdLNEU4WDRTdG1PUnpnVzI1dGFmUDkyMzdpaUZHbUhFdVItTi1oY0labGltV2FUUjZZTUE3OWw3dVRKcC12S0poX0VITFBqT2lia01yYW9BZHJJdFViZmszbl9ZZXdxR3dzRDNwNG5SaEtJajhtSENTY3N5WUV6dTg0MzlqYnBJdENHS1pRbUJzVVMxM3FWZS0tMW0tTUxDRzF5LVNXZ3BkbUHSAaoBQVVfeXFMTXZ3bkI0MzRQTF96OWNqZ25LSmRTWHhaSDY1bFUtRWpoUFZFZ2JydWhxYXJqdzBEdVRKYjVOWFRnVWFnNzYwNDNuVEpIdE5vRjdhb29oaUpzeWpwT25nSDBsWE5pcFhuVkJXOXc4NnNNdXpWUWtaMTNNWlp0NTRiNFQ3MzB3QUIxWFlxNVVVWGhSeGJySDlkTEtPdEttNXZBX3RRTV90U2ZyZ1E?oc=5",
-   "at": "2026-12-11",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (474 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Oppo Pocket key specs revealed - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE05a0xCMzM2dkhEd1FsR1hETGNpMWZ2b1h3Z3Qyb2dZY2Jsd2tDV1JNM243eXEzYkp3LUtoakFqTE44ZGpXdjlsQkp4ZEhkUkVkeWc3SHVaTkIzUS0tQ0FhYjl3VDc0bHZ4NmlncGo3enlRZ3UxSDBvMVFiSdIBd0FVX3lxTFBYQnlfUllMc25ucUY1WGJ0WXRyemxibWRCWWp1Tm5zVk5lUFktcE5FMFdJVmFBWTBqQ0syRDVISkJmWGtTazY5TGQydm1yRnhHWHNDb25lMjRPSk9kejJfSUg5bGEzWWFCaTRQMnpzbDlrazJZWVVF?oc=5",
-   "at": "2026-12-11",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (392 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "More Xiaomi 18 live images leak ahead of its imminent unveiling - GSMArena.com news - GSMArena.com",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTDJyN3NaNkRULU5XbFI4U3NtMmFqM1JYQWZwR1gwUHdjbnFLQTNELUxvbEpoMjN4X2RFbVBIcXNadzdJWS1hRU4wTHFubm9SUWlOMVNhQlM5N1NaYlFNeHUxZllDU0IzQjdlTTFad3ZjS1FKRUtTWl9IQUswWTJIRFRCVzNTekJRY2pSVnpNeFJ0aWRJdlY1VVpLakdCNXNSLWtJRzFn0gGiAUFVX3lxTE9nMndwSlZhc1ZUVTQtWjNacHNacHNDS290cXhVeEF4YmdUOFZEZ1ZUTVpRMzVtb0xvY3dRalduUHJSck9JRTk2SUs5T3FjV3Q5dExkOGkzdDdobUt4UmltTUdFd2RGajFIY0JfUHZmUUNvUDBxdW5XNEFxc0szQ0ZIVTFEbXZHclFUODUtOUhrRnUxTFA1X25lVGk5TmdWUUN4UQ?oc=5",
    "at": "2026-12-11",
@@ -3446,6 +3394,50 @@
    "ok": true,
    "kind": "compare",
    "brand": "شاومي"
+  },
+  {
+   "title": "Xiaomi Redmi Note 18 Pro (China)",
+   "url": "https://www.gsmarena.com/xiaomi_redmi_note_18_pro_5g_(china)-15164.php",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": "Model code [18] with variants {'pro'} already covered in: مراجعة Xiaomi 18 Pro 2026: المواصفات والسعر"
+  },
+  {
+   "title": "Xiaomi Redmi Note 18 (China)",
+   "url": "https://www.gsmarena.com/xiaomi_redmi_note_18_5g_(china)-15165.php",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": "Model code [18] with variants set() already covered in: هاتف شاومي 18 النسخة العالمية يأتي ببطارية أصغر من الصينية"
+  },
+  {
+   "title": "Xiaomi Redmi Note 18 (China) vs Oppo A7 Ultra",
+   "url": "https://www.gsmarena.com/xiaomi_redmi_note_18_5g_(china)-15165.php||https://www.gsmarena.com/oppo_a7_ultra_5g-15162.php",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['note', 'redmi']: مقارنة Redmi Note 18 Pro Max و Pro (China): أيهما أفضل؟"
+  },
+  {
+   "title": "Xiaomi Redmi Note 18 Pro Max vs Xiaomi Redmi Note 18 (China)",
+   "url": "https://www.gsmarena.com/xiaomi_redmi_note_18_pro_max_5g-15163.php||https://www.gsmarena.com/xiaomi_redmi_note_18_5g_(china)-15165.php",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['note', 'redmi']: مقارنة Redmi Note 18 Pro Max و Pro (China): أيهما أفضل؟"
+  },
+  {
+   "title": "Oppo A7 Ultra survives a 10,000-meter drop test to showcase its new ultra-resistant glass",
+   "url": "https://www.gizmochina.com/2026/12/22/oppo-a7-ultra-survives-a-10000-meter-drop-test-to-showcase-its-new-ultra-resistant-glass/",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": "Phone 'a7 ultra' already covered in: مراجعة Oppo A7 Ultra: وحش الفئة المتوسطة القادم"
+  },
+  {
+   "title": "Samsung Exynos 2700 announced with up to 19% higher CPU performance and 33% better GPU performance",
+   "url": "https://www.gsmarena.com/samsung_exynos_2700_features_specs-news-76019.php",
+   "at": "2026-12-22",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (544 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
   }
  ]
 }
