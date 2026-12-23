@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Galaxy Z Fold 9 could have a bigger battery despite slimmer design",
-   "url": "https://www.sammobile.com/news/galaxy-z-fold-9-bigger-battery-slimmer-design/",
-   "at": "2026-12-12",
-   "ok": false,
-   "reason": "Phone 'fold 9' already covered in: سامسونج تراهن على Galaxy Z Fold 9 كأكثر هواتفها القابلة للطي مبيعاً"
-  },
-  {
    "title": "vivo S70 Flagship Edition's key specs confirmed ahead of launch",
    "url": "https://www.gsmarena.com/vivo_s70_flagship_editions_key_specs_confirmed_ahead_of_launch-news-75878.php",
    "at": "2026-12-12",
@@ -3423,6 +3416,15 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (537 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Huawei nova 17 series' launch date tipped",
+   "url": "https://www.gsmarena.com/huawei_nova_17_series_launch_date_tipped-news-76032.php",
+   "at": "2026-12-23",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (626 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
