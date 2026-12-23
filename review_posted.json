@@ -1,25 +1,6 @@
 {
  "done": [
   {
-   "title": "Exclusive: Expert RAW is getting filters, and you’ll make them in Galaxy Enhance-X",
-   "url": "https://www.sammobile.com/news/expert-raw-getting-filters-make-them-in-enhance-x/",
-   "at": "2026-12-12",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (413 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Upcoming Galaxy AI feature lets you recompose images to correct crooked angles",
-   "url": "https://www.sammobile.com/news/one-ui-9-5-galaxy-ai-feature-recompose-images-correct-crooked-angles/",
-   "at": "2026-12-12",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (410 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
-    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
-   ]
-  },
-  {
    "title": "A closer look at Samsung’s Galaxy AI feature that turns photos into short videos",
    "url": "https://www.sammobile.com/news/samsung-galaxy-ai-gen-video-turns-photos-into-short-videos/",
    "at": "2026-12-12",
@@ -3429,6 +3410,20 @@
     "طول المقال قصير (371 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
     "العنوان مكرر أو قريب جداً من مقال منشور: رسمياً تحديث أمني جديد لهاتف سامسونج جالاكسي A73"
    ]
+  },
+  {
+   "title": "Xiaomi Redmi Note 18 Pro Max (China)",
+   "url": "https://www.gsmarena.com/xiaomi_redmi_note_18_pro_max_(china)-15163.php",
+   "at": "2026-12-23",
+   "ok": false,
+   "reason": "Model code [18] with variants {'max', 'pro'} already covered in: مقارنة Redmi Note 18 Pro Max و Pro (China): أيهما أفضل؟"
+  },
+  {
+   "title": "Here's what the Redmi Note 18 devices will allegedly be called outside of China - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORkI5MU10eDNtaEVRYUFmVXpxdjl6UGNhalMxSTVfYXBmbGxzN3dPZWllal8yaXhjWkFBNlhWcUJKaHR3VllfSnUzQXh3ZC1HTzUtLTE2SHhvU2ZzcnZqYjV5MUMzLWZlM0dMNHY4UHM2bm1NODZseVkyLVJTUlZzbWNGbTcwaTZNbTRSal96TUYya3dQcDU0RUdqMkd3NEFWdXIyODJtY3BrdjZPdEZzNDAyM25iY1lNX3fSAbYBQVVfeXFMT2NVSGkyWjVRZ0F0bmhVUzl2cFh2aHZXcTFab0hpbDI0RVBWZmlvRVF2T3NlZVlPZjM5UDRKdHQxTHFSUWo5UjNhLTJWYjBYNVc2aWpUMmRrUEhDUmZkUl9pa3FQM1FBN2tyNnE2ZUxpMS1XbVhhakpHdnFsUVRvNlpWM2EwSVJHY0RubDVqdXRsd3dfU29neVFqZ1Nhd0x0Tk9aSDdmOV92eHhPbkFtMzc0dVdmYkE?oc=5",
+   "at": "2026-12-23",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['note', 'redmi']: مقارنة Redmi Note 18 Pro Max و Pro (China): أيهما أفضل؟"
   }
  ]
 }
