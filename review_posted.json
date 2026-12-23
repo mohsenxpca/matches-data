@@ -1,16 +1,6 @@
 {
  "done": [
   {
-   "title": "Apple’s new iPhone lineup next year is huge, here’s what’s coming - 9to5Mac",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcWlUY1lsVC1OU3d1TXF2WnZyQUpXV1JHZ1U1aGQwR0hNaTEtU1FOOVN6OVZ3bjQ4QmlpZjFJVnEzRFhCZS04cVhCNlhJM011QUV5cFZhb3BMOTZZaF9tOXRnbzZJQm5EQ0lqMkoyWEU3NEp3dFhzbnFjN0EzSVQyaDlpRDdjR0s5TXU0Tk5qT3FyLXRIZm8yTg?oc=5",
-   "at": "2026-12-12",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (607 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
-    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
-   ]
-  },
-  {
    "title": "Next year’s iPhone Pro models will have two unique designs, per leak - 9to5Mac",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONGczUjNaT1dURHpYWnFSa3lFZEU2VzVlRHd2S0tZal9ScHdGXzd0bHZDc09JLWNyYWxac001TUYweWZES3c5cEp2OXYySXo2Um9vZFZxMi1sdWZTMGkydHFWRExPZFliNTdWalkzQmp2Tnh0RS1QMDd6LVRUZjB6Rnp4SkFoQ29ZSm5lVm5KR0M5dFNwcDVDbkJhM3hKOWs?oc=5",
    "at": "2026-12-12",
@@ -3435,6 +3425,13 @@
    "reason": [
     "طول المقال قصير (636 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
+  },
+  {
+   "title": "Xiaomi Redmi Note 18 Pro (China)",
+   "url": "https://www.gsmarena.com/xiaomi_redmi_note_18_pro_(china)-15164.php",
+   "at": "2026-12-23",
+   "ok": false,
+   "reason": "Model code [18] with variants {'pro'} already covered in: مراجعة Xiaomi 18 Pro 2026: المواصفات والسعر"
   }
  ]
 }
