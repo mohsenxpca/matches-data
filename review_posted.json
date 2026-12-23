@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "Doogee announces its first wide-screen Android phone for the international market",
-   "url": "https://www.gizmochina.com/2026/12/13/doogee-announces-its-first-wide-screen-android-phone-for-the-international-market/",
-   "at": "2026-12-13",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (693 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Ultra-slim smartphone revealed with 6.35-inch widescreen, 200MP camera and 7,000mAh battery - Notebookcheck",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbThmMnIwQkptNklCZ0ZpS0hpVGoyenlkV21jZUtXQmtlbl9PTVhkTGVQVThyRzZpbldzZGxvdFV6T3ZrNXVkZERwX2ZUR19keFdhdksyQVJXOGxEUnhlcFI5VU5lSWlBZ1A4dElzaGlFZVZQODB6QjhraFJic2hpNzBLNS1OZW5nSXFkdjNjaWRGaHpHWXZSZzZJcThTZ3pWQVdFcW8wQ3AycHhmUGp4R25qYVN0Um9lTnNBVUlVekxwdThsMmJxcjBUQzgxZG5Q?oc=5",
    "at": "2026-12-13",
@@ -3429,6 +3420,13 @@
    "reason": [
     "طول المقال قصير (575 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
+  },
+  {
+   "title": "If you’re recommending Galaxy Z Fold 8 tips to a friend, start with these 12",
+   "url": "https://www.sammobile.com/news/samsung-galaxy-z-fold-8-12-tips-for-friends/",
+   "at": "2026-12-23",
+   "ok": false,
+   "reason": "out_of_phone_scope"
   }
  ]
 }
