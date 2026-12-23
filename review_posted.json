@@ -1,24 +1,6 @@
 {
  "done": [
   {
-   "title": "Samsung claims Exynos 2700’s 2nm node is 2.6x as efficient as its 4nm predecessor",
-   "url": "https://www.gizmochina.com/2026/12/12/samsung-claims-exynos-2700s-2nm-node-is-2-6x-as-efficient-as-its-4nm-predecessor/",
-   "at": "2026-12-12",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (462 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Huawei MatePad Air Z hands-on - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBHd1VWSEdsbEM2OXpWTTF3Wm9nX2hfV0l4akxQd0dFaUIyNDFuMjFLRzRtNFBHTENjY0x0UFBoQWlsV09wcVlZYjVlX0NRWm1zdGJnNUl6cjlBemlwT1ozR2cwbTdfWnUwdXdodU55MVlIeGdsMkR30gFzQVVfeXFMTm4wdGF4VTJzS1d3cWsyMy10eXUwZ1dZOFhZLW91NXNLQm1xUUdiTkR5Z3JERkd4LVNVNlk2RjVwSUtreFdNMmlGS040VHlPX3lDU2QxYU5RUnA2cUZxSWYyRGtsTGNUTC1RRXhYRjd3S3VSQQ?oc=5",
-   "at": "2026-12-12",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (654 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Samsung gears up to bring bigger batteries to Galaxy phones following silicon carbon upgrade - 9to5Google",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWVhKRUR3eUNWZmItWU5PVzJPNzhqbFV3ZjRGZWdRMkprS0FEc3E4dER1Wl9SektwUmJKMjdwTUlsWHZJdTZ2c0xNdGZEUGhya05maTE2NXBIeW5uRWZyMjdSZlhheEE1LUpmQ1hYX0ZEaU5mZFBoQzQ3cXY1Z1NsRk44ejZrUTZw?oc=5",
    "at": "2026-12-12",
@@ -3430,6 +3412,22 @@
    "at": "2026-12-23",
    "ok": false,
    "reason": "Phone 'a7 ultra' already covered in: مراجعة Oppo A7 Ultra: وحش الفئة المتوسطة القادم"
+  },
+  {
+   "title": "Motorola’s next Moto G could ditch one of the lineup’s most distinctive design elements",
+   "url": "https://www.androidauthority.com/moto-g88-design-leak-3749742/",
+   "at": "2026-12-23",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['moto', 'motorola']: موتورولا تستعد لإطلاق Moto AI Pin: كاميرا ذكية بخصوصية معززة"
+  },
+  {
+   "title": "New mid-range phone with 10,000mAh+ battery and 7-inch display leaks ahead of official announcement - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYjFGdkIxWEdXQ09weFEwOXdfaWU5cl9ya0ZtVVlDNXN2bzljcTNselZ6bEhpZ1hNaFBydHJBak5WWHFRM2hqd1V4ZnBrYW16V2RzRFlVTVIzRG9MVkl4OWZnbHVpRFFsTTJTWWozRGJiNjJhSVBrMDJON1FKZlBfZ21tdDNYM2lySnh4cnlwbjd0SGVHRlpqUlk2YnF0dTNxbnRqUWlGZFY4YkVLbzg3SU14MFVKQjBnemxIS3ppUWZRWTJVTUNSdEhlRTFHM3BUOUY2dGc2YjJPZU0?oc=5",
+   "at": "2026-12-23",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (457 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
   }
  ]
 }
