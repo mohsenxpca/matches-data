@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "Samsung will produce 26 million fewer smartphones in 2027: Here’s why",
-   "url": "https://www.gizmochina.com/2026/12/12/samsung-will-produce-26-million-fewer-smartphones-in-2027/",
-   "at": "2026-12-12",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (565 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Samsung may use Exynos more as Qualcomm and MediaTek chips get pricier",
    "url": "https://www.gsmarena.com/samsung_may_use_exynos_more_as_qualcomm_and_mediatek_chips_get_pricier-news-75881.php",
    "at": "2026-12-12",
@@ -3430,6 +3421,17 @@
    "ok": true,
    "kind": "compare",
    "brand": "شاومي"
+  },
+  {
+   "title": "Hotwav Note 17 Max",
+   "url": "https://www.gsmarena.com/hotwav_note_17_max-15139.php",
+   "at": "2026-12-23",
+   "ok": false,
+   "reason": [
+    "العنوان قصير جداً أو غير مكتمل",
+    "طول المقال قصير (0 كلمة، والمطلوب 900+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "المقال يجب أن يحتوي على عناوين فرعية <h2>"
+   ]
   }
  ]
 }
