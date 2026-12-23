@@ -1,24 +1,6 @@
 {
  "done": [
   {
-   "title": "Ultra-slim smartphone teased with 7-inch 2K AMOLED display and 7,000mAh battery - Notebookcheck",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMkFQTndOSnBVb1lsV0NrT19sRjNwS2J1czJMS1AtTUlqOEU0SVhjX2NsRUtfX1R3U1kwSXI5d3JpZ1NxTnVIZEhRcDVnU0stb050VnNQa0Y3MkRRa3E1dWpfS0dGeHZiMGo2WHpsZUlUY0RmV3Z1Tzc3MnpLRVVwVnVVd1lCcDBsX2M5NmJWT2ZxRnVTMzBObURxQ0ZkaXpESl9uSENKZjZ4VFNyWG1hQXRIem00cDRJY08tM1FYVVVUUQ?oc=5",
-   "at": "2026-12-12",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (522 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "OnePlus Turbo 7 design revealed, Turbo 7 Pro chipset confirmed - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONkJsVHZmNFFtTlFWWFB1dzRmdVNUY0FRSHJsV3hwTDB5dG9HVlVLNlVPRmp6aDVrc0ZEZ1pCRG5DUmxKVVY5TExLWlpjQW01SlhlWDg3Y24xUXhXUEtuVWs2b3o4N0JTY0hZYUxoT3o0NlJyNHBuTlZ3V2tjdlByX18zVUR5QmxOb1czTlNXbmlwWmFzNWJNeGY1VUZXTGxmdS1N0gGfAUFVX3lxTE1XTzN3Xzk1bnNDa2ItVmpIVjJ1VHd3MzA1RmUzSEttNndPOGtidzdjSWJUV3lzWDQxdnBJM2tpSTByaTR3UUtIM01VTXc2Nk9ONlAxcDI5Q25QQ3N1amE1ZWRaN3NNZFdyUjZRT21SMmV2TTR1UHNQWUd0VDZJd2lwSUNqekJwZmRLYUpxQUNnRWZXaDZzY3FZaDBqSE0wQQ?oc=5",
-   "at": "2026-12-12",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (597 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Exclusive: Expert RAW is getting filters, and you’ll make them in Galaxy Enhance-X",
    "url": "https://www.sammobile.com/news/expert-raw-getting-filters-make-them-in-enhance-x/",
    "at": "2026-12-12",
@@ -3428,6 +3410,25 @@
    "at": "2026-12-23",
    "ok": false,
    "reason": "Model code [18] with variants set() already covered in: هاتف شاومي 18 النسخة العالمية يأتي ببطارية أصغر من الصينية"
+  },
+  {
+   "title": "Galaxy Fit 4 listing reveals design, features, price",
+   "url": "https://www.sammobile.com/news/galaxy-fit-4-listing-reveals-design-features-price/",
+   "at": "2026-12-23",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (660 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Samsung updates Galaxy A27, A34 with December 2026 security patch",
+   "url": "https://www.sammobile.com/news/samsung-updates-galaxy-a27-a34-with-december-2026-security-patch/",
+   "at": "2026-12-23",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (371 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "العنوان مكرر أو قريب جداً من مقال منشور: رسمياً تحديث أمني جديد لهاتف سامسونج جالاكسي A73"
+   ]
   }
  ]
 }
