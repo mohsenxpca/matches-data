@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "A closer look at Samsung’s Galaxy AI feature that turns photos into short videos",
-   "url": "https://www.sammobile.com/news/samsung-galaxy-ai-gen-video-turns-photos-into-short-videos/",
-   "at": "2026-12-12",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (355 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Galaxy Z Fold 9 could have a bigger battery despite slimmer design",
    "url": "https://www.sammobile.com/news/galaxy-z-fold-9-bigger-battery-slimmer-design/",
    "at": "2026-12-12",
@@ -3424,6 +3415,15 @@
    "at": "2026-12-23",
    "ok": false,
    "reason": "Recent story overlap on key terms ['note', 'redmi']: مقارنة Redmi Note 18 Pro Max و Pro (China): أيهما أفضل؟"
+  },
+  {
+   "title": "A surprise Nothing phone could land before the end of the year - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaU5rWTlNZ1R2NFQxMFo5U3p4MDF2aTkwSFZjQVE1LUVQdWN5cWNjc2JhcjVZN2tkQ3JiNmF0WEpsN2twYXhkMHhoNDNrbkZ6ZkpnVmp4UGFMZzA1T0NtX01keUZ2NTR1bk5jR1pmbDlnZTJvdmItdGY4YkNkX0pIeGJ1REhTMmhscGU1OFAwU3RCZ3FZQlpjVFhSWjFueXlnMEhYN9IBoAFBVV95cUxOTklSZENkbUJGeFJEaWJRWC1DYWR2ZDczVXJDbFBIbG5vRmtIWDRRRDRXanJfcVNpcUlSeEllNXF6Q0NLR0xMcXduMEM1all0b1pnUlB4bVNnRC1DejVLcDhmaUhzYjBQNUxpS3NTY2YwSE9veFhHajc0NjRMWEVPNlRsbGg1WWNQZWgyTkFrcUttamhDeHNmcVdKYnMtNmQx?oc=5",
+   "at": "2026-12-23",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (537 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
   }
  ]
 }
