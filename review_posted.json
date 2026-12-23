@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "vivo S70 Flagship Edition's key specs confirmed ahead of launch - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdE11RWZ3RXdtZWJMRE9fb2txRVJMQ2pzeXdnTi0xdzFRRUJ2dzlzUTd4X3E2UGhMSGhWanUxdnh5b3Nad2dMSVEtTUFWWktwR3p3eHhual9GT01EZ04xbmZCYnJQckxUSmhOT3J5ZHpWNVlVRVBOZUtnOHU1dkhCcm9NS2ZzVlRweVF6MXF5MFZWSGpTN1hnemE1cWdUcWN6bnNHNdIBoAFBVV95cUxPLXhDeWVJMGRseHhUaWVCT3JkNlFKME4wWTR6TTMyamVXX05zMTFxY3ZzVWo2UTBnVkJXV2pXNm12QThkMUVLdTVIWkdYcGhIWElGa2Y1bjdwbzhGZW9yR1BfRDBDYnJETm54OTVjLXZEVldaX2xEcEFWbWxKLWc3UElmVXRIWHlEX05HZmRnMVBCdkRiV0luQ2Q0THV5cUx2?oc=5",
-   "at": "2026-12-12",
-   "ok": false,
-   "reason": [
-    "العنوان طويل (75 حرفاً، والحد الأقصى 70 حرفاً): اختصره كجملة عربية كاملة ومفيدة بدون قطع"
-   ]
-  },
-  {
    "title": "Galaxy Z Fold 9: Major upgrades for Samsung's new premium foldable rumoured - Notebookcheck",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYjRLWUJnQ3E0ZXlUVmtOV185VDFRNkJmQUdDUmZUNWdOSFZfck1KRGprU1FnOVYtZjhmdXlpVDR4WHRFNnpkQzhnak0tLVBwakV4RndLcEFzQXdJQ19jcnpHMXZzWXNwU3VVNUlGaHBNZjJYZmxDbkUydTZUNjRrR2xWaDFhdDJBeDRLVVJhTmM4OHlBeUs3aWI3SkZxcWZQZ1lUbjREZmlpUXNnOHpDb25ZRmZ3eXFTOGxj?oc=5",
    "at": "2026-12-12",
@@ -3426,6 +3417,15 @@
    "reason": [
     "طول المقال قصير (579 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
     "العنوان مكرر أو قريب جداً من مقال منشور: أوبو تطور هاتفاً ببطارية عملاقة بسعة 12,000 مللي أمبير"
+   ]
+  },
+  {
+   "title": "ChatGPT could soon let you summon your Dot with your Android phone’s power button",
+   "url": "https://www.androidauthority.com/chatgpt-access-dot-android-power-button-apk-teardown-3749602/",
+   "at": "2026-12-23",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (471 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
