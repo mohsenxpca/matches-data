@@ -1,40 +1,6 @@
 {
  "done": [
   {
-   "title": "Samsung may use Exynos more as Qualcomm and MediaTek chips get pricier",
-   "url": "https://www.gsmarena.com/samsung_may_use_exynos_more_as_qualcomm_and_mediatek_chips_get_pricier-news-75881.php",
-   "at": "2026-12-12",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (547 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Samsung may use Exynos more as Qualcomm and MediaTek chips get pricier - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWEUzcmN1M2pKUWdRSDhKYnlsUHZfWjVaZjBLa3VJYWpzZ2ZheWtiWGlXLXpELVZFeE9yRkRRS1RreTFsd3BWUlhCeGUwM3VrcDJORUxJa2VLZk4wZHU4QzJ0UTBtUzF3bmJHR0VKU21FWUtEUDJYcng2OXl0Q3RXQ1AtNlRmbHVIZXo3Q3hTVFIzQm04ck1uVWhTZ3Q4bkQ5eFAwbmtnbWxpVUozclRJ0gGrAUFVX3lxTFA1dXUxbENuTWZyU2pQSWx0NVIwMm4wSmZwMWZHZU5ac2VIekhHNTlLdGVSVTBZUmlVWnl0azFXQmZPcHpwdEpTZUh1REM2SHJQdGo1STY1V2xrdGdWd1VXUTRfNjViVUkwX2Y1QS0tSWd1WXE4TmZNSTNlXzFNY0NBZWt6aWI5aWlwSHBKWjc4UzQ4S3hQRTBuX0lnbkJoYllPVXNXNkxCSzR1cw?oc=5",
-   "at": "2026-12-12",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (578 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Xiaomi begins crowdfunding for its new Mijia suitcase with custom dual-bearing wheels",
-   "url": "https://www.gizmochina.com/2026/12/12/xiaomi-begins-crowdfunding-for-its-new-mijia-suitcase-with-custom-dual-bearing-wheels/",
-   "at": "2026-12-12",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
-   "title": "I tested three of the best flagship phone batteries, and I’d pick the Pixel 11 Pro XL",
-   "url": "https://www.androidauthority.com/iphone-galaxy-pixel-battery-test-3744670/",
-   "at": "2026-12-12",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (565 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Huawei MatePad Air Z hands-on",
    "url": "https://www.gsmarena.com/huawei_matepad_air_z_handson-news-75884.php",
    "at": "2026-12-12",
@@ -3431,6 +3397,38 @@
     "العنوان قصير جداً أو غير مكتمل",
     "طول المقال قصير (0 كلمة، والمطلوب 900+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
     "المقال يجب أن يحتوي على عناوين فرعية <h2>"
+   ]
+  },
+  {
+   "title": "Oppo A7 Ultra vs Xiaomi Redmi Note 18 Pro (China)",
+   "url": "https://www.gsmarena.com/oppo_a7_ultra_5g-15162.php||https://www.gsmarena.com/xiaomi_redmi_note_18_pro_5g_(china)-15164.php",
+   "at": "2026-12-23",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['note', 'redmi']: مقارنة Redmi Note 18 Pro و Note 18 (النسخة الصينية)"
+  },
+  {
+   "title": "Oppo dropped the A7 Ultra from the edge of space for a Guinness record",
+   "url": "https://www.gsmarena.com/oppo_dropped_the_a7_ultra_from_the_edge_of_space_for_a_guinness_record-news-76036.php",
+   "at": "2026-12-23",
+   "ok": false,
+   "reason": "Phone 'a7 ultra' already covered in: مراجعة Oppo A7 Ultra: وحش الفئة المتوسطة القادم"
+  },
+  {
+   "title": "Save $400 on the Galaxy S26 Ultra as it dips below $1,000",
+   "url": "https://www.androidauthority.com/galaxy-s26-ultra-under-1000-deal-3749720/",
+   "at": "2026-12-23",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (373 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Huawei nova 17 series' launch date tipped - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQU3B3bU00dTQ2cFg1c0Y0YlkxckRaaXRZWkdHRzBvQXVDY1RtaEg4Sl85ZTBJc2tTOVJzZ2JaOXdhRlF2X1dWWlJFclVSOEdDQlk2d2tOMkxlTkpSZnVxeG9Vdnk0UUR0LUxBaEh0blVKRmtpbFhUN0g4cHh3RlVySUo1d3JrSjDSAYMBQVVfeXFMUE9DNlBwbGdLQ2VZb0pHdWNwcGNXc1Zjd0E2OXpNSGtrTDdkdEI3b2VWRHNqclg5VHg3YzRsd3ZoTHBXYl9sYzNPS196MDRIdlRTUUFNYTFxQkg4UUh2MjFlcHNNYWNCOEJmcC1XMDRHMm5jWVF6YzhEcWUtSk9nWWhEc0U?oc=5",
+   "at": "2026-12-23",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (489 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
