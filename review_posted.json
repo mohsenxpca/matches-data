@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Galaxy Z Fold 9: Major upgrades for Samsung's new premium foldable rumoured - Notebookcheck",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYjRLWUJnQ3E0ZXlUVmtOV185VDFRNkJmQUdDUmZUNWdOSFZfck1KRGprU1FnOVYtZjhmdXlpVDR4WHRFNnpkQzhnak0tLVBwakV4RndLcEFzQXdJQ19jcnpHMXZzWXNwU3VVNUlGaHBNZjJYZmxDbkUydTZUNjRrR2xWaDFhdDJBeDRLVVJhTmM4OHlBeUs3aWI3SkZxcWZQZ1lUbjREZmlpUXNnOHpDb25ZRmZ3eXFTOGxj?oc=5",
-   "at": "2026-12-12",
-   "ok": false,
-   "reason": "Phone 'fold 9' already covered in: سامسونج تراهن على Galaxy Z Fold 9 كأكثر هواتفها القابلة للطي مبيعاً"
-  },
-  {
    "title": "Apple iPhone 21 Pro said to get Galaxy S26 Ultra’s most exciting feature, but implement it differently - Notebookcheck",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUU5VZS00ZV9KZUhKTFJqU1dILVBsbFhJR2RaaFc1aFJzOXdGMzYtcm5aRjRPbHBYWUtRS3MzRm1zSVF3dFY3S1pTNnVzZFlYWjhEdHViajVPQ1ViMkU5NHp1LUMxcnFtVUVKWVdZT1ZqV2E3MFFlRm5hR2dHQW1FblZPU1gyYVVQdE9lVFFQRmo0cW90WjFscnN3SUdYTFNVTEt0a2M1bjk1ZUl5aGk2eEFuMDRSRUd1RFJtODZKLWMwV1lCNFlneDlJZHR1NWdrVHNxUlpsVzZmOHgyUXRZ?oc=5",
    "at": "2026-12-12",
@@ -3426,6 +3419,16 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (471 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Motorola phones with GrapheneOS can still use Motorola camera app, no alternatives needed",
+   "url": "https://www.androidauthority.com/motorola-signature-27-grapheneos-camera-3749652/",
+   "at": "2026-12-23",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (388 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
    ]
   }
  ]
