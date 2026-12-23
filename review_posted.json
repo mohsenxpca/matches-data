@@ -1,31 +1,6 @@
 {
  "done": [
   {
-   "title": "Huawei MatePad Air Z hands-on",
-   "url": "https://www.gsmarena.com/huawei_matepad_air_z_handson-news-75884.php",
-   "at": "2026-12-12",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (641 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Xiaomi 18 Now Available on Giztop With a $100 Discount",
-   "url": "https://www.gizmochina.com/2026/12/12/xiaomi-18-price-availability-giztop/",
-   "at": "2026-12-12",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (635 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Galaxy Z Fold 9 and Fold 9 Ultra international models surface with first color",
-   "url": "https://www.sammobile.com/news/galaxy-z-fold-9-ultra-international-model-numbers-color/",
-   "at": "2026-12-12",
-   "ok": false,
-   "reason": "Phone 'fold 9' already covered in: سامسونج تراهن على Galaxy Z Fold 9 كأكثر هواتفها القابلة للطي مبيعاً"
-  },
-  {
    "title": "Samsung claims Exynos 2700’s 2nm node is 2.6x as efficient as its 4nm predecessor",
    "url": "https://www.gizmochina.com/2026/12/12/samsung-claims-exynos-2700s-2nm-node-is-2-6x-as-efficient-as-its-4nm-predecessor/",
    "at": "2026-12-12",
@@ -3430,6 +3405,31 @@
    "reason": [
     "طول المقال قصير (489 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
+  },
+  {
+   "title": "Samsung Exynos 2700: Everything you need to know",
+   "url": "https://www.sammobile.com/news/samsung-exynos-2700-everything-to-know/",
+   "at": "2026-12-23",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (408 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Galaxy XCover 8 availability details and more design images leak",
+   "url": "https://www.sammobile.com/news/galaxy-xcover-8-availability-details-more-design-images-leak/",
+   "at": "2026-12-23",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (544 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Oppo dropped the A7 Ultra from the edge of space for a Guinness record - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYTdKbkIzeXZVa1RKMzhDczgyalZONUR1eHFZNWM0aWVsYnZHSWhpaVdGZW84WF9PM29jYTRFeklzR1N0R19Xblh3ZnR6b2ltMVl6Ty1meVFJOGN6N2xrYUZhb2NNdVJKZ0VwS056Skp3MmFmV2xwYmFsdnRBazg5OC0yZmZpc3pSemlfWEJKeUhZTWlTZ19nRHpBZHZzUllHOTUzUjY3SjQzSHFhMWc00gGrAUFVX3lxTE00eVFoZFBXRHl2SmdHTHJOVW5lU3FiYm5JSHNORnk2anlMSlNOa1NCYmNGNGtSU3UyekY5WTVyWTdwTUhyRm9PakdYeGNDNlZ0c2tIVW0wbFE4cmNrcERJQTlTN1lOcnJKS2ZzeUM0NVhMREdxZHFUSzhSQ0xUV2VDQzZ4ajhQV0QxYW8zc3B0ZUh4NlpCdTFKblhtdFdkNEdmYXFJR252QUstNA?oc=5",
+   "at": "2026-12-23",
+   "ok": false,
+   "reason": "Phone 'a7 ultra' already covered in: مراجعة Oppo A7 Ultra: وحش الفئة المتوسطة القادم"
   }
  ]
 }
