@@ -1,24 +1,6 @@
 {
  "done": [
   {
-   "title": "Next year’s iPhone Pro models will have two unique designs, per leak - 9to5Mac",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONGczUjNaT1dURHpYWnFSa3lFZEU2VzVlRHd2S0tZal9ScHdGXzd0bHZDc09JLWNyYWxac001TUYweWZES3c5cEp2OXYySXo2Um9vZFZxMi1sdWZTMGkydHFWRExPZFliNTdWalkzQmp2Tnh0RS1QMDd6LVRUZjB6Rnp4SkFoQ29ZSm5lVm5KR0M5dFNwcDVDbkJhM3hKOWs?oc=5",
-   "at": "2026-12-12",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (462 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Apple Wallet: Five of my favorite features for iPhone - 9to5Mac",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcHNmUFpnZlNPY1ZBZUo0NmNjRi1iYzBkTmtjLUJzZ3NjVWFIb2Y5S1NLb0g3Rzlib2QxcmxMUlViajFFd21Ib1c1RUFzQ3lrYnB4TmhISko5aml5YWJVZ1VENmF3TEpreTNpcFhXeUc3bTZUMDB3bkZaRGRITlFYVWhySUg4XzNx?oc=5",
-   "at": "2026-12-12",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (449 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Galaxy Z Fold 9 design tells me Samsung has found a cheat code for foldables - PhoneArena",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNlRuVkQ4UEt2ZzZ3RTFuTk1VU0g2Yno5N1VSRnIxSFR6OXRhUU10VTIxSHRNQ0M0S0Q4RWw2MHUzajNsVEhBdkxVeUVmVlZaVDJjV2pkV3g2emFieUViOXFITmp3TEtkcEhtVzEzWGh3SHpJS3hMWTg4WjZ3TEhlbS1MdWZNT2d1eDM0NHlwVDI1NlVHbjZCUS1YOHVNb1lDOHVzT0pGZWVobzg3RUJSNzd4YnE2VW5p?oc=5",
    "at": "2026-12-12",
@@ -3432,6 +3414,20 @@
    "at": "2026-12-23",
    "ok": false,
    "reason": "Model code [18] with variants {'pro'} already covered in: مراجعة Xiaomi 18 Pro 2026: المواصفات والسعر"
+  },
+  {
+   "title": "Oppo A7 Ultra",
+   "url": "https://www.gsmarena.com/oppo_a7_ultra-15162.php",
+   "at": "2026-12-23",
+   "ok": false,
+   "reason": "Model code [a7] with variants {'ultra'} already covered in: مراجعة Oppo A7 Ultra: وحش الفئة المتوسطة القادم"
+  },
+  {
+   "title": "Here's what the Redmi Note 18 devices will allegedly be called outside of China",
+   "url": "https://www.gsmarena.com/heres_what_the_redmi_note_18_devices_will_allegedly_be_called_outside_of_china-news-76030.php",
+   "at": "2026-12-23",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['note', 'redmi']: مقارنة Redmi Note 18 Pro Max و Pro (China): أيهما أفضل؟"
   }
  ]
 }
