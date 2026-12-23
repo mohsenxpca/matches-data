@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "Ultra-slim smartphone revealed with 6.35-inch widescreen, 200MP camera and 7,000mAh battery - Notebookcheck",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbThmMnIwQkptNklCZ0ZpS0hpVGoyenlkV21jZUtXQmtlbl9PTVhkTGVQVThyRzZpbldzZGxvdFV6T3ZrNXVkZERwX2ZUR19keFdhdksyQVJXOGxEUnhlcFI5VU5lSWlBZ1A4dElzaGlFZVZQODB6QjhraFJic2hpNzBLNS1OZW5nSXFkdjNjaWRGaHpHWXZSZzZJcThTZ3pWQVdFcW8wQ3AycHhmUGp4R25qYVN0Um9lTnNBVUlVekxwdThsMmJxcjBUQzgxZG5Q?oc=5",
-   "at": "2026-12-13",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (639 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Phones of the year poll results: here are your favorite flagship, foldable and compact phones of 2026",
    "url": "https://www.gsmarena.com/readers_choice_results_here_are_your_favorite_flagship_foldable_and_compact_phones_of_2026-news-75853.php",
    "at": "2026-12-13",
@@ -3427,6 +3418,15 @@
    "at": "2026-12-23",
    "ok": false,
    "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "Galaxy Fit 4 retail leak shares images and spec details",
+   "url": "https://www.androidauthority.com/galaxy-fit-4-early-retail-listing-3749822/",
+   "at": "2026-12-23",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (507 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
   }
  ]
 }
