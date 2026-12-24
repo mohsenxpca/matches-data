@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "Realme 17 Ultra design and color options revealed",
-   "url": "https://www.gsmarena.com/realme_17_ultra_design_and_color_options_revealed-news-75899.php",
-   "at": "2026-12-15",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (535 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "OnePlus Turbo 7 series is going official later this week",
    "url": "https://www.gsmarena.com/oneplus_turbo_7_series_is_going_official_later_this_week-news-75897.php",
    "at": "2026-12-15",
@@ -3418,6 +3409,15 @@
    "reason": [
     "طول المقال قصير (566 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
     "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
+   ]
+  },
+  {
+   "title": "Nothing Phone (4c) is coming December 28 with a surprisingly different design",
+   "url": "https://www.gizmochina.com/2026/12/24/nothing-phone-4c-design-and-launch-details-teased/",
+   "at": "2026-12-24",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (627 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
