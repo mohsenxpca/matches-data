@@ -1,33 +1,6 @@
 {
  "done": [
   {
-   "title": "سامسونج قد تكشف عن أول هاتف قابل للانزلاق باسم Galaxy Z Flex",
-   "cand_title": "Samsung may have revealed the name of its first slidable phone",
-   "url": "https://www.sammobile.com/news/samsung-may-reveal-name-first-slidable-phone/",
-   "raw_photo": "https://www.sammobile.com/wp-content/uploads/2023/01/Samsung-Slidable-Flex-Duet-OLED-Screen.jpg",
-   "post_url": "https://www.review-mobile.com/2026/12/samsung-galaxy-z-flex-slidable-phone.html",
-   "at": "2026-12-14T09:43:35+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "سامسونج"
-  },
-  {
-   "title": "vivo S70 vs Xiaomi 18",
-   "url": "https://www.gsmarena.com/vivo_s70_5g-15119.php||https://www.gsmarena.com/xiaomi_18_5g-15118.php",
-   "at": "2026-12-14",
-   "ok": false,
-   "reason": "Phone 'xiaomi 18' already covered in: مقارنة Xiaomi 18 ضد Huawei Pura X Max: أيهما أفضل للشراء؟"
-  },
-  {
-   "title": "itel A300X vs Huawei Pura X Max",
-   "url": "https://www.gsmarena.com/itel_a300x-15121.php||https://www.gsmarena.com/huawei_pura_x_max_5g-14607.php",
-   "at": "2026-12-14",
-   "ok": false,
-   "reason": [
-    "الموضوع مكرر مع مقال حديث منشور (huawei, pura, شاملة, وحاسمة): مقارنة شاملة وحاسمة: Huawei Pura X Max ضد vivo Y32"
-   ]
-  },
-  {
    "title": "vivo S70 vs itel A300X",
    "url": "https://www.gsmarena.com/vivo_s70_5g-15119.php||https://www.gsmarena.com/itel_a300x-15121.php",
    "at": "2026-12-14",
@@ -3433,6 +3406,31 @@
     "طول المقال قصير (486 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
     "العنوان مكرر أو قريب جداً من مقال منشور: هونر تختبر بطارية هاتف بسعة 15,000 مللي أمبير"
    ]
+  },
+  {
+   "title": "Oppo A7 Ultra vs Motorola Moto G88",
+   "url": "https://www.gsmarena.com/oppo_a7_ultra_5g-15162.php||https://www.gsmarena.com/motorola_moto_g88_5g-15179.php",
+   "at": "2026-12-24",
+   "ok": false,
+   "reason": "Phone 'a7 ultra' already covered in: مراجعة Oppo A7 Ultra: وحش الفئة المتوسطة القادم"
+  },
+  {
+   "title": "Motorola Moto G88 vs Xiaomi Redmi Note 18 Pro (China)",
+   "url": "https://www.gsmarena.com/motorola_moto_g88_5g-15179.php||https://www.gsmarena.com/xiaomi_redmi_note_18_pro_5g_(china)-15164.php",
+   "at": "2026-12-24",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['note', 'redmi']: مقارنة Redmi Note 18 Pro و Note 18 (النسخة الصينية)"
+  },
+  {
+   "title": "مراجعة Motorola Moto G88: السعر والمواصفات",
+   "cand_title": "Motorola Moto G88",
+   "url": "https://www.gsmarena.com/motorola_moto_g88_5g-15179.php",
+   "raw_photo": "https://fdn2.gsmarena.com/vv/pics/motorola/motorola-moto-g88-11.jpg",
+   "post_url": "https://www.review-mobile.com/2026/12/motorola-moto-g88-review-specs.html",
+   "at": "2026-12-24T16:57:27+02:00",
+   "ok": true,
+   "kind": "review",
+   "brand": "موتورولا"
   }
  ]
 }
