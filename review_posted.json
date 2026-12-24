@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Galaxy Z Fold 9 could get slimmer and still pack a bigger battery",
-   "url": "https://www.gizmochina.com/2026/12/13/galaxy-z-fold-9-thinner-bigger-battery-international-model-numbers/",
-   "at": "2026-12-14",
-   "ok": false,
-   "reason": "Phone 'fold 9' already covered in: سامسونج تراهن على Galaxy Z Fold 9 كأكثر هواتفها القابلة للطي مبيعاً"
-  },
-  {
    "title": "Huawei launches EMUI 16 beta program testing",
    "url": "https://www.gsmarena.com/huawei_launches_emui_16_beta_program_testing-news-75885.php",
    "at": "2026-12-14",
@@ -3429,6 +3422,13 @@
    "reason": [
     "طول المقال قصير (448 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
+  },
+  {
+   "title": "Xiaomi’s second-gen water ion hair dryer costs less but has more features",
+   "url": "https://www.gizmochina.com/2026/12/24/xiaomis-second-gen-water-ion-hair-dryer-costs-less-but-has-more-features/",
+   "at": "2026-12-24",
+   "ok": false,
+   "reason": "out_of_phone_scope"
   }
  ]
 }
