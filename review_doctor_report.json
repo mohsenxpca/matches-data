@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-23 11:28:16",
+  "timestamp": "2026-12-24 11:28:38",
   "dry_run": false,
-  "scanned": 648,
-  "repaired": 1,
+  "scanned": 649,
+  "repaired": 19,
   "fixes": {
-    "broken_links": 0,
+    "broken_links": 17,
     "boilerplate_stripped": 0,
     "widgets_cleaned": 1,
     "sources_named": 0,
@@ -13,10 +13,16 @@
     "disclaimers": 0,
     "internal_links": 0,
     "alt_tags": 0,
-    "labels": 1
+    "labels": 2
   },
-  "thin_posts_count": 2,
+  "thin_posts_count": 3,
   "thin_posts": [
+    {
+      "id": "7895317190812549207",
+      "title": "الفرق بين هاتف هونر x9e وهونر x9d 2026",
+      "url": "https://www.review-mobile.com/2026/12/x9e-x9d-2026.html",
+      "words": 507
+    },
     {
       "id": "1748806171203983532",
       "title": "افضل بطارية موبايل ايفون في مصر 2027",
@@ -32,12 +38,156 @@
   ],
   "details": [
     {
-      "id": "6114373393577767561",
-      "title": "مقارنة Redmi Note 18 Pro Max و Pro (China): أيهما أفضل؟",
-      "url": "https://www.review-mobile.com/2026/12/compare-redmi-note-18-pro-max.html",
+      "id": "7895317190812549207",
+      "title": "الفرق بين هاتف هونر x9e وهونر x9d 2026",
+      "url": "https://www.review-mobile.com/2026/12/x9e-x9d-2026.html",
+      "fixes": [
+        "Standardized news label ['هونر'] -> ['أخبار هواتف']"
+      ]
+    },
+    {
+      "id": "3601261059385524021",
+      "title": "مقارنة Redmi Note 18 Pro و Note 18 (النسخة الصينية)",
+      "url": "https://www.review-mobile.com/2026/12/compare-redmi-note-18-pro-vs.html",
       "fixes": [
         "Removed misplaced phone price/CTA/poll widgets from news post",
         "Standardized news label ['شاومي'] -> ['أخبار هواتف']"
+      ]
+    },
+    {
+      "id": "3351048067430726036",
+      "title": "افضل هواتف اصدرتها شركة اوبو هذا العام دليل شامل",
+      "url": "https://www.review-mobile.com/2023/12/phones-oppo.html",
+      "fixes": [
+        "Fixed broken link: /2024/02/oppo-reno-10-5g.html -> /2026/11/oppo-reno-17-pro-specs-price.html"
+      ]
+    },
+    {
+      "id": "8191098259159552503",
+      "title": "افضل هواتف سامسونج نزلت عام 2024 اليك دليل شامل بها",
+      "url": "https://www.review-mobile.com/2024/02/new-phones.html",
+      "fixes": [
+        "Fixed broken link: /2024/02/oppo-reno-10-5g.html -> /2026/11/oppo-reno-17-pro-specs-price.html"
+      ]
+    },
+    {
+      "id": "745477773005752265",
+      "title": "سعر ومواصفات iPhone 15 (آيفون 15): المميزات والعيوب الكاملة",
+      "url": "https://www.review-mobile.com/2024/02/iPhone-15.html",
+      "fixes": [
+        "Fixed broken link: /2024/02/oppo-reno-10-5g.html -> /2026/11/oppo-reno-17-pro-specs-price.html"
+      ]
+    },
+    {
+      "id": "1759330925052043017",
+      "title": "سعر ومواصفات Vivo V29: المميزات والعيوب الكاملة",
+      "url": "https://www.review-mobile.com/2024/02/vivo-v29.html",
+      "fixes": [
+        "Fixed broken link: /2024/02/oppo-reno-10-5g.html -> /2026/11/oppo-reno-17-pro-specs-price.html"
+      ]
+    },
+    {
+      "id": "5585140765411103538",
+      "title": "سعر ومواصفات Redmi Note 12 (ريدمي نوت 12): المميزات والعيوب",
+      "url": "https://www.review-mobile.com/2023/12/redmi-note-12.html",
+      "fixes": [
+        "Fixed broken link: /2024/02/oppo-reno-10-5g.html -> /2026/11/oppo-reno-17-pro-specs-price.html"
+      ]
+    },
+    {
+      "id": "698332627693168080",
+      "title": "سعر ومواصفات Realme C53 (ريلمي C53): المميزات والعيوب الكاملة",
+      "url": "https://www.review-mobile.com/2023/12/realme-c53.html",
+      "fixes": [
+        "Fixed broken link: /2024/02/oppo-reno-10-5g.html -> /2026/11/oppo-reno-17-pro-specs-price.html"
+      ]
+    },
+    {
+      "id": "8770602798165570136",
+      "title": "سعر ومواصفات Redmi 8 (ريدمي 8): المميزات والعيوب الكاملة",
+      "url": "https://www.review-mobile.com/2024/02/redmi-8.html",
+      "fixes": [
+        "Fixed broken link: /2024/02/oppo-reno-10-5g.html -> /2026/11/oppo-reno-17-pro-specs-price.html"
+      ]
+    },
+    {
+      "id": "8901085180189626522",
+      "title": "مراجعة شاملة لهاتف Realme 11 سعره و مواصفات الجهاز بالكامل",
+      "url": "https://www.review-mobile.com/2024/02/realme-11.html",
+      "fixes": [
+        "Fixed broken link: /2024/02/oppo-reno-10-5g.html -> /2026/11/oppo-reno-17-pro-specs-price.html"
+      ]
+    },
+    {
+      "id": "2434441675462924112",
+      "title": "مواصفات هاتف Oppo Reno 8 4G ومراجعة شاملة وكم سعره بالاسواق",
+      "url": "https://www.review-mobile.com/2023/12/oppo-reno-8-4g.html",
+      "fixes": [
+        "Fixed broken link: /2024/02/oppo-reno-10-5g.html -> /2026/11/oppo-reno-17-pro-specs-price.html"
+      ]
+    },
+    {
+      "id": "2067222771795310160",
+      "title": "سعر ومواصفات Oppo Reno 8T: المميزات والعيوب الكاملة",
+      "url": "https://www.review-mobile.com/2024/02/oppo-reno-8t.html",
+      "fixes": [
+        "Fixed broken link: /2024/02/oppo-reno-10-5g.html -> /2026/11/oppo-reno-17-pro-specs-price.html"
+      ]
+    },
+    {
+      "id": "7982059899187026101",
+      "title": "سعر ومواصفات Nokia G20 (نوكيا G20): المميزات والعيوب الكاملة",
+      "url": "https://www.review-mobile.com/2023/12/nokia-g20.html",
+      "fixes": [
+        "Fixed broken link: /2024/02/oppo-reno-10-5g.html -> /2026/11/oppo-reno-17-pro-specs-price.html"
+      ]
+    },
+    {
+      "id": "6800698353117213543",
+      "title": "مراجعة هاتف Oppo Reno11 5G مواصفاتة وسعرة",
+      "url": "https://www.review-mobile.com/2024/01/oppo-reno11-5g-.html",
+      "fixes": [
+        "Fixed broken link: /2024/02/oppo-reno-10-5g.html -> /2026/11/oppo-reno-17-pro-specs-price.html"
+      ]
+    },
+    {
+      "id": "7043891449379445721",
+      "title": "سعر ومواصفات Samsung Galaxy A05: المميزات والعيوب الكاملة",
+      "url": "https://www.review-mobile.com/2024/01/samsung-galaxy-a05-review.html",
+      "fixes": [
+        "Fixed broken link: /2024/02/oppo-reno-10-5g.html -> /2026/11/oppo-reno-17-pro-specs-price.html"
+      ]
+    },
+    {
+      "id": "8086182294902648354",
+      "title": "سعر ومواصفات Honor X40 GT Racing: المميزات والعيوب الكاملة",
+      "url": "https://www.review-mobile.com/2023/12/x-40-gt-racing .html",
+      "fixes": [
+        "Fixed broken link: /2024/02/oppo-reno-10-5g.html -> /2026/11/oppo-reno-17-pro-specs-price.html"
+      ]
+    },
+    {
+      "id": "9132685744051241253",
+      "title": "سعر ومواصفات XHONOR 5: المميزات والعيوب الكاملة",
+      "url": "https://www.review-mobile.com/2023/12/xhonor-5-review.html",
+      "fixes": [
+        "Fixed broken link: /2024/02/oppo-reno-10-5g.html -> /2026/11/oppo-reno-17-pro-specs-price.html"
+      ]
+    },
+    {
+      "id": "2913639439840643404",
+      "title": "سعر ومواصفات Oppo A78 5G: المميزات والعيوب الكاملة",
+      "url": "https://www.review-mobile.com/2023/12/oppo-a78-5g-review.html",
+      "fixes": [
+        "Fixed broken link: /2024/02/oppo-reno-10-5g.html -> /2026/11/oppo-reno-17-pro-specs-price.html"
+      ]
+    },
+    {
+      "id": "8349390795258388332",
+      "title": "سامسونج z flip 3 سعر ومواصفات ومراجعة كاملة",
+      "url": "https://www.review-mobile.com/2023/10/samsung-galaxy-zflip3.html",
+      "fixes": [
+        "Fixed broken link: /2024/02/oppo-reno-10-5g.html -> /2026/11/oppo-reno-17-pro-specs-price.html"
       ]
     }
   ]
