@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "Huawei launches EMUI 16 beta program testing",
-   "url": "https://www.gsmarena.com/huawei_launches_emui_16_beta_program_testing-news-75885.php",
-   "at": "2026-12-14",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (465 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Huawei Pura X Max camera samples: A walk through Istanbul",
    "url": "https://www.gsmarena.com/huawei_pura_x_max_camera_samples_a_walk_through_istanbul-news-75889.php",
    "at": "2026-12-14",
@@ -3426,6 +3417,13 @@
   {
    "title": "Xiaomi’s second-gen water ion hair dryer costs less but has more features",
    "url": "https://www.gizmochina.com/2026/12/24/xiaomis-second-gen-water-ion-hair-dryer-costs-less-but-has-more-features/",
+   "at": "2026-12-24",
+   "ok": false,
+   "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "Xiaomi Mijia Side-Flip Suitcase 2 launches with new silent wheels and a deep main compartment",
+   "url": "https://www.gizmochina.com/2026/12/24/xiaomi-mijia-side-flip-suitcase-2-launches-with-new-silent-wheels-and-a-deep-main-compartment/",
    "at": "2026-12-24",
    "ok": false,
    "reason": "out_of_phone_scope"
