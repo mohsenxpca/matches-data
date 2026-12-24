@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "Google Pixel 11 Pro: Who should skip this smartphone? - Notebookcheck",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNczVrbVBidTFoM1YxeC1wclBoUXJ3dU1wa1VlMlNwenZmMXFhVmtERF81cTVZNFdUMG9fZ2VNV2xaSEV1cmZnNlRYaXVBcGJBR1k0Z2dPbGVfME9fNjdJVUdRMXl1NVdrVVlSb3RLcEhCeldGWW9sUWtMS1JDOUZHNmhqM25ZNEZSZ3MtWV9TUC1jYmVjR3M3ck9OWFQ?oc=5",
-   "at": "2026-12-14",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (634 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "vivo iQOO 16s",
    "url": "https://www.gsmarena.com/vivo_iqoo_16s_5g-15115.php",
    "at": "2026-12-14",
@@ -3427,6 +3418,15 @@
    "at": "2026-12-24",
    "ok": false,
    "reason": "Phone 'a7 ultra' already covered in: مراجعة Oppo A7 Ultra: وحش الفئة المتوسطة القادم"
+  },
+  {
+   "title": "Nothing Phone (4c) to launch next week, design teased",
+   "url": "https://www.gsmarena.com/nothing_phone_4c_to_launch_next_week_design_teased-news-76049.php",
+   "at": "2026-12-24",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (431 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
   }
  ]
 }
