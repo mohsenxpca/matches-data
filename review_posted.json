@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "Samsung Galaxy XCover8 and Galaxy A18 5G get FCC certified",
-   "url": "https://www.gsmarena.com/samsung_galaxy_xcover8_and_galaxy_a18_5g_get_fcc_certified-news-75887.php",
-   "at": "2026-12-14",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (509 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "OnePlus Nord 5 and Nord CE5 are receiving stable ColorOS 17 update ahead of schedule",
    "url": "https://www.gsmarena.com/oneplus_nord_5_nord_ce5_coloros_17_update-news-75892.php",
    "at": "2026-12-14",
@@ -3432,6 +3423,16 @@
    "reason": [
     "طول المقال قصير (681 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
     "العنوان مكرر أو قريب جداً من مقال منشور: إطلاق هاتف Vivo Y6k ببطارية 6500 مللي أمبير"
+   ]
+  },
+  {
+   "title": "Cubot U5",
+   "url": "https://www.gsmarena.com/cubot_u5-15178.php",
+   "at": "2026-12-24",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (763 كلمة، والمطلوب 900+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "الموضوع مكرر مع مقال حديث منشور (التحليل, الشامل, للمواصفات): مراجعة هاتف Hotwav Hyper 8E: التحليل الشامل للمواصفات والمتانة الخارقة"
    ]
   }
  ]
