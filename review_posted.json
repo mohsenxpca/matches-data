@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Weekly poll: What do you think about the Xiaomi 18? Would you rather have it or the Xiaomi 18 Pro?",
-   "url": "https://www.gsmarena.com/weekly_poll_what_do_you_think_about_the_xiaomi_18_would_you_rather_have_it_or_the_xiaomi_18_pro-news-75856.php",
-   "at": "2026-12-13",
-   "ok": false,
-   "reason": "Phone 'xiaomi 18' already covered in: مقارنة Xiaomi 18 ضد Huawei Pura X Max: أيهما أفضل للشراء؟"
-  },
-  {
    "title": "تجربة شحن آبل آيفون 18 برو ماكس بقدرة 60 واط وسرعته",
    "cand_title": "I tested the iPhone 18 Pro Max’s 60W charging, and Google’s Pixel looks embarrassingly slow",
    "url": "https://www.androidauthority.com/iphone-18-pro-charging-test-3745183/",
@@ -3427,6 +3420,13 @@
    "reason": [
     "طول المقال قصير (451 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
+  },
+  {
+   "title": "Motorola’s Moto AI Pin packs a clever privacy trick and two color options - PhoneArena",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYWVBZDhhUURfaGwzQ0tLd2VCbmNWNVd5bmM0MlM2YVV2VlhBRkNIMTItdDF3U01PUVpmN1hoSUppZXBfSTZoNWx0ODhGQnJsanc3aHlRNVRCanBVcVo0YTlhUFhSb1ZGRU5ZSTJ5Znc1M0psOUF5bndxc1JieERtV19NRmlEc3lzNmQ1dk1FMzlSaDY5TGlLVnJkNUhJZFU2ZkZvMTNUdXdTdENfV0wxcTZBZw?oc=5",
+   "at": "2026-12-24",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['moto', 'motorola', 'privacy']: موتورولا تستعد لإطلاق Moto AI Pin: كاميرا ذكية بخصوصية معززة"
   }
  ]
 }
