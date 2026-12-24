@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "It looks like Apple is on the right path with the iPhone 20 Pro redesign - PhoneArena",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN1BHekJNUlZELThMem9HaXJBVHpzc0tyNHFlSlB2WVR1UUFYOE1iM2hGRm1rVDU0NDNjM015QkVZcENPbkhhTFBXbTlVcU5Jb0dQSGwyZGlMZWJaMldUTFBvZUs1N3FONUhpX3Q5Z0F2OHdvVm5Na01fRE1pTjFqU0JuX3NhV093cnktQ1owTHA0ZjlqcDFhWUdfZF9nbURCZVFZWm1Cb0dlSlJKa0d0a21QQQ?oc=5",
-   "at": "2026-12-14",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['iphone', 'looks']: تجربة شحن آبل آيفون 18 برو ماكس بقدرة 60 واط وسرعته"
-  },
-  {
    "title": "Google Pixel 11 Pro: Who should skip this smartphone? - Notebookcheck",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNczVrbVBidTFoM1YxeC1wclBoUXJ3dU1wa1VlMlNwenZmMXFhVmtERF81cTVZNFdUMG9fZ2VNV2xaSEV1cmZnNlRYaXVBcGJBR1k0Z2dPbGVfME9fNjdJVUdRMXl1NVdrVVlSb3RLcEhCeldGWW9sUWtMS1JDOUZHNmhqM25ZNEZSZ3MtWV9TUC1jYmVjR3M3ck9OWFQ?oc=5",
    "at": "2026-12-14",
@@ -3427,6 +3420,13 @@
    "reason": [
     "طول المقال قصير (412 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
+  },
+  {
+   "title": "Oppo A7 Ultra launches with a 12,000mAh battery and tougher glass",
+   "url": "https://www.gizmochina.com/2026/12/24/oppo-a7-ultra-launches-with-a-12000mah-battery-and-tougher-glass/",
+   "at": "2026-12-24",
+   "ok": false,
+   "reason": "Phone 'a7 ultra' already covered in: مراجعة Oppo A7 Ultra: وحش الفئة المتوسطة القادم"
   }
  ]
 }
