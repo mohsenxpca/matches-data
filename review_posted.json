@@ -1,36 +1,6 @@
 {
  "done": [
   {
-   "title": "مراجعة vivo S70 Pro: وحش الأداء الجديد بكاميرا استثنائية وسعر منافس",
-   "cand_title": "vivo S70 Pro",
-   "url": "https://www.gsmarena.com/vivo_s70_pro_5g-15126.php",
-   "raw_photo": "https://fdn2.gsmarena.com/vv/pics/vivo/vivo-s70-pro-1.jpg",
-   "post_url": "https://www.review-mobile.com/2026/12/vivo-s70-pro-review-specifications.html",
-   "at": "2026-12-14T17:10:23+02:00",
-   "ok": true,
-   "kind": "review",
-   "brand": "فيفو"
-  },
-  {
-   "title": "Vivo S70 launches with 8,000mAh battery and Dimensity 8450 chip",
-   "url": "https://www.gizmochina.com/2026/12/14/vivo-s70-launches-with-8000mah-battery-and-dimensity-8450-chip/",
-   "at": "2026-12-15",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (552 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Vivo S70 Flagship Edition launches with 64MP periscope camera and 8,000mAh battery",
-   "url": "https://www.gizmochina.com/2026/12/14/vivo-s70-flagship-edition-launches-with-64mp-periscope-camera-and-8000mah-battery/",
-   "at": "2026-12-15",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (463 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
-    "العنوان مكرر أو قريب جداً من مقال منشور: إطلاق هاتف Vivo Y6k ببطارية 6500 مللي أمبير"
-   ]
-  },
-  {
    "title": "Realme 17 Ultra design revealed with Ultra Red and Ultra Silver colors",
    "url": "https://www.gizmochina.com/2026/12/14/realme-17-ultra-design-revealed-with-ultra-red-and-ultra-silver-colors/",
    "at": "2026-12-15",
@@ -3428,6 +3398,29 @@
     "طول المقال قصير (434 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
     "الموضوع مكرر مع مقال حديث منشور (بدقة, كاميرات, ميجابكسل): ثورة كاميرات تكنو: عدسة واحدة بدقة 200 ميجابكسل للجميع"
    ]
+  },
+  {
+   "title": "Pixel 11 series getting costlier by up to Rs 15,000 from January 1",
+   "url": "https://www.gizmochina.com/2026/12/24/pixel-11-series-getting-costlier-by-up-to-rs-15000-from-january-1/",
+   "at": "2026-12-24",
+   "ok": false,
+   "reason": "Phone 'pixel 11' already covered in: أفضل أغطية حماية لهواتف Pixel 11: تجربة عملية مع خيارات Bellroy"
+  },
+  {
+   "title": "Samsung releases new Always On Display update for Galaxy phones",
+   "url": "https://www.sammobile.com/news/samsung-releases-new-always-on-display-update-galaxy-phones-2/",
+   "at": "2026-12-24",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (467 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Samsung could soon bring AI-generated app overviews to the Galaxy Store",
+   "url": "https://www.sammobile.com/news/samsung-galaxy-store-app-ai-overviews/",
+   "at": "2026-12-24",
+   "ok": false,
+   "reason": "out_of_phone_scope"
   }
  ]
 }
