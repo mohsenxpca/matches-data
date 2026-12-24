@@ -1,17 +1,6 @@
 {
  "done": [
   {
-   "title": "تجربة شحن آبل آيفون 18 برو ماكس بقدرة 60 واط وسرعته",
-   "cand_title": "I tested the iPhone 18 Pro Max’s 60W charging, and Google’s Pixel looks embarrassingly slow",
-   "url": "https://www.androidauthority.com/iphone-18-pro-charging-test-3745183/",
-   "raw_photo": "https://www.androidauthority.com/wp-content/uploads/2026/12/iPhone-vs-Galaxy-vs-Pixel-cameras.jpg",
-   "post_url": "https://www.review-mobile.com/2026/12/iphone-18-pro-max-60w-charging.html",
-   "at": "2026-12-13T14:32:27+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "أبل"
-  },
-  {
    "title": "Xiaomi Redmi Note 17",
    "url": "https://www.gsmarena.com/xiaomi_redmi_note_17-14846.php",
    "at": "2026-12-13",
@@ -3427,6 +3416,15 @@
    "at": "2026-12-24",
    "ok": false,
    "reason": "Recent story overlap on key terms ['moto', 'motorola', 'privacy']: موتورولا تستعد لإطلاق Moto AI Pin: كاميرا ذكية بخصوصية معززة"
+  },
+  {
+   "title": "Nothing Phone (4c) leaks ahead of its imminent unveiling - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeVVDU0oxQ1I0djFaZS1VUGFhamRReDlYYllnY251bnJpMzl0dlVuOWN0OXVlWHpzbjlXUkNHLXA3RVBNVElyMHoxakJHbzFndXlNb0NUZDlHZDZKcWtZeFJubjRfdHhRV1hDRm9IeHBXM2JqVXdlVVR2U0R3eWV6Q09ydGo4TnFpWTBpd28zMWNsQVdHVnNXM1N30gGWAUFVX3lxTE9RbkJQY0wtbmduSnBxdGRnaTFFZl9NWlE4YWZsUmZDQndQcjR1OXNSU3ZJQWtVZ0M2enZRM29YMFNaVThBYVRJVkNjQkJXWWVhbS10c2QtNHB1Qzh6TTF3eXVxeXBSSkZZT055YW8tZHRucEh5Si1jSVJENkdwclRHb0FxakN6WGpFVG0ta2l2UzRvVlRnUQ?oc=5",
+   "at": "2026-12-24",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (487 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
   }
  ]
 }
