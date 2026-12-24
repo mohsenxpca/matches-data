@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "vivo S70 Pro vs Xiaomi 18",
-   "url": "https://www.gsmarena.com/vivo_s70_pro_5g-15126.php||https://www.gsmarena.com/xiaomi_18_5g-15118.php",
-   "at": "2026-12-14",
-   "ok": false,
-   "reason": "Phone 'xiaomi 18' already covered in: مقارنة Xiaomi 18 ضد Huawei Pura X Max: أيهما أفضل للشراء؟"
-  },
-  {
    "title": "مراجعة vivo S70 Pro: وحش الأداء الجديد بكاميرا استثنائية وسعر منافس",
    "cand_title": "vivo S70 Pro",
    "url": "https://www.gsmarena.com/vivo_s70_pro_5g-15126.php",
@@ -3425,6 +3418,16 @@
    "at": "2026-12-24",
    "ok": false,
    "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "The Honor Magic10 Pro Max could join a very exclusive camera club",
+   "url": "https://www.gsmarena.com/the_honor_magic10_pro_max_could_join_a_very_exclusive_camera_club-news-76053.php",
+   "at": "2026-12-24",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (434 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "الموضوع مكرر مع مقال حديث منشور (بدقة, كاميرات, ميجابكسل): ثورة كاميرات تكنو: عدسة واحدة بدقة 200 ميجابكسل للجميع"
+   ]
   }
  ]
 }
