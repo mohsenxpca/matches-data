@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "vivo iQOO 16s",
-   "url": "https://www.gsmarena.com/vivo_iqoo_16s_5g-15115.php",
-   "at": "2026-12-14",
-   "ok": false,
-   "reason": "Model code [16s] with variants set() already covered in: مراجعة vivo iQOO 16s: تحليل شامل للمواصفات، السعر، والتقييم النهائي"
-  },
-  {
    "title": "iPhone 21 Pro and Pro Max could get a Galaxy S26 Ultra-style privacy display",
    "url": "https://www.gsmarena.com/iphone_21_pro_and_pro_max_could_get_a_galaxy_s26_ultrastyle_privacy_display-news-75888.php",
    "at": "2026-12-14",
@@ -3422,6 +3415,15 @@
   {
    "title": "Nothing Phone (4c) to launch next week, design teased",
    "url": "https://www.gsmarena.com/nothing_phone_4c_to_launch_next_week_design_teased-news-76049.php",
+   "at": "2026-12-24",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (431 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Nothing Phone (4c) to launch next week, design teased - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPakxoTWFmWVRQU2I4dDFmTVlZdjc3cXMzVWZWa3BSWUl4c0ZOcTF3dmRSUzN3aXRsX3o3Y2xidEQ0bWx0Y3lyZkUyQ0JyS3BGUW1GWWhfVnZvMFN2Tk1tQV91Y29IcUc2WTFxcUJUc1o5aTMxMW92V3MtNnlwS3h3cHhjMHJnSk1PUXU3Rzd5Q29Pd1lV0gGQAUFVX3lxTE1RaUdvdXc0U2lDWEhGT1Rrb2lyQkFMNWZjdnlnX2FJalRadDRkNWc4RnFLczh5S2I5UFFkS3hULWRfUnFWU2lCYmNVbWJvNXpUeVdQX1owWVd4UUd4NXJ6VjU4dHdvUzhjUlZzSk4tMVZ3cWRmcDBhSTN2bzE3dGQzbENVNUl5SVVaX2RBY1JkTw?oc=5",
    "at": "2026-12-24",
    "ok": false,
    "reason": [
