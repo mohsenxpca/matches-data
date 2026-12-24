@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "OnePlus Turbo 7 series is going official later this week",
-   "url": "https://www.gsmarena.com/oneplus_turbo_7_series_is_going_official_later_this_week-news-75897.php",
-   "at": "2026-12-15",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (540 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Gemini Live can now keep working on tasks you’ve assigned after you put your phone away",
    "url": "https://www.androidauthority.com/gemini-live-agentic-3746274/",
    "at": "2026-12-15",
@@ -3418,6 +3409,15 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (627 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Samsung Galaxy Store could soon use AI to tell you what an app does before you download it",
+   "url": "https://www.androidauthority.com/samsung-galaxy-store-ai-app-summaries-3749923/",
+   "at": "2026-12-25",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (443 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
