@@ -1,33 +1,6 @@
 {
  "done": [
   {
-   "title": "vivo S70 vs itel A300X",
-   "url": "https://www.gsmarena.com/vivo_s70_5g-15119.php||https://www.gsmarena.com/itel_a300x-15121.php",
-   "at": "2026-12-14",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (672 كلمة، والمطلوب 900+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
-    "الموضوع مكرر مع مقال حديث منشور (vivo, شاملة, وحاسمة): مقارنة شاملة وحاسمة: Huawei Pura X Max ضد vivo Y32"
-   ]
-  },
-  {
-   "title": "Ulefone Armor 35 Pro",
-   "url": "https://www.gsmarena.com/ulefone_armor_35_pro-15101.php",
-   "at": "2026-12-14",
-   "ok": false,
-   "reason": "Model code [35] with variants {'pro'} already covered in: مراجعة Ulefone Armor 35 Pro: هاتف متين بإضاءة كشاف قوية وكاميرا"
-  },
-  {
-   "title": "vivo S70 Pro vs vivo S70",
-   "url": "https://www.gsmarena.com/vivo_s70_pro_5g-15126.php||https://www.gsmarena.com/vivo_s70_5g-15119.php",
-   "at": "2026-12-14",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (840 كلمة، والمطلوب 900+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
-    "العنوان مكرر أو قريب جداً من مقال منشور: مقارنة Oppo A7 Pro ضد Infinix Smart 20 HD 2026: أيهما أفضل للشراء؟"
-   ]
-  },
-  {
    "title": "vivo S70 Pro vs Xiaomi 18",
    "url": "https://www.gsmarena.com/vivo_s70_pro_5g-15126.php||https://www.gsmarena.com/xiaomi_18_5g-15118.php",
    "at": "2026-12-14",
@@ -3431,6 +3404,27 @@
    "ok": true,
    "kind": "review",
    "brand": "موتورولا"
+  },
+  {
+   "title": "Xiaomi Redmi Note 18 (China) vs Cubot U5",
+   "url": "https://www.gsmarena.com/xiaomi_redmi_note_18_5g_(china)-15165.php||https://www.gsmarena.com/cubot_u5-15178.php",
+   "at": "2026-12-24",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['note', 'redmi']: مقارنة Redmi Note 18 Pro و Note 18 (النسخة الصينية)"
+  },
+  {
+   "title": "Redmi Note 18 Pro Max vs Redmi Note 18 Pro: What Does Redmi’s First Note Pro Max Actually Offer?",
+   "url": "https://www.gizmochina.com/2026/12/24/redmi-note-18-pro-max-vs-redmi-note-18-pro/",
+   "at": "2026-12-24",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['note', 'redmi']: مقارنة Redmi Note 18 Pro و Note 18 (النسخة الصينية)"
+  },
+  {
+   "title": "Motorola phone with 144Hz AMOLED display, 6,500mAh battery and 2TB expandable storage leaked - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdl96aVIyR0JubDJERWxCS1dSa3IwWXpWY0JJM3k4MTBNdHBONjBqbVRXWFlDaC1xNUx0N0FnbUkxb1dudFduNUdiRVppODR0SUFGNzNfNUpkUkVOQWwyYXpNaGFDalhyMU1xeUlaR0pabWl6Q3BjQUc2WW8zck1aeDBlWVd4MTM5eFFwNVFoYlFKUG1iZVVEM1IyS1FyRWdnSnRMcmFmZXFMeEZ3ZElKWC1MY3V1c0NRRVRmMHJYbHhxWVVEY3RSQlR0OWtLMXlyclE?oc=5",
+   "at": "2026-12-24",
+   "ok": false,
+   "reason": "out_of_phone_scope"
   }
  ]
 }
