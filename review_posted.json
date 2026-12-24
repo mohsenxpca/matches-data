@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "Motorola Razr 27 has its name confirmed by a new certification",
-   "url": "https://www.gsmarena.com/motorola_razr_27_has_its_name_confirmed_by_a_new_certification-news-75903.php",
-   "at": "2026-12-15",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (441 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "This is what Samsung's rollable/slidable display phone will probably be called",
    "url": "https://www.gsmarena.com/this_is_what_samsungs_rollable_slidable_display_phone_will_probably_be_called-news-75902.php",
    "at": "2026-12-15",
@@ -3420,6 +3411,13 @@
    "reason": [
     "طول المقال قصير (516 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
+  },
+  {
+   "title": "Oppo A7 Ultra goes official with a 12,000mAh battery - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbDgtdlZNVmhoV3ZkVzJ0TF9RcUhNdWt5WkZiTHR2ODc5dW5EZWVScjlYMEFza0FJZi1ZQjh2UUx6d3hNQ3RqLXBheXZpOHlfWDExcmZkSzdHRXhhdXBMSkhxdS1OaklQUUJkQ3YwX2JaLS1jTVAyRGh1YnBvbG1jbEtYV3cwb3lacUVtSUJNSzk4ck1kNHfSAZIBQVVfeXFMT2tCWVNVWl9nN2hMSGxSVnZWb05BR0V1ZU5ybnpud2tEOGVHNk4taTBaVUNDV3hyUk8tQTNjMl9YOHZJYjVGQm5HWlZDbW96X3ItS2l0OFdMU3cwVzl6bGo0YmFWWEc5ZXNpVkZWajZuNF9EWVFFQUV4NEROX2dqMWp4WnpLeWVleW85N3ZTUnYzSXc?oc=5",
+   "at": "2026-12-24",
+   "ok": false,
+   "reason": "Model code [a7] with variants {'ultra'} already covered in: مراجعة Oppo A7 Ultra: وحش الفئة المتوسطة القادم"
   }
  ]
 }
