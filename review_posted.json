@@ -1,16 +1,6 @@
 {
  "done": [
   {
-   "title": "Realme 17 Ultra design revealed with Ultra Red and Ultra Silver colors",
-   "url": "https://www.gizmochina.com/2026/12/14/realme-17-ultra-design-revealed-with-ultra-red-and-ultra-silver-colors/",
-   "at": "2026-12-15",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (423 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
-    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
-   ]
-  },
-  {
    "title": "Honor Magic9 Lite is coming alongside the Lite+, new certifications reveal",
    "url": "https://www.gsmarena.com/honor_magic9_lite_is_coming_alongside_the_lite_new_certifications_reveal-news-75905.php",
    "at": "2026-12-15",
@@ -3421,6 +3411,15 @@
    "at": "2026-12-24",
    "ok": false,
    "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "Oppo brings 8,000mAh phone with Snapdragon 7 Gen 4 to global market - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLXBaX2JPWXh6QnJSWFk5ajFKQ0M5bE9uQk53YklZZnNWTldOUnFscjJsU29aR1dmVmxYbjdfcThfZnlSZS1yTWJ6bXRaU1pteVpwRkZWTHVialRqUnh0RXR3MG55MTNCcDE1Y2JNVEFhdFRDcEtOOWkwRzVUU2pFSHhHeFJyU1hKUVY0ZXlBY1BXc1g5SktOdGZ0TDVZN0djX0UwOEI1NTZLYjdvNklsMnpR?oc=5",
+   "at": "2026-12-24",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (493 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
   }
  ]
 }
