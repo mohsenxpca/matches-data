@@ -1,24 +1,6 @@
 {
  "done": [
   {
-   "title": "OnePlus Nord 5 and Nord CE5 are receiving stable ColorOS 17 update ahead of schedule",
-   "url": "https://www.gsmarena.com/oneplus_nord_5_nord_ce5_coloros_17_update-news-75892.php",
-   "at": "2026-12-14",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (501 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Samsung Galaxy XCover8 and Galaxy A18 5G get FCC certified - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcnNSaVBQbjFPaVhYWW9XMDBucGNtWnZFcFQyeGdHRmtrblRDXzRIam53ZG8tbnJMTVlhazBrcU9vUXB1SkdUR1BqTFN6X0hrWnRTQkdIU0pybzFKZzNZeW1sUXoxb1dTRElZMzQ1TWYyekRCZzRhbHRONm9TUFR5VXlvV1hFRnRDSVlpV1duOHVIemZ5blloNVNsbzhGa3PSAZsBQVVfeXFMTXpWY1lwZEdxZ19CQU5rbTJpbDhZSVhrU1BJY1BwbnVoYVZJMUEyYk4yWGtYNHFWSmRxcjF5a0dkVWtlcjV0NjZQQlk1em52MFZHYXlPWk5wLTZPNnFOTGoyU0VmdmY4NTFDemcwS2JZWWs4MHhpN25LRnJxQ3VUeWcxM3ktblVWYU10NWFuT2szSmhDbloycXpsbUk?oc=5",
-   "at": "2026-12-14",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (519 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "سامسونج قد تكشف عن أول هاتف قابل للانزلاق باسم Galaxy Z Flex",
    "cand_title": "Samsung may have revealed the name of its first slidable phone",
    "url": "https://www.sammobile.com/news/samsung-may-reveal-name-first-slidable-phone/",
@@ -3433,6 +3415,23 @@
    "reason": [
     "طول المقال قصير (763 كلمة، والمطلوب 900+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
     "الموضوع مكرر مع مقال حديث منشور (التحليل, الشامل, للمواصفات): مراجعة هاتف Hotwav Hyper 8E: التحليل الشامل للمواصفات والمتانة الخارقة"
+   ]
+  },
+  {
+   "title": "Oppo A7 Ultra goes official with a 12,000mAh battery",
+   "url": "https://www.gsmarena.com/oppo_a7_ultra_goes_official_with_a_12000mah_battery-news-76051.php",
+   "at": "2026-12-24",
+   "ok": false,
+   "reason": "Model code [a7] with variants {'ultra'} already covered in: مراجعة Oppo A7 Ultra: وحش الفئة المتوسطة القادم"
+  },
+  {
+   "title": "vivo is reportedly testing a 15,000 mAh smartphone battery - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbDVJeXU1T0VtZm5QY0lVbFV3RWVtaC1RYzAtcFpybVBIVjZZNWlqbV9wbWZPLUV1NG1aVWxYdkM3Sy1UUWV2QVVXNUJmdGFTY1lnSmFNWUtURFNfS2JId1A5dElEVlhqZGVTYWM1Q2g4YWE0QWpTZ1pyZHJxdnVxaUlDWWh3TW81QWgtSnBn0gGKAUFVX3lxTE1PcDZFYmdLel9zZlhEQXd1U1JwY2gzRTkzQTduS2ZvV09Rb1pzX1dFMFRPMDJiaC13a192S215d0NlMklRRDZSWUVlOHBMNVRMLW1WZkpQZXc1TEVKUUdIZThnM1BGLWZ5VTNiNGlqVW5EV1pZc2ZfSFlGZTd5clcxOXBReFBBc3NXdw?oc=5",
+   "at": "2026-12-24",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (486 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "العنوان مكرر أو قريب جداً من مقال منشور: هونر تختبر بطارية هاتف بسعة 15,000 مللي أمبير"
    ]
   }
  ]
