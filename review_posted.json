@@ -1,23 +1,6 @@
 {
  "done": [
   {
-   "title": "OnePlus Nord 5 and Nord CE5 are receiving stable ColorOS 17 update ahead of schedule - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdUl2S09KOGJGenc2dDNfUG14d0tFeVd0em8xNUFCRE41UU1FUHRTTWRpYTBvdk82dEVVRGprWWVkMG80V2ZCRHN4YWVpRVp6RjhRUzgwZnpFa3c5NmRLOWJIYW5oN2tUOGFMc3MxejJWSUgxdzdHS2dFSUhjSnlURUtIUC00cDlz0gGEAUFVX3lxTE83LUJKTHlWeDF4dXQ2Y3JwSkliS1F0UU1wSXJDSGt3TVZFTGpTMUdIZUtWT29EY3JZSUwwcURWVWJ4Q2dORlFyYk1nNEk5LWpyamoyWmsxc1Bob3pDQkpzVlkyeGE3Ull2YWRKSlVHLU1EcjR1WUgyQlFQZmdiR2JZZjE1dA?oc=5",
-   "at": "2026-12-15",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (416 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
-    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
-   ]
-  },
-  {
-   "title": "Hello, Galaxy Z Flex: the world's first rollable smartphone - PhoneArena",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVmRUckhVeXI0MG9mb0RWYjVOZGN2dl81MHpDWDdRN01YZXdTa0czcS1wdVlSeDZSWktpNWJtQ0cyd1Q1WWtJWGJuY3dQSnBtUHRJX3FzS3BiRXRsalRuZG1NTXhfZkNrb180aHVDMTRPTXBJbTgwcjAtU0xzSjlVcHhNUVpvZXZHRHBlbFFwZ2s0RFA2aGc?oc=5",
-   "at": "2026-12-15",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['flex', 'galaxy']: سامسونج قد تكشف عن أول هاتف قابل للانزلاق باسم Galaxy Z Flex"
-  },
-  {
    "title": "Honor Magic9 Lite is coming alongside the Lite+, new certifications reveal - GSMArena.com news - GSMArena.com",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVEE3ODd5ckdvYjhjcUNWNElubUZJRGM4M1BYTWpiWWx5cUZPSWVJTkdLVVFIWEVzYlM5a2p5bzdVNWp0eURaSk1ZY1c5Q0VTWi0xekJDcVNzcWRtWVBpd3A3ZG9VMlJYUFI0SWtaNkUwVlN1c1RJc0JWUGV3U09KU1V3Rzh2V3RLamNqVnZKX29aVTZkdDRnb1d5SURYcFJHbUlvOEQ0cmQyemQzeVlfVnZB0gGuAUFVX3lxTE1rdlBZQmJmWmN1dF9nSTg3dlhORzd2TWt6cDlhRnQ2RXBzbUV4V2ZOZkpta3FwZy1PeVpLVlNKQ3daV0l5bHoteEt0Rm1acDE4bDkybkRra1I3cS1jV3Z3ajhLcUVjMHEtQnhLMUViaUJYbVJYTU81Vm1pdEIwcDFocFM2VkhjY0JFX2tsV0o3NmRDRmFtVjN6RHhjdkd0V1M3YndTcklWYzFLVVExUQ?oc=5",
    "at": "2026-12-15",
@@ -3421,6 +3404,20 @@
    "ok": true,
    "kind": "news",
    "brand": "سامسونج"
+  },
+  {
+   "title": "Motorola Moto G88 vs Oppo A7 Ultra",
+   "url": "https://www.gsmarena.com/motorola_moto_g88_5g-15179.php||https://www.gsmarena.com/oppo_a7_ultra_5g-15162.php",
+   "at": "2026-12-25",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['moto', 'motorola']: مراجعة Motorola Moto G88: السعر والمواصفات"
+  },
+  {
+   "title": "Motorola Moto G88 vs Xiaomi Redmi Note 18 Pro Max (China)",
+   "url": "https://www.gsmarena.com/motorola_moto_g88_5g-15179.php||https://www.gsmarena.com/xiaomi_redmi_note_18_pro_max_5g-15163.php",
+   "at": "2026-12-25",
+   "ok": false,
+   "reason": "Recent story overlap on key terms ['moto', 'motorola']: مراجعة Motorola Moto G88: السعر والمواصفات"
   }
  ]
 }
