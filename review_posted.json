@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "Honor Magic9 Lite is coming alongside the Lite+, new certifications reveal - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVEE3ODd5ckdvYjhjcUNWNElubUZJRGM4M1BYTWpiWWx5cUZPSWVJTkdLVVFIWEVzYlM5a2p5bzdVNWp0eURaSk1ZY1c5Q0VTWi0xekJDcVNzcWRtWVBpd3A3ZG9VMlJYUFI0SWtaNkUwVlN1c1RJc0JWUGV3U09KU1V3Rzh2V3RLamNqVnZKX29aVTZkdDRnb1d5SURYcFJHbUlvOEQ0cmQyemQzeVlfVnZB0gGuAUFVX3lxTE1rdlBZQmJmWmN1dF9nSTg3dlhORzd2TWt6cDlhRnQ2RXBzbUV4V2ZOZkpta3FwZy1PeVpLVlNKQ3daV0l5bHoteEt0Rm1acDE4bDkybkRra1I3cS1jV3Z3ajhLcUVjMHEtQnhLMUViaUJYbVJYTU81Vm1pdEIwcDFocFM2VkhjY0JFX2tsV0o3NmRDRmFtVjN6RHhjdkd0V1M3YndTcklWYzFLVVExUQ?oc=5",
-   "at": "2026-12-15",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (446 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Claude can now make custom iPhone Home Screen widgets - 9to5Mac",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBRcXlKbl9RYTFDUExkX2JVOXRINk9ZWUxPSENtOVZFRkRnTzZjSm5aa2JRVURYM1RqZkJYYzlTWWplUGlvTjBHdUU5TDBTd0NVUUM4QkhwY2lqc3phczBuT185QXdwQS1ldTZLbngyelVCc0NBMFNlUWszRnc?oc=5",
    "at": "2026-12-15",
@@ -3418,6 +3409,13 @@
    "at": "2026-12-25",
    "ok": false,
    "reason": "Recent story overlap on key terms ['moto', 'motorola']: مراجعة Motorola Moto G88: السعر والمواصفات"
+  },
+  {
+   "title": "Motorola Moto G88",
+   "url": "https://www.gsmarena.com/motorola_moto_g88-15179.php",
+   "at": "2026-12-25",
+   "ok": false,
+   "reason": "Model code [g88] with variants set() already covered in: مراجعة Motorola Moto G88: السعر والمواصفات"
   }
  ]
 }
