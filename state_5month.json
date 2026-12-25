@@ -1,14 +1,19 @@
 {
-  "count": 1,
+  "count": 2,
   "done_titles": [
-    "دليل أكواد فودافون وأورنج واتصالات وWE لعام 2027"
+    "دليل أكواد فودافون وأورنج واتصالات وWE لعام 2027",
+    "أفضل إعدادات وشحن الألعاب في مصر 2027"
   ],
   "recent_imgs": [
-    "https://images.pexels.com/photos/404280/pexels-photo-404280.jpeg?auto=compress&cs=tinysrgb&w=1000&h=563&fit=crop"
+    "https://images.pexels.com/photos/404280/pexels-photo-404280.jpeg?auto=compress&cs=tinysrgb&w=1000&h=563&fit=crop",
+    "https://images.pexels.com/photos/442576/pexels-photo-442576.jpeg?auto=compress&cs=tinysrgb&w=1000&h=563&fit=crop"
   ],
   "backlinked": {
     "5979475225693259228": 1,
     "716797062070513105": 1,
-    "574996054379792864": 1
+    "574996054379792864": 1,
+    "9216922566793607604": 1,
+    "1034323785749164752": 1,
+    "2413720326807004089": 1
   }
 }
