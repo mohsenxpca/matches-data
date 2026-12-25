@@ -1,24 +1,6 @@
 {
  "done": [
   {
-   "title": "Entire iPhone 20 Pro lineup tipped to be eSIM only - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOY1NqRTRPQkpvbmNjRjZRbEI3Z0pUejFGb1hFSUd0MmpsQkRyVWxaR1d5UlNHX3JYRnR3YjhKUC1rd2ZmUEZ2enZlZTRwMUZGT1QtUHBoMno3UWU4Y2ltN2xGblNSdlloM015VnR2Y3NyRE5ETmgyaGVRcW03T1Q1dnFyYkRRcTFoM0k3ZV9SRUY5QXFO0gGQAUFVX3lxTE1VbWJHZGdyUjNvSkFnSFZMWmNiWmNuNWxhTHBEenlObDJIa0x0LUFPM1ExdHhCVkllaDJHdWQ4NUdNZGpGNExUWnpjYXlleXhhR20xRHc2WDlqaXlOUkEybFhuLUlKb0tpcnMxdm9lX0o2WTRRdk0yNmFtR1RTMUwyZnF6MkpYeExRaTV0aU5GYQ?oc=5",
-   "at": "2026-12-16",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (702 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Samsung may be putting its paid Galaxy AI Premium plan on hold - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVmQyMTFQeGpYY3k0N0pORDEwZzZIWVVKUUVfRTlVZk9tdE1RQU5aQnpBcVJyVzY3R3MzMkozS21ZWUJidUJZUmhORVRTd2lZd2doc0VYdTlkX3g4WExIY1ZPTWhScElYYjR6ZEV0RFA3TTJGdXVjWlRFcUEzZU5kRU1EYnU5el9pX05nNm9QeTlTM3FUUklKV2N4cEZnZWZzRndPYtIBoAFBVV95cUxPNGIxUzZFYTg3YnBydE5pSF9YQTZ5Tjg5c0FpMG1PVlhiYnNoX1JUYnJYSUR5R2ZsenJuZkNKQ3J1SUx0V1NPd1RsRXpvei01aHAwb0VUTDVWTTliczR3T3d2NWxTOHA0UXVxR1hDUFlCNkxkdExXbHRlc0lfUEVmNE15ZFZuN1VVWGNDR1hyeVB0YVI2S3BEY3hEUWxrMkl4?oc=5",
-   "at": "2026-12-16",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (433 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Price leak: Motorola Razr Flex 27 is cheaper than Galaxy Z Fold8, despite 133% brighter display - Notebookcheck",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVERpOHZSSlhKdmRpOE9FTk1oZXJteGlySGZlcGNKYmtlMDUtTVpZY215VFpUdVU2eEVUMTFrRFlBU1VGWGlzTDJudlhfSWpPWnNVa01rUDFFWHFsd25nZEpzaW1qcjRuYXlMTklDTWxVa1hJTW1hd193TTRZQ3J1NGNMdUFLZWdtbDRZQXVyemNEZ0pSekMzOHI5SXBaeVVpQk51SDNVMHk0MWo2MFA5SWhIUXVBR04zM2txTjMyMmhqMnhQODBmWWpGcW5iMGM0c044?oc=5",
    "at": "2026-12-16",
@@ -3401,6 +3383,23 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (487 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Xiaomi Redmi Note 17",
+   "url": "https://www.gsmarena.com/xiaomi_redmi_note_17-14846.php",
+   "at": "2026-12-26",
+   "ok": false,
+   "reason": "Model code [17] with variants set() already covered in: تفاصيل رلمي 17 برو.. بطارية عملاقة وتصميم جديد كلياً"
+  },
+  {
+   "title": "Deal: Google Pixel 11 Pro gets a $350 price cut",
+   "url": "https://www.gsmarena.com/deal_google_pixel_11_pro_gets_a_350_price_cut-news-76068.php",
+   "at": "2026-12-26",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (382 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
    ]
   }
  ]
