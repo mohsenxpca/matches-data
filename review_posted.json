@@ -1,20 +1,6 @@
 {
  "done": [
   {
-   "title": "New batch of Motorola Razr Flex 27 renders and specs leaves few question marks",
-   "url": "https://www.gsmarena.com/new_batch_of_motorola_razr_flex_27_renders_and_specs_leaves_few_question_marks-news-75936.php",
-   "at": "2026-12-17",
-   "ok": false,
-   "reason": "Phone 'flex 27' already covered in: مراجعة Motorola Razr Flex 27: المواصفات الكاملة والسعر والتقييم الشامل"
-  },
-  {
-   "title": "Honor Magic9 Pro Max Lucky Red launches in China with a photography kit",
-   "url": "https://www.gsmarena.com/honor_magic9_pro_max_lucky_red_launches_in_china_with_a_photography_kit-news-75937.php",
-   "at": "2026-12-17",
-   "ok": false,
-   "reason": "Phone 'magic9 pro max' already covered in: مراجعة Honor Magic9 Pro Max: وحش الكاميرات بشراكة ARRI وبطارية"
-  },
-  {
    "title": "Motorola shares the first official look at its upcoming wide foldable",
    "url": "https://www.gsmarena.com/motorola_shares_the_first_official_look_at_its_upcoming_wide_foldable-news-75927.php",
    "at": "2026-12-17",
@@ -3392,6 +3378,20 @@
    "reason": [
     "طول المقال قصير (517 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
+  },
+  {
+   "title": "Xiaomi 18 vs Xiaomi 18 Pro: All the Major Upgrades and Differences",
+   "url": "https://www.gizmochina.com/2026/12/25/xiaomi-18-vs-xiaomi-18-pro-all-the-major-upgrades-and-differences/",
+   "at": "2026-12-26",
+   "ok": false,
+   "reason": "Phone 'xiaomi 18' already covered in: مقارنة Xiaomi 18 ضد Huawei Pura X Max: أيهما أفضل للشراء؟"
+  },
+  {
+   "title": "From Pixel 1 to Pixel 11, Google just showed what's inside its Pixel phones - PhoneArena",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc0RJSGhCaE84a3liTzlud1czMmVIb0JhU0lSbDRPU1gySi05cnhSMUxQN0N0dXl0TjFkeEt0QlVfVk9taU5NMzF1Y1RBd0ZWVEhrcFpfM0hZYlJjNjdmdWdWOEJDWW1EYTZIbkt2WldBamVNZFZPZzc3M05EaENZRDNjUTBvQVBma3l2SjIyQVJCeGs?oc=5",
+   "at": "2026-12-26",
+   "ok": false,
+   "reason": "Phone 'pixel 11' already covered in: أفضل أغطية حماية لهواتف Pixel 11: تجربة عملية مع خيارات Bellroy"
   }
  ]
 }
