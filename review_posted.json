@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Oppo Find X10 Pro Max",
-   "url": "https://www.gsmarena.com/oppo_find_x10_pro_max-14939.php",
-   "at": "2026-12-17",
-   "ok": false,
-   "reason": "Model code [x10] with variants {'pro', 'max'} already covered in: مراجعة OPPO Find X10 Pro Max: أفضل هاتف ذكي بتسعير خاطئ"
-  },
-  {
    "title": "Apple iPhone 18 Pro Max",
    "url": "https://www.gsmarena.com/apple_iphone_18_pro_max-14716.php",
    "at": "2026-12-17",
@@ -3389,6 +3382,15 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (425 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Honor 800 series tipped to include a wide-screen smartphone",
+   "url": "https://www.gsmarena.com/honor_800_series_wide_screen_smartphone-news-76074.php",
+   "at": "2026-12-27",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (540 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
