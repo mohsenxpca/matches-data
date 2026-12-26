@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Price leak: Motorola Razr Flex 27 is cheaper than Galaxy Z Fold8, despite 133% brighter display - Notebookcheck",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVERpOHZSSlhKdmRpOE9FTk1oZXJteGlySGZlcGNKYmtlMDUtTVpZY215VFpUdVU2eEVUMTFrRFlBU1VGWGlzTDJudlhfSWpPWnNVa01rUDFFWHFsd25nZEpzaW1qcjRuYXlMTklDTWxVa1hJTW1hd193TTRZQ3J1NGNMdUFLZWdtbDRZQXVyemNEZ0pSekMzOHI5SXBaeVVpQk51SDNVMHk0MWo2MFA5SWhIUXVBR04zM2txTjMyMmhqMnhQODBmWWpGcW5iMGM0c044?oc=5",
-   "at": "2026-12-16",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['flex', 'galaxy']: سامسونج قد تكشف عن أول هاتف قابل للانزلاق باسم Galaxy Z Flex"
-  },
-  {
    "title": "Motorola Razr Flex 27 teaser confirms design, January 6 launch date",
    "url": "https://www.gizmochina.com/2026/12/15/motorola-razr-flex-27-teaser-confirms-design-january-6-launch-date/",
    "at": "2026-12-16",
@@ -3400,6 +3393,15 @@
    "reason": [
     "طول المقال قصير (382 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
     "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
+   ]
+  },
+  {
+   "title": "iQOO 16R shows up in a carrier listing with a huge battery",
+   "url": "https://www.gsmarena.com/iqoo_16r_shows_up_in_a_carrier_listing_with_a_huge_battery-news-76067.php",
+   "at": "2026-12-26",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (615 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
