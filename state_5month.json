@@ -1,20 +1,22 @@
 {
-  "count": 4,
+  "count": 5,
   "done_titles": [
     "دليل أكواد فودافون وأورنج واتصالات وWE لعام 2027",
     "أفضل إعدادات وشحن الألعاب في مصر 2027",
     "أفضل هواتف الألعاب والكاميرا 2027 في مصر والسعودية",
-    "حل مشكلة تقطيع الواي فاي وتسريع الموبايل 2027"
+    "حل مشكلة تقطيع الواي فاي وتسريع الموبايل 2027",
+    "مين الأفضل في 2027؟ مقارنة أكواد شبكات المحمول بمصر"
   ],
   "recent_imgs": [
     "https://images.pexels.com/photos/404280/pexels-photo-404280.jpeg?auto=compress&cs=tinysrgb&w=1000&h=563&fit=crop",
     "https://images.pexels.com/photos/442576/pexels-photo-442576.jpeg?auto=compress&cs=tinysrgb&w=1000&h=563&fit=crop",
     "https://images.pexels.com/photos/887751/pexels-photo-887751.jpeg?auto=compress&cs=tinysrgb&w=1000&h=563&fit=crop",
-    "https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=1000&h=563&fit=crop"
+    "https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=1000&h=563&fit=crop",
+    "https://images.pexels.com/photos/259200/pexels-photo-259200.jpeg?auto=compress&cs=tinysrgb&w=1000&h=563&fit=crop"
   ],
   "backlinked": {
-    "5979475225693259228": 1,
-    "716797062070513105": 1,
+    "5979475225693259228": 2,
+    "716797062070513105": 2,
     "574996054379792864": 1,
     "9216922566793607604": 1,
     "1034323785749164752": 1,
@@ -24,6 +26,7 @@
     "6166487858068179960": 1,
     "2065897262596501538": 1,
     "8304671301291287945": 1,
-    "3204896750785255651": 1
+    "3204896750785255651": 1,
+    "7135515296622110967": 1
   }
 }
