@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Motorola Razr Flex 27 teaser confirms design, January 6 launch date",
-   "url": "https://www.gizmochina.com/2026/12/15/motorola-razr-flex-27-teaser-confirms-design-january-6-launch-date/",
-   "at": "2026-12-16",
-   "ok": false,
-   "reason": "Phone 'flex 27' already covered in: مراجعة Motorola Razr Flex 27: المواصفات الكاملة والسعر والتقييم الشامل"
-  },
-  {
    "title": "Ulefone Armor 35 Pro Rugged Phone With 1.2km Laser Rangefinder Launched for $429.99",
    "url": "https://www.gizmochina.com/2026/12/15/ulefone-armor-35-pro-launch-price-specifications-2/",
    "at": "2026-12-16",
@@ -3402,6 +3395,15 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (615 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "iQOO 16R China Telecom listing confirms design, Dimensity 9500M chip, and 9,100mAh battery",
+   "url": "https://www.gizmochina.com/2026/12/26/iqoo-16r-china-telecom-listing-confirms-design-dimensity-9500m-chip-and-9100mah-battery/",
+   "at": "2026-12-26",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (599 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
