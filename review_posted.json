@@ -1,52 +1,6 @@
 {
  "done": [
   {
-   "title": "Oppo A7 Ultra again tipped to humongous 12,000mAh battery",
-   "url": "https://www.gizmochina.com/2026/12/16/oppo-a7-ultra-12000mah-battery-glacier-chip-leak/",
-   "at": "2026-12-16",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (512 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Motorola Razr Flex 27 retail listing reveals full specs and official images in two colors",
-   "url": "https://www.gizmochina.com/2026/12/16/motorola-razr-flex-27-retail-listing-full-specs-colors/",
-   "at": "2026-12-16",
-   "ok": false,
-   "reason": "Phone 'flex 27' already covered in: مراجعة Motorola Razr Flex 27: المواصفات الكاملة والسعر والتقييم الشامل"
-  },
-  {
-   "title": "Apple rumored to start mass production of iPhone 18, 18e and Air 2 by the end of March - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNR05CNy1PUXc1MFA0ZzNWa1RuRmlMNUN4MUhxY3lKSU1sMWQ1WkZGWnRUcE5jMEhvUXBPb08zUkI5bVpkOGRmaU5RZGNBMVpNcnRFa0xVa2Fub1BxdWlaX2RGNEw5SkZzM29pckVtaURQOEJNTG5STDJlWjU4U0h0RkhrX2FzUXo0Q2gxOE9QYS1ISFk3NnkxLTZIUG11RzhEMEhHaUVELTlrQnM1TG41X0FUc2k2NmpyMlZPZVpZWUlERmPSAb8BQVVfeXFMUGpwSlhFNzZobVZ4UjI5U1hkM2twN3FpZVZwb3NibG5ZcEdJY3dHUmpYelp1SUNCQ2xiaHl0OXJUVGUweGhMdWJkQzdialdpOFpXYmNISi1FbFZxZk1HczNmYWo5T3JYQ2dtRDZVYTRWOUczd2t2ZjBYd2VWWnhjNVloeWo1TmNDbTB5VXFLR2hlTURkYmlMRWhobTVUUDV1d19TNDkyM0F6YTlfRFRRSzVSRDQ5UFhmOVNGR0dvV0U?oc=5",
-   "at": "2026-12-16",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (672 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Android fans won’t switch to iPhone, but they’re itching to try iOS",
-   "url": "https://www.androidauthority.com/run-ios-on-android-poll-results-3747056/",
-   "at": "2026-12-16",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (470 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
-    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
-   ]
-  },
-  {
-   "title": "هل يمكن لنموذج GPT-6.3 Astra كشف رمز قفل هاتفك عبر الفيديو؟",
-   "cand_title": "Viral test claims GPT-6.3 Astra can guess your phone’s PIN just by watching you type",
-   "url": "https://www.androidauthority.com/viral-gpt-6-3-astra-type-guess-phone-password-3747103/",
-   "raw_photo": "https://www.androidauthority.com/wp-content/uploads/2026/12/Intelligence-GPT-Astra-phone-password-guess.jpg",
-   "post_url": "https://www.review-mobile.com/2026/12/gpt-6-3-astra-phone-pin.html",
-   "at": "2026-12-16T12:07:15+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "اخرى"
-  },
-  {
    "title": "Hotwav A18 Pro Max",
    "url": "https://www.gsmarena.com/hotwav_a18_pro_max-15130.php",
    "at": "2026-12-16",
@@ -3398,6 +3352,45 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (458 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Oppo Reno17 F vs Motorola Moto G88",
+   "url": "https://www.gsmarena.com/oppo_reno17_f_5g-15180.php||https://www.gsmarena.com/motorola_moto_g88_5g-15179.php",
+   "at": "2026-12-26",
+   "ok": false,
+   "reason": "Phone 'g88' already covered in: مراجعة Motorola Moto G88: السعر والمواصفات"
+  },
+  {
+   "title": "Oppo Reno17 F vs Oppo A7 Ultra",
+   "url": "https://www.gsmarena.com/oppo_reno17_f_5g-15180.php||https://www.gsmarena.com/oppo_a7_ultra_5g-15162.php",
+   "at": "2026-12-26",
+   "ok": false,
+   "reason": "Phone 'a7 ultra' already covered in: مراجعة Oppo A7 Ultra: وحش الفئة المتوسطة القادم"
+  },
+  {
+   "title": "Oppo Reno17 F",
+   "url": "https://www.gsmarena.com/oppo_reno17_f_5g-15180.php",
+   "at": "2026-12-26",
+   "ok": false,
+   "reason": "Model code [reno17] with variants set() already covered in: مراجعة هاتف Oppo Reno17 F 5G: المواصفات، السعر والتقييم الشامل"
+  },
+  {
+   "title": "Here's another look at the iPhone 20 Pro's quad-curved front glass - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN3I5LTZmOUo3M3FCQ1hhckJRcHEzcmZFZGtoTG01WHVKT01qVlVHWThIQTBpam52VDJBYzNjc1MzSkpXcHJGOW9JdmE4TnV2OHVVTUZBdVlBTE5NcXNPVW1tbWVSZFVFTW9uZ1FZc3VPT2JMSUVHWnlMRnVBZnJFOG1xZkpyY21xMVB1SWNXc19WS05WcjBpWDFRUWFMMlB3RG9ucU1B?oc=5",
+   "at": "2026-12-26",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (387 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "iQOO's sub-flagship phone with 9,100mAh battery and 200MP camera leaked - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQnlXbE1VOGQxWWFjQ1pITEdLNVlxN2hFQlpvWi01R2R5cFRrZ2Rid3Q3dmZNZTdHTkFFcWFJUHd6elR4V0o3amZyNkRFV3JqVlB5TUlZWkM0ZkUtcDZBRzhYZ2c1REpTNGIyY3JRcVF5b1EtUGpad0pqVnNtQmlCWVJZM3gzTFZuUi1ydEZySzZZRWtjenRsODBMM1g1dE1qOTN3Q1BpMVdhX2czeXZOaGxQRjdBbDQ?oc=5",
+   "at": "2026-12-26",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (433 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
