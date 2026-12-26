@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "At least two more foldables are all but confirmed to launch with the Galaxy Z Fold 9 next year - PhoneArena",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVTFOX0lVY3ZtMEExSWpmV2pvWnpYVDNybXpBS0ZCbnE5RkkwZGhfWGpxTGg4dTktbHg0ZzRZVERkOGFoLV9rTm12b29hMTFYT3hmNDlBUHMxSFM2d0owQl9zeTBRQ1VFQ3JOS0NSQ0RyeFBVSDNMTTRPZE9ZUXhBWWQyYnV5MmNCaVdZOHZJWGFMTHBJeHFZZldkUW5fRGN3Z1V0ZVdwd3NmTGt3X2NtdXZjMERqY0N4enlIVW5TaFNYNngyeXJJWnYzSU9KYWto?oc=5",
-   "at": "2026-12-17",
-   "ok": false,
-   "reason": "Phone 'fold 9' already covered in: سامسونج تراهن على Galaxy Z Fold 9 كأكثر هواتفها القابلة للطي مبيعاً"
-  },
-  {
    "title": "Oppo Find X10 Pro Max",
    "url": "https://www.gsmarena.com/oppo_find_x10_pro_max-14939.php",
    "at": "2026-12-17",
@@ -3388,6 +3381,15 @@
    "at": "2026-12-26",
    "ok": false,
    "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "Nothing Phone (4c) appears surprisingly similar to €119 TCL phone from 2025",
+   "url": "https://www.gizmochina.com/2026/12/26/nothing-phone-4c-appears-surprisingly-similar-to-e119-tcl-phone-from-2025/",
+   "at": "2026-12-27",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (425 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
   }
  ]
 }
