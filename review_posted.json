@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "Hotwav A18 Pro Max",
-   "url": "https://www.gsmarena.com/hotwav_a18_pro_max-15130.php",
-   "at": "2026-12-16",
-   "ok": false,
-   "reason": [
-    "العنوان طويل (71 حرفاً، والحد الأقصى 70 حرفاً): اختصره كجملة عربية كاملة ومفيدة بدون قطع"
-   ]
-  },
-  {
    "title": "New batch of Motorola Razr Flex 27 renders and specs leaves few question marks",
    "url": "https://www.gsmarena.com/new_batch_of_motorola_razr_flex_27_renders_and_specs_leaves_few_question_marks-news-75936.php",
    "at": "2026-12-17",
@@ -3391,6 +3382,15 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (433 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Honor's first wide foldable may borrow a familiar camera island design",
+   "url": "https://www.gsmarena.com/honors_first_wide_foldable_may_borrow_a_familiar_camera_island_design-news-76064.php",
+   "at": "2026-12-26",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (517 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
