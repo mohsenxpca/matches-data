@@ -1,16 +1,6 @@
 {
  "done": [
   {
-   "title": "Motorola shares the first official look at its upcoming wide foldable",
-   "url": "https://www.gsmarena.com/motorola_shares_the_first_official_look_at_its_upcoming_wide_foldable-news-75927.php",
-   "at": "2026-12-17",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (471 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
-    "الموضوع مكرر مع مقال حديث منشور (القابل, للطي, موتورولا): تسريب صور حية لهاتف موتورولا القابل للطي الجديد"
-   ]
-  },
-  {
    "title": "Link to Windows could soon let you change your PC’s wallpaper from your Android phone",
    "url": "https://www.androidauthority.com/link-to-windows-pc-wallpaper-android-3747376/",
    "at": "2026-12-17",
@@ -3392,6 +3382,15 @@
    "at": "2026-12-26",
    "ok": false,
    "reason": "Phone 'pixel 11' already covered in: أفضل أغطية حماية لهواتف Pixel 11: تجربة عملية مع خيارات Bellroy"
+  },
+  {
+   "title": "Honor's first wide foldable may borrow a familiar camera island design - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWmdPODA4T1NKamhScUZHLXVvNWZ2M1k2QWFwMHBvS0ZqaVBRYzFQSHFQbHhBemNHQ0JrSjBXQjBsd1hvS0VJM2NsQ0lxM1p0WmxhZDNmdUJ2VlFGQXJsWHU4alJKLWJvN2JZSHFJMUd6Ti1ObThzTWlNbU1PbXZIVlZDNEhVaThJWk9rN1pTVWd6OW9BcVkzVkl4WjR0bU5jM0NWSGJvVERYLUVINlHSAaoBQVVfeXFMUF9VQkNhaWhtcnFnX1gtSVBwbG4ySmZaaE9iVUVPdm9JYVZhNElBbm54U24tQWEzOGRfVDl0UkJISVliSkZtT0RGYWlBSXNZNlRaZk1YdlAtci1LczVOMUFVVUJIUUJod2pZYTE1cGhkNmJMaUFOUm92WWE0RW5oMXRUR2tIaXNscE5ZVHd1SzlZaFROWUhFXzE1S0oyODBVZ1A4cUx2dGk1ckE?oc=5",
+   "at": "2026-12-26",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (417 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
   }
  ]
 }
