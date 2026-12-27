@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "This budget phone lineup gets a launch date, with an 8,888 mAh battery tipped for the base model - Notebookcheck",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOb0hEVmNJU2JKUHN5aVQzc0dJSURWdnJxSVhRZ2NiZTFWaS1xbW54M3dLcTFmTERxQjRVblduUmwwOXB2TFJwSUNRc09OR0xTM0JyN3JXdDZaS2dxRlJqTGI0eGFWSVE5bEM5dWZLTG54dWpOaEJqS05ISWpsczRkLUxabjRjYWI3dzJBdXM3RVFsclJLX0g4UVEtR3FvSHY3YVBMV0NZQmFUbXNtak5SdjQ3SzR5eE50UXliRWdRUEQtT3dxTzVWTkpxZXlJWFluaEZJZXpIMA?oc=5",
-   "at": "2026-12-17",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (647 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Huawei's Nova 17 SE tipped to pack a massive 10,000mAh battery",
    "url": "https://www.gsmarena.com/huaweis_nova_17_se_tipped_to_pack_a_massive_10000mah_battery-news-75939.php",
    "at": "2026-12-17",
@@ -3394,6 +3385,15 @@
    "at": "2026-12-27",
    "ok": false,
    "reason": "Model code [17] with variants {'ultra'} already covered in: مراجعة شاملة لهاتف Xiaomi 17 Ultra: وحش التصوير بمعالج خارق"
+  },
+  {
+   "title": "Huawei nova 17 SE battery tipped to reach a new record for the brand",
+   "url": "https://www.gsmarena.com/huawei_nova_17_se_battery_tipped_to_reach_a_new_record_for_the_brand-news-76070.php",
+   "at": "2026-12-27",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (494 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
   }
  ]
 }
