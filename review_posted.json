@@ -1,17 +1,6 @@
 {
  "done": [
   {
-   "title": "هونر تؤكد رسمياً تطوير هاتف Honor Power3 ببطارية ضخمة",
-   "cand_title": "Honor confirms and teases the Power3",
-   "url": "https://www.gsmarena.com/honor_confirms_and_teases_the_power3-news-75941.php",
-   "raw_photo": "https://fdn.gsmarena.com/imgroot/news/26/12/honor-power3-teaser/-952x498w6/gsmarena_000.jpg",
-   "post_url": "https://www.review-mobile.com/2026/12/honor-confirms-power3-smartphone-details.html",
-   "at": "2026-12-17T09:28:04+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "هونر"
-  },
-  {
    "title": "مراجعة Hotwav X26 Ultra: تحليل شامل للمواصفات والسعر",
    "cand_title": "Hotwav X26 Ultra",
    "url": "https://www.gsmarena.com/hotwav_x26_ultra-15133.php",
@@ -3392,6 +3381,13 @@
    "reason": [
     "طول المقال قصير (592 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
+  },
+  {
+   "title": "ZTE nubia Z90 - Full phone specifications - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sbjF1dXFHVTZ1djhzNlljR2JtYmlYLUZDRGZiSzh3MFI5MGhKYVBjVkhQZlROZ0paeVZQUVRJM19veG5ESGFxTDlBejRqUVFCWjNXdDFMLTVYS2xTOVdxOQ?oc=5",
+   "at": "2026-12-27",
+   "ok": false,
+   "reason": "Phone 'z90' already covered in: مراجعة ZTE nubia Z90: وحش الأداء المدعوم بالذكاء الاصطناعي"
   }
  ]
 }
