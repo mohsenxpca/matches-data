@@ -1,17 +1,6 @@
 {
  "done": [
   {
-   "title": "مراجعة Hotwav X26 Ultra: تحليل شامل للمواصفات والسعر",
-   "cand_title": "Hotwav X26 Ultra",
-   "url": "https://www.gsmarena.com/hotwav_x26_ultra-15133.php",
-   "raw_photo": "https://fdn2.gsmarena.com/vv/pics/hotwav/hotwav-x26-ultra-1.jpg",
-   "post_url": "https://www.review-mobile.com/2026/12/hotwav-x26-ultra-comprehensive-review.html",
-   "at": "2026-12-17T10:26:57+02:00",
-   "ok": true,
-   "kind": "review",
-   "brand": "اخرى"
-  },
-  {
    "title": "OnePlus Turbo 7 Pro vs vivo S70 Pro",
    "url": "https://www.gsmarena.com/oneplus_turbo_7_pro_5g-15140.php||https://www.gsmarena.com/vivo_s70_pro_5g-15126.php",
    "at": "2026-12-17",
@@ -3388,6 +3377,16 @@
    "at": "2026-12-27",
    "ok": false,
    "reason": "Phone 'z90' already covered in: مراجعة ZTE nubia Z90: وحش الأداء المدعوم بالذكاء الاصطناعي"
+  },
+  {
+   "title": "Our top rated smartphone for display fans is a real surprise - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVHFnNEE5M3pHcnNhRUd5bUp1SVlJSTlNVXNJNWRzWkRyQklGbGoyU2xoLU5BQzE1VnkyS2FKcWZsR3dHZXpqRnhsSmNVbXh2aGdvV3U5bzdKdG1tMGtNenRfdGFHU29aYnlmdWtaV293WUFlUGVfaHFHR2RsUUlyVGp4azNIOXJNUVNuTERHVXRFVV9aMWUtSmRrZEc4dlZVeTlEQlo5S3g?oc=5",
+   "at": "2026-12-28",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (500 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
+   ]
   }
  ]
 }
