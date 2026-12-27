@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Xiaomi 18 Pro Max",
-   "url": "https://www.gsmarena.com/xiaomi_18_pro_max-14958.php",
-   "at": "2026-12-17",
-   "ok": false,
-   "reason": "Model code [18] with variants {'pro', 'max'} already covered in: Xiaomi 18 Pro Max مراجعة سعر ومواصفات أحدث هواتف شاومي الرائدة"
-  },
-  {
    "title": "Samsung Galaxy S26 Ultra",
    "url": "https://www.gsmarena.com/samsung_galaxy_s26_ultra-14320.php",
    "at": "2026-12-17",
@@ -3392,6 +3385,16 @@
    "at": "2026-12-27",
    "ok": false,
    "reason": "Model code [18] with variants {'max', 'pro'} already covered in: مراجعة iPhone 18 Pro Max 2027: أداء أقوى وتصميم مألوف"
+  },
+  {
+   "title": "iPhone 18 and 18e look more alike than ever, while Air 2 gains a second camera in fresh images",
+   "url": "https://www.gizmochina.com/2026/12/27/iphone-18-and-18e-look-more-alike-than-ever-while-air-2-gains-a-second-camera-in-fresh-images/",
+   "at": "2026-12-27",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (596 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "الموضوع مكرر مع مقال حديث منشور (آيفون, تغييرات, تكشف): تسريبات هواتف آيفون 18 وAir 2 تكشف عن تغييرات جذرية في التصميم"
+   ]
   }
  ]
 }
