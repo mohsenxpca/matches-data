@@ -1,22 +1,6 @@
 {
  "done": [
   {
-   "title": "Xiaomi 17 Pro Max",
-   "url": "https://www.gsmarena.com/xiaomi_17_pro_max-14181.php",
-   "at": "2026-12-17",
-   "ok": false,
-   "reason": "Model code [17] with variants {'pro', 'max'} already covered in: مراجعة Redmi Note 17 Pro Max 2026: بطارية 10000 وشحن 100 واط والسعر"
-  },
-  {
-   "title": "Microsoft Cross-Device Resume is working on support for finishing PC tasks on your phone",
-   "url": "https://www.androidauthority.com/cross-device-resume-phone-pc-3747415/",
-   "at": "2026-12-17",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (633 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Xiaomi 17 Ultra",
    "url": "https://www.gsmarena.com/xiaomi_17_ultra-14380.php",
    "at": "2026-12-17",
@@ -3392,6 +3376,24 @@
    "at": "2026-12-27",
    "ok": false,
    "reason": "Model code [s26] with variants {'ultra'} already covered in: خصم هائل على Samsung Galaxy S26 Ultra قبل الجمعة البيضاء"
+  },
+  {
+   "title": "Samsung Galaxy A17",
+   "url": "https://www.gsmarena.com/samsung_galaxy_a17-14041.php",
+   "at": "2026-12-27",
+   "ok": false,
+   "reason": "Model code [a17] with variants set() already covered in: الفرق بين هاتف سامسونج a16 و a17 2027"
+  },
+  {
+   "title": "OnePlus 15",
+   "url": "https://www.gsmarena.com/oneplus_15-14206.php",
+   "at": "2026-12-27",
+   "ok": false,
+   "reason": [
+    "العنوان طويل (75 حرفاً، والحد الأقصى 70 حرفاً): اختصره كجملة عربية كاملة ومفيدة بدون قطع",
+    "طول المقال قصير (816 كلمة، والمطلوب 900+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "الموضوع مكرر مع مقال حديث منشور (شاملة, لهاتف, والسعر): مراجعة شاملة لهاتف Xiaomi Poco F8 Ultra: المواصفات والعيوب والسعر"
+   ]
   }
  ]
 }
