@@ -1,16 +1,6 @@
 {
  "done": [
   {
-   "title": "Vivo X500s design leak reveals flat 2K display and new rear camera layout",
-   "url": "https://www.gizmochina.com/2026/12/17/vivo-x500s-design-leak-reveals-flat-2k-display-and-new-rear-camera-layout/",
-   "at": "2026-12-17",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (618 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
-    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
-   ]
-  },
-  {
    "title": "Honor Power 3 announced with dual headlight-style LED flashes",
    "url": "https://www.gizmochina.com/2026/12/17/honor-power-3-announced-with-dual-headlight-style-led-flashes/",
    "at": "2026-12-17",
@@ -3392,6 +3382,15 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (527 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Honor 800 and Honor 800 Pro Max show up in IMEI database",
+   "url": "https://www.gizmochina.com/2026/12/27/honor-800-and-honor-800-pro-max-show-up-in-imei-database/",
+   "at": "2026-12-27",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (562 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
