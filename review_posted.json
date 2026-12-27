@@ -1,20 +1,6 @@
 {
  "done": [
   {
-   "title": "Samsung Galaxy S26 Ultra",
-   "url": "https://www.gsmarena.com/samsung_galaxy_s26_ultra-14320.php",
-   "at": "2026-12-17",
-   "ok": false,
-   "reason": "Model code [s26] with variants {'ultra'} already covered in: خصم هائل على Samsung Galaxy S26 Ultra قبل الجمعة البيضاء"
-  },
-  {
-   "title": "Samsung Galaxy A57",
-   "url": "https://www.gsmarena.com/samsung_galaxy_a57-14379.php",
-   "at": "2026-12-17",
-   "ok": false,
-   "reason": "Model code [a57] with variants set() already covered in: مراجعة Samsung Galaxy A57 5G: سُمك 6.9 ملم ومعالج Exynos 1680 وشاشة 1900 شمعة"
-  },
-  {
    "title": "Samsung Galaxy A17",
    "url": "https://www.gsmarena.com/samsung_galaxy_a17-14041.php",
    "at": "2026-12-17",
@@ -3394,6 +3380,22 @@
    "reason": [
     "طول المقال قصير (596 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
     "الموضوع مكرر مع مقال حديث منشور (آيفون, تغييرات, تكشف): تسريبات هواتف آيفون 18 وAir 2 تكشف عن تغييرات جذرية في التصميم"
+   ]
+  },
+  {
+   "title": "Xiaomi 18 Pro Max",
+   "url": "https://www.gsmarena.com/xiaomi_18_pro_max-14958.php",
+   "at": "2026-12-27",
+   "ok": false,
+   "reason": "Model code [18] with variants {'max', 'pro'} already covered in: مقارنة Redmi Note 18 Pro Max و Pro (China): أيهما أفضل؟"
+  },
+  {
+   "title": "Honor 800 series tipped to include a wide-screen smartphone - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQU2c0NFN0ZXp0eE9WZWIwTlAwbGVqX1RmbzVIX3ZIOHhxc2J2a3AxSFZNOTZwNkpuZXp3cXZSV3NxMmFnMnpnRVFNSTBzNzd1bE1OTTlaY2hldkpEbXMzZU9JcGNYMTAwRlFRMk1hSi1aR1NhOWVhSk01UGVKamlIQUJHTDhOZ9IBggFBVV95cUxONG9YX0JaTXc5R05JdVNRTzdycXZGQ2x5TXprQllTaHUzbTJkU21rU3Exd1NQeWluOHQtN0lnRjhsZFV3dTVPZnoxQmVUR05LczAyalJZR3lJLXhBZGpMcFU2emFySGw0Z214NHNNYklHVTFCNW9sVG00NGMybE4weVV3?oc=5",
+   "at": "2026-12-27",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (567 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
