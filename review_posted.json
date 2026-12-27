@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Oppo Find X10",
-   "url": "https://www.gsmarena.com/oppo_find_x10-14953.php",
-   "at": "2026-12-17",
-   "ok": false,
-   "reason": "Model code [x10] with variants set() already covered in: فرصة ذهبية: خصم 200 جنيه إسترليني على Oppo Find X10 بمناسبة الجمعة"
-  },
-  {
    "title": "Xiaomi 18 Pro Max",
    "url": "https://www.gsmarena.com/xiaomi_18_pro_max-14958.php",
    "at": "2026-12-17",
@@ -3392,6 +3385,13 @@
    "at": "2026-12-27",
    "ok": false,
    "reason": "Model code [x10] with variants {'pro', 'max'} already covered in: مراجعة OPPO Find X10 Pro Max: أفضل هاتف ذكي بتسعير خاطئ"
+  },
+  {
+   "title": "Apple iPhone 18 Pro Max",
+   "url": "https://www.gsmarena.com/apple_iphone_18_pro_max-14716.php",
+   "at": "2026-12-27",
+   "ok": false,
+   "reason": "Model code [18] with variants {'max', 'pro'} already covered in: مراجعة iPhone 18 Pro Max 2027: أداء أقوى وتصميم مألوف"
   }
  ]
 }
