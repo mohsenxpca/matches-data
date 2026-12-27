@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Check out the iQOO 16s' camera samples",
-   "url": "https://www.gsmarena.com/iqoo_16s_camera_samples-news-75933.php",
-   "at": "2026-12-17",
-   "ok": false,
-   "reason": "Phone '16s' already covered in: مراجعة vivo iQOO 16s: تحليل شامل للمواصفات، السعر، والتقييم النهائي"
-  },
-  {
    "title": "The 5 best One UI features Samsung brought to Galaxy phones in 2026",
    "url": "https://www.sammobile.com/news/5-best-samsung-one-ui-features-2026/",
    "at": "2026-12-17",
@@ -3392,6 +3385,15 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (378 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Flagship Snapdragon phone with 8,300 mAh battery, up to 16 GB RAM and 512 GB storage reaches more markets - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORG5CSlpSLW1ydlZXQUFORzIzNExTTjNyczByNGNxOUIwTmpMb0N6eXNGNDRKN2ljNDA0MWhWci02M3VXcFAtUWhxcTNVQkNSY0lXX1JlTTNlM3pPbzY1Y2ZVSzZRRmRKdWRBVmlKZlVFQ0ZIUWlyMUVUSURhMWdDZ3RqTWh1ZXZURm9iSkdoSHd2QWJWOUc2UW01VXFIRVFsOFVHUnE1WE90d3Q2Mk9Pdk9NQlhsQktRYjc4SmE3UHIzcUNEN1Z3cGpfc3ZpYTA5QWxncU1tM2tFN2RuRzVxSFBnNA?oc=5",
+   "at": "2026-12-27",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (551 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
