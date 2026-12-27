@@ -1,22 +1,6 @@
 {
  "done": [
   {
-   "title": "Honor Power 3 announced with dual headlight-style LED flashes",
-   "url": "https://www.gizmochina.com/2026/12/17/honor-power-3-announced-with-dual-headlight-style-led-flashes/",
-   "at": "2026-12-17",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (580 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Can GPT-6.3 Astra really guess your phone PIN? We got some answers from the people who tested it",
-   "url": "https://www.androidauthority.com/gpt-6-3-astra-phone-pin-guessing-intelligence-interview-3747449/",
-   "at": "2026-12-17",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['astra', 'guess', 'your']: هل يمكن لنموذج GPT-6.3 Astra كشف رمز قفل هاتفك عبر الفيديو؟"
-  },
-  {
    "title": "Huawei's Nova 17 SE tipped to pack a massive 10,000mAh battery - GSMArena.com news - GSMArena.com",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOWZfMVVqOWQ0SUZjTEp1Q2NIb0R6dW1SVWNMbDZ6NVdoRGpmTGxRYVRMTGk3U3lNOEM1dzdiZklZd3A0YUEzZHdTUklUSlUxaXhUYmRmU3lRRWktX3B5cjhnTnBJdnhKU1otdWZSbm5JdjBteURoZVVjdjBWZHpScFZEMVQyXzkwc2Q1Ulg5MDlIR3JVdlBOQkNhWXlqLUVPU3fSAZ4BQVVfeXFMTm1lakM4RzIxVVg0R3d3dm8taENtQ0Y0T2JJby1VNXA2bG9jUjlndGNpd0ZUaHNQbjU2LVREOWZ4ZklaQWVQcjRPNTZaajVQUGN1YXZZZkJYZ3NaLVRnUk1lMk9YUEVyc2lGbFZURUxfYXVQZUlUaGFvQms3S2YxLWdhXzJkdGVqUU8ycjBGUnVWODBhMmpqdVRfN0d2R1E?oc=5",
    "at": "2026-12-17",
@@ -3391,6 +3375,22 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (562 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Oppo Reno17 F",
+   "url": "https://www.gsmarena.com/oppo_reno17_f-15180.php",
+   "at": "2026-12-27",
+   "ok": false,
+   "reason": "Model code [reno17] with variants set() already covered in: مراجعة هاتف Oppo Reno17 F 5G: المواصفات، السعر والتقييم الشامل"
+  },
+  {
+   "title": "New 5G smartphone tipped to feature 13,500 mAh battery and 6.96-inch display gets launch date - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRVBzRk02X2lkLXJqNHF4VWNWYl83WTFja0U3Ymt4TUw5VEJXbVZ4N3lrTGZJVTJsOHRMc2YxaW9WWEdCUXJxVlc0Y0JySDJhdGZEanoySkxtNlZ0NzdfQUJCZkk2bnplRV91Qm80b1h5NDJSam1OX3VCX2tEdE0zb1ptVG5iVFJTLWd3MFhPTllBcmN3U0dPbHlSR0hMT3AzZHhKSlBzM09uUnMwaVRpMG9sd3FGQ21ZTFlTQVk5ZU1yVVJwRnROcG1qSlRSN3FFMEkwTA?oc=5",
+   "at": "2026-12-27",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (547 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
