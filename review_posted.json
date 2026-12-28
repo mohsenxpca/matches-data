@@ -1,24 +1,6 @@
 {
  "done": [
   {
-   "title": "vivo V80 FE",
-   "url": "https://www.gsmarena.com/vivo_v80_fe_5g-15061.php",
-   "at": "2026-12-18",
-   "ok": false,
-   "reason": "Model code [v80] with variants {'fe'} already covered in: مراجعة شاملة لهاتف vivo V80 FE: مواصفات عملاق الفئة المتوسطة"
-  },
-  {
-   "title": "مراجعة Hotwav Cyber 19 Pro: المواصفات، السعر الشامل والمميزات",
-   "cand_title": "Hotwav Cyber 19 Pro",
-   "url": "https://www.gsmarena.com/hotwav_cyber_19_pro-15144.php",
-   "raw_photo": "https://fdn2.gsmarena.com/vv/pics/hotwav/hotwav-cyber-19-pro-1.jpg",
-   "post_url": "https://www.review-mobile.com/2026/12/hotwav-cyber-19-pro-review.html",
-   "at": "2026-12-18T00:06:56+02:00",
-   "ok": true,
-   "kind": "review",
-   "brand": "اخرى"
-  },
-  {
    "title": "OnePlus Turbo 7 Pro vs OnePlus Turbo 7",
    "url": "https://www.gsmarena.com/oneplus_turbo_7_pro_5g-15140.php||https://www.gsmarena.com/oneplus_turbo_7_5g-15141.php",
    "at": "2026-12-18",
@@ -3390,6 +3372,24 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (479 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Vivo Y700 Pro Max confirmed for January 5 launch with a 12,300mAh battery",
+   "url": "https://www.gizmochina.com/2026/12/28/vivo-y700-pro-max-january-5-launch-12300mah-battery/",
+   "at": "2026-12-28",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (488 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Redmi Turbo 6 specs leak - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE45OE1HZzRNb2tsX3dHYVNXMWRYQml6alRVVkowM2ZNbDY1bHM5X2pJbWVFcXBvQ1B0b1o0N2RyRTItNEdkbXJ3NGp4V3RZVlNfeWd2T2NzZGI4QjV0NHpnNzZYX1VKcVBCWTNQX3VtUkFmd9IBbkFVX3lxTE5BVkxoZ2k4MHZZWkdDN0gzYlhzSVRSOEJRY3hOU0F5Z29DQWxhMExBeXI2RktQZzQ1QngxcTg4MWNCbzFBTExfZExvXzNacWpMQzBkZlRuYWxOTmNMYndoaU1ZUXgzTzlrRlNQZFh3?oc=5",
+   "at": "2026-12-28",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (406 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
