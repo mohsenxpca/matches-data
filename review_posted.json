@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "OnePlus Turbo 7 Pro vs OnePlus Turbo 7",
-   "url": "https://www.gsmarena.com/oneplus_turbo_7_pro_5g-15140.php||https://www.gsmarena.com/oneplus_turbo_7_5g-15141.php",
-   "at": "2026-12-18",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['oneplus', 'turbo']: مقارنة OnePlus Turbo 7 Pro ضد vivo S70: معركة عمالقة الأداء والشاشات"
-  },
-  {
    "title": "OnePlus Turbo 7 vs vivo S70",
    "url": "https://www.gsmarena.com/oneplus_turbo_7_5g-15141.php||https://www.gsmarena.com/vivo_s70_5g-15119.php",
    "at": "2026-12-18",
@@ -3391,6 +3384,13 @@
    "reason": [
     "طول المقال قصير (406 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
+  },
+  {
+   "title": "vivo V80 FE",
+   "url": "https://www.gsmarena.com/vivo_v80_fe_5g-15061.php",
+   "at": "2026-12-28",
+   "ok": false,
+   "reason": "Model code [v80] with variants {'fe'} already covered in: مراجعة شاملة لهاتف vivo V80 FE: مواصفات عملاق الفئة المتوسطة"
   }
  ]
 }
