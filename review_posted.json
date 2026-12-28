@@ -1,33 +1,6 @@
 {
  "done": [
   {
-   "title": "Realme 17 Ultra teased with \"185 AceFPS\" and shorter frame intervals",
-   "url": "https://www.gsmarena.com/realme_17_ultra_teased_with_185_acefps_and_shorter_frame_intervals-news-75947.php",
-   "at": "2026-12-18",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (415 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Motorola’s next Moto G Power gets exposed in new leak",
-   "url": "https://www.androidauthority.com/moto-g-power-2027-images-3747823/",
-   "at": "2026-12-18",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (503 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Report: Galaxy Z TriFold 2 will bring shorter and wider display - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZHpBZlFUZDVGcDc3WS1tbW9walNleDhrdFZpNXloM09tc09jNWhRdVhVQktCU2R5Rkx4XzdmbnZHdDI2cW9LN3FpVnBXZDh4Y3VvZDJRTlVheXFNc1dVVjhxNkRoa2FvUEItZU9Db2xKcUZFWGdoSm1jQnVGSHFCOTNLZldvcGFQcURrbV9GcHFOeERSMDgwbVNSazZnT09qejFDbNIBoAFBVV95cUxOR1h0bVdtZ280bFdHblMxLVF3MzBCUU1abEdiYVl6cDViT0w0YmVKZmd3MHM3LXA4bzk4RWlOYWo1NktQSEp1UktMTW80SmtYc3otd0ZIY3llMk5GMHhoV3V5Uk4wRlBrQ2ZtbC1WNm1WM2s0MzRwSGRkaUpER1k4YUZEN1FPZHowZ3RiYW8tYTQyakpyRUlhb3BPTDZ1cEgw?oc=5",
-   "at": "2026-12-18",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (463 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Honor confirms and teases the Power3 - GSMArena.com news - GSMArena.com",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSXpIRXNIUVlYLU93MkxOeUtHZzhpajV0Vm9zbUxFYjlrSmhINDVTcC1ybFgzSU5pM05ldU96Nzk0R25ZYUhEbnZCRkZvVzFmOGotckZPaG5KUVJMOVFoYlI1VXZjd3A2RmlQQi1Eam5YUzlSMFN1SWQ1cVNESnBRMHRB0gF-QVVfeXFMTjdtTkNNbFlZY3JQQUE3S3lweTRjMDdJemFqMjNtdXFUQWVha1o4U1plOGhuTHREOXBvZ1l5N0M0c054blBib2I5V1otbXVZYWhjeDhOOFJFSDRuZ2RBejEzNDVXZkl3SDhRNUtYTkZxMDlkUUo3d2VCbU90R2Rn?oc=5",
    "at": "2026-12-18",
@@ -3388,6 +3361,33 @@
    "at": "2026-12-28",
    "ok": false,
    "reason": "Model code [y700] with variants {'pro', 'max'} already covered in: فيفو تعلن عن هاتف Y700 Pro Max ببطارية عملاقة 12300 مللي أمبير"
+  },
+  {
+   "title": "Nothing Phone (4c) vs Realme 17 Ultra",
+   "url": "https://www.gsmarena.com/nothing_phone_(4c)_5g-15181.php||https://www.gsmarena.com/realme_17_ultra_5g-15184.php",
+   "at": "2026-12-28",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (775 كلمة، والمطلوب 900+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "vivo Y700 Pro Max vs vivo iQOO 16r",
+   "url": "https://www.gsmarena.com/vivo_y700_pro_max_5g_(china)-15182.php||https://www.gsmarena.com/vivo_iqoo_16r_5g-15183.php",
+   "at": "2026-12-28",
+   "ok": false,
+   "reason": "Phone 'y700 pro max' already covered in: فيفو تعلن عن هاتف Y700 Pro Max ببطارية عملاقة 12300 مللي أمبير"
+  },
+  {
+   "title": "مراجعة Realme 17 Ultra: السعر والمواصفات الكاملة",
+   "cand_title": "Realme 17 Ultra",
+   "url": "https://www.gsmarena.com/realme_17_ultra_5g-15184.php",
+   "raw_photo": "https://fdn2.gsmarena.com/vv/pics/realme/realme-17-ultra-11.jpg",
+   "post_url": "https://www.review-mobile.com/2026/12/realme-17-ultra-review-specs.html",
+   "at": "2026-12-28T16:38:32+02:00",
+   "ok": true,
+   "kind": "review",
+   "brand": "ريلمى"
   }
  ]
 }
