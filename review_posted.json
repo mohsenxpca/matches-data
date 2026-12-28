@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Xiaomi launches an affordable flashlight that can illuminate objects up to 410 meters away",
-   "url": "https://www.gizmochina.com/2026/12/17/xiaomi-mijia-high-brightness-flashlight-launched-specs-price/",
-   "at": "2026-12-18",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
    "title": "OnePlus Turbo 7 is company’s first 10,000mAh battery smartphone",
    "url": "https://www.gizmochina.com/2026/12/17/oneplus-turbo-7-is-companys-first-10000mah-battery-smartphone/",
    "at": "2026-12-18",
@@ -3391,6 +3384,17 @@
    "at": "2026-12-28",
    "ok": false,
    "reason": "Model code [6] with variants set() already covered in: هل يمكن لنموذج GPT-6.3 Astra كشف رمز قفل هاتفك عبر الفيديو؟"
+  },
+  {
+   "title": "فيفو تعلن عن هاتف Y700 Pro Max ببطارية عملاقة 12300 مللي أمبير",
+   "cand_title": "vivo Y700 Pro Max to debut next week with a 12,300mAh battery, Pro Lite also confirmed",
+   "url": "https://www.gsmarena.com/vivo_y700_pro_max_to_debut_next_week_with_a_12300mah_battery_pro_lite_also_confirmed-news-76077.php",
+   "raw_photo": "https://fdn.gsmarena.com/imgroot/news/26/12/vivo-y700-pro-max-lite-launch-details/-952x498w6/gsmarena_00.jpg",
+   "post_url": "https://www.review-mobile.com/2026/12/vivo-y700-pro-max-debut-battery.html",
+   "at": "2026-12-28T11:44:35+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "فيفو"
   }
  ]
 }
