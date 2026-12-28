@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "OnePlus Turbo 7 is official with a 10,000mAh battery",
-   "url": "https://www.gsmarena.com/oneplus_turbo_7_is_official_with_a_10000mah_battery-news-75960.php",
-   "at": "2026-12-18",
-   "ok": false,
-   "reason": "Model code [7] with variants set() already covered in: تسريب مواصفات OnePlus Turbo 7: قفزة تقنية هائلة للأداء"
-  },
-  {
    "title": "OnePlus Turbo 7 Pro",
    "url": "https://www.gsmarena.com/oneplus_turbo_7_pro_5g-15140.php",
    "at": "2026-12-18",
@@ -3386,6 +3379,15 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (452 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "New affordable Android phone arrives with 108 MP camera, 512 GB storage and 120 Hz display - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTjIxLXZKaW1oVUpjb0dENTYwTU1MOUV4dWRpSFRJMzlEQWpZMkZmeFpsaXBpX0JVbDR1SEd4cDlWYUJSQmZrbmhjRXJReWJha3ZPeWcyN2JYNzVxcFNpd1ZDcllfRVl4NDBKdWR3d0tscUVBekEyWGxxMDFreW8xT0JTVnN2OHN6UzFoSVcyMjlCU1UxMlNvYklpSUR0Y2xLWERENkhMU1M3YmlvUHpGalZ2RmxyaHIwS1RSSzZtQ3c5bEVPN2txcEpyYWM4QmM?oc=5",
+   "at": "2026-12-28",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (641 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
