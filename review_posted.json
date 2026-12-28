@@ -1,24 +1,6 @@
 {
  "done": [
   {
-   "title": "Galaxy A57, A56, A54 get December 2026 security update",
-   "url": "https://www.sammobile.com/news/galaxy-a57-a56-a54-get-december-2026-security-update/",
-   "at": "2026-12-18",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (570 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Moto G Power (2027) leaks with a fabric back and a new camera island",
-   "url": "https://www.gsmarena.com/moto_g_power_2027_leaks_with_a_fabric_back_and_a_new_camera_island-news-75963.php",
-   "at": "2026-12-18",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (495 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "WhatsApp is bringing official Harry Potter chat themes to the iPhone app - 9to5Mac",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeDhMTTA1XzJzc2JhUW1CM0lyZmlXNkFET1gwaWk3TGJwNWc0bVh5cUs5R18tMlRnQTVsYnB3NDNEU1BEUzJuemNMcmxTYmNjSi1hWkFGNUQzWFlOYU5KYzNsUmR6NzZNY2pHN3l1bW5hcWMtY1VxZDBaaEZacF94dlpRYWk5LWpMajM0WWdaYS1kTGk3YmlOa2trOExHdlFSVU11NzVyOA?oc=5",
    "at": "2026-12-18",
@@ -3399,6 +3381,20 @@
    "at": "2026-12-29",
    "ok": false,
    "reason": "Recent story overlap on key terms ['next', 'week']: فيفو تعلن عن هاتف Y700 Pro Max ببطارية عملاقة 12300 مللي أمبير"
+  },
+  {
+   "title": "Oppo Find X9 Ultra",
+   "url": "https://www.gsmarena.com/oppo_find_x9_ultra-14548.php",
+   "at": "2026-12-29",
+   "ok": false,
+   "reason": "Model code [x9] with variants {'ultra'} already covered in: مراجعة Oppo Find X9 Ultra: العملاق الجديد يغزو الأسواق العالمية"
+  },
+  {
+   "title": "Xiaomi 17",
+   "url": "https://www.gsmarena.com/xiaomi_17-14134.php",
+   "at": "2026-12-29",
+   "ok": false,
+   "reason": "Model code [17] with variants set() already covered in: تفاصيل رلمي 17 برو.. بطارية عملاقة وتصميم جديد كلياً"
   }
  ]
 }
