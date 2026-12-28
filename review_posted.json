@@ -1,17 +1,6 @@
 {
  "done": [
   {
-   "title": "مقارنة OnePlus Turbo 7 Pro ضد vivo S70: معركة عمالقة الأداء والشاشات",
-   "cand_title": "OnePlus Turbo 7 Pro vs vivo S70",
-   "url": "https://www.gsmarena.com/oneplus_turbo_7_pro_5g-15140.php||https://www.gsmarena.com/vivo_s70_5g-15119.php",
-   "raw_photo": "https://fdn2.gsmarena.com/vv/pics/oppo/oppo-turbo7-pro-1.jpg",
-   "post_url": "https://www.review-mobile.com/2026/12/oneplus-turbo-7-pro-vs-vivo.html",
-   "at": "2026-12-17T14:57:17+02:00",
-   "ok": true,
-   "kind": "compare",
-   "brand": "فيفو"
-  },
-  {
    "title": "OnePlus Turbo 7 is official with a 10,000mAh battery",
    "url": "https://www.gsmarena.com/oneplus_turbo_7_is_official_with_a_10000mah_battery-news-75960.php",
    "at": "2026-12-18",
@@ -3388,6 +3377,15 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (534 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Galaxy S26 Ultra drops to as low as $953 on Amazon, down from $1,400",
+   "url": "https://www.gizmochina.com/2026/12/28/galaxy-s26-ultra-drops-to-as-low-as-953-on-amazon-down-from-1400/",
+   "at": "2026-12-28",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (452 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
