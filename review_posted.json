@@ -1,35 +1,6 @@
 {
  "done": [
   {
-   "title": "Honor X90 Pro Max goes on pre-order",
-   "url": "https://www.gsmarena.com/honor_x90_pro_max_goes_on_preorder-news-75949.php",
-   "at": "2026-12-18",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (616 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
-    "الموضوع مكرر مع مقال حديث منشور (ببطارية, ضخمة, هونر): هونر تؤكد رسمياً تطوير هاتف Honor Power3 ببطارية ضخمة"
-   ]
-  },
-  {
-   "title": "Report: Galaxy Z TriFold 2 will bring shorter and wider display",
-   "url": "https://www.gsmarena.com/report_galaxy_z_trifold_2_will_bring_shorter_and_wider_display-news-75945.php",
-   "at": "2026-12-18",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (427 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "vivo V80 FE launched in India",
-   "url": "https://www.gsmarena.com/vivo_v80_india_price_sale_date-news-75946.php",
-   "at": "2026-12-18",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (746 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
-    "العنوان مكرر أو قريب جداً من مقال منشور: إطلاق هاتف Vivo Y6k ببطارية 6500 مللي أمبير"
-   ]
-  },
-  {
    "title": "Realme 17 Ultra teased with \"185 AceFPS\" and shorter frame intervals",
    "url": "https://www.gsmarena.com/realme_17_ultra_teased_with_185_acefps_and_shorter_frame_intervals-news-75947.php",
    "at": "2026-12-18",
@@ -3396,6 +3367,27 @@
    "reason": [
     "الموضوع مكرر مع مقال حديث منشور (التحليل, الشامل, للمواصفات): مراجعة هاتف Hotwav Hyper 8E: التحليل الشامل للمواصفات والمتانة الخارقة"
    ]
+  },
+  {
+   "title": "Nothing Phone (4c) vs vivo Y700 Pro Max",
+   "url": "https://www.gsmarena.com/nothing_phone_(4c)_5g-15181.php||https://www.gsmarena.com/vivo_y700_pro_max_5g_(china)-15182.php",
+   "at": "2026-12-28",
+   "ok": false,
+   "reason": "Phone 'y700 pro max' already covered in: فيفو تعلن عن هاتف Y700 Pro Max ببطارية عملاقة 12300 مللي أمبير"
+  },
+  {
+   "title": "vivo Y700 Pro Max vs Motorola Moto G88",
+   "url": "https://www.gsmarena.com/vivo_y700_pro_max_5g_(china)-15182.php||https://www.gsmarena.com/motorola_moto_g88_5g-15179.php",
+   "at": "2026-12-28",
+   "ok": false,
+   "reason": "Phone 'y700 pro max' already covered in: فيفو تعلن عن هاتف Y700 Pro Max ببطارية عملاقة 12300 مللي أمبير"
+  },
+  {
+   "title": "vivo Y700 Pro Max",
+   "url": "https://www.gsmarena.com/vivo_y700_pro_max_5g_(china)-15182.php",
+   "at": "2026-12-28",
+   "ok": false,
+   "reason": "Model code [y700] with variants {'pro', 'max'} already covered in: فيفو تعلن عن هاتف Y700 Pro Max ببطارية عملاقة 12300 مللي أمبير"
   }
  ]
 }
