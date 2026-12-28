@@ -1,31 +1,6 @@
 {
  "done": [
   {
-   "title": "OnePlus Turbo 7 is company’s first 10,000mAh battery smartphone",
-   "url": "https://www.gizmochina.com/2026/12/17/oneplus-turbo-7-is-companys-first-10000mah-battery-smartphone/",
-   "at": "2026-12-18",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['oneplus', 'turbo']: مقارنة OnePlus Turbo 7 Pro ضد vivo S70: معركة عمالقة الأداء والشاشات"
-  },
-  {
-   "title": "Caviar launches new luxury iPhone 18 Pro models with exotic leather and tougher metal finishes",
-   "url": "https://www.gizmochina.com/2026/12/17/caviar-iphone-18-pro-royal-colors-challenge-collection-launched/",
-   "at": "2026-12-18",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (534 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Vivo V80 FE launches with ZEISS Cinematic Portrait, triple 50-megapixel cameras and 7,000mAh battery",
-   "url": "https://www.gizmochina.com/2026/12/17/vivo-v80-fe-launched-zeiss-cinematic-portrait-7000mah/",
-   "at": "2026-12-18",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (549 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Honor X90 Pro Max goes on pre-order",
    "url": "https://www.gsmarena.com/honor_x90_pro_max_goes_on_preorder-news-75949.php",
    "at": "2026-12-18",
@@ -3395,6 +3370,32 @@
    "ok": true,
    "kind": "news",
    "brand": "فيفو"
+  },
+  {
+   "title": "Nothing Phone (4c) vs Oppo Reno17 F",
+   "url": "https://www.gsmarena.com/nothing_phone_(4c)_5g-15181.php||https://www.gsmarena.com/oppo_reno17_f_5g-15180.php",
+   "at": "2026-12-28",
+   "ok": false,
+   "reason": [
+    "العنوان طويل (82 حرفاً، والحد الأقصى 70 حرفاً): اختصره كجملة عربية كاملة ومفيدة بدون قطع",
+    "طول المقال قصير (804 كلمة، والمطلوب 900+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Nothing Phone (4c) vs Motorola Moto G88",
+   "url": "https://www.gsmarena.com/nothing_phone_(4c)_5g-15181.php||https://www.gsmarena.com/motorola_moto_g88_5g-15179.php",
+   "at": "2026-12-28",
+   "ok": false,
+   "reason": "Phone 'g88' already covered in: مراجعة Motorola Moto G88: السعر والمواصفات"
+  },
+  {
+   "title": "Nothing Phone (4c)",
+   "url": "https://www.gsmarena.com/nothing_phone_(4c)_5g-15181.php",
+   "at": "2026-12-28",
+   "ok": false,
+   "reason": [
+    "الموضوع مكرر مع مقال حديث منشور (التحليل, الشامل, للمواصفات): مراجعة هاتف Hotwav Hyper 8E: التحليل الشامل للمواصفات والمتانة الخارقة"
+   ]
   }
  ]
 }
