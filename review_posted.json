@@ -1,22 +1,6 @@
 {
  "done": [
   {
-   "title": "Check out the iQOO 16s' camera samples - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1HeG1wRWFiSE9xYTV6MmxrbUZEQkc5SVVMeF8zS1h3NEZRT0JjaENDa1F6WFVrenJrV3dNS1VlZ19PZ044WW1SSXlpT1N4b2s5Z2FHLWY0eHoxdndvUWtSb3pOMVp5MTFSRGZXejU4UkfSAWxBVV95cUxOR25tOEM1VWUyN25YcUZpQ1NfSngzSzQ4LXVOTS1iaS02SjFuRy1ELUY3aEZnM1JYRG9kUk1DcWJ0bGRERlZrVVgzc0RYNGwxWkY1bW95VXQ2ZWRsazVybkpvOXBKd21FbkctNGE?oc=5",
-   "at": "2026-12-18",
-   "ok": false,
-   "reason": "Phone '16s' already covered in: مراجعة vivo iQOO 16s: تحليل شامل للمواصفات، السعر، والتقييم النهائي"
-  },
-  {
-   "title": "Honor's next outdoor phone appears with two headlight-style flashes - Notebookcheck",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTlhhYk5fRGY3RUZZNVl4MkhNTjhjTDgtOFpqWVU0SnE2UmduYWNvZ1pBTHk4YVhYdGp1UTdJTTgtWWc0VS12bkQyUzRVVVN2YmEydEJGMkZiU0x5bFg1VmRFZmlaYnZ1M3FiblVyS0tlMHl1SDh4aHAtR3JPMnlGY2Y2UzFRNGhHMmh5NnhTbUxNMThMdG5yZzhwWWd2TWFheWg0S05BaFhBbVI5MWJqcjBB?oc=5",
-   "at": "2026-12-18",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (744 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "OnePlus launches gaming-focused smartphone with 10,000 mAh battery and 165 Hz display - Notebookcheck",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNnJmYzF0amg4WU9KZ1VjWWZwdVdPVG1kTFFvSkNTbHpWaDgzb09zUkRueFJrem90Vmg3dmg1cWQ4aEJrMEVPVnpZWTdMVm5ybENaYW12X3RNajdYb1FNN3NQcDMwdHZBX2dWT0lnbl9OcXlkQmRYTHBpSXJqMTQ3T2VWeTNXcEJrOWJ6NENQemxtc1lOaHFMSG9zbWQ4b3ZnSnQ4VmhhRTJ0M1hqdGdocUE1WnhNQjRGQ1dmdFpwMjFnMlBpREF0eWVR?oc=5",
    "at": "2026-12-18",
@@ -3386,6 +3370,24 @@
    "ok": false,
    "reason": [
     "الموضوع مكرر مع مقال حديث منشور (الشامل, المواصفات, والسعر): مراجعة Motorola Razr Flex 27: المواصفات الكاملة والسعر والتقييم الشامل"
+   ]
+  },
+  {
+   "title": "Oppo Reno17 F vs Oukitel C18 Ultra",
+   "url": "https://www.gsmarena.com/oppo_reno17_f_5g-15180.php||https://www.gsmarena.com/oukitel_c18_ultra-15185.php",
+   "at": "2026-12-28",
+   "ok": false,
+   "reason": [
+    "العنوان طويل (80 حرفاً، والحد الأقصى 70 حرفاً): اختصره كجملة عربية كاملة ومفيدة بدون قطع"
+   ]
+  },
+  {
+   "title": "Oukitel C18 Ultra",
+   "url": "https://www.gsmarena.com/oukitel_c18_ultra-15185.php",
+   "at": "2026-12-28",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (822 كلمة، والمطلوب 900+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
