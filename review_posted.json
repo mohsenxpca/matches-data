@@ -1,20 +1,6 @@
 {
  "done": [
   {
-   "title": "OnePlus Turbo 7 Pro",
-   "url": "https://www.gsmarena.com/oneplus_turbo_7_pro_5g-15140.php",
-   "at": "2026-12-18",
-   "ok": false,
-   "reason": "Model code [7] with variants {'pro'} already covered in: مراجعة RugOne Xsnap 7 Pro: وحش المتانة الجديد بنظام أندرويد 16"
-  },
-  {
-   "title": "OnePlus Turbo 7",
-   "url": "https://www.gsmarena.com/oneplus_turbo_7_5g-15141.php",
-   "at": "2026-12-18",
-   "ok": false,
-   "reason": "Model code [7] with variants set() already covered in: تسريب مواصفات OnePlus Turbo 7: قفزة تقنية هائلة للأداء"
-  },
-  {
    "title": "vivo V80 FE",
    "url": "https://www.gsmarena.com/vivo_v80_fe_5g-15061.php",
    "at": "2026-12-18",
@@ -3388,6 +3374,22 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (641 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "From the OG Pixel to Pixel 11, Google’s official wallpapers show what’s inside your phone",
+   "url": "https://www.androidauthority.com/google-pixel-internal-wallpapers-all-generations-3749988/",
+   "at": "2026-12-28",
+   "ok": false,
+   "reason": "Phone 'pixel 11' already covered in: أفضل أغطية حماية لهواتف Pixel 11: تجربة عملية مع خيارات Bellroy"
+  },
+  {
+   "title": "FuriLabs unveils $550 FLX1X phone with Dimensity SoC, USB-C 3.1 and privacy switches - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYUxFSldzczZPdENrVVo0Z0dfVF9qTEFpX2ttUUdGRnFSSmhWX0k4YkNIblNDWWFCQkhrM3hzOW02Wm80UTdYSVI5TjlidWlaZ1k3OURlazNPYmQ3UXpfcmEzUThIVk1WVnpXdl9ENU5LSEVVZVlCZ2RicXdSaUZZbW5hWVBBTjlOWGE3OGJBeTdoc2pMUk5ZMHRmdDlBdzZOaDNpejU3ZXVZazBCWmRkOWtBanNfY1JHZUhhOGVLNDVEb1lWbGc?oc=5",
+   "at": "2026-12-28",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (479 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
