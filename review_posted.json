@@ -1,23 +1,6 @@
 {
  "done": [
   {
-   "title": "Honor confirms and teases the Power3 - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSXpIRXNIUVlYLU93MkxOeUtHZzhpajV0Vm9zbUxFYjlrSmhINDVTcC1ybFgzSU5pM05ldU96Nzk0R25ZYUhEbnZCRkZvVzFmOGotckZPaG5KUVJMOVFoYlI1VXZjd3A2RmlQQi1Eam5YUzlSMFN1SWQ1cVNESnBRMHRB0gF-QVVfeXFMTjdtTkNNbFlZY3JQQUE3S3lweTRjMDdJemFqMjNtdXFUQWVha1o4U1plOGhuTHREOXBvZ1l5N0M0c054blBib2I5V1otbXVZYWhjeDhOOFJFSDRuZ2RBejEzNDVXZkl3SDhRNUtYTkZxMDlkUUo3d2VCbU90R2Rn?oc=5",
-   "at": "2026-12-18",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['power3', 'teases']: هونر تؤكد رسمياً تطوير هاتف Honor Power3 ببطارية ضخمة"
-  },
-  {
-   "title": "Honor X90 Pro Max goes on pre-order - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80U044MlZkaEtOUXlGYkxVTXpHQm5OUmZRMmRDNUlGQ1BmakNFZkF0Wnp5ajZuSmRmYUcxWFJ2blhSNlJIMHpMWnpINTRzQThIVzhXN2hDWWJjZThJYVlsWkIzczZnajRKaElmZHhNMFVPQm1PRld3UF9IVHpTaFXSAXtBVV95cUxONE5Cb0p0X3V2N2tVWDNsOEhfdURxek80NXlLLUNBOFY1Qjd3RjdqSnR3YlV1N1U4WkdkWmRZaFVrVWdneW5jVFJpUEg5Rkh2aHpCMFR0QzJ2SUJOTWoxVVM4VFJpVHNTTThpWnA0MDFTNmU1S3NXZTk1Y28?oc=5",
-   "at": "2026-12-18",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (571 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
-    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
-   ]
-  },
-  {
    "title": "Check out the iQOO 16s' camera samples - GSMArena.com news - GSMArena.com",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1HeG1wRWFiSE9xYTV6MmxrbUZEQkc5SVVMeF8zS1h3NEZRT0JjaENDa1F6WFVrenJrV3dNS1VlZ19PZ044WW1SSXlpT1N4b2s5Z2FHLWY0eHoxdndvUWtSb3pOMVp5MTFSRGZXejU4UkfSAWxBVV95cUxOR25tOEM1VWUyN25YcUZpQ1NfSngzSzQ4LXVOTS1iaS02SjFuRy1ELUY3aEZnM1JYRG9kUk1DcWJ0bGRERlZrVVgzc0RYNGwxWkY1bW95VXQ2ZWRsazVybkpvOXBKd21FbkctNGE?oc=5",
    "at": "2026-12-18",
@@ -3388,6 +3371,22 @@
    "ok": true,
    "kind": "review",
    "brand": "ريلمى"
+  },
+  {
+   "title": "Realme 17 Ultra vs vivo iQOO 16r",
+   "url": "https://www.gsmarena.com/realme_17_ultra_5g-15184.php||https://www.gsmarena.com/vivo_iqoo_16r_5g-15183.php",
+   "at": "2026-12-28",
+   "ok": false,
+   "reason": "Phone 'realme 17 ultra' already covered in: مراجعة Realme 17 Ultra: السعر والمواصفات الكاملة"
+  },
+  {
+   "title": "vivo iQOO 16r",
+   "url": "https://www.gsmarena.com/vivo_iqoo_16r_5g-15183.php",
+   "at": "2026-12-28",
+   "ok": false,
+   "reason": [
+    "الموضوع مكرر مع مقال حديث منشور (الشامل, المواصفات, والسعر): مراجعة Motorola Razr Flex 27: المواصفات الكاملة والسعر والتقييم الشامل"
+   ]
   }
  ]
 }
