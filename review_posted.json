@@ -1,20 +1,6 @@
 {
  "done": [
   {
-   "title": "Oppo Find X9 Pro",
-   "url": "https://www.gsmarena.com/oppo_find_x9_pro-14094.php",
-   "at": "2026-12-18",
-   "ok": false,
-   "reason": "Model code [x9] with variants {'pro'} already covered in: مراجعة Oppo Find X9 Pro: شاشة LTPO AMOLED 120Hz والسعر والمواصفات"
-  },
-  {
-   "title": "Apple iPhone 17 Pro Max",
-   "url": "https://www.gsmarena.com/apple_iphone_17_pro_max-13964.php",
-   "at": "2026-12-18",
-   "ok": false,
-   "reason": "Model code [17] with variants {'pro', 'max'} already covered in: مواصفات وسعر iPhone 17 Pro Max: كاميرا 48MP وشحن 40W"
-  },
-  {
    "title": "Xiaomi Poco F7",
    "url": "https://www.gsmarena.com/xiaomi_poco_f7-13951.php",
    "at": "2026-12-18",
@@ -3391,6 +3377,24 @@
    "ok": true,
    "kind": "compare",
    "brand": "اوبو"
+  },
+  {
+   "title": "Oukitel P6 Plus",
+   "url": "https://www.gsmarena.com/oukitel_p6_plus-15186.php",
+   "at": "2026-12-29",
+   "ok": false,
+   "reason": "Model code [p6] with variants {'plus'} already covered in: مقارنة شاملة وحاسمة بين Oppo Reno17 الإصدار F و Oukitel P6 Plus"
+  },
+  {
+   "title": "مراجعة Nothing Phone (4c): التحليل الشامل للمواصفات، السعر، والأداء",
+   "cand_title": "Nothing Phone (4c)",
+   "url": "https://www.gsmarena.com/nothing_phone_(4c)-15181.php",
+   "raw_photo": "https://fdn2.gsmarena.com/vv/pics/nothing/nothing-phone-4c-1.jpg",
+   "post_url": "https://www.review-mobile.com/2026/12/nothing-phone-4c-comprehensive-review.html",
+   "at": "2026-12-29T00:07:20+02:00",
+   "ok": true,
+   "kind": "review",
+   "brand": "ناثينج"
   }
  ]
 }
