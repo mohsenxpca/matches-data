@@ -1,17 +1,6 @@
 {
  "done": [
   {
-   "title": "مراجعة ZTE nubia Z90: وحش الأداء المدعوم بالذكاء الاصطناعي",
-   "cand_title": "ZTE nubia Z90",
-   "url": "https://www.gsmarena.com/zte_nubia_z90_5g-15146.php",
-   "raw_photo": "https://fdn2.gsmarena.com/vv/pics/zte/zte-nubia-z90-11.jpg",
-   "post_url": "https://www.review-mobile.com/2026/12/zte-nubia-z90-comprehensive-review.html",
-   "at": "2026-12-18T12:28:24+02:00",
-   "ok": true,
-   "kind": "review",
-   "brand": "ريد ماجيك"
-  },
-  {
    "title": "ZTE nubia Z90 vs OnePlus Turbo 7",
    "url": "https://www.gsmarena.com/zte_nubia_z90_5g-15146.php||https://www.gsmarena.com/oneplus_turbo_7_5g-15141.php",
    "at": "2026-12-18",
@@ -3399,6 +3388,15 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (572 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Huawei nova 17 design revealed as pre-orders go live",
+   "url": "https://www.gsmarena.com/huawei_nova_17_design_officially_revealed_as_preorders_go_live-news-76090.php",
+   "at": "2026-12-29",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (577 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
