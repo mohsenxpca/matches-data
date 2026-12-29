@@ -1,29 +1,6 @@
 {
  "done": [
   {
-   "title": "Xiaomi 18",
-   "url": "https://www.gsmarena.com/xiaomi_18-15118.php",
-   "at": "2026-12-19",
-   "ok": false,
-   "reason": "Model code [18] with variants set() already covered in: هاتف شاومي 18 النسخة العالمية يأتي ببطارية أصغر من الصينية"
-  },
-  {
-   "title": "ZTE nubia Z90",
-   "url": "https://www.gsmarena.com/zte_nubia_z90-15146.php",
-   "at": "2026-12-19",
-   "ok": false,
-   "reason": "Model code [z90] with variants set() already covered in: مراجعة ZTE nubia Z90: وحش الأداء المدعوم بالذكاء الاصطناعي"
-  },
-  {
-   "title": "Redmi Note 18 Pro Max has its battery capacity officially confirmed",
-   "url": "https://www.gsmarena.com/redmi_note_18_pro_max_has_its_battery_capacity_officially_confirmed-news-75987.php",
-   "at": "2026-12-19",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (459 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "New Galaxy S23 FE update is live, and it’s still stuck on One UI 8.5",
    "url": "https://www.sammobile.com/news/new-samsung-galaxy-s23-fe-update-released-not-one-ui-9/",
    "at": "2026-12-19",
@@ -3386,6 +3363,29 @@
    "at": "2026-12-29",
    "ok": false,
    "reason": "Phone 'y32' already covered in: مقارنة شاملة وحاسمة: Huawei Pura X Max ضد vivo Y32"
+  },
+  {
+   "title": "Xiaomi Poco F8 Ultra",
+   "url": "https://www.gsmarena.com/xiaomi_poco_f8_ultra-14301.php",
+   "at": "2026-12-29",
+   "ok": false,
+   "reason": "Model code [f8] with variants {'ultra'} already covered in: مراجعة شاملة لهاتف Xiaomi Poco F8 Ultra: المواصفات والعيوب والسعر"
+  },
+  {
+   "title": "iPhone 20 Pro could use Samsung Display’s most advanced M17 OLED screen",
+   "url": "https://www.sammobile.com/news/iphone-20-pro-could-use-samsung-displays-most-advanced-m17-oled-screen/",
+   "at": "2026-12-29",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (406 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Galaxy Book 7 Pro, Book 7 Ultra charging speeds leak",
+   "url": "https://www.sammobile.com/news/galaxy-book-7-pro-book-7-ultra-charging-speeds-leak/",
+   "at": "2026-12-29",
+   "ok": false,
+   "reason": "out_of_phone_scope"
   }
  ]
 }
