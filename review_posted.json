@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Google Pixel 11 vs Pixel 10: Should You Upgrade?",
-   "url": "https://www.gizmochina.com/2026/12/19/google-pixel-11-vs-pixel-10/",
-   "at": "2026-12-20",
-   "ok": false,
-   "reason": "Phone 'pixel 11' already covered in: أفضل أغطية حماية لهواتف Pixel 11: تجربة عملية مع خيارات Bellroy"
-  },
-  {
    "title": "Affordable Motorola phone with 50MP Sony camera and 120Hz display is on the way",
    "url": "https://www.gizmochina.com/2026/12/19/affordable-motorola-phone-with-50mp-sony-camera-and-120hz-display-is-on-the-way/",
    "at": "2026-12-20",
@@ -3382,6 +3375,17 @@
    "reason": [
     "طول المقال قصير (552 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
+  },
+  {
+   "title": "تسريب صور سامسونج Galaxy Fit4 الجديدة: تصميم ومواصفات متطورة",
+   "cand_title": "Samsung Galaxy Fit4 official-looking renders leak in all three colors",
+   "url": "https://www.gsmarena.com/samsung_galaxy_fit4_officiallooking_renders_leak_in_all_three_colors-news-76099.php",
+   "raw_photo": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-fit4-official-images-leak/-952x498w6/gsmarena_000.jpg",
+   "post_url": "https://www.review-mobile.com/2026/12/samsung-galaxy-fit4-leaked-renders-specs.html",
+   "at": "2026-12-30T00:32:41+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "سامسونج"
   }
  ]
 }
