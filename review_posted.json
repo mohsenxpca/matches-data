@@ -1,16 +1,6 @@
 {
  "done": [
   {
-   "title": "Galaxy A55, A37, A36, A35 get December 2026 security update",
-   "url": "https://www.sammobile.com/news/galaxy-a55-a37-a36-a35-get-december-2026-security-update/",
-   "at": "2026-12-18",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (513 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
-    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
-   ]
-  },
-  {
    "title": "New Galaxy A38 leak reveals its design",
    "url": "https://www.sammobile.com/news/new-galaxy-a38-leak-reveals-its-design/",
    "at": "2026-12-18",
@@ -3394,6 +3384,13 @@
     "طول المقال قصير (507 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
     "العنوان مكرر أو قريب جداً من مقال منشور: فيفو تعلن عن هاتف Y700 Pro Max ببطارية عملاقة 12300 مللي أمبير"
    ]
+  },
+  {
+   "title": "Realme 17 Ultra",
+   "url": "https://www.gsmarena.com/realme_17_ultra-15184.php",
+   "at": "2026-12-29",
+   "ok": false,
+   "reason": "Model code [17] with variants {'ultra'} already covered in: مراجعة Realme 17 Ultra: السعر والمواصفات الكاملة"
   }
  ]
 }
