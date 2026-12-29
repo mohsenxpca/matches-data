@@ -1,17 +1,6 @@
 {
  "done": [
   {
-   "title": "مراجعة شاملة لهاتف Xiaomi Poco F8 Ultra: المواصفات والعيوب والسعر",
-   "cand_title": "Xiaomi Poco F8 Ultra",
-   "url": "https://www.gsmarena.com/xiaomi_poco_f8_ultra-14301.php",
-   "raw_photo": "https://fdn2.gsmarena.com/vv/pics/xiaomi/xiaomi-poco-f8-ultra-111.jpg",
-   "post_url": "https://www.review-mobile.com/2026/12/xiaomi-poco-f8-ultra-review-specs.html",
-   "at": "2026-12-19T01:32:24+02:00",
-   "ok": true,
-   "kind": "review",
-   "brand": "شاومي"
-  },
-  {
    "title": "Xiaomi 18",
    "url": "https://www.gsmarena.com/xiaomi_18-15118.php",
    "at": "2026-12-19",
@@ -3390,6 +3379,13 @@
    "at": "2026-12-29",
    "ok": false,
    "reason": "Phone 'reno17' already covered in: مقارنة شاملة وحاسمة بين Oppo Reno17 الإصدار F و Oukitel P6 Plus"
+  },
+  {
+   "title": "vivo Y32 5G with an 8,000mAh battery arrives in India - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV3V4RmdfbFAxRjdFaU9jVFBLcnlQVnBNMVFBWHRJTnJaMDBNR1d4YnlaaUlYRmE1ZXZNMW83QWVfWEhIYV9MeTN5TnhLUFVRNWRUdnhkbGxGYVlWQ19LRDhZX1NqZzZiY1Vwc3hmOU5QZmVxRHYtZmRYR3N2NFg1SDhjT1NWY0dFeEMtTlhscmZoMXltaVk00gGTAUFVX3lxTE5JNzk1LVZzcE9rbzhXYS1BeXNZbWpuczNreVNRLWF6azZra3hfRWsyWUtKVXozWDZHZDhlQkpHVkFITG9wQ01DcUQxcy1EdFBOT0ljT3B2VDFlbXdXYUdxMXVWOEhOUHotcDBIV1FzeUZ3S2k4M0RkT1BHOGQyRzdGcWFTTnRYcEhjQzU0SkJHR09uRQ?oc=5",
+   "at": "2026-12-29",
+   "ok": false,
+   "reason": "Phone 'y32' already covered in: مقارنة شاملة وحاسمة: Huawei Pura X Max ضد vivo Y32"
   }
  ]
 }
