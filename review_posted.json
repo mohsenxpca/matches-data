@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "Samsung prepares fresh Galaxy Store warnings for apps from unverified developers",
-   "url": "https://www.androidauthority.com/samsung-galaxy-store-unverified-developer-messages-3748487/",
-   "at": "2026-12-19",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (451 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Motorola’s Razr Flex 27 stars in its best real-life images yet",
    "url": "https://www.androidauthority.com/motorola-razr-flex-27-real-life-images-leak-3748405/",
    "at": "2026-12-19",
@@ -3397,6 +3388,15 @@
    "reason": [
     "طول المقال قصير (483 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
     "الموضوع مكرر مع مقال حديث منشور (أمبير, عملاقة, مللي): فيفو تعلن عن هاتف Y700 Pro Max ببطارية عملاقة 12300 مللي أمبير"
+   ]
+  },
+  {
+   "title": "Huawei nova 17, nova 17 View, and nova 17 SE chipsets and battery capacities leak",
+   "url": "https://www.gsmarena.com/huawei_nova_17_nova_17_view_and_nova_17_se_chipsets_and_battery_capacities_leak-news-76096.php",
+   "at": "2026-12-29",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (456 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
