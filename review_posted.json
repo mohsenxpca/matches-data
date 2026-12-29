@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "Google Pixel 11a leak reveals Tensor G6, brighter display, and better battery life",
-   "url": "https://www.androidauthority.com/google-pixel-11a-retail-leak-specs-3748143/",
-   "at": "2026-12-18",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (473 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Motorola Razr Flex 27 US pricing leaks, and it’s $100 cheaper than Z Fold 8",
    "url": "https://www.androidauthority.com/motorola-razr-flex-27-us-price-leak-3748132/",
    "at": "2026-12-18",
@@ -3400,6 +3391,13 @@
    "reason": [
     "طول المقال قصير (435 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
+  },
+  {
+   "title": "Oppo Reno17 series launches January 7. Here are some camera samples.",
+   "url": "https://www.gsmarena.com/oppo_reno17_series_launches_january_7_here_are_some_camera_samples-news-76091.php",
+   "at": "2026-12-29",
+   "ok": false,
+   "reason": "Phone 'reno17' already covered in: مقارنة شاملة وحاسمة بين Oppo Reno17 الإصدار F و Oukitel P6 Plus"
   }
  ]
 }
