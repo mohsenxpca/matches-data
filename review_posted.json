@@ -1,25 +1,6 @@
 {
  "done": [
   {
-   "title": "Samsung firmware updates, December 18, 2026: Galaxy S26, Z Fold 8, and more",
-   "url": "https://www.sammobile.com/news/samsung-firmware-updates-december-18-2026/",
-   "at": "2026-12-19",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (569 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
-    "الموضوع مكرر مع مقال حديث منشور (fold, galaxy, سامسونج): سامسونج تراهن على Galaxy Z Fold 9 كأكثر هواتفها القابلة للطي مبيعاً"
-   ]
-  },
-  {
-   "title": "iQOO is joining the wide screen craze, new rumor claims - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPU2FqNnU5OWpBUFlkUFZWNTFTWmFsOFJwSFdCY3dHNDlJRm9ZRGdJeE92N09PcGgyOFRRRHdfRXNVeXNmZk41dU1GeFhBMlhieENwaW5WTXBCYnU1VURWLU56VFRxb2JtbHgyYTBFSTUzbHlhYjY2QzJDUC1HTThmQmlxNlRncXU0YzRSYnJhemtDRXV6QlBTM29n?oc=5",
-   "at": "2026-12-19",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (619 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "تسريبات هواتف آيفون 18 وAir 2 تكشف عن تغييرات جذرية في التصميم",
    "cand_title": "iPhone Air 2, 18 and 18e dummy units detail their design changes - GSMArena.com news - GSMArena.com",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPU3k2bkRESFgtSkxSOXpYbVBSRk93Y2JBS181WFpJdXhLM3prcXdXNUFMNld0OW5rTHBQaWxPLUY3allmN3NWbk5hNTI1VURYelZpTXJ4a3dNcklXTkJQenI5d01NNTVMNF9aV29BaUxUbFhyNjMyRHRhXzl5bEJtcEJVWnJpTnJpSG90NUJvN05KSDlVOS04RTQ0anlDNlUxQWUzRkdR0gGiAUFVX3lxTE10LTZkdXNiOFhKZ3hrRUs1OHJiSlU5U3VkNThNUnFPcmFCZFJuZ2JYYmJBenBiRnBqNVo0eTU1amNOYjhjaEMxVDJkWkVhWk5NQS05VWlTdDAyWlNTSElYekR3UjdxMWtCelVoakRJT2RuamtiNHpOMm9HcXBwNUZZZXlsaXpnaEpwLUlEYktqR1g5bDFYb0plQXBEUG5HV3hOdw?oc=5",
@@ -3380,6 +3361,22 @@
   {
    "title": "The Motorola Razr Flex 27 gets prematurely listed on eBay",
    "url": "https://www.gsmarena.com/the_motorola_razr_flex_27_gets_prematurely_listed_on_ebay-news-76102.php",
+   "at": "2026-12-29",
+   "ok": false,
+   "reason": "Phone 'flex 27' already covered in: مراجعة Motorola Razr Flex 27: المواصفات الكاملة والسعر والتقييم الشامل"
+  },
+  {
+   "title": "vivo iQOO 16r",
+   "url": "https://www.gsmarena.com/vivo_iqoo_16r-15183.php",
+   "at": "2026-12-29",
+   "ok": false,
+   "reason": [
+    "العنوان مكرر أو قريب جداً من مقال منشور: مراجعة vivo S70 Pro: وحش الأداء الجديد بكاميرا استثنائية وسعر منافس"
+   ]
+  },
+  {
+   "title": "The Motorola Razr Flex 27 gets prematurely listed on eBay - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOS3VUeEFRTWt4WDV1bmZTak1OR2ZRYjZPMVZMUUwtSm9hMk5zVklDY183Szg2bkJFRHlSdkVfckphekdxdlRsVmVOZVVMSWhqVlBLV1h3Qzlsb1VCbkx1QnEtT3RuREJWdFI1bnNYOUFvemEweGpncDIwNWlhVElNdG5MN1FRWWVHNDBaOUJZTE5XczltLVZhTU80QnJ1d9IBmgFBVV95cUxQcTVQOG5KREV4UTE4MXBCOERhTW5NWFhmOFd3aXItNWtjb3pEb3NpZmJKSEJ5Z1BvNkdTZDZ1SGdhZ1hiWFdwTndCZ2VDbE9PeEtQRExydlcyVXdiTkRyRER5RnNSTWxncUpNY09TUTZwTmRNOEtQUTZGUE05ZGdBVUZ0NzFkSnpfbHg2MEpadDBHUHI0R0JtNHNB?oc=5",
    "at": "2026-12-29",
    "ok": false,
    "reason": "Phone 'flex 27' already covered in: مراجعة Motorola Razr Flex 27: المواصفات الكاملة والسعر والتقييم الشامل"
