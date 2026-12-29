@@ -1,22 +1,6 @@
 {
  "done": [
   {
-   "title": "itel is bringing a familiar phone case feature to its upcoming Atom series",
-   "url": "https://www.gsmarena.com/itel_is_bringing_a_familiar_phone_case_feature_to_its_upcoming_atom_series-news-75977.php",
-   "at": "2026-12-19",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (371 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Honor details key features of the Magic9 Pro Max",
-   "url": "https://www.gsmarena.com/honor_magic9_pro_max_key_features-news-75971.php",
-   "at": "2026-12-19",
-   "ok": false,
-   "reason": "Phone 'magic9 pro max' already covered in: مراجعة Honor Magic9 Pro Max: وحش الكاميرات بشراكة ARRI وبطارية"
-  },
-  {
    "title": "OnePlus 16R may be how the rest of the world meets China’s OnePlus Turbo 7 Pro",
    "url": "https://www.androidauthority.com/oneplus-16r-specs-firmware-leak-3748480/",
    "at": "2026-12-19",
@@ -3395,6 +3379,22 @@
    "at": "2026-12-29",
    "ok": false,
    "reason": "Phone 'g88' already covered in: مراجعة Motorola Moto G88: السعر والمواصفات"
+  },
+  {
+   "title": "Xiaomi opens reservations for Smart Socket 4 Pro with built-in power display",
+   "url": "https://www.gizmochina.com/2026/12/29/xiaomi-smart-socket-4-pro-wifi-6-display/",
+   "at": "2026-12-29",
+   "ok": false,
+   "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "Antarctic smartphone flagship stress test: How good can it be as a dedicated camera? - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNT200bUdxdWs0aVlRVDVBRk5NeFY0bHVKRWtIWmU2TmdaQVRzaFBTSmw1UnV1UmZ3Ty1mVWxCTXRxRzNOd29zQTh6TGxLYnF1aUFCQ0xrVC1RU2JpQmtHaTVBSHBhSl9jeG5wNHpzM2VZY1hsd3JWV3lJZXVTQmFhMXR6cHp3bnRhNnNuWVRUZDg2cDVQalg3dVhZRFhTR0E0Z2hyV0t0NHJ6ZlkxXzd6ZUxCWkE0TjVlRHBXUm1yZU1IeGVjZ0E?oc=5",
+   "at": "2026-12-29",
+   "ok": false,
+   "reason": [
+    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
+   ]
   }
  ]
 }
