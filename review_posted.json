@@ -1,31 +1,6 @@
 {
  "done": [
   {
-   "title": "تسريبات هواتف آيفون 18 وAir 2 تكشف عن تغييرات جذرية في التصميم",
-   "cand_title": "iPhone Air 2, 18 and 18e dummy units detail their design changes - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPU3k2bkRESFgtSkxSOXpYbVBSRk93Y2JBS181WFpJdXhLM3prcXdXNUFMNld0OW5rTHBQaWxPLUY3allmN3NWbk5hNTI1VURYelZpTXJ4a3dNcklXTkJQenI5d01NNTVMNF9aV29BaUxUbFhyNjMyRHRhXzl5bEJtcEJVWnJpTnJpSG90NUJvN05KSDlVOS04RTQ0anlDNlUxQWUzRkdR0gGiAUFVX3lxTE10LTZkdXNiOFhKZ3hrRUs1OHJiSlU5U3VkNThNUnFPcmFCZFJuZ2JYYmJBenBiRnBqNVo0eTU1amNOYjhjaEMxVDJkWkVhWk5NQS05VWlTdDAyWlNTSElYekR3UjdxMWtCelVoakRJT2RuamtiNHpOMm9HcXBwNUZZZXlsaXpnaEpwLUlEYktqR1g5bDFYb0plQXBEUG5HV3hOdw?oc=5",
-   "raw_photo": "https://fdn.gsmarena.com/imgroot/news/26/12/iphone-air-2-18-18e-case-molds/-952x498w6/gsmarena_000.jpg",
-   "post_url": "https://www.review-mobile.com/2026/12/iphone-18-air-2-dummy-units.html",
-   "at": "2026-12-19T08:19:23+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "أبل"
-  },
-  {
-   "title": "OnePlus Turbo 7 vs OnePlus Turbo 7 Pro",
-   "url": "https://www.gsmarena.com/oneplus_turbo_7_5g-15141.php||https://www.gsmarena.com/oneplus_turbo_7_pro_5g-15140.php",
-   "at": "2026-12-19",
-   "ok": false,
-   "reason": "Phone 'turbo 7 pro' already covered in: مقارنة OnePlus Turbo 7 Pro ضد vivo S70: معركة عمالقة الأداء والشاشات"
-  },
-  {
-   "title": "ZTE nubia Z90 vs vivo S70 Pro",
-   "url": "https://www.gsmarena.com/zte_nubia_z90_5g-15146.php||https://www.gsmarena.com/vivo_s70_pro_5g-15126.php",
-   "at": "2026-12-19",
-   "ok": false,
-   "reason": "Phone 'z90' already covered in: مراجعة ZTE nubia Z90: وحش الأداء المدعوم بالذكاء الاصطناعي"
-  },
-  {
    "title": "OnePlus Turbo 7 vs ZTE nubia Z90",
    "url": "https://www.gsmarena.com/oneplus_turbo_7_5g-15141.php||https://www.gsmarena.com/zte_nubia_z90_5g-15146.php",
    "at": "2026-12-19",
@@ -3380,6 +3355,31 @@
    "at": "2026-12-29",
    "ok": false,
    "reason": "Phone 'flex 27' already covered in: مراجعة Motorola Razr Flex 27: المواصفات الكاملة والسعر والتقييم الشامل"
+  },
+  {
+   "title": "Xiaomi Mijia Electric Cleaning Brush launches with 6 interchangeable heads, 3-hour battery, and IPX7 rating",
+   "url": "https://www.gizmochina.com/2026/12/29/xiaomi-mijia-electric-cleaning-brush-launches-with-6-interchangeable-heads-3-hour-battery-and-ipx7-rating/",
+   "at": "2026-12-29",
+   "ok": false,
+   "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "Another leak says the iPhone 18e could gain Camera Control",
+   "url": "https://www.gsmarena.com/another_leak_says_the_iphone_18e_could_gain_camera_control-news-76100.php",
+   "at": "2026-12-29",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (444 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Samsung firmware updates, December 29, 2026: Galaxy S23, Z Fold 4, and more",
+   "url": "https://www.sammobile.com/news/samsung-firmware-updates-december-29-2026/",
+   "at": "2026-12-29",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (434 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
   }
  ]
 }
