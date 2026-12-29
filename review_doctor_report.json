@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-12-28 13:04:52",
+  "timestamp": "2026-12-29 12:31:16",
   "dry_run": false,
-  "scanned": 653,
-  "repaired": 0,
+  "scanned": 657,
+  "repaired": 3,
   "fixes": {
     "broken_links": 0,
     "boilerplate_stripped": 0,
-    "widgets_cleaned": 0,
+    "widgets_cleaned": 1,
     "sources_named": 0,
     "captions_cleaned": 0,
     "titles_fixed": 0,
     "disclaimers": 0,
     "internal_links": 0,
     "alt_tags": 0,
-    "labels": 0
+    "labels": 3
   },
   "thin_posts_count": 3,
   "thin_posts": [
@@ -36,5 +36,31 @@
       "words": 509
     }
   ],
-  "details": []
+  "details": [
+    {
+      "id": "5389473660437408020",
+      "title": "أيهما أفضل سامسونج أم شاومي في مصر 2026؟ المقارنة الشاملة",
+      "url": "https://www.review-mobile.com/2026/12/2026_01317618106.html",
+      "fixes": [
+        "Standardized news label ['سامسونج'] -> ['أخبار هواتف']"
+      ]
+    },
+    {
+      "id": "8727563404406868112",
+      "title": "مراجعة Nothing Phone (4c): التحليل الشامل للمواصفات، السعر، والأداء",
+      "url": "https://www.review-mobile.com/2026/12/nothing-phone-4c-comprehensive-review.html",
+      "fixes": [
+        "Standardized review/specs label ['ناثينج'] -> [اخرى]"
+      ]
+    },
+    {
+      "id": "6781412130312207137",
+      "title": "مقارنة شاملة وحاسمة بين Oppo Reno17 الإصدار F و Oukitel P6 Plus",
+      "url": "https://www.review-mobile.com/2026/12/oppo-reno17-f-vs-oukitel-p6.html",
+      "fixes": [
+        "Removed misplaced phone price/CTA/poll widgets from news post",
+        "Standardized news label ['اوبو'] -> ['أخبار هواتف']"
+      ]
+    }
+  ]
 }
