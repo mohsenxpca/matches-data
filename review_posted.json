@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "OnePlus 16R may be how the rest of the world meets China’s OnePlus Turbo 7 Pro",
-   "url": "https://www.androidauthority.com/oneplus-16r-specs-firmware-leak-3748480/",
-   "at": "2026-12-19",
-   "ok": false,
-   "reason": "Phone 'turbo 7 pro' already covered in: مقارنة OnePlus Turbo 7 Pro ضد vivo S70: معركة عمالقة الأداء والشاشات"
-  },
-  {
    "title": "Samsung prepares fresh Galaxy Store warnings for apps from unverified developers",
    "url": "https://www.androidauthority.com/samsung-galaxy-store-unverified-developer-messages-3748487/",
    "at": "2026-12-19",
@@ -3394,6 +3387,16 @@
    "ok": false,
    "reason": [
     "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
+   ]
+  },
+  {
+   "title": "Honor X6f launches with a screen on the back and a 7,000 mAh battery - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOXBKY2tnMDFYbXZXX3NLcXg4d082RURmeGVPS3JzcTdhQUw3RmF2N2I1NVVKNTMyWEtZNzhoMjdIenJYdE92ZHFTOG96bDVWZEMzdUMwWU9DWk9BMzhvdHZ1T25LUVVydXc5S3hnRDVfTDVPSXdDQnVPMExaR1lPSW04TjBkS1JncUg3Q0ZMZXhFOC1vSWx0QkpMdXpuTWp0RWF6bTZZQkowSTDSAacBQVVfeXFMUDNGQTlhQmRVNlMtOWJZVHh2NWZrSHl3b2V1RHBGTkdzdWtqYUNyeFhiRmxreWxwZE8xOXA4UzZEUVdFbmFaYkNfQ2k1RHJvVkMwSzZqcTJjbEk5eV9OV3NId1YtN2IwcmEwLVZrV010cVpmeHdJNi1rcXROLUZpbTdJMGQ2dmQtMEdqT216UWR6ekVmNFJLZXVsLTFJWV82M0oyUXI2Mmc?oc=5",
+   "at": "2026-12-29",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (483 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "الموضوع مكرر مع مقال حديث منشور (أمبير, عملاقة, مللي): فيفو تعلن عن هاتف Y700 Pro Max ببطارية عملاقة 12300 مللي أمبير"
    ]
   }
  ]
