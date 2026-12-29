@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "OnePlus Turbo 7 vs vivo S70 Pro",
-   "url": "https://www.gsmarena.com/oneplus_turbo_7_5g-15141.php||https://www.gsmarena.com/vivo_s70_pro_5g-15126.php",
-   "at": "2026-12-18",
-   "ok": false,
-   "reason": "Phone 's70 pro' already covered in: مراجعة vivo S70 Pro: وحش الأداء الجديد بكاميرا استثنائية وسعر منافس"
-  },
-  {
    "title": "مراجعة ZTE nubia Z90: وحش الأداء المدعوم بالذكاء الاصطناعي",
    "cand_title": "ZTE nubia Z90",
    "url": "https://www.gsmarena.com/zte_nubia_z90_5g-15146.php",
@@ -3397,6 +3390,15 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (459 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "New budget 5G phone with Snapdragon processor and 50 MP camera gets launch date - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOczBJT1NybUw2NnM3bklnWWpkQU5pOHBCMFowYmk3MlluQWd0cnpFcXlBTzJwVG1sQU12dGd0QlpYbzhlcGhRZVFDT19MVjJkdC1sV05WSHdiM2Y0STFmZDVDbDJGY3ZIYVZaN0lhZTlQLVB4Q3pKNTVkWUZKbmNOb0hGaE5XeUZxSTlMdk9UQUtXNHFPdjJqc0Y0VERaOF82XzhxaHpKOW9mMExuRDdMcml1VDdhLWZCb0NUeklrc3hpZw?oc=5",
+   "at": "2026-12-29",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (572 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
