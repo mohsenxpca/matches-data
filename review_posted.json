@@ -1,47 +1,6 @@
 {
  "done": [
   {
-   "title": "iPhone screen protectors work perfectly on the Honor Magic 9 Pro Max, and that's hilariously amazing - 9to5Google",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZkxaMmR1ZThPX000QW9ncDBSdjgxTmRwVWZ4SEtpck5ESFd3aDVrVmU0MGYzZXg2NEkwMWJEcFVBUkhPQUk4bnNEWVRqMUk5MWlhUWI0cnU2eGkyZ29hQ1NhMjdFSE5OeXQ3X1pUZmhHU3R1b3NrT09veGxzVnJVLU9MUjFhREpreTNhTzJkYTMzWHRUam5UN2pYQXlCT2JvcEQ2Sm53QkZFbjVWYl9qdFBXTldBaW1PODUzRk5RclNZNzRrTkkzZ1UzQTBjQQ?oc=5",
-   "at": "2026-12-19",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (487 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Samsung's upcoming Galaxy A38 just leaked, and here's what it looks like - PhoneArena",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN2hlTXc0T3hwTWZyZ2xEMHhyNDFvOS1IS3BlMjR2VF9rZkVLZTZNN2hMUUZTeWJVN1pEcDZKeFV6ejY0U3dOVlA1X1JPeUtGa20wSUtyTnM5N3RQYWVlNFV0UEZEcC04X2xPdmMzaU1hUmE3REdMS3hSWWVvdTBHaHA4TWUzMGpUNkRIdHdGdUhTTVFTQlV5VVY1d3l2WXNYM1VHR1dza1FUTEdnd2VN?oc=5",
-   "at": "2026-12-19",
-   "ok": false,
-   "reason": "Phone 'a38' already covered in: مراجعة Samsung Galaxy A38: المواصفات الكاملة والسعر والعيوب"
-  },
-  {
-   "title": "Nomad is back on Android, and its Galaxy S26 Ultra leather cases were worth the wait - 9to5Google",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZXllY1IzNjVydTBRaDB3b19WXy1mUF9JdlFZOHRVY3VTZmhIRkVKM3pjemw3UWRZTjVkaG1PSTJCaDhmSUoxaWxfdzBFeUtMSFlVajJ5aldRcVAyU2ktYkZmRU5zdkxlWXVVamZqSk5HOUREVlF2QXZfMlJqUjRwaGQ4MG44ZnN4UnhfS3UzUUhZcmFOQlJFUE9SM21GbHg1a1F1eFdGWTFmellOQ2pGNFZGX2duSk1WVGc?oc=5",
-   "at": "2026-12-19",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (456 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Galaxy S26 Ultra long-term look: The year Samsung settled [Video] - 9to5Google",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWjVycFJYbmllbU5XcDZoZTExMUIyQlItQVcyV1d1RklZYWYxMEtpbkh6VVQxYWFIVTNIaGxJRkpHbTVYV2g4N2FiQU9lZDJFRzBvYmVGd0tsckVsaVQ0eUdQQV9GYUx4N2hvWkRrMVFZRldDQ0VfdXVQYi0zeXVxTVo2UWVJSkNFaDYwVE5XTm15ZlBtNDBtWWhkd1M5QQ?oc=5",
-   "at": "2026-12-19",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (705 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "vivo S70",
-   "url": "https://www.gsmarena.com/vivo_s70_5g-15119.php",
-   "at": "2026-12-19",
-   "ok": false,
-   "reason": "Model code [s70] with variants set() already covered in: مراجعة هاتف vivo S70: المواصفات الكاملة والتحليل الشامل للكاميرات"
-  },
-  {
    "title": "مراجعة شاملة لهاتف Xiaomi Poco F8 Ultra: المواصفات والعيوب والسعر",
    "cand_title": "Xiaomi Poco F8 Ultra",
    "url": "https://www.gsmarena.com/xiaomi_poco_f8_ultra-14301.php",
@@ -3394,6 +3353,43 @@
    "ok": true,
    "kind": "compare",
    "brand": "هونر"
+  },
+  {
+   "title": "Honor X90 Pro Max",
+   "url": "https://www.gsmarena.com/honor_x90_pro_max_5g-15190.php",
+   "at": "2026-12-29",
+   "ok": false,
+   "reason": "Model code [x90] with variants {'max', 'pro'} already covered in: مقارنة Honor X90 Pro Max ضد Honor X6f: أيهما أفضل للشراء؟"
+  },
+  {
+   "title": "Honor X90 Pro Max vs Nothing Phone (4c)",
+   "url": "https://www.gsmarena.com/honor_x90_pro_max_5g-15190.php||https://www.gsmarena.com/nothing_phone_(4c)_5g-15181.php",
+   "at": "2026-12-29",
+   "ok": false,
+   "reason": "Phone 'x90 pro max' already covered in: مقارنة Honor X90 Pro Max ضد Honor X6f: أيهما أفضل للشراء؟"
+  },
+  {
+   "title": "vivo Y700 Pro Max vs Oukitel P6 Plus",
+   "url": "https://www.gsmarena.com/vivo_y700_pro_max_5g_(china)-15182.php||https://www.gsmarena.com/oukitel_p6_plus-15186.php",
+   "at": "2026-12-29",
+   "ok": false,
+   "reason": "Phone 'p6 plus' already covered in: مقارنة شاملة وحاسمة بين Oppo Reno17 الإصدار F و Oukitel P6 Plus"
+  },
+  {
+   "title": "Huawei nova 17, nova 17 View, and nova 17 SE chipsets and battery capacities leak - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSTllQmI4ZmRSNDJyejRiSzI5YXF4YkZ2Uy1haHJsWW9qQmFyMlI1MHVRMkkwZlp6dmQ2WjhsMXJhUmlxd005ckdKdmhaelpwdGhKUllIY1A2bHlIX0ZVdU5RSGhNalo1bUY5VVM0bmdZc1Z3Q25Qdi1ieHhBMWRLUHp1NWZmNTV0TGxRcjJRejRQakdTSEN0T2NYRzM4d0xldjBJb3lzTEoxM09DNW9Pa2dwcW9rODMwNzNN0gG3AUFVX3lxTE1YbkhmNGVkcG5MTHJ0bXpST21CN0RTeHZocEM4NzZaR09XZXVwUDlJdGRBQ2JQMDlJOW1JLUhlVlEyalh1RFRUYktscVU3Wl9kTU1IWm05YlQ4bUR0dmtwYjNtS1p2bXFkZXJ0U1RyMXltdW9Qd2plYTRkX1c4YW9qSi1wMzZubVkyYUhDSmhKZ0c5YUtjemxNVjN4NjA3Z01mQ09NYXVXc2pYYXFiQzdlcDBIY1hwTQ?oc=5",
+   "at": "2026-12-29",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (544 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Oppo Reno17 series launches January 7. Here are some camera samples. - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS2Y4czdmX0VublVQR3E1ZUxFbTJmWm5LSlRNZkxHVGpnZWFIeUI5WnV2eEs3dF9iV042UTEwRURzLXh6TWdkbXdkUUhzSlI2Q1gza3Axb0RCdXZ6WnBvOG1hWlVHUV9fRTNlQjZwYnhMNm1Pd00yZEpZMHNYYllNT0RDLUNRV3pZaDkwdGRrb0tpSFgzR3d5VVM4OEZkd0d4SFRReVNRNHpOQdIBpgFBVV95cUxNdzFCYmhNNWotdV9LRV9FOHU3NzZndG4tSS03MkVMVDg1cWZxVU5VX1ZDUFRaMkdSZkxobG1uV21NSHU5VWxqcGdYSTB4bU83Q0gycktydndwQXNncjFKV2d5WXRzei0xclpwdjQwcnFrcHVSWV9yb2wtOW1ZalpSNHFmTlhSVzZTUEdmSjg0X3dxRVMxd2puaGdCMWd6T1V6blBha2t3?oc=5",
+   "at": "2026-12-29",
+   "ok": false,
+   "reason": "Phone 'reno17' already covered in: مقارنة شاملة وحاسمة بين Oppo Reno17 الإصدار F و Oukitel P6 Plus"
   }
  ]
 }
