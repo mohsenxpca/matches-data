@@ -1,20 +1,6 @@
 {
  "done": [
   {
-   "title": "New Galaxy A38 leak reveals its design",
-   "url": "https://www.sammobile.com/news/new-galaxy-a38-leak-reveals-its-design/",
-   "at": "2026-12-18",
-   "ok": false,
-   "reason": "Phone 'a38' already covered in: مراجعة Samsung Galaxy A38: المواصفات الكاملة والسعر والعيوب"
-  },
-  {
-   "title": "Motorola Razr Flex 27 to be powered by an upcoming 'advanced' Snapdragon chip",
-   "url": "https://www.gsmarena.com/motorola_razr_flex_27_processor_tipped-news-75968.php",
-   "at": "2026-12-18",
-   "ok": false,
-   "reason": "Phone 'flex 27' already covered in: مراجعة Motorola Razr Flex 27: المواصفات الكاملة والسعر والتقييم الشامل"
-  },
-  {
    "title": "ZTE nubia Z90 vs OnePlus Turbo 7 Pro",
    "url": "https://www.gsmarena.com/zte_nubia_z90_5g-15146.php||https://www.gsmarena.com/oneplus_turbo_7_pro_5g-15140.php",
    "at": "2026-12-18",
@@ -3391,6 +3377,25 @@
    "at": "2026-12-29",
    "ok": false,
    "reason": "Model code [17] with variants {'ultra'} already covered in: مراجعة Realme 17 Ultra: السعر والمواصفات الكاملة"
+  },
+  {
+   "title": "Honor X90 Pro Max teaser reveals 13,500mAh battery and 90W charging",
+   "url": "https://www.gizmochina.com/2026/12/29/honor-x90-pro-max-13500mah-battery-90w-charging/",
+   "at": "2026-12-29",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (489 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "الموضوع مكرر مع مقال حديث منشور (أمبير, عملاقة, مللي): فيفو تعلن عن هاتف Y700 Pro Max ببطارية عملاقة 12300 مللي أمبير"
+   ]
+  },
+  {
+   "title": "Samsung Galaxy A18 5G certifications point to satellite support in more markets",
+   "url": "https://www.gsmarena.com/samsung_galaxy_a18_5g_certifications_point_to_satellite_support_in_more_markets-news-76086.php",
+   "at": "2026-12-29",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (570 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
   }
  ]
 }
