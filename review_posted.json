@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "ZTE nubia Z90 vs OnePlus Turbo 7 Pro",
-   "url": "https://www.gsmarena.com/zte_nubia_z90_5g-15146.php||https://www.gsmarena.com/oneplus_turbo_7_pro_5g-15140.php",
-   "at": "2026-12-18",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['oneplus', 'turbo']: مقارنة OnePlus Turbo 7 Pro ضد vivo S70: معركة عمالقة الأداء والشاشات"
-  },
-  {
    "title": "OnePlus Turbo 7 vs vivo S70 Pro",
    "url": "https://www.gsmarena.com/oneplus_turbo_7_5g-15141.php||https://www.gsmarena.com/vivo_s70_pro_5g-15126.php",
    "at": "2026-12-18",
@@ -3395,6 +3388,15 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (570 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "iPhone prices could go up in India by up to Rs 20,000",
+   "url": "https://www.gizmochina.com/2026/12/29/iphone-prices-could-go-up-in-india-by-up-to-rs-20000/",
+   "at": "2026-12-29",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (459 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
