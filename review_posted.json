@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "Dummy units reveal new iPhone 18, iPhone 18e, and iPhone Air 2 details - 9to5Mac",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJaENDS3Jod3lfUElKS0tIdWg4MWg3Ty1zRDNpQmcwUS1TTWl4RW1lZGppb0I4dTM2UXBpcHZBQk9WNHRPVHNuSGgyXzNldHgxMzdTVlRvbDdGbGJlaXR5NnkwWmRvMUFlVERaa1UtZDVrbUx1?oc=5",
-   "at": "2026-12-19",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (482 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "iPhone screen protectors work perfectly on the Honor Magic 9 Pro Max, and that's hilariously amazing - 9to5Google",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZkxaMmR1ZThPX000QW9ncDBSdjgxTmRwVWZ4SEtpck5ESFd3aDVrVmU0MGYzZXg2NEkwMWJEcFVBUkhPQUk4bnNEWVRqMUk5MWlhUWI0cnU2eGkyZ29hQ1NhMjdFSE5OeXQ3X1pUZmhHU3R1b3NrT09veGxzVnJVLU9MUjFhREpreTNhTzJkYTMzWHRUam5UN2pYQXlCT2JvcEQ2Sm53QkZFbjVWYl9qdFBXTldBaW1PODUzRk5RclNZNzRrTkkzZ1UzQTBjQQ?oc=5",
    "at": "2026-12-19",
@@ -3392,6 +3383,17 @@
    "at": "2026-12-29",
    "ok": false,
    "reason": "Phone 'reno17' already covered in: مقارنة شاملة وحاسمة بين Oppo Reno17 الإصدار F و Oukitel P6 Plus"
+  },
+  {
+   "title": "مقارنة Honor X90 Pro Max ضد Honor X6f: أيهما أفضل للشراء؟",
+   "cand_title": "Honor X90 Pro Max vs Honor X6f",
+   "url": "https://www.gsmarena.com/honor_x90_pro_max_5g-15190.php||https://www.gsmarena.com/honor_x6f-15189.php",
+   "raw_photo": "https://fdn2.gsmarena.com/vv/pics/honor/honor-x90-pro-max-2.jpg",
+   "post_url": "https://www.review-mobile.com/2026/12/compare-honor-x90-pro-max-vs.html",
+   "at": "2026-12-29T17:42:23+02:00",
+   "ok": true,
+   "kind": "compare",
+   "brand": "هونر"
   }
  ]
 }
