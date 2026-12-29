@@ -1,51 +1,6 @@
 {
  "done": [
   {
-   "title": "Motorola Razr Flex 27 US pricing leaks, and it’s $100 cheaper than Z Fold 8",
-   "url": "https://www.androidauthority.com/motorola-razr-flex-27-us-price-leak-3748132/",
-   "at": "2026-12-18",
-   "ok": false,
-   "reason": "Phone 'flex 27' already covered in: مراجعة Motorola Razr Flex 27: المواصفات الكاملة والسعر والتقييم الشامل"
-  },
-  {
-   "title": "مراجعة Hotwav X100 Mecha: هل يستحق الاقتناء؟",
-   "cand_title": "Hotwav X100 Mecha",
-   "url": "https://www.gsmarena.com/hotwav_x100_mecha-15134.php",
-   "raw_photo": "https://fdn2.gsmarena.com/vv/pics/hotwav/hotwav-x100-mecha-1.jpg",
-   "post_url": "https://www.review-mobile.com/2026/12/hotwav-x100-mecha-comprehensive-review.html",
-   "at": "2026-12-18T14:48:22+02:00",
-   "ok": true,
-   "kind": "review",
-   "brand": "اخرى"
-  },
-  {
-   "title": "Google Pixel 11 Pro now available for $529 in pre-Christmas deal",
-   "url": "https://www.gizmochina.com/2026/12/18/google-pixel-11-pro-now-available-for-529-in-pre-christmas-deal/",
-   "at": "2026-12-19",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (467 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Redmi Note 18 Pro Max gets a 10,080mAh battery, Xiaomi’s largest Jinshajiang cell yet",
-   "url": "https://www.gizmochina.com/2026/12/18/redmi-note-18-pro-max-gets-a-10080mah-battery-xiaomis-largest-jinshajiang-cell-yet/",
-   "at": "2026-12-19",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (537 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "iQOO is joining the wide screen craze, new rumor claims",
-   "url": "https://www.gsmarena.com/iqoo_is_joining_the_wide_screen_craze_new_rumor_claims-news-75988.php",
-   "at": "2026-12-19",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (556 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "itel is bringing a familiar phone case feature to its upcoming Atom series",
    "url": "https://www.gsmarena.com/itel_is_bringing_a_familiar_phone_case_feature_to_its_upcoming_atom_series-news-75977.php",
    "at": "2026-12-19",
@@ -3398,6 +3353,48 @@
    "at": "2026-12-29",
    "ok": false,
    "reason": "Phone 'reno17' already covered in: مقارنة شاملة وحاسمة بين Oppo Reno17 الإصدار F و Oukitel P6 Plus"
+  },
+  {
+   "title": "vivo Y700 Pro Max",
+   "url": "https://www.gsmarena.com/vivo_y700_pro_max-15182.php",
+   "at": "2026-12-29",
+   "ok": false,
+   "reason": "Model code [y700] with variants {'pro', 'max'} already covered in: فيفو تعلن عن هاتف Y700 Pro Max ببطارية عملاقة 12300 مللي أمبير"
+  },
+  {
+   "title": "Caviar launches solid 18K gold Nutcracker iPhone 18 Pro priced at up to $108,210",
+   "url": "https://www.gizmochina.com/2026/12/29/caviar-18k-gold-edition-nutcracker-iphone-18-pro-launched-specs-price/",
+   "at": "2026-12-29",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (572 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Honor X6f launches with a screen on the back and a 7,000 mAh battery",
+   "url": "https://www.gsmarena.com/honor_x6f_launches_with_a_screen_on_the_back_and_a_7000_mah_battery-news-76094.php",
+   "at": "2026-12-29",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (584 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Samsung Galaxy A18 5G certifications point to satellite support in more markets - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObmw0Zl9OVFVWcXY1ZF9pY01kaE1FcmNVX1JBWUYyVDhnV3NORnFsZlZ4RXRtWkl5YnBlVG83RF9LdWVwOUVINldmUGdVcTZDT1VpV0xCcDM0UThIbWNlQ1ROVGNfYy11ZFg1Q2tUekE4TVVYb0NZRlhtbTRiQy03MU1YNDloVFlvSlNrUzgwWUowZnJzQ0t4cnlmZ0d0RkdQVXhSTXF1RVFmUHZib2pDOUpXYWY4Y1VSbVBn0gG3AUFVX3lxTFBFRmJIbmFucE1mTEZQQlpQcXhySU9vaUJoRllMVzJ3UTd6MEtqSHRUNzhOLVcybDk4R0V1cEVUMTF5ckg5dEN3YTVOTDhXcXZkWmE3UTZDdXdKMVIyVG9KNElDUjFQRHp1S3JVU2JNbFhPZnZRMHJPU2FQcm5nekc1Y3N1YWRxcTh2dFU3U1FiYVFWdFRIUGhwdFNpUzhqUklTcWc1VlJCcG15RGR1X1prcEpIQnFjdw?oc=5",
+   "at": "2026-12-29",
+   "ok": false,
+   "reason": [
+    "العنوان طويل (72 حرفاً، والحد الأقصى 70 حرفاً): اختصره كجملة عربية كاملة ومفيدة بدون قطع",
+    "طول المقال قصير (661 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "The Moto G88 has essentially leaked in full as (likely) Motorola's first big 2027 Android mid-ranger - PhoneArena",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQenY4emIwZ3NHaU52WjB5V19OUllhS21XQ0Ytb0ZUSnBpN0pKTjhoeFpKc3lKa2lmRGlpWmwzX0NicU5XYkIwZ2JvenUwMlJuSUJETG1GX19oUDZodWlsNUdhNnpDa2x1VUdvSDNfTHZxQ09iaFhOWGlBTDh6MWpQakRBUEViWHc1QUI1N2M5MWxVaUh3N3d5c1BRa1BFeGQzWFh6ZnlwR2IzNHBlMGtuWGt5VHZhYkZLMnFHZw?oc=5",
+   "at": "2026-12-29",
+   "ok": false,
+   "reason": "Phone 'g88' already covered in: مراجعة Motorola Moto G88: السعر والمواصفات"
   }
  ]
 }
