@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Motorola’s Razr Flex 27 stars in its best real-life images yet",
-   "url": "https://www.androidauthority.com/motorola-razr-flex-27-real-life-images-leak-3748405/",
-   "at": "2026-12-19",
-   "ok": false,
-   "reason": "Phone 'flex 27' already covered in: مراجعة Motorola Razr Flex 27: المواصفات الكاملة والسعر والتقييم الشامل"
-  },
-  {
    "title": "Samsung skipped Flex Mode on the Galaxy Z Fold 8, but this unofficial app brings it back",
    "url": "https://www.androidauthority.com/galaxy-z-fold-8-flex-mode-unofficial-app-3748266/",
    "at": "2026-12-19",
@@ -3398,6 +3391,13 @@
    "reason": [
     "طول المقال قصير (456 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
+  },
+  {
+   "title": "vivo Y32",
+   "url": "https://www.gsmarena.com/vivo_y32_5g-15122.php",
+   "at": "2026-12-29",
+   "ok": false,
+   "reason": "Model code [y32] with variants set() already covered in: مراجعة vivo Y32 2027: بطارية 8000 مللي أمبير والمواصفات والسعر"
   }
  ]
 }
