@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "ZTE nubia Z90 vs OnePlus Turbo 7",
-   "url": "https://www.gsmarena.com/zte_nubia_z90_5g-15146.php||https://www.gsmarena.com/oneplus_turbo_7_5g-15141.php",
-   "at": "2026-12-18",
-   "ok": false,
-   "reason": "Phone 'z90' already covered in: مراجعة ZTE nubia Z90: وحش الأداء المدعوم بالذكاء الاصطناعي"
-  },
-  {
    "title": "Google Pixel 11a leak reveals Tensor G6, brighter display, and better battery life",
    "url": "https://www.androidauthority.com/google-pixel-11a-retail-leak-specs-3748143/",
    "at": "2026-12-18",
@@ -3397,6 +3390,15 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (577 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Huawei nova 17 design revealed as pre-orders go live - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMm4tRUZoNG04dHZjLTEzR3Y3QU11aGJKenptSTJBUG93RkE2WXJlcG9TSmZIU05ZWTVoZUVzcG1Ud01RMWNHaktNRDNtY3VoWVFnUXhBU2lnZmU2MzJtRlUyRHQxNmUtS2hfOVZiQXVobTFkRUFSajRVbjdPTDVkMEFWUWxjT1cyR1htU1lDbEtIMkt3N1RrOEt4emhITWdMaWFMY9IBoAFBVV95cUxQWXk5MWFCeVZsQTQ1SFhJSUpEb21DMnpnMXoxUDlQem9ReDYwQmRDNzhWeGg0Q3RnN0ExeE5QeUJnR1NFMU1PVE1Qemd1bHFNd2xicmt6TkhzWlF2b0EwVk9iUzE1MDA5LTdlZ0VhcGthRHhIMVVabmxrTnFLYUJEREdUNE9RQjVHUDlhLWFlTVFwQU8wRW5ZMnhYdnBCdVpq?oc=5",
+   "at": "2026-12-29",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (435 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
