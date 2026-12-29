@@ -1,24 +1,6 @@
 {
  "done": [
   {
-   "title": "iPhone Air 2, 18 and 18e dummy units detail their design changes",
-   "url": "https://www.gsmarena.com/iphone_air_2_18_and_18e_dummy_units_detail_their_design_changes-news-75984.php",
-   "at": "2026-12-19",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (511 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "ChatGPT Voice on iPhone gets full-duplex video - 9to5Mac",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVGxfajZpclozQ2J4djFVbEQtcmRwMmM2eEo2d01ZT3NEa0xldDdHWE1FREtEU3NFY250RWhtVlJscFl0MnJfUnVTVy1hZ3lGbWJfS2NBWU9vemw3WGVuMHhoWk5hQks5SzljUVR5cERudVhTZGFBOEZRZkxuSXgwRlFXWmo5OG01M1E?oc=5",
-   "at": "2026-12-19",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (386 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Dummy units reveal new iPhone 18, iPhone 18e, and iPhone Air 2 details - 9to5Mac",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJaENDS3Jod3lfUElKS0tIdWg4MWg3Ty1zRDNpQmcwUS1TTWl4RW1lZGppb0I4dTM2UXBpcHZBQk9WNHRPVHNuSGgyXzNldHgxMzdTVlRvbDdGbGJlaXR5NnkwWmRvMUFlVERaa1UtZDVrbUx1?oc=5",
    "at": "2026-12-19",
@@ -3396,6 +3378,20 @@
    "at": "2026-12-29",
    "ok": false,
    "reason": "Phone 'flex 27' already covered in: مراجعة Motorola Razr Flex 27: المواصفات الكاملة والسعر والتقييم الشامل"
+  },
+  {
+   "title": "Honor X6f vs Realme 17 Ultra",
+   "url": "https://www.gsmarena.com/honor_x6f-15189.php||https://www.gsmarena.com/realme_17_ultra_5g-15184.php",
+   "at": "2026-12-29",
+   "ok": false,
+   "reason": "Phone 'realme 17 ultra' already covered in: مراجعة Realme 17 Ultra: السعر والمواصفات الكاملة"
+  },
+  {
+   "title": "vivo iQOO 16r vs Oppo Reno17 F",
+   "url": "https://www.gsmarena.com/vivo_iqoo_16r_5g-15183.php||https://www.gsmarena.com/oppo_reno17_f_5g-15180.php",
+   "at": "2026-12-29",
+   "ok": false,
+   "reason": "Phone 'reno17' already covered in: مقارنة شاملة وحاسمة بين Oppo Reno17 الإصدار F و Oukitel P6 Plus"
   }
  ]
 }
