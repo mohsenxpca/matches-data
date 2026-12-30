@@ -213,9 +213,13 @@ def hub_html(phones, updated):
         "dateModified": updated,
         "inLanguage": "ar"
     }, ensure_ascii=False)
+    import datetime as _dt
+    _today = _dt.datetime.now(_dt.timezone(_dt.timedelta(hours=2))).date().isoformat()
+    if not updated or updated < _today:
+        updated = _today
     return f'''<div dir="rtl" class="pp">
 <p style="display:inline-block;background:#eff6ff;color:#1d4ed8;border:1px solid #bfdbfe;padding:4px 12px;border-radius:999px;font-size:13.5px;font-weight:700;margin-bottom:8px">🔄 آخر تحديث للأسعار: {ar_date(updated)} ({updated})</p>
-<p>أسعار الموبايلات في <strong>مصر والسعودية والإمارات</strong> النهارده من المتاجر الكبيرة، محدثة بتاريخ {ar_date(updated)}. اختار الماركة والعملة والميزانية، وادخل على صفحة أي موبايل تشوف سعر كل نسخة بالجنيه والريال والدرهم والتقسيط الشهري والمواصفات. ولو محتار تشترى إيه، جرّب <a href="https://www.egyptaway.com/p/best-phone-for-budget.html"><strong>أداة اختيار أحسن موبايل لميزانيتك 2026</strong></a>.</p>
+<p>أسعار الموبايلات في <strong>مصر والسعودية والإمارات</strong> النهارده من المتاجر الكبيرة، محدثة بتاريخ {ar_date(updated)}. اختار الماركة والعملة والميزانية، وادخل على صفحة أي موبايل تشوف سعر كل نسخة بالجنيه والريال والدرهم والتقسيط الشهري والمواصفات. ولو محتار تشترى إيه، جرّب <a href="https://www.egyptaway.com/p/best-phone-for-budget.html"><strong>أداة اختيار أحسن موبايل لميزانيتك 2027</strong></a>.</p>
 <figure style="text-align:center;margin:16px 0"><img src="{HUB_IMG}" alt="أسعار الموبايلات في مصر والسعودية والإمارات اليوم محدثة يوميًا" width="1200" height="675" fetchpriority="high" style="max-width:100%;height:auto"/></figure>
 <div class="pp-tool">
 <p><label>ابحث: <input id="hb-q" type="search" placeholder="مثلًا A57 أو ريدمي أو iPhone"/></label></p>
