@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "Affordable Motorola phone with 50MP Sony camera and 120Hz display is on the way",
-   "url": "https://www.gizmochina.com/2026/12/19/affordable-motorola-phone-with-50mp-sony-camera-and-120hz-display-is-on-the-way/",
-   "at": "2026-12-20",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (576 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Deal: the Samsung Galaxy S26 Ultra is under $1,000 again",
    "url": "https://www.gsmarena.com/deal_the_samsung_galaxy_s26_ultra_is_under_1000_again-news-75976.php",
    "at": "2026-12-20",
@@ -3386,6 +3377,13 @@
    "ok": true,
    "kind": "news",
    "brand": "سامسونج"
+  },
+  {
+   "title": "Honor X90 Pro Max",
+   "url": "https://www.gsmarena.com/honor_x90_pro_max-15190.php",
+   "at": "2026-12-30",
+   "ok": false,
+   "reason": "Model code [x90] with variants {'max', 'pro'} already covered in: مقارنة Honor X90 Pro Max ضد Honor X6f: أيهما أفضل للشراء؟"
   }
  ]
 }
