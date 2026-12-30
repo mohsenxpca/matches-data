@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-29 12:31:16",
+  "timestamp": "2026-12-30 11:52:17",
   "dry_run": false,
   "scanned": 657,
-  "repaired": 3,
+  "repaired": 11,
   "fixes": {
-    "broken_links": 0,
+    "broken_links": 10,
     "boilerplate_stripped": 0,
     "widgets_cleaned": 1,
     "sources_named": 0,
@@ -13,7 +13,7 @@
     "disclaimers": 0,
     "internal_links": 0,
     "alt_tags": 0,
-    "labels": 3
+    "labels": 0
   },
   "thin_posts_count": 3,
   "thin_posts": [
@@ -21,7 +21,7 @@
       "id": "7895317190812549207",
       "title": "الفرق بين هاتف هونر x9e وهونر x9d 2027",
       "url": "https://www.review-mobile.com/2026/12/x9e-x9d-2026.html",
-      "words": 521
+      "words": 558
     },
     {
       "id": "1748806171203983532",
@@ -38,28 +38,91 @@
   ],
   "details": [
     {
-      "id": "5389473660437408020",
-      "title": "أيهما أفضل سامسونج أم شاومي في مصر 2026؟ المقارنة الشاملة",
-      "url": "https://www.review-mobile.com/2026/12/2026_01317618106.html",
+      "id": "2701328643624748382",
+      "title": "تسريب صور سامسونج Galaxy Fit4 الجديدة: تصميم ومواصفات متطورة",
+      "url": "https://www.review-mobile.com/2026/12/samsung-galaxy-fit4-leaked-renders-specs.html",
       "fixes": [
-        "Standardized news label ['سامسونج'] -> ['أخبار هواتف']"
+        "Removed misplaced phone price/CTA/poll widgets from news post"
       ]
     },
     {
-      "id": "8727563404406868112",
-      "title": "مراجعة Nothing Phone (4c): التحليل الشامل للمواصفات، السعر، والأداء",
-      "url": "https://www.review-mobile.com/2026/12/nothing-phone-4c-comprehensive-review.html",
+      "id": "2674108935378100260",
+      "title": "تسريبات هواتف iPhone 18 وiPhone Air 2: أبرز التغييرات المتوقعة",
+      "url": "https://www.review-mobile.com/2026/11/iphone-18-air-2-dummy-leaks.html",
       "fixes": [
-        "Standardized review/specs label ['ناثينج'] -> [اخرى]"
+        "Fixed broken link: /2025/01/apple-iphone-16-pro-max-samsung-galaxy.html -> /2024/10/iphone-16-pro-max.html"
       ]
     },
     {
-      "id": "6781412130312207137",
-      "title": "مقارنة شاملة وحاسمة بين Oppo Reno17 الإصدار F و Oukitel P6 Plus",
-      "url": "https://www.review-mobile.com/2026/12/oppo-reno17-f-vs-oukitel-p6.html",
+      "id": "2157514237145566440",
+      "title": "مواصفات سامسونج Galaxy Z Fold Special Edition الرسمية والأسعار",
+      "url": "https://www.review-mobile.com/2026/10/samsung-galaxy-z-fold-special-edition.html",
       "fixes": [
-        "Removed misplaced phone price/CTA/poll widgets from news post",
-        "Standardized news label ['اوبو'] -> ['أخبار هواتف']"
+        "Fixed broken link: /2025/01/apple-iphone-16-pro-max-samsung-galaxy.html -> /2024/10/iphone-16-pro-max.html"
+      ]
+    },
+    {
+      "id": "7551079058110028275",
+      "title": "مقارنة بين Samsung Galaxy S25 Ultra وSamsung Galaxy S24 Ultra",
+      "url": "https://www.review-mobile.com/2025/01/samsung-galaxy-s25-ultra-samsung-galaxy_29.html",
+      "fixes": [
+        "Fixed broken link: /2025/01/apple-iphone-16-pro-max-samsung-galaxy.html -> /2024/10/iphone-16-pro-max.html"
+      ]
+    },
+    {
+      "id": "9143527913479202361",
+      "title": "مقارنة بين Samsung Galaxy S25 وSamsung Galaxy S24",
+      "url": "https://www.review-mobile.com/2025/01/samsung-galaxy-s25-samsung-galaxy-s24.html",
+      "fixes": [
+        "Fixed broken link: /2025/01/apple-iphone-16-pro-max-samsung-galaxy.html -> /2024/10/iphone-16-pro-max.html"
+      ]
+    },
+    {
+      "id": "7709725160799576568",
+      "title": "أقوى وأفضل هواتف يمكنك شراؤها في عام 2025",
+      "url": "https://www.review-mobile.com/2025/01/best-phones-buying-2025.html",
+      "fixes": [
+        "Fixed broken link: /2025/01/apple-iphone-16-pro-max-samsung-galaxy.html -> /2024/10/iphone-16-pro-max.html"
+      ]
+    },
+    {
+      "id": "6430186265937186025",
+      "title": "عائلة iPhone 17 بالكامل ستاتى بشاشات بتحديث عالي",
+      "url": "https://www.review-mobile.com/2025/01/iphone-17-news.html",
+      "fixes": [
+        "Fixed broken link: /2025/01/apple-iphone-16-pro-max-samsung-galaxy.html -> /2024/10/iphone-16-pro-max.html"
+      ]
+    },
+    {
+      "id": "6456235856346012344",
+      "title": "مراجعة iPhone 16 Plus: بطارية 4674mAh والمواصفات والسعر",
+      "url": "https://www.review-mobile.com/2024/10/iphone-16-plus.html",
+      "fixes": [
+        "Fixed broken link: /2025/01/apple-iphone-16-pro-max-samsung-galaxy.html -> /2024/10/iphone-16-pro-max.html"
+      ]
+    },
+    {
+      "id": "4642369746558208163",
+      "title": "أرخص موبايل يدعم NFC في 2027: أفضل هواتف تدعم الدفع اللاتلامسي",
+      "url": "https://www.review-mobile.com/2024/04/mobile-phones-support-nfc.html",
+      "fixes": [
+        "Fixed broken link: /2025/01/apple-iphone-16-pro-max-samsung-galaxy.html -> /2024/10/iphone-16-pro-max.html"
+      ]
+    },
+    {
+      "id": "379202171990963510",
+      "title": "مراجعة هواتف Galaxy A35 و A55 الجديدة - المواصفات والأداء",
+      "url": "https://www.review-mobile.com/2024/03/galaxy-a35-a55.html",
+      "fixes": [
+        "Fixed broken link: /2025/01/apple-iphone-16-pro-max-samsung-galaxy.html -> /2024/10/iphone-16-pro-max.html"
+      ]
+    },
+    {
+      "id": "7322997553484496385",
+      "title": "مراجعة الهاتف الجديد Oppo F25 Pro – الإمكانيات والسعر",
+      "url": "https://www.review-mobile.com/2024/03/Oppo-f25-pro.html",
+      "fixes": [
+        "Fixed broken link: /2025/01/apple-iphone-16-pro-max-samsung-galaxy.html -> /2024/10/iphone-16-pro-max.html"
       ]
     }
   ]
