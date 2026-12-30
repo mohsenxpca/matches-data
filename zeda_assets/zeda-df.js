@@ -8,9 +8,58 @@
   var EF_URL = "/2026/12/efootball-mobile-coins-egypt.html";
   var EF_ICON = "https://wsrv.nl/?url=https%3A%2F%2Fplay-lh.googleusercontent.com%2Fjn-jaGEFUPiu0dBP9O6PjiRk-BCwFFLm0RdeOjLH-qLYjhHJlzNBMgl3Sah24htajj67_fdve-DzGsqmMUx1tqQ%3Ds512&w=160&output=webp&q=78";
   var MH_URL = "/2026/12/monster-hunter-outlanders-coins-egypt.html";
-  var MH_ICON = "https://cdn.jsdelivr.net/gh/mohsenxpca/matches-data@6762fc5e/zeda_assets/mh-clean.webp";
+  var MH_ICON = "https://wsrv.nl/?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fmohsenxpca%2Fmatches-data%406762fc5e%2Fzeda_assets%2Fmh-clean.webp&w=160&h=160&fit=cover&output=webp&q=75";
+
+  function applyPerfFixes(){
+    try{
+      // 1. Add missing <main> landmark
+      var wrap = document.getElementById('zh-wrap');
+      if(wrap && !wrap.getAttribute('role')) wrap.setAttribute('role', 'main');
+
+      // 2. Explicit width/height on header logo (fixes unsized image & CLS)
+      var logo = document.getElementById('Header1_headerimg');
+      if(logo && !logo.getAttribute('width')){
+        logo.setAttribute('width', '333');
+        logo.setAttribute('height', '96');
+        logo.style.height = 'auto';
+        logo.style.maxWidth = '100%';
+      }
+
+      // 3. Fix Marvel Rivals square aspect ratio (160x91 -> 160x160 cover)
+      var mrImg = document.querySelector('#zh .all img[alt="مارفل رايفلز"]');
+      if(mrImg && mrImg.src && mrImg.src.indexOf('fit=cover') < 0){
+        mrImg.src = 'https://wsrv.nl/?url=https%3A%2F%2Fshared.fastly.steamstatic.com%2Fstore_item_assets%2Fsteam%2Fapps%2F2767030%2Fa4cce6a09a71232c7ff8acda67b1f5c622600008%2Fcapsule_616x353.jpg&w=160&h=160&fit=cover&output=webp&q=75';
+      }
+
+      // 4. Neutralize dead HTTP lorempixel.com images (fixes 404 + Mixed Content + HTTPS)
+      [].forEach.call(document.querySelectorAll('img[src*="lorempixel.com"]'), function(im){
+        im.src = 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7';
+      });
+
+      // 5. Fix uncrawlable links (missing href on open-mobile-menu & add-to-cart)
+      var mm = document.querySelector('a.open-mobile-menu');
+      if(mm && !mm.getAttribute('href')){
+        mm.setAttribute('href', '#menu');
+        mm.setAttribute('role', 'button');
+        mm.setAttribute('aria-label', 'القائمة');
+      }
+      [].forEach.call(document.querySelectorAll('a.add-to-cart.in-list:not([href])'), function(el){
+        el.setAttribute('href', '#zh-all');
+        el.setAttribute('role', 'button');
+      });
+
+      // 6. Accessibility: underline links in #zh-seo & increase touch target spacing
+      if(!document.getElementById('zd-ps-fix')){
+        var st = document.createElement('style');
+        st.id = 'zd-ps-fix';
+        st.textContent = '#zh-seo a,#zh-seo p a{text-decoration:underline!important;display:inline-block;padding:5px 4px;line-height:1.6}';
+        (document.head || document.documentElement).appendChild(st);
+      }
+    }catch(e){}
+  }
 
   function apply(){
+    applyPerfFixes();
     var grid = document.querySelector('#zh .all');
     if(!grid) return false;
 

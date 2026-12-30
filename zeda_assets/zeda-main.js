@@ -145,7 +145,7 @@ var ENABLE_FIELD_POST_ZIP_CODE = true;
 // ####################
 var DAY_FORMAT = 'mm/dd/yyyy';
 var SUMMARY_LEN = 150;
-var DEFAULT_THUMBNAIL = 'http://lorempixel.com/300/500/';
+var DEFAULT_THUMBNAIL = 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7';
 var AJAX_LOADING_IMAGE = 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7jAeSJkd_2KFtQhSMhkP8TLosThViMkK_uuazMv3eas45OLJkSUu_AwSqw2z5IGl_J4BMrZOUd4rUmBQGqAKPi1JRC159MG3aGfplyZwU1Aqni5NqF-XV9-pK2JPxfMkwJ2NxTD67dLI/s1600/ajax-loader.gif';
 var NUMBER_ITEMS_FOR_COLLECTION = 3;
 var CART_CACHE_DURATION = 7; // days
