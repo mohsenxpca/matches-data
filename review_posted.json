@@ -1,34 +1,6 @@
 {
  "done": [
   {
-   "title": "New budget 5G phone launches with 120 Hz display, 5,000 mAh battery, side fingerprint scanner - Notebookcheck",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZllPYjFtMC1vbDN6WG5paDg2bnZ1b2FIdW5BdXlieWphVUl6TkJ2STdWSVN4LWVHUVN1VERWcWVRaE5iV2FJdktDU3hvQ25WVGhkNVhWT25FVG4yRktNaFk5NEdZVkJMVzh5S0dfN2l0UVkyTi1CVk5oRnBMdkVwRER6VXFabm9ObDhBcF9LdHR6SXExRVVKVjN0N2ZydkpiNDdPZXowWXc4Ujhwem9uWFMtYXY5eTE3bXFCTHQ0dXJDdFp6Uzl4emcwYkd5QV9tMUE?oc=5",
-   "at": "2026-12-21",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (498 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "OnePlus’s next global phone may be a familiar face with one notable compromise - Notebookcheck",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVDltYkdKdURXbExyRXZCRTlYWEVOYlI0aXRSUkFVRG5BcXE1MllSWWZ6aHlZRTMtcGVpdi0tckxyWE1HWkZNeGE0azg5eF9VX2g2bG5XX2tsXzZ5U0hKSDN2LW96NXk2MTBhenNZcDRQMnJ2YjVEQlhFeDNYaXhBRktmd1NJaURBQjkwaFBHTmdvakZ6QlMwSjFRdkxDcDBfZjhHY0NVMVo0QWF4WWdSSExaeE92QWRsWW5zV01HdWc?oc=5",
-   "at": "2026-12-21",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (441 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
-    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
-   ]
-  },
-  {
-   "title": "New flagship tipped for 12,000 mAh battery, 100 W charging and 8.8 mm chassis - Notebookcheck",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT1hEQ2tWcFRmQXNHYm82VDJURHNnQ29LWlBiV3lsbUw4R3k0QS04NVdobDRLSGdCc0pDeEJQS1FSUEtLaWlzWHhxZi1lazBuZmFBdF9YQ25rSnlVUHg5X24tTFhfV01BRlpZaFROa250NHJpaDFsb2NzZkhUNzhfYXllTVJOSVExT3RkVnpWaVE5RFZ0WWtvTW1SVlRJM2hmNWlSWk0zSjFrSWhNcXREalgydkt1VVJZZklXcWtn?oc=5",
-   "at": "2026-12-21",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (588 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Honor Magic8 Pro",
    "url": "https://www.gsmarena.com/honor_magic8_pro-14231.php",
    "at": "2026-12-21",
@@ -3393,6 +3365,30 @@
    "reason": [
     "طول المقال قصير (427 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
+  },
+  {
+   "title": "Honor Play 90 Pro debuts with Snapdragon 4 Gen 4, 8,300mAh battery & 45W charging",
+   "url": "https://www.gizmochina.com/2026/12/30/honor-play-90-pro-launched-specs-price/",
+   "at": "2026-12-31",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (625 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "الموضوع مكرر مع مقال حديث منشور (أمبير, ببطارية, مللي): فيفو تعلن عن هاتف Y700 Pro Max ببطارية عملاقة 12300 مللي أمبير"
+   ]
+  },
+  {
+   "title": "Oppo Reno17 and Reno17c India launch date confirmed, with 50MP telephoto cameras",
+   "url": "https://www.gizmochina.com/2026/12/30/oppo-reno17-and-reno17c-india-launch-date-confirmed-with-50mp-telephoto-cameras/",
+   "at": "2026-12-31",
+   "ok": false,
+   "reason": "Phone 'reno17' already covered in: مقارنة شاملة وحاسمة بين Oppo Reno17 الإصدار F و Oukitel P6 Plus"
+  },
+  {
+   "title": "Google admits defeat and kills off a major Pixel 10 and Pixel 11 feature - PhoneArena",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91LVVjRmwxeTJodWFQYjBzc2ZjcVJ4YWtlRmZHdzljUWVyeDJ6aTFUbnR4ZF9hTVE3dS1FcHYyc1RaeWw3QWM5bzJfTF9iOC1la1VOT2Y2NHRDN3RRMVdubndNVVhBWENqd19BNXFlblVydnNCcnU1QXZ1cHc?oc=5",
+   "at": "2026-12-31",
+   "ok": false,
+   "reason": "Phone 'pixel 11' already covered in: أفضل أغطية حماية لهواتف Pixel 11: تجربة عملية مع خيارات Bellroy"
   }
  ]
 }
