@@ -1,24 +1,6 @@
 {
  "done": [
   {
-   "title": "Here's a quick look at the new Oppo Reno17",
-   "url": "https://www.gsmarena.com/heres_a_quick_look_at_the_new_oppo_reno17-news-75997.php",
-   "at": "2026-12-22",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (673 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Deal: Samsung Galaxy Z Fold8 is £460 off and you can get £200 cashback from Samsung UK",
-   "url": "https://www.gsmarena.com/deal_the_samsung_galaxy_z_fold8_is_460_off_and_you_can_get_200_cashback_from_samsung_uk-news-75973.php",
-   "at": "2026-12-22",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (511 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Some Samsung Galaxy phones are randomly playing music, and users can’t figure out why",
    "url": "https://www.androidauthority.com/samsung-galaxy-random-music-playback-3748863/",
    "at": "2026-12-22",
@@ -3403,6 +3385,22 @@
    "reason": [
     "طول المقال قصير (324 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
     "الموضوع مكرر مع مقال حديث منشور (تستعد, لإطلاق, موتورولا): موتورولا تستعد لإطلاق Moto AI Pin: كاميرا ذكية بخصوصية معززة"
+   ]
+  },
+  {
+   "title": "Galaxy Fit4 tipped for January 21 launch with larger display, bigger battery",
+   "url": "https://www.gizmochina.com/2026/12/31/galaxy-fit4-tipped-for-january-21-launch-with-larger-display-bigger-battery/",
+   "at": "2027-01-01",
+   "ok": false,
+   "reason": "Phone 'fit4' already covered in: تسريب صور سامسونج Galaxy Fit4 الجديدة: تصميم ومواصفات متطورة"
+  },
+  {
+   "title": "Huawei confirms 12,100 mAh battery for budget phone ahead of launch - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOakFDTEc1TzV3MTBBdEtmMFBzcklhTDhLdzdTTXpzbmczLWltVmR1c0N6LXFydzVMakxsNWk5MllhQ3NhMFJPUUZ0cVZhbTF3aVFBdGRlSVE2c3NwY2xDR3VtcW5XOFoxT01XWlBRU3d5QWdTQmhpX1FwcjJSY1VEV3pMZDF2Y0ZsdGdMcmRURGNWNTlxLVVYTEJFa0k1Tk1Qbkx2cXFCVVZLSW1zRTdnQlFB?oc=5",
+   "at": "2027-01-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (497 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
