@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "Anbernic launches RG 47G1 vertical gaming handheld with Snapdragon G1 Gen 2 & 120Hz display",
-   "url": "https://www.gizmochina.com/2026/12/21/anbernic-rg-47g1-vertical-gaming-handheld-launched-specs-price/",
-   "at": "2026-12-21",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (745 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Motorola Moto G15 Power - GSMArena.com",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5COGNXV29seEhZUjF2ck80RFZ5b0F6UGdwNXk4bXFqMlhEOWNMcHJHLWVzT3VDYWRlNmhuU2g3RjBqZHlMbVh0ZHNFV3g1cldNLS03ZG5mUi1HNXA0Z1lDTEFXVkh4MFNIYVN3Zy1haFVXQm1VQ3c?oc=5",
    "at": "2026-12-21",
@@ -3393,6 +3384,13 @@
    "ok": true,
    "kind": "news",
    "brand": "بيكسل"
+  },
+  {
+   "title": "Honor Magic8 Pro",
+   "url": "https://www.gsmarena.com/honor_magic8_pro-14231.php",
+   "at": "2026-12-31",
+   "ok": false,
+   "reason": "Model code [magic8] with variants {'pro'} already covered in: مراجعة HONOR Magic8 Pro: تليفوتو 200 ميجابكسل وبطارية 7100 مللي أمبير وSnapdragon 8 Elite Gen 5"
   }
  ]
 }
