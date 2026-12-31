@@ -1,180 +1,6 @@
 {
  "done": [
   {
-   "title": "Motorola Moto G15 Power - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5COGNXV29seEhZUjF2ck80RFZ5b0F6UGdwNXk4bXFqMlhEOWNMcHJHLWVzT3VDYWRlNmhuU2g3RjBqZHlMbVh0ZHNFV3g1cldNLS03ZG5mUi1HNXA0Z1lDTEFXVkh4MFNIYVN3Zy1haFVXQm1VQ3c?oc=5",
-   "at": "2026-12-21",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (483 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Your next phone could get caught in another 20% to 30% chip price hike",
-   "url": "https://www.gizmochina.com/2026/12/21/your-next-phone-could-get-caught-in-another-20-to-30-chip-price-hike/",
-   "at": "2026-12-21",
-   "ok": false,
-   "reason": "Same live topic cluster 'اخرى:price_hike': هل ستدفع أكثر؟ هواتف 2027 ستكون أغلى بنسبة 30% والسبب مفاجئ"
-  },
-  {
-   "title": "Motorola Razr Flex 27 looks stunning in new hands-on video ahead of CES launch",
-   "url": "https://www.androidauthority.com/motorola-razr-flex-27-hands-on-video-leak-3748510/",
-   "at": "2026-12-21",
-   "ok": false,
-   "reason": "Phone 'flex 27' already covered in: مراجعة Motorola Razr Flex 27: المواصفات الكاملة والسعر والتقييم الشامل"
-  },
-  {
-   "title": "More core specs of upcoming mid-range phone with 10,080mAh battery surface in new leak - Notebookcheck",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMlFUbTBmOFZ4bzhLd2wtd1RKVU1jMEs0LWY5MUtiX21XQS1OSDl5eGJJTm1KM0V5OXM0OElrejVWTkw0TXdrX3lLMGZnM19yR1ZBdkhNLTd3MGRIS1RIcnB5MTVpV1dwRXRjVlB6d3U4Q3VOWF9uSnVBcDRMWlk1aDkwN0JkUkhMQzBPUUI1T29GZjZSdkVreXBNSXhMbGVGLWNoelo1NmlVbVlRcDhOR0NKYnZKbEdYd1FmWGlaMmFLUXhHTUROUnlZRQ?oc=5",
-   "at": "2026-12-21",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (593 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "إطلاق هاتف Crosscall Core-X7 المتين بمواصفات صناعية قوية",
-   "cand_title": "Durable 6.1-inch Android smartphone arrives with 8-core CPU, microSD support, and 8 GB RAM - Notebookcheck",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZkYwMS1RQjdmM1dScDFyeU9tcGVRZm5vSXJkX05BenUxVjMyMU5COGp5cjI4dk9KZXB3ZXdmUGZfZ2hFVXRXeERZNHlYNGRYaVhQMk42LTRoaWJQaGtLY3BUMWdOSjZrWmxRR2RUQ1NhM0F3QmtabHRSVE9ieS1yZmt0NTdXYXA4d1NOREJQUjFPREo2T3AwUlBUVE5PSExHeFNOeDdkcG5rLWx3UWtEUTdHaHZSWnp2dVZ2Q0YyS0JFa1J5aVBneHVGNERQQQ?oc=5",
-   "raw_photo": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/crosscall_core_x7_smartphone_launch.jpg",
-   "post_url": "https://www.review-mobile.com/2026/12/crosscall-core-x7-rugged-smartphone.html",
-   "at": "2026-12-21T07:43:24+02:00",
-   "ok": true,
-   "kind": "news",
-   "brand": "اخرى"
-  },
-  {
-   "title": "Hotwav X100 SE",
-   "url": "https://www.gsmarena.com/hotwav_x100_se-15135.php",
-   "at": "2026-12-21",
-   "ok": false,
-   "reason": "Model code [x100] with variants set() already covered in: مراجعة Hotwav X100 Mecha: هل يستحق الاقتناء؟"
-  },
-  {
-   "title": "Honor Play11m vs OnePlus Turbo 7",
-   "url": "https://www.gsmarena.com/honor_play11m_5g-15154.php||https://www.gsmarena.com/oneplus_turbo_7_5g-15141.php",
-   "at": "2026-12-21",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (715 كلمة، والمطلوب 900+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Honor Play11m vs OnePlus Turbo 7 Pro",
-   "url": "https://www.gsmarena.com/honor_play11m_5g-15154.php||https://www.gsmarena.com/oneplus_turbo_7_pro_5g-15140.php",
-   "at": "2026-12-21",
-   "ok": false,
-   "reason": "Phone 'turbo 7 pro' already covered in: مقارنة OnePlus Turbo 7 Pro ضد vivo S70: معركة عمالقة الأداء والشاشات"
-  },
-  {
-   "title": "Honor Play11m",
-   "url": "https://www.gsmarena.com/honor_play11m_5g-15154.php",
-   "at": "2026-12-21",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (725 كلمة، والمطلوب 900+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "ZTE nubia Z90 vs vivo S70",
-   "url": "https://www.gsmarena.com/zte_nubia_z90_5g-15146.php||https://www.gsmarena.com/vivo_s70_5g-15119.php",
-   "at": "2026-12-21",
-   "ok": false,
-   "reason": "Phone 'z90' already covered in: مراجعة ZTE nubia Z90: وحش الأداء المدعوم بالذكاء الاصطناعي"
-  },
-  {
-   "title": "مراجعة Hotwav A56: هل يقدم قيمة حقيقية أم مجرد تصميم مقتبس؟",
-   "cand_title": "Hotwav A56",
-   "url": "https://www.gsmarena.com/hotwav_a56-15137.php",
-   "raw_photo": "https://fdn2.gsmarena.com/vv/pics/hotwav/hotwav-a56-1.jpg",
-   "post_url": "https://www.review-mobile.com/2026/12/hotwav-a56-review-specs-price.html",
-   "at": "2026-12-21T18:24:09+02:00",
-   "ok": true,
-   "kind": "review",
-   "brand": "اخرى"
-  },
-  {
-   "title": "Alleged Nothing Phone (5a) Lite listing reveals several downgrades including just 4GB RAM and HD+ display",
-   "url": "https://www.gizmochina.com/2026/12/21/alleged-nothing-phone-5a-lite-listing-reveals-several-downgrades-including-just-4gb-ram-and-hd-display/",
-   "at": "2026-12-22",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (543 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "REDMI Note 18 Pro series introduces real-time gait analysis to warn of potential falls",
-   "url": "https://www.gizmochina.com/2026/12/21/redmi-note-18-pro-series-introduces-real-time-gait-analysis-to-warn-of-potential-falls/",
-   "at": "2026-12-22",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (556 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Xiaomi 18 Pro and Xiaomi 18 Pro Max are now available in the UK",
-   "url": "https://www.gsmarena.com/xiaomi_18_pro_and_xiaomi_18_pro_max_are_now_available_in_the_uk-news-76013.php",
-   "at": "2026-12-22",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (507 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
-    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
-   ]
-  },
-  {
-   "title": "A new Moto G landed in Geekbench with a surprising chipset",
-   "url": "https://www.gsmarena.com/a_new_moto_g_landed_in_geekbench_with_a_surprising_chipset-news-76007.php",
-   "at": "2026-12-22",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (465 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Here's when you can buy the Huawei Mate X8 with the teleconverter kit",
-   "url": "https://www.gsmarena.com/heres_when_you_can_buy_the_huawei_mate_x8_teleconverter_kit-news-76008.php",
-   "at": "2026-12-22",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (488 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Honor shows off the X90 Pro Max’s colors while a live image leaks",
-   "url": "https://www.gsmarena.com/honor_shows_off_the_x90_pro_maxs_colors_while_a_live_image_leaks-news-76006.php",
-   "at": "2026-12-22",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (511 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Motorola's wide foldable surfaces in hands-on and unboxing videos",
-   "url": "https://www.gsmarena.com/motorolas_wide_foldable_surfaces_in_handson_and_unboxing_videos-news-76005.php",
-   "at": "2026-12-22",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (524 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
-    "العنوان مكرر أو قريب جداً من مقال منشور: تسريب صور حية لهاتف موتورولا القابل للطي الجديد"
-   ]
-  },
-  {
-   "title": "Nothing Phone (5a) Lite emerges in listing",
-   "url": "https://www.gsmarena.com/nothing_phone_5a_lite_emerges_in_listing-news-75999.php",
-   "at": "2026-12-22",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (437 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Honor Play11m goes official with a Snapdragon 4 Gen 4 chipset and 7,500mAh battery",
-   "url": "https://www.gsmarena.com/honor_play11m_goes_official_with_a_snapdragon_4_gen_4_chipset_and_7500mah_battery-news-75998.php",
-   "at": "2026-12-22",
-   "ok": false,
-   "reason": "out_of_phone_scope"
-  },
-  {
    "title": "Here's a quick look at the new Oppo Reno17",
    "url": "https://www.gsmarena.com/heres_a_quick_look_at_the_new_oppo_reno17-news-75997.php",
    "at": "2026-12-22",
@@ -3391,6 +3217,193 @@
    "at": "2026-12-31",
    "ok": false,
    "reason": "Model code [magic8] with variants {'pro'} already covered in: مراجعة HONOR Magic8 Pro: تليفوتو 200 ميجابكسل وبطارية 7100 مللي أمبير وSnapdragon 8 Elite Gen 5"
+  },
+  {
+   "title": "Xiaomi 18 Pro vs Xiaomi 18 Pro Max: What Do You Actually Gain by Going Bigger?",
+   "url": "https://www.gizmochina.com/2026/12/31/xiaomi-18-pro-vs-xiaomi-18-pro-max/",
+   "at": "2027-01-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (667 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Vivo T6 Lite 5G is launching next week and here are its first details",
+   "url": "https://www.gizmochina.com/2026/12/31/vivo-t6-lite-5g-january-5-launch-specifications/",
+   "at": "2027-01-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (594 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "الموضوع مكرر مع مقال حديث منشور (ببطارية, تعلن, فيفو): فيفو تعلن عن هاتف Y700 Pro Max ببطارية عملاقة 12300 مللي أمبير"
+   ]
+  },
+  {
+   "title": "Huawei Nova 17 Super Edition official teaser reveals 12,100mAh battery and design",
+   "url": "https://www.gizmochina.com/2026/12/31/huawei-nova-17-super-edition-12100mah-battery-design/",
+   "at": "2027-01-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (545 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Oppo A7c launches with a 6.75-inch 120Hz display and 7,000mAh battery",
+   "url": "https://www.gizmochina.com/2026/12/31/oppo-a7c-launch-specs/",
+   "at": "2027-01-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (544 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "HMD G55 Pro shows up with iPhone-Air like design, 7,000mAh battery",
+   "url": "https://www.gizmochina.com/2026/12/31/hmd-g55-pro-shows-up-with-iphone-air-like-design-7000mah-battery/",
+   "at": "2027-01-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (580 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "الموضوع مكرر مع مقال حديث منشور (أمبير, ببطارية, مللي): فيفو تعلن عن هاتف Y700 Pro Max ببطارية عملاقة 12300 مللي أمبير"
+   ]
+  },
+  {
+   "title": "Xiaomi announces Wireless Lavalier Microphone with three noise reduction levels",
+   "url": "https://www.gizmochina.com/2026/12/31/xiaomi-announces-wireless-lavalier-microphone-with-three-noise-reduction-levels/",
+   "at": "2027-01-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (506 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "2026 Winners and losers: Motorola",
+   "url": "https://www.gsmarena.com/2026_winners_and_losers_motorola-news-75930.php",
+   "at": "2027-01-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (492 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
+   ]
+  },
+  {
+   "title": "Honor's first wide foldable will debut at MWC 2027 with ARRI imaging",
+   "url": "https://www.gsmarena.com/honors_first_wide_foldable_will_debut_at_mwc_2027_with_arri_imaging-news-76132.php",
+   "at": "2027-01-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (555 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Honor Play 90 Pro makes a silent debut with an 8,300 mAh battery",
+   "url": "https://www.gsmarena.com/honor_play_90_pro_makes_a_silent_debut_with_an_8300_mah_battery-news-76129.php",
+   "at": "2027-01-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (290 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "الموضوع مكرر مع مقال حديث منشور (honor, ببطارية, هونر): هونر تؤكد رسمياً تطوير هاتف Honor Power3 ببطارية ضخمة"
+   ]
+  },
+  {
+   "title": "vivo T6 Lite’s launch date and key specs revealed",
+   "url": "https://www.gsmarena.com/vivo_t6_lites_launch_date_and_key_specs_revealed-news-76128.php",
+   "at": "2027-01-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (568 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Motorola Razr 27 images leak",
+   "url": "https://www.gsmarena.com/blurry_low_quality_images_of_the_motorola_razr_27_leak-news-76126.php",
+   "at": "2027-01-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (525 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Huawei nova 17 SE to pack a 12,100 mAh battery, design revealed",
+   "url": "https://www.gsmarena.com/huawei_nova_17_se_to_pack_a_12100_mah_battery_design_revealed-news-76127.php",
+   "at": "2027-01-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (567 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "الموضوع مكرر مع مقال حديث منشور (أمبير, ببطارية, مللي): فيفو تعلن عن هاتف Y700 Pro Max ببطارية عملاقة 12300 مللي أمبير"
+   ]
+  },
+  {
+   "title": "Honor's first wide foldable will debut at MWC 2027 with ARRI imaging - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNWJwWmt0aURRUkpsVzliV0t4ZFFVdnFOMFNOSXZNSzZwNktzLV9sREFVRlp6VThCc0hwVHloNkFqWGpsOGttTk50YndYVm1zZHlKcjlQWmlEeXBVd3JjOTRTT1FVZk95WnljV0pGM1d0ZmQ3LTRVc2ZJX2VmaGNzb0pzS2I1eHl5NktDdmZGaFUyVmRBRkQzdVY4MVUyS1lwM2d2WHpVM0JLRm_SAacBQVVfeXFMUElQVWo5VW0xQnRTb1hnQU1VdV92bWhTRm5XOS1ZVWVSaEdDZ2sydy05Um5uZ2lTU1lPWURadmNRZ1YzZnNLM1BJZHBXT1FIU2RoNWI3d2o1WVlRamtHcVEwYlY5N0RKeUo2SG9wcnVrdVdfSkxqTEFXZUcwZnVXSHlYVE5vblZiRW5sUk9lV25UcVdPSFRCeVBWRmpFMXcxNW9zYjhVTFU?oc=5",
+   "at": "2027-01-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (435 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "2026 Winners and losers: Motorola - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBxbURiTmdvQnhaR3FucGJiMUNaQXhDRXlrWkU3a2g1RTFRSXRmS3pCdmNGcWdvUFI3ODEyb1RNcnp3ZnFOZFhzX0E3ajZUbk1NRGlJQ1VQYngtTjFWMlRwWUQ0UHZZeXRKTVB4YUZjOGRaZ2FJMmhzMFdSN0_SAXhBVV95cUxQaWZ4ZWJuT3huRm9sQ3M0cGVwVkhpVW5iMzFXWlQ0WkxSNC1hQjB0eTAyY3pBQ2xBVVUyd0ZhblNCVU5NZ3lyUlJKb0VGQlpWQnJma3prWjZReWdMeS1DYXBVcEx2ZFA4LUhoa3k1WGh2SzFMckowbzg?oc=5",
+   "at": "2027-01-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (331 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Motorola Razr 27 images leak - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQY1NCbVczSmNrMnBTbWY2TDNDTmJfS1JlTWN3ZHVQYzl1YU9hajFaRzZGWUhqSmo2aWwycDJEemVyeW9PeTVCWFhiN1U3Z1lrQWZaSmJReFlPV0NvSjZHVU5CYVRnaGVsV3hqZ21oaFg1d2p6MWlUYnp6Nm8yVmlQcXdDekxNbGRBRmxnQlBJWGVVaEF5VDJIU2VB0gGWAUFVX3lxTE96d2hRT3BMeHd6NFBtUzU4QUlGelFJc0Z3eEhJVFlibW5KYUo4MXFlSG5WZXZyQmlLRm5OZ2dlNkJYeG9ocW5fc09XTVExbGVHVHUzRk15ZGRBNWJDTmN4VnVkSmhpVUJVYmRHWUJwVEZ4Rjd4ZFBnd29PaDJOZEQ2NFlmWWVHSlZ1T1YzVXhnRjdLS0FOUQ?oc=5",
+   "at": "2027-01-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (345 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "العنوان مكرر أو قريب جداً من مقال منشور: تسريب صور حية لهاتف موتورولا القابل للطي الجديد"
+   ]
+  },
+  {
+   "title": "Huawei nova 17 SE to pack a 12,100 mAh battery, design revealed - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbnJSc2RMRk5hQVBISEFsejZDb25xTDgzQUtYM1QtQnBzSzdlcnJRY0FhZWhhZzhURjllVkMySElMZmMzd25qUXJrWlk2R0pnNWh6eF9DVl9YcWItOEJmemtkbzNKRWFFVWtqT2k1WjgzZGs2aUV6RWdRWFhDX1F5bnNIdUlNV3cyX1hBM054SE85WlFlakdvU1UwVXVjRFVqRF9v0gGfAUFVX3lxTFBCQ1ZoY1l1a2dQWWdTMmFaUFhXdlNnb3VsRUNnWmtzMHF3V0lWUzBLZDBBWDJaaHVFSkJNeklaWm1fZExUcDkwRXlBY2pCUGJfc1VKc2tZRkJIcGo4dnc1bnlta29yZk9ybXdyY00tempJRGJaQlh6aFJVcVVsWW5aSDVfeUVza3RfS1dLYUR6MHRtQzFJdk9kblM2a2lSZw?oc=5",
+   "at": "2027-01-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (443 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Honor Play 90 Pro makes a silent debut with an 8,300 mAh battery - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRHowNk1vdW01NUdRQmFNRUxWNjNiRE4ycDhBU3NkMnEzVHZTbkYwRTdmRHhwbFZHazFHRXZIbEstTFgyZ1h6RnFrT2hUbU9jcGhpcWs5Q2ptWmxpRFpMR1VtMmhiTEJlVklvTFQzOEVIR3VOQkNubVhwMExKc2ppNi1DdnMtVk9sVXZLblVDMlZtZGdJUUk4aXZBcERuUHMtODZwYy1n0gGiAUFVX3lxTE5seWNLRGdMT1paUFd5ZWN0V0hySlZnSGVXZGlfcy0xb3h6emV6NjRNRnIzTFptblZrTDd6TV96el9fa1NSOHg4T05Ib1M5elZQdXhZQVFSdTdoSmx4TEIxOGg5eUk3Sk1Xd3NlWGVudmwyNm95emZ4NDNzOWZkNmhLTUI5SzFHeEkxZXZZS2lDcnBXYlpDZW1lWXBLTmhXbjlPQQ?oc=5",
+   "at": "2027-01-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (428 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "الموضوع مكرر مع مقال حديث منشور (أمبير, ببطارية, مللي): فيفو تعلن عن هاتف Y700 Pro Max ببطارية عملاقة 12300 مللي أمبير"
+   ]
+  },
+  {
+   "title": "New smartphone with a 13,500mAh battery earns a Guinness World Record before launch - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZ0VLZW04RjNCVVdxcXZ2WmlMb01CWXdqR1hMcm5rYVE4T0IxdW9SemFKMVk4UjcyTXFFTFdWdUQyMVJFQjdYS3czQXNwaXFIMENDd2ZmTjB3eTR4TWF3VkVKUmEtTXhsLTlfQ184WUk2Uk1CdkFmOGRBakJqNU93X0tyWU12Zi1rT0xHNmVnbUFMZTBzUV9HZFVpWktEaXNBWjI5Tk1WajVWMXBRVXFOd2JocDFJeHZEVm85bHRtc080S21pbWk0?oc=5",
+   "at": "2027-01-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (584 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "الموضوع مكرر مع مقال حديث منشور (أمبير, ببطارية, مللي): فيفو تعلن عن هاتف Y700 Pro Max ببطارية عملاقة 12300 مللي أمبير"
+   ]
+  },
+  {
+   "title": "HMD's affordable 7,000 mAh smartphone surfaces with 120 Hz display and 48 MP camera - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNR3E0dHh5azZGazNPUnNEbUtOZ25WSkxiMnQtdWZnV0hVZ3FxQVM4SmNjeE9CT3d1Y0JaQkcyVVBMaWlyRHI2cGVUTE5fVy1WalRsbU5jRnhBak80UEswaVgtTDAtOGNQVlZjSEhEb3pTWGFwU2hqSHozR2dmTUZ2WXNCZUM5bUhTSjkzeXVNNnByZU1INTNWQ0NOSmY1WTNwbEtaam1GOFNTNWs5eVc1alYwSlNxOWlaUGRPQUttYS04NWl5OFZZ?oc=5",
+   "at": "2027-01-01",
+   "ok": false,
+   "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "Motorola ‘Razr 27’ is a series reboot launching next week, leak reveals [Gallery] - 9to5Google",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9vWFozSWNqTWVVUzN0N2gtNnVCc25GZ2U1YnJFNm5nUFFyaHBTS3FXSUhOZEE1Qkgwb3YyekhEZmhhcnVBS0hxLWIzamhDV2VpZVE4RWV1Q1BJRDVDTFQxSlA1d0J1NTVrNWJ5Q2k3b1RBMXAtalRkTThn?oc=5",
+   "at": "2027-01-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (324 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "الموضوع مكرر مع مقال حديث منشور (تستعد, لإطلاق, موتورولا): موتورولا تستعد لإطلاق Moto AI Pin: كاميرا ذكية بخصوصية معززة"
+   ]
   }
  ]
 }
