@@ -1,22 +1,6 @@
 {
  "done": [
   {
-   "title": "Honor Magic8 Pro",
-   "url": "https://www.gsmarena.com/honor_magic8_pro-14231.php",
-   "at": "2026-12-21",
-   "ok": false,
-   "reason": "Model code [magic8] with variants {'pro'} already covered in: مراجعة HONOR Magic8 Pro: تليفوتو 200 ميجابكسل وبطارية 7100 مللي أمبير وSnapdragon 8 Elite Gen 5"
-  },
-  {
-   "title": "Samsung firmware updates, December 20, 2026: Galaxy S26, Galaxy Z Flip 8, and more",
-   "url": "https://www.sammobile.com/news/samsung-firmware-updates-december-20-2026/",
-   "at": "2026-12-21",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (447 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Anbernic launches RG 47G1 vertical gaming handheld with Snapdragon G1 Gen 2 & 120Hz display",
    "url": "https://www.gizmochina.com/2026/12/21/anbernic-rg-47g1-vertical-gaming-handheld-launched-specs-price/",
    "at": "2026-12-21",
@@ -3389,6 +3373,26 @@
    "at": "2026-12-31",
    "ok": false,
    "reason": "Phone 'pixel 11' already covered in: أفضل أغطية حماية لهواتف Pixel 11: تجربة عملية مع خيارات Bellroy"
+  },
+  {
+   "title": "The Honor 800 and Honor Magic V7 leak, and both are looking nice and wide - 9to5Google",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaG92WEVORjVFTXBtZDZwVURJZmw2V3Joenp2cFl6YWNkeXREWjQ0YXNsRUd0WEVxVzF2TGxyS205ZFFiYldPZUNBam1zY3RSYWJCNm8yd2J5ZFVWYnl5ZXFWR09YS1FxMXo4SmViQ2JhRk9ONzBOR2paQlIwa2J5XzV2RUd3RzYzX2xvNjYxN0cwUjVXNzhOQ092cXMyYW9ZTUtQNk1veE0wa1U?oc=5",
+   "at": "2026-12-31",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (389 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "جوجل تنهي دعم ميزة Camera Coach في هواتف Pixel 10 وPixel 11",
+   "cand_title": "Google removing ‘Camera Coach’ from the Pixel 10 and 11 Camera - 9to5Google",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BQWJnUEs4eV9UYmNxdGNDVk9OMkFJYVVHd21ZcDhIN0hyTGpucHhTV3o5RzVRNE5nQ3A0NmZYMmliRFVoREtBZTgxM2V2eGp3UjY0b2NuenNRSXdXaG9FQXBtX2RWT010aWRv?oc=5",
+   "raw_photo": "https://9to5google.com/wp-content/uploads/sites/4/2025/08/Pixel-10-Camera-Coach-UI.jpg?quality=82&strip=all&resize=1200,628",
+   "post_url": "https://www.review-mobile.com/2026/12/google-removes-camera-coach-pixel-10.html",
+   "at": "2026-12-31T04:39:31+02:00",
+   "ok": true,
+   "kind": "news",
+   "brand": "بيكسل"
   }
  ]
 }
