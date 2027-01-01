@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "Global launch window leaks for new premium wide foldable with \"record-breaking\" battery - Notebookcheck",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONThmY3ZmWTJLNDNmRlNYNUNMYUM5RW5aOXRrLWpQVmp1dllUdHN4S2lVNl9kdHBwbThtVzlXQnFTX1h6T2pWa0dXbmxid3ljZVg4MXB0WURjR0dYNlM3elA3dXcxTVFnZXp4M0d5X1g1ODRRTTVhZjlyUFBDeG15YW9HejhUMktzYWczMW5tLXFHb0k3UUk0ZExnZ3hyWVk5MXFSVDlSSTJqbnJod1RIX0ZfVGVHMHlfSWVPYkFLMThXN20zU1luU2xB?oc=5",
-   "at": "2026-12-22",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (506 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Xiaomi Poco X8 Pro Max",
    "url": "https://www.gsmarena.com/xiaomi_poco_x8_pro_max-14507.php",
    "at": "2026-12-22",
@@ -3399,6 +3390,15 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (392 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Honor confirms its first wide foldable for MWC 2027",
+   "url": "https://www.gizmochina.com/2027/01/01/honor-confirms-first-wide-foldable-mwc-2027/",
+   "at": "2027-01-01",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (570 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
