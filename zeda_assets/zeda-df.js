@@ -159,6 +159,29 @@
       grid.appendChild(ia);
     }
 
+    var NEW_GIFT_CARDS = [{"url": "/2027/01/spotify-premium-gift-card-egypt.html", "name": "سبوتيفاي بريميوم", "q": "سبوتيفاي بريميوم موسيقى spotify premium اشتراك", "icon": "https://wsrv.nl/?url=https%3A%2F%2Fimages.g2a.com%2F1024x576%2F1x1x1%2Fspotify-premium-individual-4-months-spotify-account-global-i10000036327011%2F590e065bae653a65930c36ea&w=160&h=160&fit=cover&output=webp&q=78", "seo": "اشتراك سبوتيفاي بريميوم 4 شهور (Spotify Premium) في مصر"}, {"url": "/2027/01/ea-play-gift-card-egypt.html", "name": "إي إيه بلاي", "q": "إي إيه بلاي ea play xbox اشتراك", "icon": "https://wsrv.nl/?url=https%3A%2F%2Fimages.g2a.com%2F1024x576%2F1x1x1%2Fea-play-1-month-xbox-live-key-global-i10000006136002%2Fc25c1afe16e94231b0b56b2d&w=160&h=160&fit=cover&output=webp&q=78", "seo": "اشتراك إي إيه بلاي شهر لإكس بوكس (EA Play) في مصر"}, {"url": "/2027/01/minecraft-pc-gift-card-egypt.html", "name": "ماين كرافت PC", "q": "ماين كرافت minecraft pc java bedrock كود", "icon": "https://wsrv.nl/?url=https%3A%2F%2Fimages.g2a.com%2F1024x576%2F1x1x1%2Fminecraft-java-bedrock-edition-pc-microsoft-store-key-global-i10000326476001%2F810bf8b844784c2d95489aba&w=160&h=160&fit=cover&output=webp&q=78", "seo": "شراء كود ماين كرافت PC (Java & Bedrock) في مصر | استلام فوري"}, {"url": "/2027/01/discord-nitro-gift-card-egypt.html", "name": "ديسكورد نيترو", "q": "ديسكورد نيترو discord nitro اشتراك", "icon": "https://wsrv.nl/?url=https%3A%2F%2Fimages.g2a.com%2F1024x576%2F1x1x1%2Fdiscord-nitro-standard-1-month-discord-key-global-i10000326308001%2Ff8ad240ec4b64dddbc8c9cc3&w=160&h=160&fit=cover&output=webp&q=78", "seo": "اشتراك ديسكورد نيترو شهر (Discord Nitro) في مصر | استلام فوري"}, {"url": "/2027/01/nintendo-eshop-gift-card-egypt.html", "name": "نينتندو eShop", "q": "نينتندو nintendo eshop switch online", "icon": "https://wsrv.nl/?url=https%3A%2F%2Fimages.g2a.com%2F1024x576%2F1x1x1%2Fnintendo-eshop-card-key-nintendo-eshop-united-states-10-usd-i10000006097058%2F3d402d50b1a842fb95f808e6&w=160&h=160&fit=cover&output=webp&q=78", "seo": "بطاقات نينتندو eShop واشتراك Switch Online في مصر"}, {"url": "/2027/01/xbox-game-pass-gift-card-egypt.html", "name": "جيم باس Ultimate", "q": "إكس بوكس جيم باس xbox game pass ultimate", "icon": "https://wsrv.nl/?url=https%3A%2F%2Fimages.g2a.com%2F1024x576%2F1x1x1%2Fxbox-game-pass-ultimate-1-month-xbox-live-key-global-i10000188766085%2Facebb881cff448eea5fd68e8&w=160&h=160&fit=cover&output=webp&q=78", "seo": "اشتراك إكس بوكس جيم باس Ultimate في مصر | استلام فوري"}, {"url": "/2027/01/ps-plus-gift-card-egypt.html", "name": "بلايستيشن بلس", "q": "بلايستيشن بلس playstation plus ps plus", "icon": "https://wsrv.nl/?url=https%3A%2F%2Fimages.g2a.com%2F1024x576%2F1x1x1%2Fplaystation-plus-essential-12-month-psn-account-account-global-i10000338832002%2F0bb52cd597a34576bcd1e032&w=160&h=160&fit=cover&output=webp&q=78", "seo": "اشتراك بلايستيشن بلس 12 شهر (PlayStation Plus) في مصر"}, {"url": "/2027/01/roblox-gift-card-egypt.html", "name": "روبلوكس", "q": "روبلوكس روبوكس roblox gift card robux", "icon": "https://wsrv.nl/?url=https%3A%2F%2Fimages.g2a.com%2F1024x576%2F1x1x1%2Froblox-card-10-usd-roblox-key-global-i10000036816012%2Fc6c4502cce1d48e6a7b57d40&w=160&h=160&fit=cover&output=webp&q=78", "seo": "شحن بطاقات روبلوكس (Roblox Gift Card) في مصر | استلام فوري"}];
+    var gGrid = document.getElementById('zh-gift-grid');
+    if(gGrid){
+      NEW_GIFT_CARDS.forEach(function(item){
+        if(!gGrid.querySelector('a[href="' + item.url + '"]')){
+          var ga = document.createElement('a');
+          ga.className = 'gc zgc';
+          ga.href = item.url;
+          ga.setAttribute('data-c', 'gift');
+          ga.setAttribute('data-q', item.q);
+          ga.innerHTML = '<img src="' + item.icon + '" alt="" width="110" height="110" loading="lazy"/><b>' + item.name + '</b><span class="tg tg-n">جديد</span>';
+          ga.addEventListener('click', function(e){
+            if(e.ctrlKey || e.metaKey) return;
+            e.preventDefault();
+            ga.classList.add('tap');
+            setTimeout(function(){ location.href = ga.getAttribute('href'); }, 380);
+          });
+          if(gGrid.firstChild) gGrid.insertBefore(ga, gGrid.firstChild);
+          else gGrid.appendChild(ga);
+        }
+      });
+    }
+
     var box = document.getElementById('zh');
     if(box && !box.getAttribute('data-mh-bound')){
       box.setAttribute('data-mh-bound', '1');
@@ -200,6 +223,15 @@
       var dfSeo = seoList.querySelector('a[href="' + DF_URL + '"]');
       if(dfSeo && dfSeo.textContent.indexOf('دلتا دلتا') >= 0){
         dfSeo.textContent = 'شحن عملات دلتا فورس (Delta Force)';
+      }
+      if(typeof NEW_GIFT_CARDS !== 'undefined'){
+        NEW_GIFT_CARDS.forEach(function(item){
+          if(!seoList.querySelector('a[href="' + item.url + '"]')){
+            var lg = document.createElement('li');
+            lg.innerHTML = '<a href="' + item.url + '">' + item.seo + '</a>';
+            seoList.appendChild(lg);
+          }
+        });
       }
       if(!seoList.querySelector('a[href="' + MH_URL + '"]')){
         var li = document.createElement('li');
