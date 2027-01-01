@@ -1,24 +1,6 @@
 {
  "done": [
   {
-   "title": "Violet Phone launches for $99 with VioletOS, not Android or Linux",
-   "url": "https://www.gizmochina.com/2026/12/22/violet-phone-launches-for-99-with-violetos-not-android-or-linux/",
-   "at": "2026-12-22",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (579 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Oppo's new launch plans for the Find N7, the Pocket camera, and the wide candybar leak - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZmFvN05pWUZJeUxvaUpsREJhcEpGR2xKcElWelBINkdIWUhHX3NXVThHRXVEQy14X0hIZUEzU3B4eG10bkxUWE5YdUZwNC1lSUZEVnBIXzN6eUpTdWNsQURpNkp4UE1IY1VyQjk1c19ycEMwalkzWU5nRnZxUzZBQmw4elE2SU5EMFhfNE1tT0tmUlZ0Sjd3SVprZHJrTmU2M19KN0tFQVNIVXVSSUYycHVDTm44cEhxbWpfOEhGdFjSAbwBQVVfeXFMTVhaRk5ucF9kZzR1dUpjRXVaMDRicVJQdUJMRFdTWnZkOTVNa05uamRHdERXa2cwX0c3eUQ3UVRSVl94UDhoNXBldVFFOVhxUHNSWUlsOTVjWVdlWWlocGpwbjY3c0ZIdnhSQkpRR3Raa25scVd0V1FXbFdoc3JBMUc1Q0M2bDJkMEtucUJ1bFpvQ1NLS0plaHVjeXVka2tBUmdaX1B6WXJ2MU00SVczLWdzS2dGcjctLURuUUs?oc=5",
-   "at": "2026-12-22",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (509 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Oppo 5G phone with 12,000 mAh battery, up to 12 GB RAM and 512 GB storage revealed - Notebookcheck",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONFJ3WGxPbDI5NmQ3NFJkcnIyRjVjZ3BnVnhiUW9HV0xUa19YeUNiVVdpRWl5LVQ2X0h2YTNRTDJwS2lZclc5QTZUNFQ0TE9nR2hPMF9VY1JIanloVkJ0dnVzZmtCV0p2RERnazZjUmstS2M3NVVuTFpzUFhkX3o5Nk5rMXp3VGFZMUc2RVZDNGNEa3FETmhtTWVJQjVCM3hsSHNYZTVHRVkxLTRpVzJWbnh1WF9nY3VNR0J1WWFvUTZMZGtD?oc=5",
    "at": "2026-12-22",
@@ -3392,6 +3374,20 @@
    "at": "2027-01-01",
    "ok": false,
    "reason": "Phone 'pixel 11' already covered in: أفضل أغطية حماية لهواتف Pixel 11: تجربة عملية مع خيارات Bellroy"
+  },
+  {
+   "title": "Deals: the Galaxy Z Fold8 is $300 off, while the Z Fold8 Ultra is $400 off",
+   "url": "https://www.gsmarena.com/deals_the_galaxy_z_fold8_is_300_off_while_the_z_fold8_ultra_is_400_off-news-76120.php",
+   "at": "2027-01-02",
+   "ok": false,
+   "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "More details of what may be 2027’s only serious Ultra camera flagship leak - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQm1aVnhiYVVsdGQzNFZreEtyS1B3OHp4dWdIaUtIRUpxWWl1Nlg0UFpQZDM2ZXBSeGZ6REx4ZjI3THZLV0Y4Qkh5R25jeXFMWVVlQjFYNEdOVVVFa3diNzV0Z3JIbzVQN0lQa1N5ZzBUcG9FU2phRTMwSVVsZFB3eU14dXk2V2NRNWJIZC1CVUFuTVpwOUdYOUh4Q1FMcjNtamlqU2JEUGExMWs3SWFkamI5bGs0cFkxYjNz?oc=5",
+   "at": "2027-01-02",
+   "ok": false,
+   "reason": "out_of_phone_scope"
   }
  ]
 }
