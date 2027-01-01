@@ -1,24 +1,6 @@
 {
  "done": [
   {
-   "title": "Deal: Samsung Galaxy Z Fold8 is £460 off and you can get £200 cashback from Samsung UK - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQmtzeWd1M1A2UXJRSVpGNDhxcUszQ0NfaldrWHAtYUJ4X0VZZXRBZzdsQkowRE50cjRER19fa0dmRzJDZ1I0bThiTTlWaWF0WlBEb24yNjFjSmI5bW0yWXJaeEc4aUt0Z2czc2JuOXlLTTduMG16Umx4M2JlWUNRSVUwTWxsQUgtZ0tzeEZlX1ZBOE55eGNkNnIxTm1wVXcxejlqMEdRZFVXS1FyeURZWTFYekxqYXM2LWU5Vklkekp0bEVzVkHSAcIBQVVfeXFMTm52V3VaUTc4RExxLWVycFdJMENMci1iV0cwczMzZ2NCcG5fY2U2QXVESVVhOGs5MEFrR2Z3VWxmX3dfN0x1N2FuNzZSTW9meXRxRkJva0Z0RHB2RFpCbW04WWg1aVNpN3EwU1hjN0ZKWnNNLVJoWXM2dE9yZ1pqeG16ZjJPMXN3aG5aZmhnWVR6UmIwanVveldhXzRxRnNhcWZyNENna2FyZFZWNDQwOU5xUEpvMngySkdQUEJXSmFlU0E?oc=5",
-   "at": "2026-12-22",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (632 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Oppo's new launch plans for the Find N7, the Pocket camera, and the wide candybar leak",
-   "url": "https://www.gsmarena.com/oppos_new_launch_plans_for_the_find_n7_the_pocket_camera_and_the_wide_candybar_leak-news-76012.php",
-   "at": "2026-12-22",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (416 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Motorola Moto Razr X surface in real life ahead of January 7 launch in China",
    "url": "https://www.gizmochina.com/2026/12/22/motorola-moto-razr-x-surface-in-real-life-ahead-of-january-7-launch-in-china/",
    "at": "2026-12-22",
@@ -3399,6 +3381,20 @@
    "at": "2027-01-01",
    "ok": false,
    "reason": "Phone 'pixel 11' already covered in: أفضل أغطية حماية لهواتف Pixel 11: تجربة عملية مع خيارات Bellroy"
+  },
+  {
+   "title": "Honor X90 Pro Max vs Realme 17 Ultra",
+   "url": "https://www.gsmarena.com/honor_x90_pro_max_5g-15190.php||https://www.gsmarena.com/realme_17_ultra_5g-15184.php",
+   "at": "2027-01-01",
+   "ok": false,
+   "reason": "Phone 'x90 pro max' already covered in: مقارنة Honor X90 Pro Max ضد Honor X6f: أيهما أفضل للشراء؟"
+  },
+  {
+   "title": "Oukitel P6 Plus vs vivo iQOO 16r",
+   "url": "https://www.gsmarena.com/oukitel_p6_plus-15186.php||https://www.gsmarena.com/vivo_iqoo_16r_5g-15183.php",
+   "at": "2027-01-01",
+   "ok": false,
+   "reason": "Phone 'p6 plus' already covered in: مقارنة شاملة وحاسمة بين Oppo Reno17 الإصدار F و Oukitel P6 Plus"
   }
  ]
 }
