@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "Oppo 5G phone with 12,000 mAh battery, up to 12 GB RAM and 512 GB storage revealed - Notebookcheck",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONFJ3WGxPbDI5NmQ3NFJkcnIyRjVjZ3BnVnhiUW9HV0xUa19YeUNiVVdpRWl5LVQ2X0h2YTNRTDJwS2lZclc5QTZUNFQ0TE9nR2hPMF9VY1JIanloVkJ0dnVzZmtCV0p2RERnazZjUmstS2M3NVVuTFpzUFhkX3o5Nk5rMXp3VGFZMUc2RVZDNGNEa3FETmhtTWVJQjVCM3hsSHNYZTVHRVkxLTRpVzJWbnh1WF9nY3VNR0J1WWFvUTZMZGtD?oc=5",
-   "at": "2026-12-22",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (650 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Budget Android smartphone breaks cover with 7000 mAh battery, 8 GB RAM, and 1 TB microSD support - Notebookcheck",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNFVZWGlKV3RMYWdGcFhKbmdXZHA1OWNqMFRiODVKcVIwdzliWDlFdXlhZFV4ejExdF9fdE11MXh6T0dia0xqa0tfZlhwblprNHctRFNxOF9lTEs4MG56QWhPdVpFVkZfN2xud3N2REdUOTBNaWZEdmtUbk1id2Z2WUNzWkR4akF2SzRjN1JCNzcyM2pWYUVoTkx6V29OX1ZTR3g2dzhNSmRvMGg2ZWJSemxWV3YyRTNtbFhCVTlZVHZmUDdXTkxuUHlETXMxRENCeGNMakJB?oc=5",
    "at": "2026-12-22",
@@ -3388,6 +3379,16 @@
    "at": "2027-01-02",
    "ok": false,
    "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "Affordable 5G smartphone revealed with a 6500 mAh battery, 44-watt charging, and 50 MP camera - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQenZueUtKRXBuVXppTV9pdVAtc2p4RkJTQzh3OGlXNUE2Y2VfZ2E5a0QyS19PV0ZVOVptQnp1c3F3QWN5azNwckNTYnIyX2xCRnhhT3lWbm00QjF2Q20tSk5WWFhHbm4tUW5ibjA5OURYWnJwOV92V2ZfWV9MV2hpN3hReHlTTnRTSU80cVdCVzRlR0tYUGUteVJUZ21aaHV4M2ZMSm5fTGNqaEVtME1kVlNTb1Y2elNvQzNaNTF4eHdjTXRxWnZ6UHF1YVNSQjVmVkE?oc=5",
+   "at": "2027-01-02",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (538 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
+    "الموضوع مكرر مع مقال حديث منشور (أمبير, ببطارية, فيفو, مللي): فيفو تعلن عن هاتف Y700 Pro Max ببطارية عملاقة 12300 مللي أمبير"
+   ]
   }
  ]
 }
