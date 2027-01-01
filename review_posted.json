@@ -1,16 +1,6 @@
 {
  "done": [
   {
-   "title": "Motorola Moto Razr X surface in real life ahead of January 7 launch in China",
-   "url": "https://www.gizmochina.com/2026/12/22/motorola-moto-razr-x-surface-in-real-life-ahead-of-january-7-launch-in-china/",
-   "at": "2026-12-22",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (539 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
-    "الموضوع مكرر مع مقال حديث منشور (القابل, للطي, موتورولا): تسريب صور حية لهاتف موتورولا القابل للطي الجديد"
-   ]
-  },
-  {
    "title": "Violet Phone launches for $99 with VioletOS, not Android or Linux",
    "url": "https://www.gizmochina.com/2026/12/22/violet-phone-launches-for-99-with-violetos-not-android-or-linux/",
    "at": "2026-12-22",
@@ -3395,6 +3385,13 @@
    "at": "2027-01-01",
    "ok": false,
    "reason": "Phone 'p6 plus' already covered in: مقارنة شاملة وحاسمة بين Oppo Reno17 الإصدار F و Oukitel P6 Plus"
+  },
+  {
+   "title": "Google Pixel 11 series prices go up across the board - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOXJQc3p0Z2twalM1eVJLOTBsdFczOFh6Q2xYYkJaRzQ4ZHlvRXByNDFxMDkwSXluSjduQmp2RVM2bUlOQk1LRHVXUFRhZ0R4eEQxTmdZRkNJb2ZZWlZQRG5lTm1FaWFEWlZVU0pnSnRWdmVSYVVrbkl0NG1ydV9RMXNmWWlzSi03SGo4MUdYdEdZYXBPTkhJ0gGTAUFVX3lxTFBjVU12XzlFUW9SMVZkcE9PZExabWtnZTJmN2lMeWs5SmgyQkp5cm9OdUpUamh1SFBiOXgwZUJiRkJPOEp4NGRHbVJVNXNDdEpBUTdjZDVNeTJwd1JmN25MVjRCWjFuYVMwRTZ1ZnFRTDNSM1ZpeHZmdThOYjgxQVpid0Y2cHp5MlBtaWxLRkx1NnJDOA?oc=5",
+   "at": "2027-01-01",
+   "ok": false,
+   "reason": "Phone 'pixel 11' already covered in: أفضل أغطية حماية لهواتف Pixel 11: تجربة عملية مع خيارات Bellroy"
   }
  ]
 }
