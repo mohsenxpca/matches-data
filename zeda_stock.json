@@ -1,7 +1,9 @@
 {
  "blood-strike": {},
  "fc-mobile": {},
- "yalla-ludo": {},
+ "yalla-ludo": {
+  "55,800 جواهر": "الباقة متوقفة على كاري فيرست"
+ },
  "genshin": {
   "بركة القمر دبليو": "الباقة اتشالت من كاري فيرست"
  },
@@ -95,7 +97,17 @@
   "Battle Pass (Deluxe)": "الباقة اتشالت من كاري فيرست"
  },
  "ragnarok-origin": {},
- "where-winds-meet": {},
+ "where-winds-meet": {
+  "60 Echo Beads": "اللعبة متوقفة على كاري فيرست (ACTIVE)",
+  "180 Echo Beads": "اللعبة متوقفة على كاري فيرست (ACTIVE)",
+  "300 Echo Beads": "اللعبة متوقفة على كاري فيرست (ACTIVE)",
+  "600 Echo Beads": "اللعبة متوقفة على كاري فيرست (ACTIVE)",
+  "900 Echo Beads": "اللعبة متوقفة على كاري فيرست (ACTIVE)",
+  "1800 Echo Beads": "اللعبة متوقفة على كاري فيرست (ACTIVE)",
+  "3000 Echo Beads": "اللعبة متوقفة على كاري فيرست (ACTIVE)",
+  "6000 Echo Beads": "اللعبة متوقفة على كاري فيرست (ACTIVE)",
+  "12000 Echo Beads": "اللعبة متوقفة على كاري فيرست (ACTIVE)"
+ },
  "tarbi3ah-baloot": {},
  "sawa-play": {},
  "football-dream": {}
