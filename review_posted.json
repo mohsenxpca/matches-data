@@ -1,16 +1,6 @@
 {
  "done": [
   {
-   "title": "Leak says the iPhone 18 will ditch the sculpted rear glass design",
-   "url": "https://www.gsmarena.com/leak_says_the_iphone_18_will_ditch_the_sculpted_rear_glass_design-news-76016.php",
-   "at": "2026-12-22",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (525 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
-    "الموضوع مكرر مع مقال حديث منشور (آيفون, التصميم, تكشف): تسريبات هواتف آيفون 18 وAir 2 تكشف عن تغييرات جذرية في التصميم"
-   ]
-  },
-  {
    "title": "Xiaomi announces entry-level phone with 8,888mAh battery and 7-inch OLED display - Notebookcheck",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVHdDWjRwUjFjaTB4UjBudXBoV05wMTU0dG1PdlV1MnZVUldpNWpnZG1UZXNHQjFzMDVYSmtHZG1EeGtzZVRlZjJyakRuUlJZRmVFVW9nSnhyWmMya1A4UWx4QXpVblM1d1B0X2VtOEpETGJ1bzVHbmUtaDlCOGFmSG55elVXa1ZFUGFvNlhNTFd4OXFOcDBNX2xVRWpDZkhYRUt1bFRXZjBHeHB4QmQ2QXVDOVBoMGdvSlJIR0RNdGpKODA?oc=5",
    "at": "2026-12-22",
@@ -3385,6 +3375,13 @@
    "reason": [
     "طول المقال قصير (354 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
+  },
+  {
+   "title": "Oppo A7 Pro",
+   "url": "https://www.gsmarena.com/oppo_a7_pro_5g-14928.php",
+   "at": "2027-01-02",
+   "ok": false,
+   "reason": "Model code [a7] with variants {'pro'} already covered in: مراجعة Oppo A7 Pro: المواصفات الشاملة، السعر، المميزات والعيوب"
   }
  ]
 }
