@@ -1,24 +1,6 @@
 {
  "done": [
   {
-   "title": "مراجعة Oppo A7 Ultra: وحش الفئة المتوسطة القادم",
-   "cand_title": "Oppo A7 Ultra",
-   "url": "https://www.gsmarena.com/oppo_a7_ultra_5g-15162.php",
-   "raw_photo": "https://fdn2.gsmarena.com/vv/pics/oppo/oppo-a7-ultra-1.jpg",
-   "post_url": "https://www.review-mobile.com/2026/12/oppo-a7-ultra-comprehensive-review.html",
-   "at": "2026-12-22T11:40:22+02:00",
-   "ok": true,
-   "kind": "review",
-   "brand": "اوبو"
-  },
-  {
-   "title": "Oppo A7 Pro",
-   "url": "https://www.gsmarena.com/oppo_a7_pro_5g-14928.php",
-   "at": "2026-12-22",
-   "ok": false,
-   "reason": "Model code [a7] with variants {'pro'} already covered in: مراجعة Oppo A7 Pro: المواصفات الشاملة، السعر، المميزات والعيوب"
-  },
-  {
    "title": "Leak says the iPhone 18 will ditch the sculpted rear glass design",
    "url": "https://www.gsmarena.com/leak_says_the_iphone_18_will_ditch_the_sculpted_rear_glass_design-news-76016.php",
    "at": "2026-12-22",
@@ -3386,6 +3368,22 @@
    "reason": [
     "طول المقال قصير (470 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
     "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
+   ]
+  },
+  {
+   "title": "Honor Power3 hands-on image leaks showing off its burgundy design",
+   "url": "https://www.gsmarena.com/honor_power3_handson_image_leaks_showing_off_its_burgundy_design-news-76146.php",
+   "at": "2027-01-02",
+   "ok": false,
+   "reason": "Phone 'power3' already covered in: هونر تؤكد رسمياً تطوير هاتف Honor Power3 ببطارية ضخمة"
+  },
+  {
+   "title": "2026 Winners and losers: Xiaomi - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBtOHhZSWdpN3VYOTZxM2Q4TXFDRm5Ga3BuVEp1V1VBZENYR1R3REVsR2ZZT2I5VGROVEt3U0JYZXpneWtLRGtjb1UyRFF2aGtONGloSHJrcE1xVWFiVnRHVFlqNTZoWEUtQ0hBMXNVTjVScENFbUZoZWFn?oc=5",
+   "at": "2027-01-02",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (354 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
