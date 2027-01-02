@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Xiaomi Redmi Note 18 Pro Max vs Oppo A7 Ultra",
-   "url": "https://www.gsmarena.com/xiaomi_redmi_note_18_pro_max_5g-15163.php||https://www.gsmarena.com/oppo_a7_ultra_5g-15162.php",
-   "at": "2026-12-22",
-   "ok": false,
-   "reason": "Phone 'a7 ultra' already covered in: مراجعة Oppo A7 Ultra: وحش الفئة المتوسطة القادم"
-  },
-  {
    "title": "Xiaomi Redmi Note 18 Pro Max vs Honor Play11m",
    "url": "https://www.gsmarena.com/xiaomi_redmi_note_18_pro_max_5g-15163.php||https://www.gsmarena.com/honor_play11m_5g-15154.php",
    "at": "2026-12-22",
@@ -3377,6 +3370,15 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (511 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Budget rugged phone launches with dual displays, 8,000 mAh battery, and up to 2 TB microSD storage - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZ2tLbVRweGRfZG0zUWp0aU05SFM1dmxxX3ZNRkszOFF5dGEzTWdwWHl6d05yVWVWeG9xWWxqUUlCYTFoYlZJUEN3RXpaV25OamkwbzVNMHcwX1hrNm8xTi1ueHgxOGVFd1Ftbl81cnMySTRMLUlOTkFpMFdGWVd3dFRoREhuS1JXVzFUanBmRWpuSjlVby12N20xN2pkUC1uVnZ2TmRreWhHcTJsWUhmbjhJQXM4MTlHeUZCZVVKcGN0dkNSUmMxNXhXNjlkWGtXR0NMbkg3ZFI?oc=5",
+   "at": "2027-01-02",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (549 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
