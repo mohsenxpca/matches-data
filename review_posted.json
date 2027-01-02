@@ -1,22 +1,6 @@
 {
  "done": [
   {
-   "title": "Honor Magic9 Pro Max makes Middle East and Africa debut with dual 200MP cameras",
-   "url": "https://www.gizmochina.com/2026/12/22/honor-magic9-pro-max-middle-east-africa-launch/",
-   "at": "2026-12-22",
-   "ok": false,
-   "reason": "Phone 'magic9 pro max' already covered in: مراجعة Honor Magic9 Pro Max: وحش الكاميرات بشراكة ARRI وبطارية"
-  },
-  {
-   "title": "The $99 Violet Phone ditches Android in favor of vibe coding your own OS and apps",
-   "url": "https://www.androidauthority.com/violet-phone-vibe-coding-3749192/",
-   "at": "2026-12-22",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (530 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Leak says the iPhone 18 will ditch the sculpted rear glass design - GSMArena.com news - GSMArena.com",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd09SRUFhd2JQb3BNSTlrLWtYQy1BMGc3Rnd1dnd3VFFNSUpTSG9OT2poZVdQcHAzTGlvSkNFQjMzYWdxQWF3aGNCV1JkbWNIcWtOSEhWNWNzbXdQWFpNNHktT3AxMUJ5alFiMGdfd0N6ZVFoX05zaHY4Vl8zd3NBYlRsT1FveVhXMXVTNTd0UUdzd2ZxYlNYSVBnNTJDMmt4VHd1R1VILV_SAaQBQVVfeXFMT29CUnZJZGdzRXN2X05NMVY4M0J1RGJhNDN4VVVkYkFNdG5vMmh2NHNzQVIxQ1ZYaFJQcDF2ZXdkeXlQQ2QtZW1EcWo3Y0ZEVGZaSUlWWGZucXBwTC1JNTB3YWNEc3hUS3N3ZGltNmgxSjFZNGVTQnEwQ3BGQWhuNHRCVV9feFZmM0RCc2ZZQlFYaXFoVkxMWWU1cXNEMko0WlBJTnY?oc=5",
    "at": "2026-12-22",
@@ -3380,6 +3364,22 @@
    "ok": false,
    "reason": [
     "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
+   ]
+  },
+  {
+   "title": "Xiaomi Redmi Note 18 Pro Max (China)",
+   "url": "https://www.gsmarena.com/xiaomi_redmi_note_18_pro_max_5g-15163.php",
+   "at": "2027-01-02",
+   "ok": false,
+   "reason": "Model code [18] with variants {'max', 'pro'} already covered in: مقارنة Redmi Note 18 Pro Max و Pro (China): أيهما أفضل؟"
+  },
+  {
+   "title": "Bargains for camera fans: Our best budget smartphones for photos at the start of 2027 - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVEI3UDRldld6NGNVd3BpVzdvZnpxeS1uV0kwV3ViX1MyRjFtYVduUGZTYThkRVVHR3QxQjNuN2g3a1A1bEZKSWtOX3dpYlFESVZXQkZWMkRNQ0xXemVBN3dGQ19oNVdRY2YzZExWT0VEemZWdjFPS0ljQzBTNEp6LXRhN3AzMXN1NXNINU5NVDhXT0drYmtTYl9EVzRsRmJDV21RYlFhZXNLNndVdnlDSEJMOU9OYVFfVmxOTUJyZEZlMG4zSFRXdQ?oc=5",
+   "at": "2027-01-02",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (575 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
   }
  ]
