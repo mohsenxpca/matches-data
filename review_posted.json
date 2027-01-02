@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Apple iPhone 17",
-   "url": "https://www.gsmarena.com/apple_iphone_17-14050.php",
-   "at": "2026-12-22",
-   "ok": false,
-   "reason": "Model code [17] with variants set() already covered in: تفاصيل رلمي 17 برو.. بطارية عملاقة وتصميم جديد كلياً"
-  },
-  {
    "title": "New leak says HONOR could soon follow Apple, Google, HMD with MagSafe-style wireless charging",
    "url": "https://www.androidauthority.com/honor-flagship-phone-magnets-qi-2-3749022/",
    "at": "2026-12-22",
@@ -3389,6 +3382,13 @@
    "reason": [
     "طول المقال قصير (479 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
+  },
+  {
+   "title": "Google quietly hikes Pixel 11 prices by up to $350!",
+   "url": "https://www.androidauthority.com/google-pixel-11-price-hike-january-2027-3751268/",
+   "at": "2027-01-02",
+   "ok": false,
+   "reason": "Phone 'pixel 11' already covered in: أفضل أغطية حماية لهواتف Pixel 11: تجربة عملية مع خيارات Bellroy"
   }
  ]
 }
