@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Budget Android smartphone breaks cover with 7000 mAh battery, 8 GB RAM, and 1 TB microSD support - Notebookcheck",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNFVZWGlKV3RMYWdGcFhKbmdXZHA1OWNqMFRiODVKcVIwdzliWDlFdXlhZFV4ejExdF9fdE11MXh6T0dia0xqa0tfZlhwblprNHctRFNxOF9lTEs4MG56QWhPdVpFVkZfN2xud3N2REdUOTBNaWZEdmtUbk1id2Z2WUNzWkR4akF2SzRjN1JCNzcyM2pWYUVoTkx6V29OX1ZTR3g2dzhNSmRvMGg2ZWJSemxWV3YyRTNtbFhCVTlZVHZmUDdXTkxuUHlETXMxRENCeGNMakJB?oc=5",
-   "at": "2026-12-22",
-   "ok": false,
-   "reason": "Recent story overlap on key terms ['microsd', 'notebookcheck', 'support']: إطلاق هاتف Crosscall Core-X7 المتين بمواصفات صناعية قوية"
-  },
-  {
    "title": "Oppo A7 Ultra's launch date is set, and its battery is huge",
    "url": "https://www.gsmarena.com/oppo_a7_ultras_launch_date_is_set_and_its_battery_is_huge-news-76014.php",
    "at": "2026-12-22",
@@ -3389,6 +3382,13 @@
     "طول المقال قصير (538 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
     "الموضوع مكرر مع مقال حديث منشور (أمبير, ببطارية, فيفو, مللي): فيفو تعلن عن هاتف Y700 Pro Max ببطارية عملاقة 12300 مللي أمبير"
    ]
+  },
+  {
+   "title": "Deals: the Galaxy Z Fold8 is $300 off, while the Z Fold8 Ultra is $400 off - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNUc1U2Ywbk4yUktTLWRiSnh5WmpjcFJGNDJIZTI4RHlKZEY1NXNUQlBJeGNOZ2NGOE9uYzlZVnRaX0ViMzdNcWZvSnBmNnprR0xnLUxMNjZGR2tkVUVOTlVTTm5LM2xDWEVyc0tscVduOXR3STIzdW1QcXBfNnVJZU5EaVk2RTFnUzNKOXVaakNhaml0VXB5bGZqQVlnSFhxeVdYdlhaaklEcDh4ZGgw0gGrAUFVX3lxTFBpRzZlTVlfOUJ6NENEMk5rcEZoc1IyVTFoR015a0stLTRiaGtsSndyR1VUYmJLU3JST1dsNmdfQkZ5WXZuV3lORE5lVGtpbVdaeHVYWEMtNExJZDhaa3NHR0tpZHI1MEpHMlB0bVd4U1ZnTzZpTU9PSjIzeU1TZXFQRFRyRjhtcC1UNFNERFI2TXgyeUNPelZvbm1KbWlUWDBWcThqb0FaXzRzQQ?oc=5",
+   "at": "2027-01-02",
+   "ok": false,
+   "reason": "out_of_phone_scope"
   }
  ]
 }
