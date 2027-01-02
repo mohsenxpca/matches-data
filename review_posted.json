@@ -1,13 +1,6 @@
 {
  "done": [
   {
-   "title": "Xiaomi Redmi Note 18 Pro Max",
-   "url": "https://www.gsmarena.com/xiaomi_redmi_note_18_pro_max_5g-15163.php",
-   "at": "2026-12-22",
-   "ok": false,
-   "reason": "Model code [18] with variants {'pro', 'max'} already covered in: Xiaomi 18 Pro Max مراجعة سعر ومواصفات أحدث هواتف شاومي الرائدة"
-  },
-  {
    "title": "Honor Magic9 Pro Max makes Middle East and Africa debut with dual 200MP cameras",
    "url": "https://www.gizmochina.com/2026/12/22/honor-magic9-pro-max-middle-east-africa-launch/",
    "at": "2026-12-22",
@@ -3378,6 +3371,15 @@
    "ok": false,
    "reason": [
     "طول المقال قصير (621 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "New wide foldable phone tipped for March with AI features and a crease-free screen - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcGJlUm44aU9iLXFabjBIU3dnZTVBelZITEJYc2R4c0l5QjZwY2Z1akUxb3BrcEdzRzBGRXhwRkh1c2ZmQUpDVnlWWXRBWGNYUU91NFZCbXRrVXNNdU56TVVlN2FXbFVzT3BnTTdXTDJZbl85UHJzLUprRDdVSzlscEZyamowTHQ5LWtYZkh2WWNqNzM1djcwUDN2emtZSGYybzhBUS1vbzNuWTB3MDJmOS1fWmlKc1NvbVdBT19jWEVmNXZUU2c?oc=5",
+   "at": "2027-01-02",
+   "ok": false,
+   "reason": [
+    "المقال يحتوي على هواتف أو مواصفات خيالية محظورة (مثل S27 أو أندرويد 17)"
    ]
   }
  ]
