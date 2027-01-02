@@ -1,26 +1,6 @@
 {
  "done": [
   {
-   "title": "Hotwav A36",
-   "url": "https://www.gsmarena.com/hotwav_a36-15136.php",
-   "at": "2026-12-22",
-   "ok": false,
-   "reason": [
-    "العنوان طويل (84 حرفاً، والحد الأقصى 70 حرفاً): اختصره كجملة عربية كاملة ومفيدة بدون قطع",
-    "طول المقال قصير (863 كلمة، والمطلوب 900+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
-    "الموضوع مكرر مع مقال حديث منشور (hotwav, شامل, للمواصفات): مراجعة Hotwav X26 Ultra: تحليل شامل للمواصفات والسعر"
-   ]
-  },
-  {
-   "title": "Leak says the iPhone 18 will ditch the sculpted rear glass design - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd09SRUFhd2JQb3BNSTlrLWtYQy1BMGc3Rnd1dnd3VFFNSUpTSG9OT2poZVdQcHAzTGlvSkNFQjMzYWdxQWF3aGNCV1JkbWNIcWtOSEhWNWNzbXdQWFpNNHktT3AxMUJ5alFiMGdfd0N6ZVFoX05zaHY4Vl8zd3NBYlRsT1FveVhXMXVTNTd0UUdzd2ZxYlNYSVBnNTJDMmt4VHd1R1VILV8?oc=5",
-   "at": "2026-12-22",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (420 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Redmi Note 17 Aura Edition launch confirmed, design revealed",
    "url": "https://www.gsmarena.com/redmi_note_17_aura_edition_launch_confirmed_design_revealed-news-76018.php",
    "at": "2026-12-22",
@@ -3380,6 +3360,24 @@
    "at": "2027-01-02",
    "ok": false,
    "reason": "Phone 'power3' already covered in: هونر تؤكد رسمياً تطوير هاتف Honor Power3 ببطارية ضخمة"
+  },
+  {
+   "title": "Oppo A7 Pro Max",
+   "url": "https://www.gsmarena.com/oppo_a7_pro_max_5g-14828.php",
+   "at": "2027-01-02",
+   "ok": false,
+   "reason": [
+    "العنوان مكرر أو قريب جداً من مقال منشور: مراجعة Oppo A7 Pro: المواصفات الشاملة، السعر، المميزات والعيوب"
+   ]
+  },
+  {
+   "title": "Honor confirms its wide foldable will debut at MWC 2027 - 9to5Google",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeEtTenBxbWo3SnhUMUJmRXZqaHA2by1zbzdsVHMyU2x2b21TdGhJZHNIZWo0Q2pBOUh6elM5QXlvN3psOG1KcTRfUlhBY0pMbWl4Vk5sdU92a0Z4ZHVnR3hWQmpYVzdnZ01LcU1zMll5bzloUV9LRlBlRHJJaU9Tc09jYWxKMFB4XzloclZlQWtaTlJa?oc=5",
+   "at": "2027-01-02",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (504 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
   }
  ]
 }
