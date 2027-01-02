@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "Oppo A7 Ultra's launch date is set, and its battery is huge",
-   "url": "https://www.gsmarena.com/oppo_a7_ultras_launch_date_is_set_and_its_battery_is_huge-news-76014.php",
-   "at": "2026-12-22",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (629 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Apple iPhone 17",
    "url": "https://www.gsmarena.com/apple_iphone_17-14050.php",
    "at": "2026-12-22",
@@ -3389,6 +3380,15 @@
    "at": "2027-01-02",
    "ok": false,
    "reason": "out_of_phone_scope"
+  },
+  {
+   "title": "iPhone Air 2 dummy units surface online with dual rear cameras - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLTlsOE56MndqeTZqZmpFY2lETWtxaWkwbjJuaWxFbllXVXNfcE9yQnd0M0kyaHFyWEZCTklUUTJJQmJjcERhTmJPZ0J0STFGakR1ekFhNXppN19VeEZ3WEFvb3VJSmtoUFAzR0NoMVV6N0t0UmYyVTJhY3pMNkwzRDhZbEdSYmxqR0tFdy1RaDU5MGFKcW0xTFlqNHhoS21zempBRFVMRFVBSmM?oc=5",
+   "at": "2027-01-02",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (479 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
   }
  ]
 }
