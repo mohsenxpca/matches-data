@@ -1,15 +1,6 @@
 {
  "done": [
   {
-   "title": "Oppo A7 Ultra vs Honor Play11m",
-   "url": "https://www.gsmarena.com/oppo_a7_ultra_5g-15162.php||https://www.gsmarena.com/honor_play11m_5g-15154.php",
-   "at": "2026-12-22",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (781 كلمة، والمطلوب 900+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
    "title": "Oppo A7 Ultra vs OnePlus Turbo 7",
    "url": "https://www.gsmarena.com/oppo_a7_ultra_5g-15162.php||https://www.gsmarena.com/oneplus_turbo_7_5g-15141.php",
    "at": "2026-12-22",
@@ -3389,6 +3380,13 @@
    "reason": [
     "طول المقال قصير (529 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
+  },
+  {
+   "title": "Two displays, two 200 MP cameras, and 27 hours of battery life – Xiaomi 18 Pro Max review - Notebookcheck",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUnl0YVZ4Y2w1MmdxUUxLbFJJWFFUMkc1Y2JCbk1KNVNXdUI4WUtxSDQ1UENEZmRFdU90MUNXWUU0cHVJRFVWVXdMX3dkQWItWVpyUWxSUlgtZmhobGVDT1VlUUcyUGR6YmQ4enpIWHFRNENPU3hjekpFNHpfM2tKTkNpMDltMENOT3FLRm9hakNmVlFaZWRiMlZzZlhuQ2I4RWo1NDBWZ1NXWGlFbjMydWJLSlNPdmgyb1RYMmQ0dXF6Vno0NUtZT2xB?oc=5",
+   "at": "2027-01-02",
+   "ok": false,
+   "reason": "Model code [18] with variants {'max', 'pro'} already covered in: مقارنة Redmi Note 18 Pro Max و Pro (China): أيهما أفضل؟"
   }
  ]
 }
