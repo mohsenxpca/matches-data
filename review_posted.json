@@ -1,16 +1,6 @@
 {
  "done": [
   {
-   "title": "Leak says the iPhone 18 will ditch the sculpted rear glass design - GSMArena.com news - GSMArena.com",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd09SRUFhd2JQb3BNSTlrLWtYQy1BMGc3Rnd1dnd3VFFNSUpTSG9OT2poZVdQcHAzTGlvSkNFQjMzYWdxQWF3aGNCV1JkbWNIcWtOSEhWNWNzbXdQWFpNNHktT3AxMUJ5alFiMGdfd0N6ZVFoX05zaHY4Vl8zd3NBYlRsT1FveVhXMXVTNTd0UUdzd2ZxYlNYSVBnNTJDMmt4VHd1R1VILV_SAaQBQVVfeXFMT29CUnZJZGdzRXN2X05NMVY4M0J1RGJhNDN4VVVkYkFNdG5vMmh2NHNzQVIxQ1ZYaFJQcDF2ZXdkeXlQQ2QtZW1EcWo3Y0ZEVGZaSUlWWGZucXBwTC1JNTB3YWNEc3hUS3N3ZGltNmgxSjFZNGVTQnEwQ3BGQWhuNHRCVV9feFZmM0RCc2ZZQlFYaXFoVkxMWWU1cXNEMko0WlBJTnY?oc=5",
-   "at": "2026-12-22",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (389 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)",
-    "العنوان مكرر أو قريب جداً من مقال منشور: تسريب يكشف تفاصيل تصميم هواتف آيفون برو القادمة"
-   ]
-  },
-  {
    "title": "مقارنة Redmi Note 18 Pro Max و Pro (China): أيهما أفضل؟",
    "cand_title": "Xiaomi Redmi Note 18 Pro Max vs Xiaomi Redmi Note 18 Pro (China)",
    "url": "https://www.gsmarena.com/xiaomi_redmi_note_18_pro_max_5g-15163.php||https://www.gsmarena.com/xiaomi_redmi_note_18_pro_5g_(china)-15164.php",
@@ -3381,6 +3371,13 @@
    "reason": [
     "طول المقال قصير (575 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
    ]
+  },
+  {
+   "title": "Google hikes Pixel 11 prices in the US, UK, Germany, and Japan - PhoneArena",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR2t0cVpod1RQSDhuTENwRHVOVzdrN1ExbGRFTFZDWVdNMEFEdUhnd0NNTkJyV3RNeDNqRUZIVVI3QjZES05ycEZGeGtaV01LQmc0c0t0cHc5amN0R2IzTWhYUEx3NmpVeVRWZXphMjZlV2xGTVNvbndqMTRfemI2VjktSGgxeE8zc0NrWGtVNk1taXVRWGh6dThBUQ?oc=5",
+   "at": "2027-01-02",
+   "ok": false,
+   "reason": "Phone 'pixel 11' already covered in: أفضل أغطية حماية لهواتف Pixel 11: تجربة عملية مع خيارات Bellroy"
   }
  ]
 }
