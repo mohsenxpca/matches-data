@@ -1,24 +1,6 @@
 {
  "done": [
   {
-   "title": "Xiaomi announces entry-level phone with 8,888mAh battery and 7-inch OLED display - Notebookcheck",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVHdDWjRwUjFjaTB4UjBudXBoV05wMTU0dG1PdlV1MnZVUldpNWpnZG1UZXNHQjFzMDVYSmtHZG1EeGtzZVRlZjJyakRuUlJZRmVFVW9nSnhyWmMya1A4UWx4QXpVblM1d1B0X2VtOEpETGJ1bzVHbmUtaDlCOGFmSG55elVXa1ZFUGFvNlhNTFd4OXFOcDBNX2xVRWpDZkhYRUt1bFRXZjBHeHB4QmQ2QXVDOVBoMGdvSlJIR0RNdGpKODA?oc=5",
-   "at": "2026-12-22",
-   "ok": false,
-   "reason": [
-    "طول المقال قصير (541 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
-   ]
-  },
-  {
-   "title": "Oppo A7 Pro Max",
-   "url": "https://www.gsmarena.com/oppo_a7_pro_max_5g-14828.php",
-   "at": "2026-12-22",
-   "ok": false,
-   "reason": [
-    "العنوان طويل (75 حرفاً، والحد الأقصى 70 حرفاً): اختصره كجملة عربية كاملة ومفيدة بدون قطع"
-   ]
-  },
-  {
    "title": "Hotwav A36",
    "url": "https://www.gsmarena.com/hotwav_a36-15136.php",
    "at": "2026-12-22",
@@ -3382,6 +3364,22 @@
    "at": "2027-01-02",
    "ok": false,
    "reason": "Model code [a7] with variants {'pro'} already covered in: مراجعة Oppo A7 Pro: المواصفات الشاملة، السعر، المميزات والعيوب"
+  },
+  {
+   "title": "2026 Winners and losers: Xiaomi - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBtOHhZSWdpN3VYOTZxM2Q4TXFDRm5Ga3BuVEp1V1VBZENYR1R3REVsR2ZZT2I5VGROVEt3U0JYZXpneWtLRGtjb1UyRFF2aGtONGloSHJrcE1xVWFiVnRHVFlqNTZoWEUtQ0hBMXNVTjVScENFbUZoZWFn0gF2QVVfeXFMTmlicXV5WFZhSm1obkhxMFJxTzdYTGRoenZod0VES09VZmdoeHY4Q1l0ek80VlpGbFB4cU5jNHUwNmh3bU9Pb2NoTFMxNDJHWV9LeWxlQVBNdHUxWTF6UTZHOHlLX0VBRFBqQTcyekNiUG54SDJXUQ?oc=5",
+   "at": "2027-01-02",
+   "ok": false,
+   "reason": [
+    "طول المقال قصير (453 كلمة، والمطلوب 750+ كلمة للتوافق مع معايير أدسنس بدون حشو مكرر)"
+   ]
+  },
+  {
+   "title": "Honor Power3 hands-on image leaks showing off its burgundy design - GSMArena.com news - GSMArena.com",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbVdQTGlmcmJ6aHhldVRKSUxxb1pUV1J1bDFfMlpnRGFETmxUVjVEWndmLVI3VnZ5LW9OR0hBcUJtZU01RVE1Y3kwN01qQVp3RDlPV2c1VkgxMG5xb283dkpncmdYMXhuSEowTG5qQk1ZR3lpZTFLZjBkYmJhUFBLcy0zdngtLTlKSGU4Rk1lUjV6VmxSWDNiVjYwVEVfZFRZcGFRQThEQdIBowFBVV95cUxNR2sxdnp4UVBpcHhZTktUYTIxTnpRbUFfLTVNRXJLd04yZ3FaeGd3MkhRajlqTVNUOHg0WDRNcUNONWM2c1Jrd052UjlaQXEyalgwUWxZNmpPdUxMdXJkRFAyWExfVzlFQUxkMXQyeFJ3RFAzTVdnczhaR1RuS2FYdFhsdFVJTmxrbHlvaTByVW96UW96QmphZF9QUTZ5dVl5SFFz?oc=5",
+   "at": "2027-01-02",
+   "ok": false,
+   "reason": "Phone 'power3' already covered in: هونر تؤكد رسمياً تطوير هاتف Honor Power3 ببطارية ضخمة"
   }
  ]
 }
